@@ -4,7 +4,7 @@ const icon = new URL('./cat.png', scope).href;
 const index = new URL('./index.html', scope).href;
 const manifest = new URL('./manifest.webmanifest', scope).href;
 const prefix = 'neko-beads:' + scope + ':';
-const version = 'f11b6dd3d43995fc';
+const version = '93f988e458b0284b';
 const cacheName = prefix + version;
 
 // Only the game, its manifest and icon belong in the offline cache. Preserve the last

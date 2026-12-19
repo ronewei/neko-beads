@@ -422,6 +422,48 @@ nav button{padding:0 12px}
 .hub{gap:20px}
 .hub .scene{min-height:292px}
 .hub .launch{gap:15px}
+.gateIntro{margin:22px 0 12px}
+.gateIntro small{margin-top:5px}
+.gateIntro b{font-size:15px}
+.gateMap{display:grid;gap:15px;margin:14px 0 24px}
+.gate{width:100%;padding:14px 18px;gap:12px;text-align:left}
+.gate strong{display:block;font-size:18px}
+.gate .pixel{width:54px;flex:none;background:#ffd9c5;border-radius:14px;padding:6px}
+.gate:nth-child(2) .pixel{background:#e7e0ff}
+.gateProgress{text-align:right}
+.gate small{margin-top:3px}
+.trStars{display:inline-flex;flex:none;gap:3px;vertical-align:middle}
+.trStars i{display:flex}
+.trStars svg{fill:#f0ece2;stroke:#b3a899}
+.trStars .lit svg{fill:#ffcf45;stroke:var(--ink)}
+.victory .trStars{gap:8px;margin-bottom:8px}
+.victory .trStars svg{width:40px;height:40px;filter:drop-shadow(0 2px #3d2d4a30)}
+.victory .trStars .lit{animation:pop .32s ease-out backwards}
+.victory .trStars i:nth-child(2){animation-delay:.12s}
+.victory .trStars i:nth-child(3){animation-delay:.24s}
+.victory .link{margin:6px 8px}
+.gate.examDoor{background:#2c254d;color:#fff6cd}
+.gate.examDoor small{color:#ddd7fc}
+.gate.examDoor b{display:block;margin-top:3px;font-size:14px}
+.gate.examDoor .pixel{background:#fbd166}
+.gate.examDoor:disabled{background:#eee8fc;color:#524673;box-shadow:0 3px var(--ink);cursor:default;opacity:1}
+.gate.examDoor:disabled small{color:#625b77}
+.gate.examDoor:disabled .pixel{background:#d9cef2}
+@media(max-width:800px){
+ .gate{padding:12px;gap:8px}
+ .gate strong{font-size:16px}
+ .gate .pixel{width:44px}
+ .gate small,.gate.examDoor b{font-size:13px}
+ .gateIntro{margin:18px 0 10px}
+ .gateMap{gap:13px}
+ .gate .trStars svg{width:17px;height:17px}
+}
+@media(max-width:365px){
+ .gate{gap:6px;padding:10px}
+ .gate .pixel{width:36px;padding:4px;border-radius:8px}
+ .gate small{font-size:12px}
+ .gate:not(.examDoor)>svg{display:none}
+}
 .trName{background:#f5efe1;border-radius:14px;padding:14px 16px}
 .trName strong{display:block;margin-top:4px;font-size:20px}
 .miniDoors,.coursePanel,.wordDue{grid-column:1/-1}
@@ -592,15 +634,95 @@ nav button{padding:0 12px}
 .nb .nb-answer p{margin-top:5px}
 @media(max-width:374px){.nb .heading h1{font-size:18px}.nb .small{padding-inline:8px}.nb select{padding:6px}}
 
+.hub .purse{grid-column:1/-1}
+.purse{padding:14px 20px;background:#fff2de;border-color:#372239;box-shadow:0 4px #372239}
+.purse h2{display:flex;align-items:center;gap:8px;font-size:20px}
+.purse .pixel{width:29px}
+.purse .row b{font-size:14px;color:#932f38}
+.purse small{color:#674348;line-height:1.46}
+.purse small br{display:none}
+.cashSteps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:10px 0}
+.cashSteps span{display:flex;flex-direction:column;align-items:center;text-align:center;line-height:1.3;padding:6px 0 7px;background:#fffcf5;font-variant-numeric:tabular-nums;border-radius:10px;border:1.5px solid #e6bca8;box-shadow:0 2px #ebc4b1}
+.cashSteps b{font-size:14px}
+.cashSteps strong{font-size:22px;letter-spacing:-.5px;color:#ac3231}
+.cashSteps em{font-weight:700;font-style:normal;font-size:13px}
+.cashSteps span:last-child{background:#b93040;color:#fff;border-color:#6e2737;box-shadow:0 2px #802337}
+.cashSteps span:last-child strong{color:#fff09d}
+.cashSteps span.earned{background:var(--gold);color:var(--ink);border-color:var(--ink);box-shadow:0 2px var(--ink)}
+.cashSteps span.earned strong{color:var(--ink)}
+@media(min-width:801px){
+  .hub .purse{grid-row:1;display:grid;grid-template-columns:235px minmax(0,1fr);gap:3px 24px;align-items:center}
+  .hub .purse .row{justify-content:flex-start;gap:10px}
+  .hub .purse h2{font-size:18px;gap:7px}
+  .hub .purse .row b{font-size:12px;white-space:nowrap}
+  .hub .cashSteps{grid-row:1/3;grid-column:2;margin:0}
+}
+@media(max-width:800px){
+  .purse{padding:10px 12px}
+  .purse .row{gap:5px}
+  .purse h2{font-size:17px;gap:6px}
+  .purse .pixel{width:23px}
+  .purse .row b,.purse small{font-size:12px}
+  .purse small br{display:block}
+  .cashSteps{gap:6px;margin:7px 0 9px}
+  .cashSteps span{border-radius:9px;padding:5px 0}
+  .cashSteps b{font-size:12px}
+  .cashSteps strong{font-size:19px}
+  .cashSteps em{font-size:12px}
+}
+@media(max-width:365px){
+  .purse{padding:9px}
+  .cashSteps{gap:4px}
+  .purse h2{font-size:16px}
+  .purse .pixel{width:21px}
+}
+.exHistory{margin-bottom:22px}
+.exHistory small{margin:6px 0 12px}
+.exLog{display:flex;width:100%;border-top:1px dashed #dbcdb6;padding:14px 0}
+.exLog b{font-size:15px}
+.exLog span{text-align:right;color:#624d78;font-size:14px}
+.exIntro,.exMove{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.exIntro{background:#eae3ff;padding:12px 18px;border-radius:14px;font-size:14px}
+.exMove{margin:18px 0}
+.exMove .medium{width:36%}
+.examSheet .exMove .big{margin:0;flex:1}
+.examSheet .medium:disabled{color:#827981;cursor:default;box-shadow:none;border-color:#c7bbb5}
+.exGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:16px 0 13px}
+.exGrid button{min-height:44px;border-radius:12px;gap:6px;font-size:14px;background:#f7f3ec;border:2px solid transparent;color:#625969}
+.exGrid b{font-size:16px}
+.exGrid .answered{background:#d7f5ea;color:#165d4f}
+.exGrid .current{background:#ffe797;color:var(--ink);border-color:var(--ink)}
+.examSheet .link,.exReview .link{display:flex;margin:auto}
+.examSheet .row .link{margin:0}
+.examSheet .trChoice span,.exReviewOption{min-width:0;overflow-wrap:anywhere}
+.exWin{background:#fff2bd}
+.exWin .pixel{width:60px}
+.exWin h1{font-size:31px}
+.exWin .row>div:last-child b{font-size:25px;color:#a5273a}
+.exWin p{font-size:14px;color:#695038;line-height:1.6;margin:12px 0}
+.exWin .link{margin-top:7px}
+.exTopic{padding:9px 0 4px;border-top:1px dashed #d4bc86;font-size:15px}
+.exTopic+.exTopic{margin-top:5px}
+.exReview small{margin:6px 0 16px}
+.exReview summary{font-size:15px;line-height:1.6}
+.exReview summary b{font-size:13px;background:#d4f1e4;border-radius:6px;padding:4px 6px;margin-right:6px}
+.exReview summary .missed{background:#ffdbd1}
+.exReview .stem{margin-top:0}
+.exReviewOption{padding:8px;margin:3px 0;font-size:15px;border-radius:8px;line-height:1.5}
+.exReviewOption.wrong{background:#ffe5d9}
+.exReviewOption.right{background:#d5f7eb}
+@media(max-width:365px){
+  .exIntro{font-size:13px;padding:10px}
+  .exGrid{gap:4px}
+  .exGrid button{gap:3px;font-size:12px}
+  .exReview summary{font-size:14px}
+  .exWin .pixel{width:43px}
+  .exLog b,.exLog span{font-size:13px}
+}
+
 </style>
-<meta name="robots" content="noindex,nofollow,noarchive">
-<meta name="apple-mobile-web-app-title" content="忍猫行动">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<link rel="apple-touch-icon" sizes="180x180" href="./cat.png">
-<link rel="icon" type="image/png" href="./cat.png">
-<link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:f11b6dd3d43995fc -->
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
+<!-- neko-shell:93f988e458b0284b -->
 </head>
 <body>
 <div id="app"></div>
@@ -2057,6 +2179,12 @@ const SUBJECTS=['英语','数学','语文','物理','生物学','地理','历史
 const COURSE=SUBJECTS.flatMap(s=>[...LANGUAGE,...STEM,...SOCIAL].filter(c=>c.subject===s));
 const SYMBOLS=['Aa','π','文','v','叶','北','史','法'];
 const phases=['基础快答','读准条件','换题独立做'];
+const GATES=[
+  '雾港密信','落日前的钟楼','断桥三角阵','零点结界',
+  '反语回廊','藏书阁疑云','风行山道','镜湖双影',
+  '林间追踪','跃上屋脊','千灯夜市','四季风塔',
+  '旧城年轮','残卷寻因','真假飞鸽','守约之印'
+];
 let courseID=0,topicID=0,highlight=-1;
 function validateTraining(t){
   if(!t||typeof t!=='object'||Array.isArray(t))throw Error();
@@ -2066,12 +2194,29 @@ function validateTraining(t){
       r.answers.some((a,i)=>![-1,0,1,2].includes(a)||(i<r.pos&&a<0)||(i>r.pos&&a>=0))||
       ![-1,0,1,2].includes(r.focus)||r.pos>1&&r.focus===-1||typeof r.fixed!=='boolean'||
       !Array.isArray(r.first)||![0,4].includes(r.first.length)||!r.first.every(x=>typeof x==='boolean')||
-      (r.retry!==undefined&&typeof r.retry!=='boolean'))throw Error();
+      (r.retry!==undefined&&typeof r.retry!=='boolean')||
+      (r.best!==undefined&&![0,1,2,3].includes(r.best))||
+      (!r.pos&&r.focus!==-1)||(r.answers[1]!==-1&&r.focus===-1)||
+      ((r.fixed||r.retry)&&(r.pos===3||r.answers[r.pos]<0||r.answers[r.pos]===COURSE[k].items[r.pos].key))||
+      (r.fixed&&r.retry))throw Error();
   }
 }
 function flags(i,r=db.training[i]){
   let l=COURSE[i].items;
   return [r.answers[0]===l[0].key,r.focus===l[1].hit,r.answers[1]===l[1].key,r.answers[2]===l[2].key];
+}
+// 第二步含两次判断，首选的条件和答案全对才算这一颗星。
+function starsFor([base,focus,answer,final]){
+  return Number(base)+Number(focus&&answer)+Number(final);
+}
+function bestStars(i,data=db){
+  const r=data.training?.[i];
+  if(!r)return 0;
+  return Math.max(r.best||0,r.first.length?starsFor(r.first):0,r.pos===3?starsFor(flags(i,r)):0);
+}
+function stageStars(c,data=db){return bestStars(c*2,data)+bestStars(c*2+1,data)}
+function starRow(n){
+  return `<span class="trStars" role="img" aria-label="${n} 颗星，共 3 颗">${[0,1,2].map(i=>`<i class="${i<n?'lit':''}">${icon('star',20)}</i>`).join('')}</span>`;
 }
 function trainingSummary(){
   const all=Object.values(db.training||{}).filter(r=>r.first.length===4);
@@ -2085,7 +2230,7 @@ function topicStatus(i){
   const r=db.training?.[i];
   if(!r)return '未挑战';
   if(r.pos<3)return '继续';
-  return flags(i,r).every(Boolean)?'已通过':r.day<dateCode()?'待重练':'回看';
+  return bestStars(i)===3?'已通过':r.day<dateCode()?'待重练':'回看';
 }
 function nextTask(){
   const list=COURSE.map((_,i)=>i);
@@ -2093,50 +2238,73 @@ function nextTask(){
     const t=topicStatus(i);
     const paper=lastPaper(COURSE[i].subject);
     const weight=paper?(paper.base+paper.read)*100/paper.total:0;
-    return ({'继续':600,'待重练':400,'未挑战':200,'回看':50,'已通过':0})[t]+Math.min(99,weight);
+    const pair=bestStars(i^1)===3&&bestStars(i)<3?110:0;
+    return ({'继续':700,'待重练':400,'未挑战':200,'回看':400,'已通过':0})[t]+pair+Math.min(99,weight);
   };
   return list.sort((a,b)=>priority(b)-priority(a)||(a%2-b%2)||a-b)[0];
 }
 function home(){
-  const next=nextTask(),lesson=COURSE[next],done=Object.values(db.training||{}).filter(r=>r.pos===3).length;
-  const today=Object.values(db.training||{}).filter(r=>r.day===dateCode()&&r.pos===3).length;
-  const rn=nbDueCount(),st=topicStatus(next);
-  const hint=st==='继续'?'还有一关没打完':st==='待重练'?'昨天卡住的题，再试一遍':today?'今天已完成 '+today+' 组':'先做一组，慢慢读题';
+  const next=nextTask(),c=Math.floor(next/2),lesson=COURSE[next],st=topicStatus(next);
+  const ready=SUBJECTS.findIndex((s,i)=>db.trials?.[i]?.draft);
+  const unlock=SUBJECTS.findIndex((s,i)=>stageStars(i)===6&&!db.trials?.[i]?.first);
+  const ex=ready>=0?ready:unlock;
+  const all=SUBJECTS.every((s,i)=>db.trials?.[i]?.first);
+  const rn=nbDueCount(),total=COURSE.reduce((sum,t,i)=>sum+bestStars(i),0);
+  const title=ex>=0?'终局挑战':all?'卷轴集齐了':'今日挑战';
+  const label=ex>=0?SUBJECTS[ex]+' · 星月试炼':all?'回看八科战报':lesson.subject+' · '+GATES[next];
+  const guide=ex>=0?(db.trials?.[ex]?.first?'原创阶段卷 · 重练不计奖':'原创阶段卷 · 10 题，首次交卷定红包'):all?'重温错题，练习卷可以反复挑战。':lesson.name+' · 两关都拿三星，解锁阶段卷';
+  const action=ex>=0?'exOpen:'+ex:all?'go:history':'trGo:'+next;
+  const call=ready>=0?'继续答卷':unlock>=0?'进入终局':all?'查看记录':st==='继续'?'继续挑战':st==='待重练'?'再次挑战':st==='回看'?'回看并重练':'进入关卡';
   return `<div class="homeGrid hub">
     <section class="scene"><canvas id="sky" aria-hidden="true"></canvas><div class="glaze"></div>
       <div class="heroText"><div class="badge"><i></i><span id="cacheState" aria-live="polite">${offlineReady?"八年级 · 可离线玩":"八年级 · 全科"}</span></div>
       <h1>忍猫行动</h1>${btn('go:marks',icon('stats',16)+'目标 95 · 看卷面','glass')}</div><i class="flare"></i></section>
-    <section class="panel launch mission"><div class="row"><h2>今日挑战</h2><span class="muted">${done} / 16 组</span></div>
-      <div class="trName"><small>${hint}</small><strong>${lesson.subject} · ${lesson.name}</strong></div>
-      <div class="guide">答对出招，订正也能破盾。每关 3 题。</div>
-      ${btn('trGo:'+next,`${st==='继续'?'继续挑战':st==='回看'?'看上次战报':st==='已通过'?'查看战报':'进入关卡'} ${icon('arrow')}`,'big')}
+    ${payoutBanner()}
+    <section class="panel launch mission"><div class="row"><h2>${title}</h2><span class="muted">${icon('star',16)}${total} / 48 星</span></div>
+      <div class="trName"><small>${ex>=0?'两关已满星':all?'首卷已结算':'第 '+(next%2+1)+' 关 · '+lesson.subject+' '+stageStars(c)+' / 6 星'}</small><strong>${label}</strong></div>
+      <div class="guide">${guide}</div>
+      ${btn(action,call+icon('arrow'),'big')}
     </section>
     <section class="miniDoors">${readingDoor()}${btn('go:notebook',mini('star')+`<div class="grow"><strong>原卷错题</strong><small>${rn?'有 '+rn+' 道到期，先在纸上重做':'记一道真错题，遮住答案重做'}</small></div>`+icon('next'),'panel door')}</section>
     <section class="panel coursePanel"><div class="row"><h2>选择学科</h2>${btn('go:marks','卷面记录 '+icon('next',16),'link')}</div>
-    <div class="subjects">${SUBJECTS.map((s,i)=>btn('trSubject:'+i,`<i>${SYMBOLS[i]}</i><span>${s}<small>${[i*2,i*2+1].filter(k=>db.training?.[k]?.pos===3).length} / 2 组</small></span>`,'subjectTile')).join('')}</div></section>
+    <div class="subjects">${SUBJECTS.map((s,i)=>btn('trSubject:'+i,`<i>${SYMBOLS[i]}</i><span>${s}<small>${examLabel(i)}</small></span>`,'subjectTile')).join('')}</div></section>
     ${db.run||due().length?btn('go:dictation',icon('pen')+(db.run?'继续上次默写':'英语到期复习 '+due().length+' 词')+icon('next',16),'medium wordDue'):''}
   </div>`;
 }
 function subject(){
-  let s=SUBJECTS[courseID],p=lastPaper(s);
-  return `${heading(s,'home',btn('mkNew:'+courseID,'记卷面','small'))}
-    <div class="readerIntro">${mini('cat')}<div><b>先试基础，再找条件，最后独立做。</b><small>${p?'最近一张试卷折合 '+toPoints(p.score*100/p.total)+' 分。':'每组 3 题。备好纸笔，先写下依据。'}</small></div></div>
-    <div class="stories">${[courseID*2,courseID*2+1].map((i,j)=>btn('trGo:'+i,mini(j?'star':'fox')+`<div class="grow"><strong>${COURSE[i].name}</strong><small>第 ${j+1} 关 · ${topicStatus(i)}</small></div>`+icon('next'),'panel story')).join('')}</div>
-    ${courseID===0?readingDoor()+btn('go:dictation','听词和默写 '+icon('pen'),'medium') : ''}
+  const c=courseID,s=SUBJECTS[c],p=lastPaper(s),stars=stageStars(c);
+  return `${heading(s,'home',btn('mkNew:'+c,'记卷面','small'))}
+    ${payoutBanner(c)}
+    <div class="gateIntro"><div class="row"><h2>第一幕 · 追月</h2><b>${stars} / 6 星</b></div>
+      <small>每关三步，每步首次答对得一星。第二步要条件和答案都选对。重练保留最高星。</small>
+    </div>
+    <section class="gateMap">${[c*2,c*2+1].map((i,j)=>btn('trGo:'+i,
+      mini(j?'star':'fox')+`<span class="grow"><strong>${GATES[i]}</strong><small>${COURSE[i].name}</small></span>
+      <span class="gateProgress">${starRow(bestStars(i))}<small>${topicStatus(i)}</small></span>`+icon('next',16),'panel gate')).join('')}
+      ${examDoor(c)}</section>
+    ${p?`<p class="sub">最近一次学校卷面折合 ${toPoints(p.score*100/p.total)} 分。</p>`:''}
+    ${c===0?readingDoor()+btn('go:dictation','听词和默写 '+icon('pen'),'medium') : ''}
     ${btn('go:notebook','用自己的错题练习 '+icon('arrow'),'medium nbJump')}`;
 }
 const replyTypes=['先在纸上写下答案，再选一项。','按刚才选出的条件作答。','这次不提示。自己找出关键条件，再作答。'];
 function drill(){
   const r=db.training[topicID],t=COURSE[topicID],j=r.pos;
   const passed=flags(topicID,r);
-  const bar=`<div class="row trBar">${btn('go:subject',icon('back',18),'square','aria-label="返回选关"')}<b>${t.subject} · ${t.name}</b><small>${j<3?(j+1)+' / 3':'战报'}</small></div>`;
+  const bar=`<div class="row trBar">${btn('go:subject',icon('back',18),'square','aria-label="返回选关"')}<b>${t.subject} · ${GATES[topicID]}</b><small>${j<3?(j+1)+' / 3':'战报'}</small></div>`;
   if(j===3){
-    let missed=passed.map((ok,k)=>ok?'':['基础','读条件','用条件','独立换题'][k]).filter(Boolean);
+    const won=starsFor(passed),best=bestStars(topicID),full=stageStars(courseID)===6;
+    const missed=passed.map((ok,k)=>ok?'':['基础','读条件','用条件','独立换题'][k]).filter(Boolean);
+    const action=won!==3?'trReplay':full?'exOpen:'+courseID:'trGo:'+(topicID^1);
+    const text=won!==3?'再闯一次':full?(db.trials?.[courseID]?.first?'查看终局':db.trials?.[courseID]?.draft?'继续答卷':'挑战终局'):'去另一关';
     return `${bar}${battleScene(3,'idle',courseID)}<article class="panel victory">
-    <h1>拿到卷轴了！</h1><div class="trResults">${['基础题','找条件','用条件','独立换题'].map((s,i)=>`<div class="${passed[i]?'pass':''}">${s}<b>${passed[i]?'首答正确':'需巩固'}</b></div>`).join('')}</div>
-    <p>${!missed.length?'本轮四步都过了。试着不用看答案，讲出最后一题的依据。':'明天再试，先留意「'+missed.join('、')+'」。订正保留在这次记录里。'}</p>
-    ${t.items.map((item,i)=>`<details><summary>${i+1} · ${phases[i]}</summary><p>${esc(item.stem)}</p><p>你选了 ${ABC[r.answers[i]]} · 正确选项 ${ABC[item.key]}　${esc(item.opts[item.key])}</p><p>${esc(item.why)}</p></details>`).join('')}
-    ${btn('go:home','收好卷轴，回首页','big')}${btn('trReplay','再练这组','link')}</article>`;
+      ${starRow(won)}
+      <h1>${won===3?'三星通关！':won?'本轮拿到 '+won+' 星':'本轮 0 星，已完成订正'}</h1>
+      <small>本关最高 ${best} 星 · ${t.subject} ${stageStars(courseID)} / 6 星 · ${full?'终局已解锁':'两关都要三星'}</small>
+      <div class="trResults">${['基础题','找条件','用条件','独立换题'].map((s,i)=>`<div class="${passed[i]?'pass':''}">${s}<b>${passed[i]?'首答正确':'需巩固'}</b></div>`).join('')}</div>
+      <p>${!missed.length?'试着不看答案，讲出最后一题的依据。':'这一轮留意「'+missed.join('、')+'」。订正能破盾，星星看首答。'}</p>
+      ${btn(action,text+icon('arrow'),'big')}
+      ${t.items.map((item,i)=>`<details><summary>${i+1} · ${phases[i]}</summary><p>${esc(item.stem)}</p>${i===1?`<p>你圈了「${esc(item.focus[r.focus])}」，关键条件是「${esc(item.focus[item.hit])}」。</p>`:''}<p>你选了 ${ABC[r.answers[i]]} · 正确选项 ${ABC[item.key]}　${esc(item.opts[item.key])}</p><p>${esc(item.why)}</p></details>`).join('')}
+      ${won===3?btn('trReplay','再次练习','link'):''} ${btn('go:subject','回到选关','link')}</article>`;
   }
   let q=t.items[j],locate=j===1&&r.focus<0,picked=r.answers[j],judged=picked>=0&&!r.retry,correct=picked===q.key;
   const repaired=!correct&&r.fixed;
@@ -2152,7 +2320,8 @@ function drill(){
     <p>${!correct?'首答选了 '+ABC[picked]+'。':''}正确答案　${esc(q.opts[q.key])}</p>
     <p>${esc(q.why)}</p><div class="memoryLine">${icon('pen',18)}<span>${esc(q.note)}</span></div></div>`:'';
   return `${bar}${battleScene(hits,anim,courseID)}
-    <article class="panel trainer"><div class="row"><h2>${locate?'圈出关键条件':phases[j]}</h2><small>已破 ${hits} / 3 层盾</small></div>
+    <article class="panel trainer"><div class="row"><h2>${locate?'圈出关键条件':phases[j]}</h2>${starRow(starsFor(passed))}</div>
+    <small>${t.name} · 已破 ${hits} / 3 层盾${j===1?' · 条件和答案都对得星':' · 首答正确得星'}</small>
     <p class="stem">${stem}</p>${focusTip}
     ${judged?explain:`<p class="trPrompt">${esc(prompt)}</p><div class="choices">${choice}</div>`}
     ${judged?(!correct&&!repaired?btn('trFix','收起提示，重新出招 '+icon('star'),'big mint'):btn('trNext',(j===2?'打开卷轴':'下一题')+icon('arrow'),'big')):
@@ -2160,30 +2329,641 @@ function drill(){
     </article>`;
 }
 function trainAct(a,v){
-  if(a==='trSubject'){courseID=Number(v);return go('subject')}
+  const n=Number(v);
+  if(a==='trSubject'&&SUBJECTS[n]){courseID=n;return go('subject')}
   if(a==='trGo'||a==='trReplay'){
-    if(a==='trGo')topicID=Number(v);
-    courseID=SUBJECTS.indexOf(COURSE[topicID].subject);
+    if(a==='trGo'){
+      if(!COURSE[n])return;
+      topicID=n;
+    }else if(screenName!=='drill'||db.training?.[topicID]?.pos!==3)return;
+    courseID=Math.floor(topicID/2);
     db.training??={};
     const last=db.training[topicID];
-    if(!last||a==='trReplay'||topicStatus(topicID)==='待重练')db.training[topicID]={pos:0,focus:-1,answers:[-1,-1,-1],fixed:false,retry:false,day:dateCode(),first:last?.first||[],times:last?.times||0};
+    if(!last||a==='trReplay'||topicStatus(topicID)==='待重练'){
+      db.training[topicID]={pos:0,focus:-1,answers:[-1,-1,-1],fixed:false,retry:false,
+        day:dateCode(),first:last?.first||[],times:last?.times||0,best:bestStars(topicID)};
+    }
     highlight=-1;save();return go('drill');
   }
-  const r=db.training[topicID],j=r.pos;
-  if(a==='trSelect'){
-    highlight=Number(v);document.querySelectorAll('.trChoice').forEach(el=>{const on=el.dataset.a==='trSelect:'+v;el.classList.toggle('chosen',on);el.setAttribute('aria-pressed',String(on))});
+  const r=db.training?.[topicID];
+  if(screenName!=='drill'||!r||r.pos>=3)return;
+  const j=r.pos,q=COURSE[topicID].items[j];
+  const picking=r.answers[j]<0||r.retry;
+  if(a==='trSelect'&&picking&&[0,1,2].includes(n)){
+    highlight=n;document.querySelectorAll('.trChoice').forEach(el=>{const on=el.dataset.a==='trSelect:'+v;el.classList.toggle('chosen',on);el.setAttribute('aria-pressed',String(on))});
     $('[data-a="trConfirm"]').disabled=false;return;
   }
-  if(a==='trConfirm'&&highlight>=0){
-    if(r.retry){r.retry=false;r.fixed=highlight===COURSE[topicID].items[j].key}
-    else if(j===1&&r.focus<0)r.focus=highlight;else r.answers[j]=highlight;
-    highlight=-1;
-  }else if(a==='trFix')r.retry=true;
-  else if(a==='trNext'){
+  if(a==='trConfirm'&&picking&&highlight>=0){
+    if(r.retry){r.retry=false;r.fixed=highlight===q.key}
+    else if(j===1&&r.focus<0)r.focus=highlight;
+    else r.answers[j]=highlight;
+  }else if(a==='trFix'&&!picking&&r.answers[j]!==q.key&&!r.fixed)r.retry=true;
+  else if(a==='trNext'&&!picking&&(r.answers[j]===q.key||r.fixed)){
     r.pos++;r.fixed=false;
-    if(r.pos===3){if(!r.first.length)r.first=flags(topicID,r);r.times++;r.day=dateCode()}
+    if(r.pos===3){
+      if(!r.first.length)r.first=flags(topicID,r);
+      r.best=bestStars(topicID);r.times=Math.min(99999,r.times+1);r.day=dateCode();
+    }
   }else return;
-  save();go('drill');
+  highlight=-1;save();go('drill');
+}
+
+// 原创练习。外层顺序与 SUBJECTS 一致，topic 对应该科 COURSE 中的两个小关。
+const EXAM_BANK = [
+  // 英语 · 读懂 except / 读懂时间变更
+  [
+    {
+      stem: 'All the beads except one are blue. The last one is white. What does “except one” mean here?',
+      opts: ['包括那一颗', '有一颗例外', '再添一颗'], key: 1,
+      why: '第二句点出一颗白珠子。说其余珠子都是蓝色时，except one 就把这颗白的排除在外。', topic: 0
+    },
+    {
+      stem: 'The art room is open every day except Monday. On Friday it closes at noon. When can Kim draw there?',
+      opts: ['Monday morning.', 'Friday afternoon.', 'Friday morning.'], key: 2,
+      why: 'except Monday 排除了星期一。周五中午就关门，所以上午可以去，下午赶不上。', topic: 0
+    },
+    {
+      stem: 'All five cats except Pip ran away when it began to rain. Pip stayed under a bench. How many cats ran away?',
+      opts: ['Four.', 'One.', 'Five.'], key: 0,
+      why: 'stayed 表示留在原地，与 ran away 意思相反。五只猫中 Pip 留下，跑走的是其余四只。', topic: 0
+    },
+    {
+      stem: 'Jo checked a red box, a blue box and a green box. All the boxes except the red one were empty. Which box had something in it?',
+      opts: ['The red box.', 'The blue box.', 'The green box.'], key: 0,
+      why: 'empty 表示“空的”。except the red one 把红盒排除在空盒之外，只有它装着东西。', topic: 0
+    },
+    {
+      stem: 'The team has three members. Everyone except Ken made a mask. Everyone except Jo painted one. May is the third member. Who did both jobs?',
+      opts: ['Ken.', 'Jo.', 'May.'], key: 2,
+      why: '制作面具的是 Jo 和 May，上色的是 Ken 和 May。题目问 both，两份名单中都有的只有 May。', topic: 0
+    },
+    {
+      stem: 'The show was set for 6:00. A new sign says, “Doors open at 6:00. The show now starts at a quarter past six.” When does the show start?',
+      opts: ['5:45.', '6:15.', '6:00.'], key: 1,
+      why: 'a quarter 是一刻钟，past 表示过了整点。六点开门，开演还要再等十五分钟。', topic: 1
+    },
+    {
+      stem: 'Rain delayed the race. It started at 10:20 instead of 10:00. What does “delayed” mean?',
+      opts: ['取消了', '提前了', '推迟了'], key: 2,
+      why: 'instead of 后面是原来的时间。比赛从十点改到十点二十分，往后挪了二十分钟。', topic: 1
+    },
+    {
+      stem: 'The train will now leave at 8:10, ten minutes earlier than planned. What was the original departure time?',
+      opts: ['8:20.', '8:00.', '8:10.'], key: 0,
+      why: 'original 问原定时间。现在的 8:10 比原计划早十分钟，倒推时要加回这十分钟。', topic: 1
+    },
+    {
+      stem: 'Practice used to start at 4:40. Today it starts 15 minutes later. Please arrive 10 minutes before practice. When should you arrive today?',
+      opts: ['4:30.', '4:45.', '4:55.'], key: 1,
+      why: '先算新开练时间 4:40 加 15 分钟得 4:55。arrive 指到场，再提前 10 分钟，得 4:45。', topic: 1
+    },
+    {
+      stem: 'The game was moved from 2:30 to 3:00. It still lasts 40 minutes. The last bus leaves at 3:50. How much time is there between the end of the game and the bus?',
+      opts: ['40 minutes.', '10 minutes.', '20 minutes.'], key: 1,
+      why: 'from 后是旧时间，to 后是新时间。3:00 开始，40 分钟后结束，距离 3:50 发车还剩 10 分钟。', topic: 1
+    }
+  ],
+
+  // 数学 · 三角形边长 / 分式的取值
+  [
+    {
+      stem: '仓库里有三袋木棒，每袋三根。哪一袋的木棒能首尾相接围成三角形？长度单位为厘米。',
+      opts: ['2、6、9', '3、6、9', '4、6、9'], key: 2,
+      why: '两短边的和要大于最长边。前两袋的和分别为 8、9，第三袋的 4＋6＝10 才大于 9。', topic: 0
+    },
+    {
+      stem: '三角形的两边长为 3 cm 和 9 cm，第三边长是整数厘米。第三边一共有多少种取值？',
+      opts: ['5 种', '6 种', '7 种'], key: 0,
+      why: '第三边必须大于 6 且小于 12。列出 7、8、9、10、11，共 5 种，两个端点都要去掉。', topic: 0
+    },
+    {
+      stem: '等腰三角形有两条边分别长 4 cm 和 9 cm。这个三角形的周长是多少？',
+      opts: ['22 cm', '17 cm', '17 cm 或 22 cm'], key: 0,
+      why: '若两腰都是 4 cm，两腰之和只有 8 cm，够不到 9 cm 的底边。只能取两腰各 9 cm，周长为 22 cm。', topic: 0
+    },
+    {
+      stem: '把一根长 24 cm 的细铁丝全部围成三角形，三边长都是整数厘米。最长的一边最多能有多长？',
+      opts: ['12 cm', '11 cm', '10 cm'], key: 1,
+      why: '最长边要小于另两边之和，所以必须小于周长的一半 12 cm。取 11、7、6 可以围成，说明 11 cm 能达到。', topic: 0
+    },
+    {
+      stem: '三角形的两边长分别为 6 cm 和 13 cm。第三边长是偶数厘米，且周长小于 30 cm。第三边有几种可能？',
+      opts: ['1 种', '3 种', '2 种'], key: 2,
+      why: '第三边要大于 13－6＝7。周长小于 30 又要求第三边小于 30－19＝11，中间的偶数只有 8 和 10。', topic: 0
+    },
+    {
+      stem: '要使分式 5/(2x＋6) 有意义，x 应满足什么条件？',
+      opts: ['x ≠ 3', 'x ≠ −3', 'x ≠ 0'], key: 1,
+      why: '先找到禁取值。2x＋6＝0 时 x＝−3，排除它即可。代入 0 时分母为 6，分式有意义。', topic: 1
+    },
+    {
+      stem: '分式 (x－1)/(x²－16) 在哪些实数处没有意义？',
+      opts: ['只有 4', '4 和 −4', '只有 1'], key: 1,
+      why: '分母为零时 x²＝16。4 和 −4 的平方都是 16，两个值都要排除。', topic: 1
+    },
+    {
+      stem: '当 x 取何值时，分式 (x＋3)(x－2)/(x＋3) 的值为 0？',
+      opts: ['2', '−3', '2 和 −3'], key: 0,
+      why: '分子为零给出 −3 和 2。把 −3 代回原分母会得到 0，只有 2 能使原式的值为 0。', topic: 1
+    },
+    {
+      stem: '小舟说“分式 (a－7)/(a－7) 对任意实数 a 都等于 1”。选哪个数代入，就能指出他漏掉的条件？',
+      opts: ['−7', '0', '7'], key: 2,
+      why: '代入 7，原式变为 0/0，没有意义。只有先限定 a ≠ 7，才能把相同因式约去。', topic: 1
+    },
+    {
+      stem: '从 −2、−1、0、1、2 中选一个 x，使分式 (x²－1)/(x²－4) 有意义且值不为 0。可以选哪个？',
+      opts: ['−2', '1', '0'], key: 2,
+      why: '先排除让分母为零的 ±2，再排除让分子为零的 ±1。剩下的 0 代入后得到 1/4。', topic: 1
+    }
+  ],
+
+  // 语文 · 读懂否定句 / 结论要有依据
+  [
+    {
+      stem: '“这张旧照片，我一直没有忘记。”换一种说法，哪一句最贴近原意？',
+      opts: ['我始终记得这张旧照片。', '我差一点就记起了这张旧照片。', '我后来才想起这张旧照片。'], key: 0,
+      why: '“一直”限定整段时间，“没有忘记”表示始终记得。另两句都没有保留持续记得的意思。', topic: 0
+    },
+    {
+      stem: '“看完结局，她不能不佩服作者的巧思。”句中的“不能不佩服”表达了什么？',
+      opts: ['不愿佩服', '未必佩服', '确实佩服'], key: 2,
+      why: '“不能”否定了“不佩服”，双重否定加强了肯定语气，可以换成“不得不佩服”。', topic: 0
+    },
+    {
+      stem: '“并非每一幅入围作品都使用了水彩。”根据这句话，哪一项一定成立？',
+      opts: ['所有入围作品都没用水彩。', '至少有一幅入围作品没用水彩。', '恰好有一幅入围作品用了水彩。'], key: 1,
+      why: '“并非每一幅都”否定了“全部使用”。能确定有例外，却不能确定例外有几幅。', topic: 0
+    },
+    {
+      stem: '社团规定“未经作者同意，不得改动故事结尾”。哪一种行为一定违反了这条规定？',
+      opts: ['征得同意后改写了结尾。', '未征得同意就改写了结尾。', '未征得同意，保留了原结尾。'], key: 1,
+      why: '把两个条件合起来看，既没有得到同意，又实际改动了结尾，才触犯这条规定。', topic: 0
+    },
+    {
+      stem: '原句是“谁也不能否认，反复修改让这篇文章更精彩了”。哪一处改写把原意说反了？',
+      opts: ['大家都承认修改让文章更精彩了。', '没有人否认修改让文章更精彩了。', '没有人承认修改让文章更精彩了。'], key: 2,
+      why: '“谁也不能否认”是在肯定修改的作用。“没有人承认”把大家都认可写成了无人认可。', topic: 0
+    },
+    {
+      stem: '展览手册写着“展出的 32 幅画中，有 9 幅是用树叶拼成的”。哪一项能从手册直接得出？',
+      opts: ['有 9 位同学参加了展览。', '全校一共创作了 32 幅画。', '展品中有 23 幅画没用树叶拼成。'], key: 2,
+      why: '统计的单位是展出的画。32－9＝23。作者有几人、全校创作了几幅，手册都没说。', topic: 1
+    },
+    {
+      stem: '“午休时，窗边的座位全坐满了。小岚抱着书，又往阅览室里面走去。”哪项判断有明确的文字依据？',
+      opts: ['当时窗边没有空座。', '整间阅览室座无虚席。', '小岚只喜欢坐在窗边。'], key: 0,
+      why: '“全坐满了”的范围是窗边。里面的座位情况以及小岚的个人喜好，文中都没有交代。', topic: 1
+    },
+    {
+      stem: '校园书屋上周借出 80 本书，本周借出 100 本。本周恰好增开了晚间时段。哪一项还缺少证据？',
+      opts: ['多借出的 20 本书全是增开晚间时段带来的。', '本周开放时间增加了晚间时段。', '本周比上周多借出 20 本书。'], key: 0,
+      why: '借书增加与增开晚间时段同时出现。要把全部增量归给晚间开放，还要排查新书上架等其他因素。', topic: 1
+    },
+    {
+      stem: '小满说自己一点也不紧张。候场时，她却把节目单的边角捏皱了，嘴里一遍遍念着开场白。哪项推断最有依据？',
+      opts: ['小满从来没有上过台。', '小满可能没有嘴上说的那么轻松。', '小满上台后一定会忘词。'], key: 1,
+      why: '捏皱纸角、反复念词，都是她可能紧张的线索。文中没写以往的演出经历，也没交代这次上台后的结果。', topic: 1
+    },
+    {
+      stem: '编辑要为消息“今年有 12 个班参加朗读节，比去年多 3 个班，首次增设方言专场”拟标题。哪一个标题完全有据可查？',
+      opts: ['朗读节新增方言专场，参加班级比去年多三个', '方言专场吸引三个班首次参加', '历届规模最大的朗读节开幕'], key: 0,
+      why: '消息提供了新增专场和两年参加班数的对比。它没列出历届数据，也没说明多出的班级为何参加。', topic: 1
+    }
+  ],
+  // 物理 · 速度和单位 / 平面镜中的距离
+  [
+    {
+      stem: '一辆自行车匀速骑行，速度为 4 m/s。它每分钟通过的路程是多少？',
+      opts: ['240 m', '60 m', '15 m'], key: 0,
+      why: '1 分钟有 60 秒，每秒走 4 米，一分钟就走 4×60＝240 米。', topic: 0
+    },
+    {
+      stem: '甲车的速度为 54 km/h，乙车的速度为 16 m/s。哪辆车更快？',
+      opts: ['甲车快 1 m/s', '乙车快 1 m/s', '两车一样快'], key: 1,
+      why: '把甲车的速度换成米每秒，54÷3.6＝15。与乙车的 16 m/s 相比，乙车每秒多走 1 米。', topic: 0
+    },
+    {
+      stem: '小禾步行 300 m 用了 4 分钟，原地休息 1 分钟，又走了 120 m 用了 2 分钟。从出发到抵达的平均速度是多少？',
+      opts: ['70 m/min', '67.5 m/min', '60 m/min'], key: 2,
+      why: '总路程为 420 米。从出发到抵达共用 7 分钟，包含休息的 1 分钟。420÷7＝60。', topic: 0
+    },
+    {
+      stem: '小车在同一直线上匀速前进。计时器显示 2 s 时经过 8 m 标记，显示 7 s 时经过 38 m 标记。小车的速度是多少？',
+      opts: ['4 m/s', '7.6 m/s', '6 m/s'], key: 2,
+      why: '两次记录间通过 38－8＝30 米，用时 7－2＝5 秒。两项都取差，再算 30÷5＝6。', topic: 0
+    },
+    {
+      stem: '一列长 120 m 的列车以 72 km/h 的速度匀速通过长 480 m 的隧道。从车头进洞到车尾出洞，需要多久？',
+      opts: ['30 s', '18 s', '24 s'], key: 0,
+      why: '车尾刚出洞时，车头已在洞外 120 米。车头共行驶 600 米，72 km/h＝20 m/s，用时 600÷20＝30 秒。', topic: 0
+    },
+    {
+      stem: '一枚贴纸与它在竖直平面镜中的像相距 1.6 m。把贴纸看成一个点，它到镜面的距离是多少？',
+      opts: ['1.6 m', '0.8 m', '3.2 m'], key: 1,
+      why: '镜面把贴纸和像之间的连线平分。1.6 米是两段相等的距离之和，每一段为 0.8 米。', topic: 1
+    },
+    {
+      stem: '一盏小灯沿着与平面镜平行的直线移动 30 cm，始终距镜面 50 cm。移动后，小灯与它的像相距多远？',
+      opts: ['100 cm', '160 cm', '40 cm'], key: 0,
+      why: '平行移动没有改变小灯到镜面的垂直距离。小灯和像仍各距镜面 50 厘米，相距 100 厘米。', topic: 1
+    },
+    {
+      stem: '发光点沿垂直镜面的方向向固定平面镜靠近 15 cm，未碰到镜面。它与像之间的距离比原来缩短多少？',
+      opts: ['30 cm', '15 cm', '无法确定'], key: 0,
+      why: '发光点靠近镜面 15 厘米，像也从另一侧靠近镜面 15 厘米。合起来缩短 30 厘米，无需知道初始距离。', topic: 1
+    },
+    {
+      stem: '小灯固定在桌上，原来距竖直平面镜 60 cm。把镜子沿垂直于镜面的方向向小灯平移 10 cm。小灯的新像距小灯多远？',
+      opts: ['110 cm', '100 cm', '50 cm'], key: 1,
+      why: '先以新镜面为准，灯到镜面还剩 50 厘米。像在新镜面后 50 厘米，灯和像相距 100 厘米。', topic: 1
+    },
+    {
+      stem: '同一条垂直于镜面的直线上，灯 A 和灯 B 都在镜前，分别距镜面 25 cm 和 40 cm。灯 A 到灯 B 的像有多远？',
+      opts: ['15 cm', '80 cm', '65 cm'], key: 2,
+      why: '灯 A 在镜前 25 厘米，B 的像在镜后 40 厘米，跨过镜面要相加。15 厘米是两盏实物灯之间的距离。', topic: 1
+    }
+  ],
+
+  // 生物学 · 食物链与箭头 / 骨、关节和肌肉
+  [
+    {
+      stem: '在“竹子 → 竹鼠 → 蛇”这条食物链里，第二个箭头表示哪种取食关系？',
+      opts: ['竹鼠吃蛇', '蛇吃竹子', '蛇吃竹鼠'], key: 2,
+      why: '第二个箭头从竹鼠指向蛇。读成“竹鼠被蛇吃”，就能判断谁获取了食物。', topic: 0
+    },
+    {
+      stem: '草地上的蚱蜢吃草，青蛙捕食蚱蜢。根据这两条记录，哪条食物链完整且方向正确？',
+      opts: ['青蛙 → 蚱蜢 → 草', '草 → 青蛙 → 蚱蜢', '草 → 蚱蜢 → 青蛙'], key: 2,
+      why: '从生产者草开始，草被蚱蜢吃，蚱蜢又被青蛙吃。每个箭头都指向取食者。', topic: 0
+    },
+    {
+      stem: '记录卡写着“水稻 → 稻飞虱 → 蜘蛛”。同伴说“蜘蛛减少，稻飞虱一定会永远增加”。他的判断有什么问题？',
+      opts: ['忽略了食物等其他限制条件。', '蜘蛛本来就是稻飞虱的食物。', '水稻和稻飞虱没有取食关系。'], key: 0,
+      why: '天敌减少，稻飞虱短期内可能增多，但食物数量等也会限制种群。“一定”和“永远”都超出了材料。', topic: 0
+    },
+    {
+      stem: '观察到田鼠吃草籽，蝗虫吃草，鹰吃田鼠。只依据这些记录，同学画的哪条箭头缺少证据？',
+      opts: ['草 → 蝗虫', '蝗虫 → 鹰', '田鼠 → 鹰'], key: 1,
+      why: '记录里只有鹰捕食田鼠的证据，没有观察到鹰吃蝗虫。画食物网时，每一段都要能找到对应记录。', topic: 0
+    },
+    {
+      stem: '一片草地上，兔和鼠都吃草，蛇吃鼠，鹰吃兔、鼠和蛇。只按这些取食关系，从草到鹰有几条不同的完整食物链？',
+      opts: ['2 条', '3 条', '4 条'], key: 1,
+      why: '经兔到鹰有一条。经鼠有两条，鼠可直接被鹰吃，也可先被蛇吃再到鹰。三条路径都从草开始。', topic: 0
+    },
+    {
+      stem: '把前臂想成一根绕肘关节转动的杠杆。运动时，主要起杠杆作用的是哪种结构？',
+      opts: ['骨', '关节', '肌腱'], key: 0,
+      why: '前臂的骨像杠杆一样转动。肘关节提供支点，肌腱把肌肉的拉力传到骨上。', topic: 1
+    },
+    {
+      stem: '骨骼肌收缩时，拉力通过哪种结构传到它所附着的骨上？',
+      opts: ['关节软骨', '关节腔', '肌腱'], key: 2,
+      why: '骨骼肌两端的肌腱附着在骨上。肌肉收缩时，肌腱牵拉骨，骨便能绕关节运动。', topic: 1
+    },
+    {
+      stem: '小乐把自然下垂的前臂向上弯起，做屈肘动作。按课本中的简化模型，此时哪种肌肉主要收缩并牵拉前臂？',
+      opts: ['肱三头肌', '肱二头肌', '小腿肌肉'], key: 1,
+      why: '屈肘时肱二头肌收缩，牵拉前臂的骨。肱三头肌主要参与相反方向的伸肘动作。', topic: 1
+    },
+    {
+      stem: '做肘关节模型时，用铰链连接两根木条。要让一条会缩短的橡皮带带动木条屈曲，两端应怎样固定？',
+      opts: ['跨过铰链，分别固定在两根木条屈曲侧的合适位置。', '都固定在上臂木条上。', '都固定在前臂木条上。'], key: 0,
+      why: '橡皮带需要跨过关节，才能拉近两根木条上的固定点。两端都在同一根硬木条上，就拉不动另一根。', topic: 1
+    },
+    {
+      stem: '模型中，一根绳索只能靠收紧来拉动前臂屈曲。若要求模型还能主动伸直前臂，不能依靠重力，应怎样改造？',
+      opts: ['把原绳索换成更粗的绳索。', '把转动的关节固定住。', '在关节另一侧增加能反向牵拉的绳索。'], key: 2,
+      why: '绳索收紧只能拉，放松时不能反向推。另一侧加绳索能产生相反方向的牵拉，模拟两组肌肉配合。', topic: 1
+    }
+  ],
+
+  // 地理 · 人口总量与密度 / 气温年较差。以下均为模拟数据。
+  [
+    {
+      stem: '湖滨镇面积 50 平方千米，平均每平方千米有 600 人。全镇人口是多少？',
+      opts: ['3 万人', '30 万人', '3000 人'], key: 0,
+      why: '总人口等于人口密度乘面积。600×50＝30000 人，换成“万人”是 3 万人。', topic: 0
+    },
+    {
+      stem: '甲、乙两县人口都是 16 万。甲县面积 400 平方千米，乙县面积 800 平方千米。甲县人口密度是乙县的几倍？',
+      opts: ['0.5 倍', '1 倍', '2 倍'], key: 2,
+      why: '甲县每平方千米 400 人，乙县每平方千米 200 人。总人数相同，甲的面积只有乙的一半，密度就是两倍。', topic: 0
+    },
+    {
+      stem: '某县常住人口为 7.2 万人，人口密度为 240 人/平方千米。该县面积是多少？',
+      opts: ['300 平方千米', '30 平方千米', '3000 平方千米'], key: 0,
+      why: '先把 7.2 万人换算为 72000 人，再用总人数除以密度。72000÷240＝300 平方千米。', topic: 0
+    },
+    {
+      stem: '甲区人口 10 万、面积 100 平方千米，乙区人口 6 万、面积 300 平方千米。两区合并，人口和土地都不增减。新区人口密度是多少？',
+      opts: ['600 人/平方千米', '400 人/平方千米', '800 人/平方千米'], key: 1,
+      why: '合并后共 16 万人、400 平方千米，160000÷400＝400。两区面积不同，直接平均原来的两个密度会算成 600。', topic: 0
+    },
+    {
+      stem: '某区面积一直为 200 平方千米，人口密度从每平方千米 360 人增至 410 人。这段时间全区人口增加了多少？',
+      opts: ['8.2 万人', '1 万人', '50 人'], key: 1,
+      why: '每平方千米增加 410－360＝50 人。全区增加 50×200＝10000 人。8.2 万人是变化后的人口总数。', topic: 0
+    },
+    {
+      stem: '要计算某地一年的气温年较差，应从气象年报中找出哪一组数据？',
+      opts: ['某一天的最高与最低气温', '全年最高与最低的瞬时气温', '最热月与最冷月的平均气温'], key: 2,
+      why: '先看全年十二个月的月平均气温，再用其中最大值减最小值。某天的高低温差描述的是日较差。', topic: 1
+    },
+    {
+      stem: '某高山站全年最热月平均气温为 −2℃，最冷月平均气温为 −17℃。气温年较差是多少？',
+      opts: ['19℃', '15℃', '−15℃'], key: 1,
+      why: '两个气温都低于零时，−2℃ 更高。用 −2－（−17）＝15℃，温差取正值。', topic: 1
+    },
+    {
+      stem: '一座小城最热月平均气温为 27℃，气温年较差为 32℃。最冷月平均气温是多少？',
+      opts: ['5℃', '59℃', '−5℃'], key: 2,
+      why: '最冷月平均气温等于最热月平均气温减去年较差。27－32＝−5℃，代回去可得 32℃。', topic: 1
+    },
+    {
+      stem: '某站最热月平均气温比去年升高 1℃，最冷月平均气温比去年升高 3℃。今年的气温年较差有什么变化？',
+      opts: ['减小 2℃', '增大 2℃', '增大 4℃'], key: 0,
+      why: '热月升高 1℃ 让差距增加 1℃，冷月升高 3℃ 又让差距减小 3℃。合起来减小 2℃。', topic: 1
+    },
+    {
+      stem: '南半球某站从 1 月到 12 月的月平均气温依次是 22、23、20、16、12、9、8、7、10、14、17、21℃。气温年较差是多少？',
+      opts: ['14℃', '16℃', '15℃'], key: 1,
+      why: '先找全年的最高月均温 23℃ 和最低月均温 7℃，再相减得 16℃。直接用 1 月和 7 月会漏掉真正的极值。', topic: 1
+    }
+  ],
+  // 历史 · 近代史时间轴 / 从材料辨因果
+  [
+    {
+      stem: '展板要给武昌起义补一张年份卡。哪张卡片应该贴上去？',
+      opts: ['1898 年', '1911 年', '1919 年'], key: 1,
+      why: '武昌起义爆发于 1911 年。1898 年对应戊戌变法，1919 年对应五四运动。', topic: 0
+    },
+    {
+      stem: '纪录片倒叙回顾三件事。若从发生最晚的事讲起，哪一组顺序正确？',
+      opts: ['中共一大 → 五四运动 → 新文化运动兴起', '新文化运动兴起 → 五四运动 → 中共一大', '五四运动 → 中共一大 → 新文化运动兴起'], key: 0,
+      why: '中共一大召开于 1921 年，五四运动爆发于 1919 年，新文化运动兴起于 1915 年。倒叙要按年份从大到小排。', topic: 0
+    },
+    {
+      stem: '历史社用一张纸条表示 1890 年到 1930 年，每 1 厘米代表 2 年。1898 年的戊戌变法应标在距 1890 年起点多远的地方？',
+      opts: ['4 厘米', '9 厘米', '8 厘米'], key: 0,
+      why: '先算相隔 1898－1890＝8 年。每 2 年占 1 厘米，8 年就占 4 厘米。', topic: 0
+    },
+    {
+      stem: '年表只保留 发生年份不早于 1911 年、又早于 1919 年的事件。武昌起义、新文化运动兴起和五四运动之中，哪两件能保留？',
+      opts: ['新文化运动兴起、五四运动', '武昌起义、五四运动', '武昌起义、新文化运动兴起'], key: 2,
+      why: '“不早于”包含 1911 年，“早于”则排除 1919 年。1911 年的武昌起义和 1915 年兴起的新文化运动都符合。', topic: 0
+    },
+    {
+      stem: '按事件发生的年份画等比例时间轴，不计月日。新文化运动兴起到五四运动爆发之间相隔一格。哪两个事件之间也恰好相隔一格？',
+      opts: ['戊戌变法与武昌起义', '武昌起义与新文化运动兴起', '武昌起义与五四运动'], key: 1,
+      why: '1919 减 1915 得 4，1915 减 1911 也得 4。另外两组的年份相差 13 和 8。', topic: 0
+    },
+    {
+      stem: '材料写道“洋务派为增强军事实力，创办近代军事工业”。其中哪一项属于采取的措施？',
+      opts: ['增强军事实力', '希望国家强大', '创办近代军事工业'], key: 2,
+      why: '措施是实际做了什么。创办工厂、兴办工业属于行动，增强军事实力是行动想达到的目标。', topic: 1
+    },
+    {
+      stem: '《马关条约》签订的消息传到北京后，康有为、梁启超等联合各省举人上书，反对议和，请求变法。哪一项是这次上书的直接诱因？',
+      opts: ['条约签订的消息传到北京', '举人联合上书', '请求变法的主张'], key: 0,
+      why: '先确定要解释的是上书这次行动。条约消息传来触发了行动，请求变法则是上书表达的主张。', topic: 1
+    },
+    {
+      stem: '辛亥革命推翻了清王朝的统治，结束了我国两千多年的君主专制制度。哪一项能作为材料所述的革命成果？',
+      opts: ['君主专制制度结束', '此后中国不再有任何社会矛盾', '中国从此完全摆脱了列强侵略'], key: 0,
+      why: '材料能支持的是政治制度的变化。结束君主专制，并不能推出所有社会矛盾和外来侵略都已消失。', topic: 1
+    },
+    {
+      stem: '新文化运动中，知识分子借助刊物宣传民主与科学，推动了思想解放。若把材料分成传播手段、宣传内容和影响，哪一项是影响？',
+      opts: ['创办和使用刊物', '推动思想解放', '传播民主与科学的主张'], key: 1,
+      why: '借助刊物回答怎样传播，民主与科学回答传播什么，推动思想解放回答产生了什么影响。', topic: 1
+    },
+    {
+      stem: '甲卡写“1919 年五四运动爆发”，乙卡写“1921 年中国共产党成立”。小林只凭这两张卡就认定前者是后者的唯一原因。他还缺少什么？',
+      opts: ['两张卡片各自的年份', '把两张卡按时间排序的步骤', '说明两件事如何关联并考察其他因素的材料'], key: 2,
+      why: '两张卡已经给出了先后顺序。要说明因果，需找到前者怎样影响后者的证据。声称“唯一”还得考察其他因素。', topic: 1
+    }
+  ],
+
+  // 道德与法治 · 辨别网络信息 / 承诺与责任。以下均为虚构情境。
+  [
+    {
+      stem: '群里有人说“下周社团活动取消了”，还附了一张看不出发布者的截图。要弄清消息是否属实，最值得先做什么？',
+      opts: ['看转发次数是否很多。', '看截图里的字体是否像学校通知。', '查学校近期原通知，核对日期和活动名称。'], key: 2,
+      why: '原通知能核对发布者、适用日期和活动。转发量和版式都无法证明这张截图适用于下周。', topic: 0
+    },
+    {
+      stem: '学校原文为“若周六下雨，户外写生活动改到周日”。有人转发成“户外写生活动已改到周日”。这条转述漏掉了什么？',
+      opts: ['是否下雨这一条件', '活动改到哪一天', '活动的具体名称'], key: 0,
+      why: '原文中的“若”表示改期需要满足条件。删掉它，就把可能发生的变化说成了已经确定的安排。', topic: 0
+    },
+    {
+      stem: '三个账号都发文称“校门口新增公交站”，点开后发现它们都只引用同一篇匿名帖子。能确认的是哪一项？',
+      opts: ['已有三名记者分别到现场核实。', '三篇文章的消息来源相同。', '新增公交站的消息必定是假的。'], key: 1,
+      why: '三个转发账号共同指向一个来源，不能算三次独立核实。来源不清也不能直接判定消息为假。', topic: 0
+    },
+    {
+      stem: '科技馆 8 月 1 日公告称本月周六正常开放，8 月 6 日又发补充通知，明确 8 月 10 日周六因检修闭馆一天。准备 10 日前往，应怎样理解？',
+      opts: ['所有周六都开放，按最早的公告走。', '10 日闭馆，其他周六仍按原公告安排。', '从 10 日起，本月其余周六也全部闭馆。'], key: 1,
+      why: '同一机构的补充通知点明了例外日期及“一天”的范围。它只改了 10 日的安排，不能推广到整个八月。', topic: 0
+    },
+    {
+      stem: '同学发来一段视频，称“今天暴雨把学校操场淹了”。你发现学校去年的报道已用过完全相同的画面。最严谨的回复是哪句？',
+      opts: ['这是旧画面，今天的情况还要另找证据。', '视频是旧的，今天操场肯定没积水。', '画面里确实有水，所以今天操场被淹了。'], key: 0,
+      why: '旧报道可以证明这段画面早已存在。今天操场有没有积水，还需要能对应今天和该地点的可靠信息。', topic: 0
+    },
+    {
+      stem: '你答应周三交阅读海报，周一发现自己还缺一张配图。离交稿还有两天，怎样做更能兑现承诺？',
+      opts: ['先不作安排，等同伴来问再说。', '自行把交稿日期改到周五。', '当天确认配图来源和交付时间，准备备用方案。'], key: 2,
+      why: '尽早确认缺少的材料和备用方案，能给自己留出完成任务的时间。改动共同约定的期限还需要协商。', topic: 1
+    },
+    {
+      stem: '器材组约定“周四 17:00 前归还相机和电池，交给器材员当面清点”。哪种做法完整履行了约定？',
+      opts: ['周四 16:30 交齐两样，由器材员当面清点。', '周四 16:00 把两样放进空柜子，留言告知器材员。', '周四 16:30 当面交相机，次日再交电池。'], key: 0,
+      why: '要同时满足截止时间、物品齐全和当面清点。放进空柜少了清点，次日补交电池又超过了期限。', topic: 1
+    },
+    {
+      stem: '小组规定“只有搭档同意并告知组长后，才能交换讲解顺序”。小满已征得搭档同意，还没告诉组长。下一步怎么做才符合约定？',
+      opts: ['先交换，结束后再通知组长。', '给搭档再发一条确认消息就交换。', '在交换前把变更告知组长。'], key: 2,
+      why: '搭档同意只是其中一项。还要在实际交换之前告知组长，避免主持人按旧顺序点名。', topic: 1
+    },
+    {
+      stem: '校报电子版已经发布，纸质版还未印刷。你发现自己把比赛名单里的两个人名顺序写反了。怎样处理最能减少错误造成的影响？',
+      opts: ['只改自己电脑里的底稿。', '立即告知编辑，核实后更正电子版和待印稿，并向当事人说明。', '私下道歉，等下期校报再处理。'], key: 1,
+      why: '已经发布的版本需要纠正，待印的版本也要避免继续出错。联系编辑和当事人能让更正落实到两处。', topic: 1
+    },
+    {
+      stem: '你答应给两个组分别拍合照，后来两个组都把拍照改到同一时刻、不同地点。两组都要求换摄影师须事先征得本组同意。怎样处理最合适？',
+      opts: ['只拍先联系的组，等活动结束再向另一组解释。', '立刻找朋友代拍一组，拍完再告诉该组。', '立即向两组说明冲突，协商错时，若要代拍先征得相应组同意。'], key: 2,
+      why: '先让双方知道时间冲突，尽量协商保留两项承诺。改由他人代拍时，还要满足事先征得同意的条件。', topic: 1
+    }
+  ]
+];
+
+// 第一幕的八份原创阶段卷。保存首卷答案，不维护会重复累加的红包余额。
+const PAYOUTS=[[60,3],[70,5],[80,10],[90,15],[100,50]];
+const EXAM_SIZE=10;
+let examView='write';
+function payout(score){
+  return PAYOUTS.reduce((amount,[cutoff,yuan])=>score>=cutoff?yuan:amount,0);
+}
+function scoreSheet(c,sheet){
+  return EXAM_BANK[c].reduce((sum,q,i)=>sum+Number(sheet.picks[i]===q.key)*10,0);
+}
+function completedCount(draft){return draft.picks.filter(k=>k!==-1).length}
+function validateTrials(data){
+  const t=data.trials;
+  if(!t||typeof t!=='object'||Array.isArray(t))throw Error();
+  const valid=(s,draft=false)=>s&&Array.isArray(s.picks)&&s.picks.length===EXAM_SIZE&&
+    s.picks.every(x=>[0,1,2].includes(x)||(draft&&x===-1))&&
+    (draft?Number.isInteger(s.at)&&s.at>=0&&s.at<EXAM_SIZE:Number.isInteger(s.day));
+  for(const [id,x] of Object.entries(t)){
+    const c=Number(id);
+    if(id!==String(c)||!SUBJECTS[c]||stageStars(c,data)!==6||!x||Array.isArray(x)||
+      (!x.draft&&!x.first)||(x.draft!==undefined&&!valid(x.draft,true))||
+      (x.first!==undefined&&!valid(x.first))||(x.last!==undefined&&(!x.first||!valid(x.last))))throw Error();
+  }
+}
+// 恢复旧备份时，已保存的最高星和本机首卷优先，避免回档再次结算。
+function preserveAchievements(incoming,local){
+  for(const [i,r] of Object.entries(local.training||{})){
+    const best=bestStars(i,local);
+    if(best>bestStars(i,incoming)){
+      incoming.training??={};
+      if(!incoming.training[i])incoming.training[i]=r;
+      else incoming.training[i].best=best;
+    }
+  }
+  for(const [c,exam] of Object.entries(local.trials||{})){
+    if(!exam.first)continue;
+    incoming.trials??={};
+    const other=incoming.trials[c];
+    if(!other?.first)incoming.trials[c]=exam;
+    else other.first=exam.first;
+  }
+}
+function examLabel(c){
+  const x=db.trials?.[c];
+  if(x?.draft)return '续答 '+completedCount(x.draft)+' / 10';
+  if(x?.first)return '首交 '+scoreSheet(c,x.first)+' 分';
+  return stageStars(c)===6?'终局已解锁':stageStars(c)+' / 6 星';
+}
+function payoutBanner(c){
+  const first=db.trials?.[c]?.first;
+  const score=first?scoreSheet(c,first):null;
+  const label=first?'首交 '+score+' 分 · '+payout(score)+' 元':'低于 60 分得 0 元';
+  return `<section class="panel purse" aria-label="阶段卷红包规则">
+    <div class="row"><h2><svg class="pixel" viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="#31203b" d="M3 1h10v1h1v12h-1v1H3v-1H2V2h1z"/><path fill="#d43b41" d="M3 2h10v12H3z"/><path fill="#ff7253" d="M3 2h10v2h-2v1H9v1H7V5H5V4H3z"/><path fill="#a11c49" d="M3 4h2v1H3zm2 1h6v1H5zm6-1h2v1h-2zM3 13h10v1H3z"/><path fill="#ffe875" d="M7 5h2v1h1v2H9v1H7V8H6V6h1z"/><path fill="#ffba49" d="M5 11h6v1H5z"/></svg>终局红包</h2><b>${label}</b></div>
+    <div class="cashSteps">${PAYOUTS.map(([n,y])=>`<span class="${score!==null&&y===payout(score)?'earned':''}"><b>${n} 分</b><strong>${y}<em> 元</em></strong></span>`).join('')}</div>
+    <small>本阶段每科只算首次交卷，取最高档，不累加。<br>${first?'低于 60 分得 0 元。':''}重练不再奖励，由家长手动兑现。</small>
+  </section>`;
+}
+function examDoor(c){
+  const n=stageStars(c),locked=n!==6,x=db.trials?.[c];
+  const desc=locked?'两关均需三星，还差 '+(6-n)+' 星':x?.draft?'继续答卷 · 已答 '+completedCount(x.draft)+' / 10':x?.first?'查看战报 · 首交 '+scoreSheet(c,x.first)+' 分':'已解锁 · 10 题，每题 10 分';
+  return btn('exOpen:'+c,mini('cat')+`<span class="grow"><strong>终局 · 星月试炼</strong><small>原创阶段卷</small><b>${desc}</b></span>`+icon(locked?'lock':'next'),'panel gate examDoor',locked?'disabled':'');
+}
+function examHistory(){
+  const courses=SUBJECTS.map((s,c)=>c).filter(c=>db.trials?.[c]);
+  if(!courses.length)return '';
+  return `<section class="panel exHistory"><h2>第一幕 · 终局战报</h2>
+    <small>每科仅首次交卷计入红包。家长手动兑现，游戏不付款。</small>
+    ${courses.map(c=>{
+      const x=db.trials[c],score=x.first?scoreSheet(c,x.first):null;
+      return btn('exOpen:'+c,`<b>${SUBJECTS[c]}</b><span class="grow">${x.first?'首交 '+score+' 分 · '+payout(score)+' 元':'首次答卷'}${x.draft?' · 续答 '+completedCount(x.draft)+'/10':''}</span>`+icon('next',16),'exLog');
+    }).join('')}</section>`;
+}
+function examBar(c,label){
+  return `<div class="row trBar">${btn('go:subject',icon('back',18),'square','aria-label="返回选关"')}<b>${SUBJECTS[c]} · 星月试炼</b><small>${label}</small></div>`;
+}
+function trial(){
+  const c=courseID,x=db.trials?.[c];
+  if(stageStars(c)!==6||!x)return subject();
+  const d=x.draft;
+  if(!d)return examResult(c,x);
+  const n=completedCount(d),index=d.at,q=EXAM_BANK[c][index],check=examView==='check';
+  const header=examBar(c,'已答 '+n+' / 10');
+  const progress=`<div class="exIntro"><b>原创阶段卷 · ${x.first?'重练':'首次挑战'}</b><span>每题 10 分</span></div>`;
+  const notice=x.first?'本次是重练，首卷成绩和红包保持不变。':'首次交卷即定档，交卷后才能查看解析。';
+  const grid=`<div class="exGrid">${d.picks.map((pick,i)=>btn('exJump:'+i,`${i+1}<b>${ABC[pick]||'·'}</b>`,(pick>=0?'answered ':'')+(!check&&index===i?'current':''),`aria-label="第${i+1}题，${ABC[pick]||'未答'}"`)).join('')}</div>`;
+  if(check)return `${header}${progress}<article class="panel trainer examSheet">
+    <h2>${n===EXAM_SIZE?'最后核对一次':'还有 '+(EXAM_SIZE-n)+' 题没答'}</h2>
+    <p>点题号返回修改。<br>${notice}</p>${grid}
+    ${n<EXAM_SIZE?btn('exJump:'+d.picks.indexOf(-1),'补答第 '+(d.picks.indexOf(-1)+1)+' 题','medium'):''}
+    ${btn('exSubmit',x.first?'确认提交重练':'确认交卷，结算首卷','big',n===EXAM_SIZE?'':'disabled')}
+    ${btn('exJump:'+index,'继续检查','link')}
+  </article>`;
+  return `${header}${progress}<article class="panel trainer examSheet">
+    <div class="row"><h2>第 ${index+1} 题</h2>${btn('exCheck','核对答题卡 '+icon('next',15),'link')}</div>
+    <p class="stem">${esc(q.stem)}</p>
+    <div class="choices">${q.opts.map((o,k)=>btn('exPick:'+index+'-'+k,`<i>${ABC[k]}</i><span>${esc(o)}</span>`,'trChoice '+(d.picks[index]===k?'chosen':''),`aria-pressed="${d.picks[index]===k}"`)).join('')}</div>
+    <div class="exMove">${btn('exPrev:'+index,'上一题','medium',index===0?'disabled':'')}${btn(index===EXAM_SIZE-1?'exCheck':'exNext:'+index,(index===EXAM_SIZE-1?'去核卷':'下一题')+icon('arrow',17),'big')}</div>
+    ${grid}<small>点题号可回改，圆点表示未答。${notice}</small>
+  </article>`;
+}
+function examResult(c,x){
+  const first=scoreSheet(c,x.first),practice=!!x.last&&examView!=='first';
+  const sheet=practice?x.last:x.first,score=scoreSheet(c,sheet);
+  const items=EXAM_BANK[c],miss=items.map((q,i)=>sheet.picks[i]!==q.key);
+  const reviewOrder=items.map((q,i)=>i).sort((a,b)=>Number(miss[b])-Number(miss[a]));
+  return `${examBar(c,'终局战报')}
+    <section class="panel exWin">
+      <div class="row">${mini('cat')}<div class="grow"><small>${practice?'最近重练':'首次交卷'} · ${dueNameExact(sheet.day)}</small><h1>${score} 分</h1></div><div><small>首卷红包</small><b>${payout(first)} 元</b></div></div>
+      <p>首卷 ${first} 分。${payout(first)?'红包由家长手动兑现。':'未达到 60 分。'}重练不再计奖。</p>
+      ${[0,1].map(k=>`<div class="row exTopic"><span>${COURSE[c*2+k].name}</span><b>${items.filter((q,i)=>q.topic===k&&!miss[i]).length} / 5</b></div>`).join('')}
+      ${x.last?btn(practice?'exFirst':'exLast',practice?'回看首卷':'回看最近一次重练','link'):''}
+    </section>
+    <section class="panel trainer exReview"><h2>${score===100?'全对！回看解法':'再看这 '+(10-score/10)+' 道错题'}</h2>
+    <small>原创阶段卷 · 展开题目看解析</small>
+    ${reviewOrder.map(i=>{const q=items[i];return `<details ${miss[i]?'open':''}>
+      <summary><b class="${miss[i]?'missed':''}">${miss[i]?'错题':'答对'}</b>第 ${i+1} 题 · ${COURSE[c*2+q.topic].name}</summary>
+      <p class="stem">${esc(q.stem)}</p>
+      ${q.opts.map((o,k)=>`<div class="exReviewOption ${k===q.key?'right':sheet.picks[i]===k?'wrong':''}">${ABC[k]}　${esc(o)}${sheet.picks[i]===k?' · 你的选择':''}${q.key===k?' ✓':''}</div>`).join('')}
+      <p><b>答案 ${ABC[q.key]}　</b>${esc(q.why)}</p>
+    </details>`}).join('')}
+    ${btn('exRetry','重练这份卷 · 不计奖','big')}${btn('go:subject','回到选关','link')}
+    </section>`;
+}
+function newSheet(){return {picks:Array(EXAM_SIZE).fill(-1),at:0}}
+function examAct(a,v){
+  if(a==='exOpen'){
+    const c=Number(v);
+    if(!SUBJECTS[c]||stageStars(c)!==6)return;
+    courseID=c;examView='write';
+    db.trials??={};
+    if(!db.trials[c]){db.trials[c]={draft:newSheet()};save()}
+    return go('trial');
+  }
+  const c=courseID,x=db.trials?.[c];
+  if(screenName!=='trial'||!x||stageStars(c)!==6)return;
+  const d=x.draft;
+  if(!d){
+    if(a==='exRetry'&&x.first){x.draft=newSheet();examView='write';save()}
+    else if((a==='exFirst'||a==='exLast')&&x.last)examView=a==='exFirst'?'first':'last';
+    else return;
+    return go('trial');
+  }
+  if(a==='exCheck'&&examView==='write'){examView='check';return go('trial')}
+  if(a==='exSubmit'){
+    if(examView!=='check'||completedCount(d)!==EXAM_SIZE)return;
+    // 单次替换草稿和成绩。后续重复事件没有草稿，不会进入结算。
+    const sheet={picks:d.picks.slice(),day:dateCode()};
+    db.trials[c]=x.first?{first:x.first,last:sheet}:{first:sheet};
+    examView='result';save();return go('trial');
+  }
+  if(a==='exJump'&&Number.isInteger(Number(v))&&Number(v)>=0&&Number(v)<EXAM_SIZE){
+    d.at=Number(v);examView='write';
+  }else if(examView==='write'){
+    if(a==='exPick'){
+      const [at,k]=String(v).split('-').map(Number);
+      if(at!==d.at||![0,1,2].includes(k))return;
+      d.picks[at]=k;
+    }else if(a==='exNext'&&Number(v)===d.at&&d.at<EXAM_SIZE-1)d.at++;
+    else if(a==='exPrev'&&Number(v)===d.at&&d.at>0)d.at--;
+    else return;
+  }else return;
+  save();go('trial',a==='exPick');
 }
 
 const toPoints=x=>Number(x.toFixed(1));
@@ -2350,7 +3130,7 @@ function notebookAction(a,v,b){
 
 const STORE='ninjaneko.words.v1';
 const FIRST={version:1,active:'u1', design:'cat', added:[], stats:{}, won:{}, log:[], run:null};
-let canSave=true;
+let canSave=true,savedRaw=null;
 function dateCode(d=new Date()){return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)}
 function dueName(day){
   let d=new Date(day*86400000),delta=day-dateCode();
@@ -2361,6 +3141,7 @@ function parseSave(v){
   if(v.reads!==undefined)validateReads(v.reads);
   if(v.notes!==undefined)validateNotebook(v.notes);
   if(v.training!==undefined)validateTraining(v.training);
+  if(v.trials!==undefined)validateTrials(v);
   if(v.papers!==undefined)validatePapers(v.papers);
   if(v.version!==1||!Array.isArray(v.added)||v.added.length>200||!v.added.every(a=>Array.isArray(a)&&a.length===5&&typeof a[0]==='string'&&WRE.test(a[0])&&typeof a[2]==='string'&&a[2].length<=24&&a[1]+a[3]+a[4]===''))throw Error();
   let dict=Object.fromEntries([...HJ,...PACKS,{id:'own',words:v.added}].flatMap(p=>p.words.map(w=>[p.id+'-'+w[0],w])));
@@ -2378,13 +3159,20 @@ function parseSave(v){
   return v;
 }
 function restore(){
-  try{const raw=localStorage.getItem(STORE);if(raw)return parseSave(JSON.parse(raw))}catch(e){canSave=false}
+  try{savedRaw=localStorage.getItem(STORE);if(savedRaw)return parseSave(JSON.parse(savedRaw))}catch(e){canSave=false}
   return JSON.parse(JSON.stringify(FIRST));
 }
 let db=restore();
 function save(){
   if(!canSave)return;
-  try{localStorage.setItem(STORE,JSON.stringify(db))}catch(e){canSave=false;notify('浏览器无法保存，离开前请先备份进度')}
+  try{
+    // 同一浏览器另一页已经结算的首卷优先，避免旧页面把它覆盖。
+    const disk=localStorage.getItem(STORE);
+    if(disk&&disk!==savedRaw)preserveAchievements(db,parseSave(JSON.parse(disk)));
+    const next=JSON.stringify(db);
+    localStorage.setItem(STORE,next);
+    savedRaw=next;
+  }catch(e){canSave=false;notify('浏览器无法保存，离开前请先备份进度')}
 }
 function packs(){return [...HJ,...PACKS,...(db.added.length?[{id:'own',name:'我的听写本',words:db.added}]:[])]}
 const pack=id=>packs().find(p=>p.id===id)||HJ[0];
@@ -2550,7 +3338,7 @@ function records(){
   const keys=Object.keys(db.stats),bad=mistakes(),t=dateCode(),tom=keys.filter(k=>db.stats[k].due===t+1);
   return `${heading('学习记录','',btn('go:backup','备份进度','small'))}
   <div id="offlineReady" class="hint left" ${offlineReady?"":"hidden"}>游戏已缓存，可离线练习。电子教材需联网。</div>
-  ${marksDoor()}${trainingSummary()}${readSummary(true)}
+  ${marksDoor()}${examHistory()}${trainingSummary()}${readSummary(true)}
   <div class="panel">
     <div class="metrics">${[[keys.length,'练过的词'],[due().length,'今天待复习'],[tom.length,'明天到期']].map(([a,b])=>`<div><b>${a}</b><small>${b}</small></div>`).join('')}</div>
     <p class="sub">第一次写对后，隔 1、3、7、14、30 天复习，之后每 30 天一次。写错的词明天再来。当天订正不算独立记住。</p>
@@ -2565,7 +3353,7 @@ function records(){
 function dueNameExact(d){let date=new Date(d*86400000);return `${date.getUTCMonth()+1} 月 ${date.getUTCDate()} 日`}
 function backup(){
   return `${heading('备份进度','history')}<div class="panel">
-  <h2>存一份到自己的设备</h2><p class="sub">包含各科练习、试卷分数、原卷错题、阅读与默写进度和图纸。请自行保管，换设备或网址前先下载一份。</p>
+  <h2>存一份到自己的设备</h2><p class="sub">包含关卡星星、阶段卷与红包记录、卷面分数、原卷错题、阅读与默写进度和图纸。请自行保管，换设备或网址前先下载一份。</p>
   ${btn('export','下载进度文件','big')}
   <hr><h2>恢复进度</h2><p class="sub">从之前保存的 JSON 文件恢复。确认前不会替换当前记录。</p>
   <input id="file" type="file" accept=".json,application/json" aria-label="选择备份文件">
@@ -2575,7 +3363,8 @@ async function importFile(){
   const f=$('#file').files[0];if(!f||f.size>1000000)return notify('请选择小于 1 MB 的备份文件');
   try{
     const incoming=parseSave(JSON.parse(await f.text()));
-    if(confirm('这份备份有 '+Object.keys(incoming.stats).length+' 个练过的词。用它替换当前所有进度？')){
+    if(confirm('这份备份有 '+Object.keys(incoming.stats).length+' 个练过的词。恢复后保留本机历史最高星和已结算的首卷，其他进度以备份为准。继续恢复吗？')){
+      preserveAchievements(incoming,db);
       db=incoming;canSave=true;save();go('history');notify(canSave?'已恢复进度':'进度暂时无法保存');
     }
   }catch{notify('无法读取这份备份，请选择原始文件')}
@@ -2709,6 +3498,7 @@ function result(){
 const $=s=>document.querySelector(s),app=$('#app');
 const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const icons={
+  lock:'M5 10h14v11H5zM8 10V7a4 4 0 1 1 8 0v3M12 14v3',
   today:'M3 11l9-8 9 8M5 10v11h5v-6h4v6h5V10',
   book:'M12 6c-3-2-6-2-10-2v15q6-1 10 2 4-3 10-2V4q-6 0-10 2v15',
   art:'M3 3h7v7H3z M14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
@@ -2800,9 +3590,9 @@ function dictation(){
 function go(name,stay=false){
   if(window.speechSynthesis&&window.speechSynthesis.speaking)window.speechSynthesis.cancel();
   screenName=name;
-  const game=['play','result','reader','drill'].includes(name);
-  const body=({home,dictation,subject,drill,marks,editSheet,notebook,list,detail,custom,books,album,pic,history:records,backup,play:round,result,reading:readingHall,reader:readSession,report:readReport,reread:readReview})[name]();
-  app.innerHTML=(game?'':chrome())+`<main class="${name==='reader'?'readPage':name==='drill'?'normal drillPage':game?'game':['home','dictation'].includes(name)?'wide':'normal'}">${!canSave?'<div class="warning">当前窗口无法保存进度，请在离开前备份。</div>':''}${body}</main>`;
+  const game=['play','result','reader','drill','trial'].includes(name);
+  const body=({home,dictation,subject,drill,trial,marks,editSheet,notebook,list,detail,custom,books,album,pic,history:records,backup,play:round,result,reading:readingHall,reader:readSession,report:readReport,reread:readReview})[name]();
+  app.innerHTML=(game?'':chrome())+`<main class="${name==='reader'?'readPage':['trial','drill'].includes(name)?'normal drillPage':game?'game':['home','dictation'].includes(name)?'wide':'normal'}">${!canSave?'<div class="warning">当前窗口无法保存进度，请在离开前备份。</div>':''}${body}</main>`;
   document.querySelectorAll('[data-pixel]').forEach(c=>pixel(c,pattern(c.dataset.pixel).rows));
   if($('#sky'))nightScene($('#sky'));
   document.querySelectorAll('.beadBoard').forEach(c=>drawBoard(c,pattern(c.dataset.id),+c.dataset.frac,c.dataset.grid==='1'));
@@ -2815,13 +3605,14 @@ function start(keys,extra=false){
 }
 function advance(){save();go(db.run?'play':'result')}
 app.addEventListener('click',e=>{
-  const b=e.target.closest('button[data-a]');if(!b||b.disabled)return;
+  const b=e.target.closest('button[data-a]');if(!b||b.disabled||!app.contains(b))return;
   const [a,value]=b.dataset.a.split(':');
   if(a==='sound')return say(value);
   if(a==='go')return go(value);
   if(a.startsWith('rd'))return readAct(a,value,b);
   if(a.startsWith('nb'))return notebookAction(a,value,b);
   if(a.startsWith('tr'))return trainAct(a,value);
+  if(/^ex[A-Z]/.test(a))return examAct(a,value);
   if(a.startsWith('mk'))return markAct(a,value);
   if(a==='choose'){
     if(db.run)return notify('这局的图案已选好，完成后可以换');
@@ -2845,7 +3636,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':f11b6dd3d43995fc';
+    const cacheName = 'neko-beads:' + scope + ':93f988e458b0284b';
     const ready = !!(await caches.match(scope, {cacheName}));
     offlineReady = ready;
     const line = document.getElementById('offlineReady');
