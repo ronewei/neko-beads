@@ -509,7 +509,19 @@ nav button{padding:0 12px}
 .verdict{background:#fff1d1;padding:14px 16px;font-size:15px;border-radius:16px;margin-top:12px}
 .verdict.ok{background:#d9faef}
 .verdict b{font-size:17px}
-.keytip{background:#d9faef;border-radius:10px;font-size:15px;padding:10px}
+.focusFlow{display:flex;flex-wrap:wrap;align-items:center;gap:5px 10px;padding:10px 12px;border-radius:12px;background:#eee9ff;color:#423769;font-size:14px;line-height:1.55}
+.focusFlow b{white-space:nowrap}
+.focusFlow .refocus{margin-left:auto;font-size:14px;border:1px solid #c7b9f0;border-radius:10px;padding:7px 10px;background:#fffcff;color:#46317b;min-height:36px}
+.recentLog h3{font-size:16px;margin:18px 0 6px}
+.recentLog .exLog .grow small{color:#776f89;text-align:left;font-weight:500;margin:0 0 3px}
+.recentLog .exLog b{flex:none}
+.recentLog .exLog{align-items:center;gap:8px;min-height:52px}
+.recentLog .grow{font-weight:750}
+.freePractice{margin-top:16px}.freePractice>div{margin:8px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.focusFlow span{overflow-wrap:anywhere}
+.stem .circled{background:linear-gradient(transparent 55%,#ffe299 55%);color:inherit}
+.trainer .focusFlow+.trPrompt{margin:7px 0 10px}
+.focusCheck{font-weight:700}
 .memoryLine{display:flex;align-items:flex-start;gap:8px;border-top:1px dashed #9a9078;padding-top:12px;line-height:1.55}
 .victory{text-align:center}
 .victory details{text-align:left}
@@ -811,6 +823,42 @@ h1,h2,h3,p,ol{margin:0}button,input,select{font:inherit}button,select{cursor:poi
 .palette button{border:1px solid #b1beb8;display:flex;align-items:center;gap:5px;padding:8px 9px;border-radius:9px;min-height:42px;font-size:14px}
 .palette [data-pigment]{width:18px;height:18px}
 .palette [aria-pressed=true]{color:white;background:#173044}
+.beadStudio .line{gap:6px}
+.beadHeading h3{display:flex;gap:8px;align-items:center}
+.beadHeading h3 small{padding:1px 7px;border-radius:10px;background:#e4f5ec;color:#205f54;font-size:12px}
+.beadHeading button,.beadSize button{flex:none;color:#135c51;min-height:40px;padding:4px 9px;border:1px solid #8cb4a6;border-radius:11px;font-size:13px;background:#f0fcf5}
+.beadQuestion{font-size:16px;line-height:1.5;font-weight:750;margin:8px 0 12px}
+.beadPair{display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);align-items:center;gap:10px}
+.beadPair .pegboard{margin:0 auto;padding:6px 6px 6px 2px}
+.beadPair .pegs{grid-template-columns:1.45fr repeat(13,1fr);gap:1px}
+.beadPair .pegs small{font-size:10px;line-height:1}
+.beadLarge .beadPair{grid-template-columns:minmax(0,1fr)}
+.beadLarge .pegboard{padding:9px}
+.beadAnswers{display:grid;gap:6px;min-width:0}
+.beadAnswers button{display:flex;align-items:center;gap:8px;background:#fffdf6;border:1.5px solid #bdc8c3;border-radius:11px;padding:7px 9px;text-align:left;line-height:1.32;font-size:14px;min-height:49px}
+.beadAnswers small{display:block;font-size:11px;line-height:1.4;margin-bottom:1px}
+.beadAnswers button[aria-pressed=true]{border-color:#17394b;box-shadow:inset 0 0 0 1px #17394b;background:#f1f8fb}
+.beadAnswers i{position:relative;flex:none;width:23px;height:23px;border-radius:50%;background:var(--token);box-shadow:inset 0 0 0 1px #11283a42,inset 1px 2px #fff6,inset -1px -3px #0002}
+.beadAnswers i:after{content:"";position:absolute;inset:34%;background:#fffdf6;border-radius:50%;box-shadow:0 -1px 1px #0003}
+.beadReply{font-size:14px;line-height:1.55;border-radius:10px;padding:9px 11px;background:#f2efdf;color:#415560;margin-top:11px}
+.beadReply[data-result=right]{background:#d3f7e9;color:#0d5847}
+.beadReply[data-result=retry]{background:#ffead6;color:#803514}
+.beadReply b{white-space:nowrap}
+.beadSize{margin:12px 0 8px;padding-top:9px;border-top:1px dashed #b9c6bc;font-size:13px}
+.beadStudio .palette button{min-height:43px;font-size:13px;padding:6px 8px}
+.beadStudio .soft{margin:9px 0 0;font-size:12px}
+.beadStudio .beadEcho{animation:tagBead .35s ease-out}
+@keyframes tagBead{0%{transform:scale(.7)}60%{transform:scale(1.1)}100%{transform:scale(1)}}
+@media(max-width:370px){
+ .beadPair{gap:7px;grid-template-columns:minmax(0,45fr) minmax(0,55fr)}
+ .beadAnswers button{padding:5px;gap:6px;font-size:13px}
+ .beadAnswers i{width:18px;height:18px}
+ .beadPair .pegs small{font-size:8px}
+ .beadSize,.beadSize button{font-size:12px}
+ .beadQuestion{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){.beadStudio .beadEcho{animation:none}}
+@media print{.beadStudio .beadPair{display:block}.beadAnswers,.beadReply,.beadQuestion,.beadHeading{display:none}}
 @media(max-width:360px){.mast .line{gap:4px}.mast .pill{padding:6px 7px}.shelf{gap:7px}.shelf button{padding:10px 1px}.shelf b{font-size:13px}.pegs small{line-height:1}.pegboard{padding:7px}}
 
 .eqn{display:flex;justify-content:center;align-items:center;font-size:clamp(17px,5vw,22px);font-weight:750;gap:10px;padding:19px 4px 4px}
@@ -887,7 +935,7 @@ main{padding:0!important;width:100%;margin:0}
 #root .shelf small{overflow-wrap:anywhere}
 </style><div id="notice"></div><header class="mast" id="mast" hidden></header><main id="root"></main></template>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:46c366934841f1ee -->
+<!-- neko-shell:77e7a3a9ea2bfaa0 -->
 </head>
 <body>
 <div id="app"></div>
@@ -1669,7 +1717,7 @@ function checkReading(){
     r.reRead=r.phase==='words';r.second=r.picks.slice();
     if(readCount(p,r.second)<3){r.phase='clues';readSection='quiz';save();go('reader');return}
   }
-  r.phase='done';r.day=dateCode();
+  r.phase='done';r.day=dateCode();r.submitted=Date.now();
   const reward=['fox','cat','rice'][STORIES.indexOf(p)];
   db.won[reward]=(db.won[reward]||0)+1;
   save();go('report');
@@ -2487,6 +2535,40 @@ function battleScene(hits, anim, theme) {
   </div>`;
 }
 
+// 两个年级共用。选项按展示顺序换位，作答仍存原索引，旧卷的成绩和显示不变。
+function mixList(list){
+ const xs=[...list];
+ for(let i=xs.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[xs[i],xs[k]]=[xs[k],xs[i]]}
+ return xs
+}
+const optionOrders=[[0,1,2],[1,2,0],[2,0,1],[0,2,1],[2,1,0],[1,0,2]];
+function choiceOrder(sheet,i){return optionOrders[sheet?.order?.[i]]||optionOrders[0]}
+function answerLetter(sheet,i,k){return 'ABC'[choiceOrder(sheet,i).indexOf(k)]||'·'}
+function newOrder(n){return Array.from({length:n},()=>Math.floor(6*Math.random()))}
+function validOrder(a,n){return a===undefined||Array.isArray(a)&&a.length===n&&a.every(x=>Number.isInteger(x)&&x>=0&&x<6)}
+function validDraw(s,pool){
+ if(!validOrder(s.order,10))return false;
+ if(s.draw===undefined)return true;
+ return Array.isArray(s.draw)&&s.draw.length===10&&new Set(s.draw).size===10&&s.draw.every(k=>typeof k==='string'&&pool.has(k))
+}
+// 先排除上次整卷出现的题干，按章配额。题量不足时才从较早的记录中轮换。
+function nextDraw(pool,groups,last){
+ const old=new Set((last?.draw||[]).map(key=>pool.get(key)?.stem));
+ const used=new Set(),chosen=[];
+ groups.forEach((id,i)=>{
+  const options=mixList([...pool].filter(([,q])=>q.group===id));
+  options.sort((a,b)=>Number(old.has(a[1].stem))-Number(old.has(b[1].stem)));
+  let left=Math.floor(10/groups.length)+Number(i<10%groups.length);
+  for(const [code,q] of options){
+   if(used.has(q.stem))continue;
+   used.add(q.stem);chosen.push(code);
+   if(!--left)break
+  }
+  if(left)throw Error('阶段题库缺题 '+id)
+ });
+ return mixList(chosen)
+}
+
 const SUBJECTS=['英语','数学','语文','物理','生物学','地理','历史','道德与法治'];
 const ALL_SUBJECTS=[...SUBJECTS,'化学'];
 const COURSE=SUBJECTS.flatMap(s=>[...LANGUAGE,...STEM,...SOCIAL].filter(c=>c.subject===s));
@@ -2511,7 +2593,8 @@ function validateTraining(t){
       (r.best!==undefined&&![0,1,2,3].includes(r.best))||
       (!r.pos&&r.focus!==-1)||(r.answers[1]!==-1&&r.focus===-1)||
       ((r.fixed||r.retry)&&(r.pos===3||r.answers[r.pos]<0||r.answers[r.pos]===COURSE[k].items[r.pos].key))||
-      (r.fixed&&r.retry))throw Error();
+      (r.fixed&&r.retry)||!validOrder(r.order,4))throw Error();
+    if(r.transfer!==undefined){if(!r.transfer||typeof r.transfer!=='string')throw Error();gateItems(+k,r)}
     if(r.patch!==undefined){
       if(!settled(r))throw Error();
       validatePatch(r.patch)
@@ -2519,7 +2602,7 @@ function validateTraining(t){
   }
 }
 function flags(i,r=db.training[i]){
-  let l=COURSE[i].items;
+  let l=gateItems(i,r);
   return [r.answers[0]===l[0].key,r.focus===l[1].hit,r.answers[1]===l[1].key,r.answers[2]===l[2].key];
 }
 // 第二步含两次判断，首选的条件和答案全对才算这一颗星。
@@ -2602,9 +2685,9 @@ function subject(){
     ${c===0?readingDoor()+btn('go:dictation','听词和默写 '+icon('pen'),'medium') : ''}
     ${btn('go:notebook','用自己的错题练习 '+icon('arrow'),'medium nbJump')}`;
 }
-const replyTypes=['先在纸上写下答案，再选一项。','按刚才选出的条件作答。','这次不提示。自己找出关键条件，再作答。'];
+const replyTypes=['先在纸上写下答案，再选一项。','','这次不提示。自己找出关键条件，再作答。'];
 function drill(){
-  const r=db.training[topicID],t=COURSE[topicID],j=settled(r)?3:r.pos;
+  const r=db.training[topicID],t=COURSE[topicID],items=gateItems(topicID,r),j=settled(r)?3:r.pos;
   const passed=flags(topicID,r);
   const bar=`<div class="row trBar">${btn('go:subject',icon('back',18),'square','aria-label="返回选关"')}<b>${t.subject} · ${GATES[topicID]}</b><small>${j<3?(j+1)+' / 3':r.patch?.task?'新题':'战报'}</small></div>`;
   if(j===3){
@@ -2621,29 +2704,30 @@ function drill(){
       <p>${!missed.length?'试着不看答案，讲出最后一题的依据。':'下一题只练「'+missed[0]+'」。'}</p>
       ${btn(action,text+icon('arrow'),'big')}
       ${coreParcel(courseID)}
-      ${r.pos<3?'<p>旧版重练未完成，已保留上次成绩。</p>':t.items.map((item,i)=>`<details><summary>${i+1} · ${phases[i]}</summary><p>${esc(item.stem)}</p>${i===1?`<p>你圈了「${esc(item.focus[r.focus])}」，关键条件是「${esc(item.focus[item.hit])}」。</p>`:''}<p>你选了 ${ABC[r.answers[i]]} · 正确选项 ${ABC[item.key]}　${esc(item.opts[item.key])}</p><p>${esc(item.why)}</p></details>`).join('')}
-      ${won===3?btn('trFresh','另练一道新题','link'):''} ${btn('go:subject','回到选关','link')}</article>`;
+      ${r.pos<3?'<p>旧版重练未完成，已保留上次成绩。</p>':items.map((item,i)=>`<details><summary>${i+1} · ${phases[i]}</summary><p>${esc(item.stem)}</p>${i===1?`<p>你圈了「${esc(item.focus[r.focus])}」，关键条件是「${esc(item.focus[item.hit])}」。</p>`:''}<p>你选了 ${answerLetter(r,[0,2,3][i],r.answers[i])} · 正确选项 ${answerLetter(r,[0,2,3][i],item.key)}　${esc(item.opts[item.key])}</p><p>${esc(item.why)}</p></details>`).join('')}
+      ${won===3?`<div class="freePractice"><small>换道新题 · 自选一步，不改星数</small><div>${['基础','圈条件','用条件','独立题'].map((title,k)=>btn('trFresh:'+k,title,'small')).join('')}</div></div>`:''} ${btn('go:subject','回到选关','link')}</article>`;
   }
-  let q=t.items[j],locate=j===1&&r.focus<0,picked=r.answers[j],judged=picked>=0,correct=picked===q.key;
+  let q=items[j],locate=j===1&&r.focus<0,picked=r.answers[j],judged=picked>=0,correct=picked===q.key;
   const repaired=!correct&&r.fixed;
   const hits=starsFor(passed);
   const held=j===1&&!passed[1];
   const anim=judged?(correct&&!held?'hit':'guard'):'idle';
-  let prompt=locate?q.prompt:replyTypes[j],variants=locate?q.focus:q.opts;
+  let prompt=locate?'① 圈条件 · '+q.prompt:replyTypes[j],variants=locate?q.focus:q.opts;
   let stem=esc(q.stem);
-  if(j===1&&r.focus>=0)stem=stem.replace(esc(q.focus[q.hit]),'<mark>$&</mark>');
-  let focusTip=j===1&&r.focus>=0?`<div class="keytip">${r.focus===q.hit?'找对了':'再看这处'} · ${esc(q.focus[q.hit])}</div>`:'';
-  let choice=[0,1,2].map((k,n)=>btn('trSelect:'+k,`<i>${ABC[n]}</i><span>${esc(variants[k])}</span>`,'trChoice '+(k===highlight?'chosen':''),`aria-pressed="${k===highlight}"`)).join('');
-  let explain=judged?`<div class="verdict ${correct?'ok':''}"><b>${correct?held?'答案对了，稍后只补找条件。':'答对了，破一层盾！':repaired?'已订正，稍后换题补星。':'记下错点，稍后换题补星。'}</b>
-    <p>${!correct?'首答选了 '+ABC[picked]+'。':''}正确答案　${esc(q.opts[q.key])}</p>
+  if(j===1&&r.focus>=0)stem=stem.replace(esc(q.focus[judged?q.hit:r.focus]),'<mark class="circled">$&</mark>');
+  const focusTip=j===1&&!locate&&!judged?focusStep(topicID,q,r.focus):'';
+  const slot=locate?1:[0,2,3][j];
+  let choice=choiceOrder(r,slot).map((k,n)=>btn('trSelect:'+k,`<i>${ABC[n]}</i><span>${esc(variants[k])}</span>`,'trChoice '+(k===highlight?'chosen':''),`aria-pressed="${k===highlight}"`)).join('');
+  let explain=judged?`<div class="verdict ${correct&&!held?'ok':''}"><b>${correct?held?'答案对了，稍后只补找条件。':'答对了，破一层盾！':repaired?'已订正，稍后换题补星。':'记下错点，稍后换题补星。'}</b>
+    ${j===1?focusFeedback(q,r.focus):''}<p>${!correct?'首答选了 '+answerLetter(r,slot,picked)+'。':''}正确答案　${esc(q.opts[q.key])}</p>
     <p>${esc(q.why)}</p><div class="memoryLine">${icon('pen',18)}<span>${esc(q.note)}</span></div></div>`:'';
   return `${bar}${battleScene(hits,anim,courseID)}
-    <article class="panel trainer"><div class="row"><h2>${locate?'圈出关键条件':phases[j]}</h2>${starRow(passed)}</div>
+    <article class="panel trainer"><div class="row"><h2>${locate?'圈出关键条件':j===1&&!judged?'用条件作答':phases[j]}</h2>${starRow(passed)}</div>
     <small>${t.name} · 已破 ${hits} / 3 层盾${j===1?' · 条件和答案都对得星':' · 首答正确得星'}</small>
     <p class="stem">${stem}</p>${focusTip}
-    ${judged?explain:`<p class="trPrompt">${esc(prompt)}</p><div class="choices">${choice}</div>`}
+    ${judged?explain:`${prompt?'<p class="trPrompt">'+esc(prompt)+'</p>':''}<div class="choices">${choice}</div>`}
     ${judged?btn('trNext',(j===2?'打开卷轴':correct?'下一题':'记下错点，继续')+icon('arrow'),'big'):
-      btn('trConfirm',(locate?'确认条件':'确定出招')+icon(locate?'check':'star'),'big',highlight<0?'disabled':'')}
+      btn('trConfirm',(locate?'圈好，继续作答':j===1?'提交条件和答案':'确定出招')+icon(locate?'arrow':'star'),'big',highlight<0?'disabled':'')}
     </article>`;
 }
 function trainAct(a,v){
@@ -2660,7 +2744,7 @@ function trainAct(a,v){
     topicID=n;courseID=n>>1;
     db.training??={};
     const r=db.training[n]??={pos:0,focus:-1,answers:[-1,-1,-1],fixed:false,retry:false,
-        day:dateCode(),first:[],times:0,best:0};
+        day:dateCode(),first:[],times:0,best:0,order:newOrder(4),transfer:chooseTransfer(n)};
     // 兼容旧版已进入原题订正的存档，直接保留原来的错选和解释。
     r.retry=false;
     if(settled(r)&&bestStars(n)<3&&!r.patch?.task)return patchBegin('trRepair',n);
@@ -2668,12 +2752,18 @@ function trainAct(a,v){
   }
   const r=db.training?.[topicID];
   if(screenName!=='drill'||!r)return;
-  if(settled(r)&&(a==='trRepair'||a==='trFresh'))return patchBegin(a,topicID);
+  if(settled(r)&&(a==='trRepair'||a==='trFresh'))return patchBegin(a,topicID,n);
   const j=settled(r)?3:r.pos,t=r.patch?.task;
   const picking=t?t.pick===-1:j<3&&r.answers[j]<0;
   if(a==='trSelect'&&picking&&[0,1,2].includes(n)){
     highlight=n;document.querySelectorAll('.trChoice').forEach(el=>{const on=el.dataset.a==='trSelect:'+v;el.classList.toggle('chosen',on);el.setAttribute('aria-pressed',String(on))});
     $('[data-a="trConfirm"]').disabled=false;return;
+  }
+  if(a==='trRefocus'&&picking){
+    if(t?.circled!==undefined){t.k=1;delete t.circled}
+    else if(!t&&j===1&&r.focus>=0)r.focus=-1;
+    else return;
+    highlight=-1;save();return go('drill')
   }
   if(t)return patchAct(a,r);
   if(j===3)return;
@@ -2684,10 +2774,387 @@ function trainAct(a,v){
     r.pos++;r.fixed=false;
     if(r.pos===3){
       if(!r.first.length)r.first=flags(topicID,r);
-      r.best=bestStars(topicID);r.times=Math.min(99999,r.times+1);r.day=dateCode();
+      r.best=bestStars(topicID);r.times=Math.min(99999,r.times+1);r.day=dateCode();r.submitted=Date.now();
     }
   }else return;
   highlight=-1;save();go('drill');
+}
+
+// 原创补星与阶段测评，顺序为基础、定位条件、独立迁移。索引沿用 COURSE。
+// 教材与试卷只用于选取主题、题型及常见错点。来源核验见 .check/deep-humanities.json。
+const DEEP_HUM = {
+  0:[
+    [
+      {"stem":"All the seats except one are taken. 这里的 taken 意为已有人坐。还有几个空位？","opts":["零个","一个","两个"],"key":1,"why":"只排除一个座位，其余座位都有人。","note":"先判断整体的状态，再把例外的状态反过来。","skill":"例外与整体"},
+      {"stem":"The clock rings every hour except at noon. Which hour is silent?","opts":["11 a.m.","1 p.m.","12 noon."],"key":2,"why":"noon 是中午十二点，只有这个整点不响铃。","note":"把 except 后的时间在时间线上单独标出。","skill":"排除时段"},
+      {"stem":"We can borrow any game except this one. 说话人想表达什么？","opts":["这一款不能借。","只能借这一款。","这一款也能借。"],"key":0,"why":"any game 指任选一款，但 except this one 取消了这款的借用资格。","note":"先看 can 后的动作，再读例外。","skill":"排除对象"}
+    ],
+    [
+      {"stem":"Every room except Room 6 has a map. The keys are in Room 4. Which room has no map?","opts":["Room 4.","Room 6.","All the rooms."],"key":1,"why":"问题问地图。Room 6 被排除在有地图的房间之外，Room 4 是存放钥匙的地点。","note":"分清不同物品各自对应的地点。","skill":"排除地点","focus":["Every room","except Room 6","in Room 4"],"hit":1,"prompt":"哪一处指明了地图分布中的例外？"},
+      {"stem":"The pool opens at nine every morning except Tuesday. On Tuesday it opens at two in the afternoon. When can we first swim on Tuesday?","opts":["9 a.m.","12 noon.","2 p.m."],"key":2,"why":"周二不按九点开门的常规办，补充句给出下午两点。","note":"一条例外后面可能还有专门安排。","skill":"开放日例外","focus":["except Tuesday","at nine","every morning"],"hit":0,"prompt":"哪一处提醒你某天不按常规开门？"},
+      {"stem":"Each team made a flag. All teams except the Bears carried theirs in the parade. Who made a flag but did not carry it?","opts":["The Bears.","No team.","Every team."],"key":0,"why":"各队都做了旗，只有熊队没举旗游行。","note":"例外只限定它所在句的动作。","skill":"限定动作","focus":["Each team made a flag","in the parade","except the Bears"],"hit":2,"prompt":"哪一处明确指出游行时没举旗的队伍？"}
+    ],
+    [
+      {"stem":"Entry is free for everyone except adults. An adult pays 8 yuan. Two adults and three children visit together. What is the total cost?","opts":["40 yuan.","16 yuan.","24 yuan."],"key":1,"why":"成年人不在免费范围内，两位成人共付 2×8＝16 元，孩子免费。","note":"先确定收费对象，再乘对应人数。","skill":"费用例外"},
+      {"stem":"All ten lamps except two were on. Then one of the two was turned on. How many lamps were on in the end?","opts":["Seven.","Eight.","Nine."],"key":2,"why":"开始亮了十减二共八盏，后来又亮一盏，共九盏。","note":"先处理例外，再按时间顺序更新数量。","skill":"例外与变更"},
+      {"stem":"No one except Robin knew the code. Who could open the box without asking for the code, if knowing it was enough?","opts":["Robin alone.","Everyone but Robin.","Nobody."],"key":0,"why":"No one 先否定所有人，except Robin 再把 Robin 从否定范围中排除。","note":"no one except A 表示只有 A。","skill":"否定与例外"},
+      {"stem":"All four shops except Pine sell postcards. Only Pine and Moon open on Sunday. Where can I buy a postcard on Sunday?","opts":["Pine.","Moon.","Both Pine and Moon."],"key":1,"why":"周日营业的是 Pine 和 Moon，但 Pine 不卖明信片，只剩 Moon。","note":"把营业和出售两个条件取交集。","skill":"双重筛选"}
+    ]
+  ],
+  1:[
+    [
+      {"stem":"The bell rings at a quarter to nine. What time is that?","opts":["8:45","9:15","8:15"],"key":0,"why":"离九点还差一刻钟，从九点往前退十五分钟。","note":"a quarter to 表示距下一个整点还差十五分钟。","skill":"一刻钟"},
+      {"stem":"The walk starts at half past eight and lasts half an hour. When does it end?","opts":["8:30","8:45","9:00"],"key":2,"why":"half past eight 是八点半，再走半小时到九点。","note":"区分几点半和半小时。","skill":"时长与时刻"},
+      {"stem":"Please be here by 4:20. Which arrival is the latest one that is still on time?","opts":["4:10","4:20","4:21"],"key":1,"why":"by 4:20 表示最迟四点二十分，恰好到点也符合。","note":"by 给出包括端点的最迟时刻。","skill":"截止时刻"}
+    ],
+    [
+      {"stem":"The train was due at 7:50. It will arrive 25 minutes later. The gate opens at 7:30. When will the train arrive?","opts":["7:25","8:15","7:55"],"key":1,"why":"七点五十分先加十分钟到八点，再加十五分钟。开门时间与到站时间不同。","note":"推迟跨整点时先凑满六十分钟。","skill":"推迟跨点","focus":["at 7:50","The gate opens","25 minutes later"],"hit":2,"prompt":"哪处说明到站时间往哪个方向变了多久？"},
+      {"stem":"Lunch is at noon. The talk was set for 1:10 p.m. but will begin twenty minutes earlier. When does the talk begin?","opts":["12:50 p.m.","1:30 p.m.","12 noon."],"key":0,"why":"讲座原定下午一点十分，提前二十分钟到中午十二点五十分。","note":"先用活动名称排除无关时间。","skill":"提前跨点","focus":["twenty minutes earlier","at noon","set for 1:10 p.m."],"hit":0,"prompt":"哪处直接说明改动的方向和时长？"},
+      {"stem":"The boat now leaves at 10:05, 15 minutes later than planned. Boarding starts at 9:35. What was the original departure time?","opts":["9:35","10:20","9:50"],"key":2,"why":"调整后比原来晚十五分钟，要从十点零五分减回十五分钟。登船和开船也要分清。","note":"倒推原定时间要反向计算。","skill":"原定时间","focus":["now leaves","original departure time","Boarding starts"],"hit":1,"prompt":"哪处表明问题要找改动前的开船时间？"}
+    ],
+    [
+      {"stem":"The concert was set for 5:40. First it was moved 30 minutes later. Then it was moved 10 minutes earlier than that new time. When will it start?","opts":["6:00","5:20","6:20"],"key":0,"why":"先推迟到六点十分，再从这个新时间提前十分钟，得到六点。","note":"每次改动都标出它所依据的时刻。","skill":"二次调整"},
+      {"stem":"The match moves from 3:15 to 3:45. Players must arrive at least 20 minutes before it starts. How late can a player arrive?","opts":["2:55","3:25","3:45"],"key":1,"why":"以新开赛时间三点四十五分为准，提前至少二十分钟，最迟三点二十五分。","note":"from 后是旧时间，to 后是新时间。","skill":"改期与到场"},
+      {"stem":"Today the pool opens 15 minutes later than its usual 8:45. It closes at 10:00. Which swim fits fully inside today’s hours?","opts":["8:50–9:20","9:40–10:10","9:10–9:55"],"key":2,"why":"今天九点开门。九点十分开始且九点五十五分结束，两端都在开放时间内。","note":"完整活动的起止时刻都要核对。","skill":"开放时段"},
+      {"stem":"A 35-minute film was to start at 2:20 but starts 10 minutes late. A bus leaves at 3:15. How much time is left after the film before the bus leaves?","opts":["20 minutes.","10 minutes.","5 minutes."],"key":1,"why":"影片两点半开始，三点零五分结束，距发车还剩十分钟。","note":"先更新起点，再加时长求终点。","skill":"推迟与余量"}
+    ]
+  ],
+  4:[
+    [
+      {"stem":"“这则报道不能不核实来源。”编辑的态度是什么？","opts":["可以不核实。","必须核实。","不准核实。"],"key":1,"why":"“不能”否定了“不核实”，明确要求核实来源。","note":"先把内层动作圈出来，再处理外层否定。","skill":"双重否定"},
+      {"stem":"“受访者未必都赞成这个提议。”这句话表达的意思是？","opts":["受访者都反对。","确定有人反对。","不能断定人人赞成。"],"key":2,"why":"“未必”表示不一定，连是否真有例外都尚未确定。","note":"分清“不一定全都”和“确定并非全都”。","skill":"部分否定"},
+      {"stem":"“记者没有删去引语，只删去了重复的说明。”改写正确的是哪句？","opts":["保留引语，删掉重复说明。","引语和说明全删了。","删了引语，保留重复说明。"],"key":0,"why":"“没有删去”只指向引语，后一分句说明实际删掉的内容。","note":"在两个分句间画竖线，分别确认动作。","skill":"否定对象"}
+    ],
+    [
+      {"stem":"编辑要求“所有署名稿件都不得漏写作者”。下列哪句话不符合这一要求？","opts":["署名稿件中有些可以省去作者。","每篇署名稿件都要写明作者。","没有一篇署名稿件可以不写作者。"],"key":0,"why":"“都不得漏写”要求全部写明。允许部分省去就改变了范围。","note":"问句中的否定和材料里的否定分开读。","skill":"双重否定改写","focus":["所有署名稿件","不符合这一要求","不得漏写作者"],"hit":1,"prompt":"哪处要求挑出改动了原意的一项？"},
+      {"stem":"“校报本周暂停征稿，但没有暂停发刊。”下列哪条转述和原意一致？","opts":["本周发刊和征稿都停了。","本周继续征稿，暂不发刊。","本周不征稿，仍然发刊。"],"key":2,"why":"暂停的是征稿，“没有暂停”修饰发刊。","note":"转折前后各找一个动词，核对各自的否定。","skill":"限定阶段","focus":["本周暂停征稿","没有暂停发刊","和原意一致"],"hit":2,"prompt":"哪处要求找保留原意的说法？"},
+      {"stem":"采访记录写着“不是所有队员都参加了决赛”。哪项解读一定成立？","opts":["所有队员都没参加。","至少有队员没参加。","只有一名队员没参加。"],"key":1,"why":"否定所有人都参加，只能保证有例外，人数仍不确定。","note":"判断“一定成立”时，试想例外人数能否改变。","skill":"否定范围","focus":["不是所有队员都参加了决赛","采访记录","一定成立"],"hit":0,"prompt":"哪处原话否定了全员参赛？"}
+    ],
+    [
+      {"stem":"编辑想表达“避免再次出错”。原稿写成“防止同类差错不再出现”。保留“防止”，应怎样改？","opts":["防止同类差错再次出现。","防止同类差错不再发生。","防止同类差错不再重现。"],"key":0,"why":"“防止”已含阻止的意思，再加“不再”会把想避免的事说反。","note":"看到防止、避免，核查后面有没有多余的否定。","skill":"消除赘余否定"},
+      {"stem":"报道说“没有一场比赛因雨延期”。据此能确认什么？","opts":["所有比赛都准时举行。","比赛期间从未下雨。","因雨延期的比赛为零场。"],"key":2,"why":"句子只排除了因雨延期，其他原因导致的延期仍有可能。","note":"注意否定里是否还带原因限制。","skill":"区分数量范围"},
+      {"stem":"“我不反对增设夜场，但还没有决定是否报名。”怎样概括最准确？","opts":["已经报名参加。","不反对增设，报名未定。","坚决反对增设。"],"key":1,"why":"对夜场的态度和个人报名决定属于两件事，不能从前者推断后者。","note":"把同一人的不同决定拆开核对。","skill":"事实与态度"},
+      {"stem":"校报更正“截至昨晚，组委会未收到撤赛申请”。哪条标题把原话说过了头？","opts":["昨晚截止统计时尚无撤赛申请送达","组委会昨晚前未收到撤赛申请","所有队伍都决定参赛到底"],"key":2,"why":"尚未收到申请只说明当时的收件情况，不能推断所有队伍今后的决定。","note":"时间限制不能丢，未发生也不等于不会发生。","skill":"证据与否定"}
+    ]
+  ],
+  5:[
+    [
+      {"stem":"消息说“科普节两天共接待参观者860人次”。哪项有直接依据？","opts":["两天共有860名不同观众。","日均接待430人次。","两天每天都来了430人次。"],"key":1,"why":"860÷2＝430 人次。平均数不保证每天相同，同一人也可能重复参观。","note":"先读单位，再分清平均数和每天的实际数。","skill":"数据单位"},
+      {"stem":"小记者问了12位参展作者，其中9位第一次参展。能直接说什么？","opts":["全体作者中有四分之三首次参展。","全场参展作者中只有3人曾经参展。","受访作者中四分之三首次参展。"],"key":2,"why":"9÷12＝四分之三，分母只限接受采访的作者。","note":"标题里的主语要和统计对象对得上。","skill":"采访对象"},
+      {"stem":"校讯说“运动场改造方案已通过评审，预计九月开放”。已经发生的事实是？","opts":["方案通过评审。","改造已经结束。","运动场已在九月开放。"],"key":0,"why":"“已”说明评审完成，“预计”表明开放时间尚属计划。","note":"先区分事实、计划和预测。","skill":"事实与预测"}
+    ],
+    [
+      {"stem":"全校有900人。记者在食堂只访问了排早餐队的60人，其中48人愿意提前开餐。哪一项无法由此推出？","opts":["受访者中八成愿意提前开餐。","全校八成学生愿意提前开餐。","受访者中有48人愿意提前开餐。"],"key":1,"why":"48÷60＝80%，分母是排早餐队的受访者。其余学生并未受访。","note":"先标出样本，再核对结论有没有扩大范围。","skill":"限定样本","focus":["全校有900人","排早餐队的60人","48人愿意提前开餐"],"hit":1,"prompt":"哪个片段限定了实际受访者的身份和人数？"},
+      {"stem":"书屋工作日和周末都开放。统计表只记录上周末到访人次，周六120，周日180。哪一项缺少依据？","opts":["上周末共300人次。","周日比周六多60人次。","上周全周共300人次。"],"key":2,"why":"周末合计300人次，工作日到访情况未知，无法确定全周总数。","note":"先查表头覆盖的日期，别用部分时段代替全程。","skill":"限定时段","focus":["只记录上周末到访人次","周六120","周日180"],"hit":0,"prompt":"哪处同时限定了统计的时间和单位？"},
+      {"stem":"校展有两间展厅。小记者只统计甲厅的40幅摄影作品，其中24幅拍摄校园。哪句话能由此推出？","opts":["甲厅摄影作品中六成拍摄校园。","两厅各有24幅拍摄校园。","全展有40幅摄影作品。"],"key":0,"why":"24÷40＝60%。乙厅的数据没有提供，只能描述甲厅。","note":"判断比例前先认清数据属于哪一组。","skill":"核对范围","focus":["两间展厅","24幅拍摄校园","甲厅的40幅摄影作品"],"hit":2,"prompt":"哪处给出了计算比例所用的完整分母？"}
+    ],
+    [
+      {"stem":"快讯甲说周六有18个班参加义卖，快讯乙说周日有12个班参加。两天参加的班级可以重复。哪项一定成立？","opts":["两天恰好有30个不同的班参加。","至少18个不同的班参加过。","两天都有12个班重复参加。"],"key":1,"why":"单周六已有18个班。周日的12个班是否也在周六参加，材料未交代。","note":"两份名单相加前，先看会不会重复。","skill":"跨材料合并"},
+      {"stem":"消息称“校园电台今天首次开设方言栏目，第一期由两位学生主持”。哪条标题有充分依据且不超过15字？","opts":["校园电台首开方言栏目","两名学生首创校园电台","方言节目成为全校最爱"],"key":0,"why":"首次开设的是方言栏目，消息未说谁创办电台，也没有喜爱程度调查。","note":"提炼标题时保留主体、动作和最重要的新变化。","skill":"提炼标题"},
+      {"stem":"校队本月更换了训练场地，月末比赛比上次多得6分。下列哪句话还需进一步核实？","opts":["本月训练场地发生变化。","本次比赛得分比上次高。","场地更换是多得6分的唯一原因。"],"key":2,"why":"材料只有两件事的发生时间和分差，没有排除训练强度等其他因素。","note":"时间相近只能提示联系，不能锁定唯一原因。","skill":"因果限度"},
+      {"stem":"首场讲座有80人到场。第二场报名120人，实际到场90人。下列写法哪项准确？","opts":["第二场比首场多到40人。","第二场比首场多到10人。","第二场比首场多报名10人。"],"key":1,"why":"比较到场人数应用90减80。首场报名人数未知，不能拿120和80比较报名情况。","note":"让两次记录的统计口径相同，再算差值。","skill":"核对比较基准"}
+    ]
+  ],
+  12:[
+    [
+      {"stem":"年表抄有三条记录，武昌起义（1911年）、甲午中日战争爆发（1894年）、戊戌变法（1898年）。按时间先后，正确顺序是？","opts":["武昌起义、戊戌变法、甲午战争爆发","甲午战争爆发、戊戌变法、武昌起义","戊戌变法、甲午战争爆发、武昌起义"],"key":1,"why":"三个年份按从小到大排列为1894、1898、1911。","note":"把年号对应的公历年份先列成一行。","skill":"事件先后"},
+      {"stem":"1919年5月4日北京学生举行示威。6月5日起上海工人罢工声援。哪条时间线与材料相符？","opts":["北京学生示威在前。","两地行动同日开始。","上海工人罢工在前。"],"key":0,"why":"两件事同在1919年，五月早于六月。","note":"先比年，同年再比月和日。","skill":"同年排序"},
+      {"stem":"中共一大在1921年召开。它位于哪个世纪的哪个年代？","opts":["19世纪20年代","20世纪10年代","20世纪20年代"],"key":2,"why":"1901至2000年属于20世纪，1921年处于1920至1929年。","note":"先判世纪，再看年份的十位。","skill":"世纪判断"}
+    ],
+    [
+      {"stem":"展板只收1895年至1898年的事件，起止两年均计入。下列哪条符合？","opts":["1894年甲午中日战争爆发","1895年《马关条约》签订","1900年八国联军侵华战争爆发"],"key":1,"why":"1895年正是允许计入的起点。1894年过早，1900年过晚。","note":"写出起止年份，再标明端点能否取。","skill":"双端含入","focus":["只收1895年至1898年的事件","下列哪条符合","起止两年均计入"],"hit":2,"prompt":"哪处明确告诉你两个端点都能取？"},
+      {"stem":"纪事栏限定年份晚于1911年且不晚于1912年。哪张卡可以放入？","opts":["1912年中华民国临时政府成立","1911年武昌起义爆发","1915年新文化运动兴起"],"key":0,"why":"晚于1911年排除当年，不晚于1912年包含1912年，只剩1912年。","note":"“不晚于”允许同年，“晚于”要求严格更晚。","skill":"半开区间","focus":["晚于1911年","不晚于1912年","纪事栏限定年份"],"hit":1,"prompt":"哪一处允许取到时间范围的上界？"},
+      {"stem":"以1894年甲午中日战争爆发为起点，寻找此后按年份恰好相隔四年的事件。哪张卡对应目标年份？","opts":["1895年《马关条约》签订","1900年八国联军侵华战争爆发","1898年戊戌变法"],"key":2,"why":"从1894年向后推四年是1898年。1895年只差一年，1900年相差六年。","note":"按年份求间隔，直接相减，不把首尾各算一次。","skill":"先后与年差","focus":["此后按年份恰好相隔四年","甲午中日战争爆发","哪张卡"],"hit":0,"prompt":"哪处同时规定了方向和间隔？"}
+    ],
+    [
+      {"stem":"以1912年为民国元年，逐年递增。一本刊物标“民国八年”。它与哪件事同年？","opts":["1915年新文化运动兴起","1919年五四运动爆发","1921年中共一大召开"],"key":1,"why":"元年已是第一年，民国八年对应1912＋7＝1919年。","note":"已知元年，换算第几年时先减一再加。","skill":"公历与纪年"},
+      {"stem":"按年份之差计算，哪段间隔最长？","opts":["1894年甲午战争爆发到1898年戊戌变法","1919年五四运动爆发到1921年中共一大召开","1898年戊戌变法到1911年武昌起义"],"key":2,"why":"三段相差4年、2年和13年。戊戌变法到武昌起义相隔最久。","note":"比较跨度要分别相减，别只看结束年份。","skill":"比较时间跨度"},
+      {"stem":"展览把四块年牌按由早到晚排列，依次是1898年、空缺、1912年和1919年。哪一项能填入空缺？","opts":["1911年武昌起义","1895年《马关条约》签订","1915年新文化运动兴起"],"key":0,"why":"1911年位于1898和1912之间。1915年虽早于1919年，却越过了紧邻的右界。","note":"插入年表时优先检查空位相邻的两个年份。","skill":"时间轴补缺"},
+      {"stem":"导游说“先有1915年新文化运动兴起，接着是1921年中共一大召开，再是1919年五四运动爆发”。只交换两项来恢复时间顺序，应交换哪两项？","opts":["新文化运动兴起与五四运动爆发","中共一大召开与五四运动爆发","新文化运动兴起与中共一大召开"],"key":1,"why":"1915年已在最前，后两件应先1919年、后1921年。","note":"先锁定位置已经正确的事件，再调整颠倒的部分。","skill":"识别叙事错误"}
+    ]
+  ],
+  13:[
+    [
+      {"stem":"洋务派以“自强”为目标，创办近代军事工业。哪项属于实现目标的措施？","opts":["追求自强","创办近代军事工业","面临内忧外患"],"key":1,"why":"创办工业是采取的具体行动。“自强”表达目标，内忧外患描述处境。","note":"找措施时优先找能执行的动作。","skill":"目的与措施"},
+      {"stem":"第二次鸦片战争后，清政府面临内忧外患，洋务派主张学习西方先进技术。哪项是材料中的背景？","opts":["面临内忧外患","主张学习技术","准备改变现状的愿望"],"key":0,"why":"内忧外患是提出主张时已经存在的局面。学习技术是应对思路。","note":"先问行动开始前已经发生或存在什么。","skill":"背景识别"},
+      {"stem":"武昌起义爆发后，多省相继宣布独立，清朝统治迅速瓦解。材料明确写出的后续变化是？","opts":["起义前的准备工作","革命者希望达到的目标","多省相继宣布独立"],"key":2,"why":"“爆发后”“相继”交代了后续发展。材料没有介绍起义前的准备。","note":"把事件发生前后的叙述分两栏。","skill":"判别结果"}
+    ],
+    [
+      {"stem":"1895年，《马关条约》签订的消息传到北京，正在应试的举人联名上书，请求拒和、变法。材料中直接引发这次上书的消息是什么？","opts":["举人在北京应试","举人请求变法","《马关条约》签订"],"key":2,"why":"应试说明举人为何在北京，请求变法是上书内容。条约签订的消息触发了这次行动。","note":"找直接诱因时区分触发消息和行动内容。","skill":"直接诱因","focus":["正在应试","直接引发这次上书的消息","请求拒和、变法"],"hit":1,"prompt":"哪处要求找到触发行动的消息？"},
+      {"stem":"为培养翻译人才，洋务派在北京设立京师同文馆，教授外语。题目只问设馆的目的，应该选什么？","opts":["培养翻译人才","在北京设馆","教授外语"],"key":0,"why":"“为”引出希望达到的目标。设馆和授课都是达成目标的办法。","note":"把目的改写为“希望通过这些办法实现什么”。","skill":"目的识别","focus":["只问设馆的目的","在北京","教授外语"],"hit":0,"prompt":"哪一处限定要回答行动者的目标？"},
+      {"stem":"洋务派创办近代企业，采用机器生产。材料评价这些企业在客观上促进了中国民族资本主义的产生。哪一项是材料所说的客观影响？","opts":["采用机器生产","促进民族资本主义产生","创办近代企业"],"key":1,"why":"创办企业、采用机器属于做法，促进民族资本主义产生是材料明确评价的作用。","note":"“客观影响”可以与最初行动目的不同。","skill":"区分作用","focus":["采用机器生产","创办近代企业","材料所说的客观影响"],"hit":2,"prompt":"哪处要求选取行动产生的作用？"}
+    ],
+    [
+      {"stem":"甲午战败加深了民族危机。面对危局，维新派力图救亡，提出变法主张。哪一组依次为背景、目的、行动？","opts":["危机加深、救亡、提出变法主张","救亡、危机加深、提出变法主张","提出变法主张、救亡、危机加深"],"key":0,"why":"危机是客观处境，救亡是希望达到的目标，提出主张是具体行动。","note":"把“为何要做、想达到什么、做了什么”依次填入。","skill":"因果链排序"},
+      {"stem":"材料只列出两个事实，1915年新文化运动兴起，1919年五四运动爆发。仅凭这两条记录能确认什么？","opts":["前者是后者爆发的唯一原因。","前者在时间上早于后者。","后者直接促成前者兴起。"],"key":1,"why":"年份能证明先后。要说明因果关系，还需要思想传播、人物活动等证据。","note":"仅有时间先后，不能确定直接原因或唯一原因。","skill":"证据边界"},
+      {"stem":"五四运动期间，北京学生受到镇压。为声援学生，上海工人举行罢工。假如研究上海工人的行动，哪项是他们想实现的目的？","opts":["举行罢工","北京学生受到镇压","声援学生"],"key":2,"why":"镇压是工人行动前的情势，罢工是方式，“为声援学生”写出了工人的目的。","note":"先找题目指定的主体，再给这个主体的行动分类。","skill":"分清行动者"},
+      {"stem":"洋务派希望通过发展近代军事工业实现自强。甲午中日战争中北洋舰队全军覆没。哪项评价同时符合这两句？","opts":["提出自强目标就已实现了自强。","自强是目标，舰队覆没说明这一目标未能如愿实现。","舰队覆没后洋务派才提出自强目标。"],"key":1,"why":"先有自强追求，后有战争中的失败。行动的出发点和实际效果不能混为一谈。","note":"用后续事实检验目标是否实现。","skill":"目的与成效"}
+    ]
+  ],
+  14:[
+    [
+      {"stem":"群里有人说校运会延期，配图只剩“改至下周”四个字。最能用来核实的是哪项？","opts":["把图转发到更多群征求意见","查看学校最新完整通知中的活动名称和日期","统计赞同延期的同学人数"],"key":1,"why":"残缺图片看不出是哪个活动。学校完整通知可以核实对象和日期。","note":"核查信息要找到能对这件事作出安排的发布者。","skill":"核查出处"},
+      {"stem":"三个账号发出同一条停课消息，都注明转自同一个没有署名的帖子。能据此确定什么？","opts":["三个账号各自向学校核实过。","学校已经发布了停课决定。","三次转发能追到同一个原帖。"],"key":2,"why":"共同来源只说明消息被重复传播，没有增加独立核实的证据。","note":"看转发链的源头，别把转发次数当证据数。","skill":"辨别来源独立性"},
+      {"stem":"一张截图写着“下周一停办借书证”，发布时间是上个月。今天有人据此说明天不能办证。该怎样核查？","opts":["先把“下周一”还原为当时的日期，再看明天的最新安排。","按今天的日期理解截图里的下周一。","只确认截图来自熟人。"],"key":0,"why":"相对日期跟随原消息发布时间。旧通知不能自动套到今天。","note":"把今天、下周等词换成确切日期。","skill":"核对适用日期"}
+    ],
+    [
+      {"stem":"社团官网写“周五，参加决赛的队长到礼堂领证”。哪条转述只扩大了领证对象的范围？","opts":["周五全体决赛队员到礼堂领证。","周四决赛队长到礼堂领证。","周五决赛队长到体育馆领证。"],"key":0,"why":"队长变为全体决赛队员，扩大了对象。周四改变时间，体育馆改变地点。","note":"按谁、何时、何地分别对照。","skill":"扩大人群","focus":["周五","参加决赛的队长","只扩大了领证对象的范围"],"hit":2,"prompt":"哪处明确要求只判断人员范围的变化？"},
+      {"stem":"体育馆通知“本周日9点至11点，羽毛球区暂停使用”。哪条群消息把暂停时段说长了？","opts":["周日9点至11点整个体育馆停用。","周日全天羽毛球区停用。","周日9点至11点羽毛球区停用。"],"key":1,"why":"两小时变为全天，时间被扩大。整个体育馆改变的是空间范围。","note":"先看问句要核对哪一类范围。","skill":"扩大时段","focus":["把暂停时段说长了","羽毛球区","体育馆通知"],"hit":0,"prompt":"哪处要求你专门比较持续时间？"},
+      {"stem":"义卖公告写“若报名超过50人，就增设下午场”。目前报名仍在进行。哪条转述遗漏了增场的前提，把计划当成定论？","opts":["报名人数决定是否增场。","超过50人会增设下午场。","已经确定增设下午场。"],"key":2,"why":"公告给的是带条件的计划，没有说明人数已经达标。","note":"遇到“若、如、视情况”要把前提和结果一起保留。","skill":"条件缺失","focus":["报名仍在进行","若报名超过50人","就增设下午场"],"hit":1,"prompt":"哪处是增场所需的明确前提？"}
+    ],
+    [
+      {"stem":"周一公告写“周五三场演出都在礼堂”。周三补充“第二场改在操场，其余不变”。周四应怎样转述？","opts":["三场都在操场。","首场和末场在礼堂，第二场在操场。","三场都在礼堂。"],"key":1,"why":"新公告只改了第二场，剩下两场继续按原通知执行。","note":"把补充通知覆盖到原文中相应的一项。","skill":"合并更新"},
+      {"stem":"活动平台显示“昨天线上课程被观看2000次”。推文写“昨天有2000名不同学生学习这门课”。问题出在哪里？","opts":["把观看次数当成不同学生人数。","把昨天改成今天。","把线上活动说成线下活动。"],"key":0,"why":"一人可以观看多次，观看次数无法直接给出不同学生人数。","note":"核查数字也要核查数字后面的单位。","skill":"混淆统计单位"},
+      {"stem":"原帖说“东门今天封闭施工，西门正常通行”。转发时写成“校园今天完全无法进出”。哪项最能指出错误？","opts":["原帖没有交代施工原因。","原帖没有公布转发次数。","转发遗漏了西门仍能通行的说明。"],"key":2,"why":"西门可通行直接否定了“完全无法进出”，是检验转述的关键证据。","note":"从原文找一个足以推翻绝对说法的反例。","skill":"截取前半句"},
+      {"stem":"小雨已把去年的比赛报名链接发到班群，后来从主办方今年的公告确认链接已换。现在最能减少误导的做法是？","opts":["只把正确链接收藏起来。","在原群说明旧链接已被替换，附今年官方公告，请大家按新链接报名。","再转一次旧链接，让同学自行比较。"],"key":1,"why":"错误信息已经传播，回到原群更正并提供可核对的来源，能帮助原接收者纠正。","note":"纠错要让收到错误信息的人知道改了什么。","skill":"核实后纠错"}
+    ]
+  ],
+  15:[
+    [
+      {"stem":"同一时间有两场志愿活动，都要求本人全程到场。小川只来得及参加一场。报名时怎样做更负责？","opts":["两场都答应，到时再选。","核对安排后只承诺能参加的一场。","两场各去一半，不事先说明。"],"key":1,"why":"两项要求互相冲突，只接受可以兑现的任务，便于两组准确安排人手。","note":"承诺前先核对时间和能力。","skill":"量力承诺"},
+      {"stem":"小晴负责周五交班级海报，周三发现打印机坏了，图书室可预约打印。她该怎样处理？","opts":["先告知小组，尽快预约替代打印地点。","等周五交不出来再解释。","先不说，默认同伴会处理。"],"key":0,"why":"提前告知能让小组了解风险，预约替代地点直接解决交付困难。","note":"履约遇阻，先说明，再落实补救办法。","skill":"及时告知"},
+      {"stem":"小成负责给志愿者送水，送完才发现漏了一组。活动还在进行，他该怎么做？","opts":["把记录补成已送齐。","等活动结束再道歉。","马上补送并向该组确认收到。"],"key":2,"why":"漏送会影响正在活动的同伴，及时补送并确认能直接弥补疏漏。","note":"优先解决受影响者眼前的需要。","skill":"承担疏漏"}
+    ],
+    [
+      {"stem":"校刊约定“周四放学前把校样交给作者，并收到作者确认”。怎样才算完成？","opts":["周三交校样，周四午休收到作者确认。","周三交校样，周五收到确认。","周四上午交校样，只见系统显示送达。"],"key":0,"why":"交稿和作者确认都要在截止前完成。系统送达不能代替作者确认。","note":"分别检查交给谁、谁确认、何时完成。","skill":"确认与截止","focus":["周四放学前","并收到作者确认","把校样交给作者"],"hit":1,"prompt":"哪处说明仅把校样送到还不够？"},
+      {"stem":"场务约定“开放展厅前，先核对展品清单，再请老师签字”。哪个流程符合约定？","opts":["老师先签字，再核对清单，最后开放。","核对后先开放，随后请老师签字。","核对清单、老师签字、开放展厅。"],"key":2,"why":"清单核对在签字之前，两件事都在开放展厅之前。","note":"把“先、再、前”连成完整的动作顺序。","skill":"先后约束","focus":["开放展厅前","老师签字","先核对展品清单，再请老师签字"],"hit":2,"prompt":"哪处完整写明两项准备工作的内部顺序？"},
+      {"stem":"图书角约定，借阅期满前可申请续借，但须无人预约并得到管理员批准。小松的书明天到期。今天哪种情况能续借？","opts":["有人预约，管理员尚未批准。","无人预约，管理员已批准。","无人预约，已递交申请等待批准。"],"key":1,"why":"申请只启动流程。无人预约与获得批准要同时满足。","note":"“并”连接的每个条件都要打勾。","skill":"共同条件","focus":["无人预约并得到管理员批准","明天到期","今天"],"hit":0,"prompt":"哪段列出了续借要同时满足的两项条件？"}
+    ],
+    [
+      {"stem":"小田负责安排志愿岗。他把旧值班表发给甲乙两组，甲组已收到更正并确认，乙组还在用旧表。下一步最要紧的是什么？","opts":["只向甲组再发一次新表。","等乙组来询问。","向乙组说明变动、发新表并确认收到。"],"key":2,"why":"乙组仍依据旧表行动，补救应覆盖尚未收到更正的人。","note":"列出受影响者，逐一核查补救是否到位。","skill":"追踪更正"},
+      {"stem":"公益课有10个名额，公示按报名先后录取，额满后按序候补。第3位退出，第11位和第12位都愿参加。小组应先通知谁？","opts":["第11位报名者","第12位报名者","请负责人随意选一位"],"key":0,"why":"前十人中空出一位，应按公开规则由最靠前的候补者补上。","note":"履行公开承诺时，检查顺序是否对每个人一致。","skill":"兼顾公平"},
+      {"stem":"小安已获准把讲解任务转交小杰。交接要求包括路线、讲稿和集合时间。小杰已有路线和讲稿。还需做什么？","opts":["再发一次相同路线。","告知集合时间并确认小杰知道。","等集合以后再补发时间。"],"key":1,"why":"交接清单里只缺集合时间，晚于集合再说会让接手人错过任务。","note":"比对应该交付与已经交付两份清单。","skill":"完成交接"},
+      {"stem":"小悦答应整理40张活动照片交给校报，发现其中6张打不开。原图仍能从摄影组取得。怎样才能真正补齐？","opts":["把能打开的34张先交给校报，不再补发。","只说明有6张打不开就结束。","说明问题，补取6张原图，核验40张都能打开后交付。"],"key":2,"why":"校报需要40张可用照片。及时说明、补取缺失文件并核验才达到约定标准。","note":"交付前从接收者角度检查成果能否使用。","skill":"补救效果"}
+    ]
+  ]
+};
+
+// 独立编写的迁移题。变量取值经穷举校验，题干序号与本地对照表关联。
+function fieldCases(i,cycle=0){
+ const n=cycle%5;
+ const q=(skill,stem,opts,key,why,note,focus,hit,prompt)=>({skill,stem,opts:opts.map(String),key,why,note,...(focus?{focus,hit,prompt}:{})});
+ const cm=a=>a.map(x=>x+' cm');
+ if(i===2){
+  const a=6+n,b=2*a+1,d=b-a,s=b+a;
+  const note='先排出最长边，再检查另两边之和是否严格大于它。';
+  const integer='两边之差和两边之和这两个端点都不取。';
+  const per=4*a+2,max=per/2-1;
+  return [[
+   q('边界判定',`三脚架的三根撑条长 ${s}、${a}、${b} cm。只换掉第一根，下面哪根能让三条首尾围成三角形？`,cm([d,s-1,s+2]),1,`${d} 与 ${a} 合起来刚好是 ${b}。${s+2} 又超过另两根的和。只有 ${s-1} 在两端之间。`,note),
+   q('等腰分类',`一块等腰三角形布片有两边长 ${a} 和 ${b} cm。第三边长多少？`,[a+' cm',b+' cm','两种长度都行'],1,`如果再取 ${a}，两短边之和只有 ${2*a}，小于 ${b}。只能让 ${b} 当腰。`,note),
+   q('反向补长',`三根细棒长 ${a}、${a}、${b} cm。只延长一根短棒，至少延长几个整厘米才能围成三角形？`,cm([1,2,3]),1,`短棒之和比长棒少 1 cm。补 1 cm 只能拉直，补 2 cm 才能合围。`,note)
+  ],[
+   q('整数个数',`两边长 ${a} cm 和 ${b} cm，第三边只能取整厘米。要统计所有可用长度，一共有多少种？`,[2*a,2*a-1,2*a+1],1,`${d} ＜ 第三边 ＜ ${s}。从 ${d+1} 数到 ${s-1}，包含两端，共 ${2*a-1} 种。`,integer,[`${a} cm 和 ${b} cm`,'整厘米','所有可用长度'],2,'哪几个字说明不能只写最短的一根？'),
+   q('端点筛选',`两边长 ${a} 和 ${b} cm。第三边只用整厘米木条，还要比 ${b} cm 长。能选的最短木条有多长？`,cm([d+1,b,b+1]),2,`只看三角形会选 ${d+1}，但还要超过 ${b}。最短是 ${b+1} cm，仍小于 ${s} cm。`,integer,['整厘米',`比 ${b} cm 长`,'最短'],1,'哪条附加要求排除了取值范围内的一些短木条？'),
+   q('奇偶限制',`三角形已有两边 ${a} cm 和 ${a+4} cm。第三边是偶数厘米，取最长时是多少？`,cm([2*a+3,2*a+2,2*a+4]),1,`和为 ${2*a+4}，往下退 1 得奇数，还要再退 1。`,integer,['偶数厘米','最长',`${a+4} cm`],0,'哪处说明找出最大整数后还要看奇偶性？')
+  ],[
+   q('周长反推',`用 ${per} cm 长的铁丝围成三边均为整厘米的三角形，最长的一边最多多少厘米？`,[max,per/2,max-1],0,`最长边必须小于周长一半，即小于 ${per/2}。取 ${max} 时，另外两边可各取 ${a+1}。`,note),
+   q('等腰周长',`展架做成等腰三角形，已知两边长 ${b} cm、${a} cm。三根边条共需多长？`,cm([2*a+b,a+2*b,3*b]),1,`${a} 不能当腰，两条这样的腰够不到底边。周长为 ${b} × 2 ＋ ${a} ＝ ${a+2*b} cm。`,note),
+   q('检验所有候选',`两边长 ${a}、${b} cm，备选第三边依次为 ${d}、${d+1}、${b}、${s-1}、${s} cm。需淘汰几根？`,[1,2,3],1,`两端 ${d} 和 ${s} 都只会拉成直线，中间三根都能用。`,integer),
+   q('差值反推',`三角形两边长度相差 ${d} cm，第三边长为整数厘米。第三边最短可能是多少厘米？`,[d,d-1,d+1],2,`第三边要严格超过 ${d}。例如另两边为 ${a} 和 ${b}，取 ${d+1} 就能围成。`,integer)
+  ]]
+ }
+ if(i===3){
+  const t=4+n,m=t+2,kk=n+2;
+  const note='用原分母排除无效输入，再检查分子。';
+  const zero='分子为零且分母不为零，才是分式的零点。';
+  return [[
+   q('分母有两个零点',`机器按 ${m}/(x² − ${t*t}) 计分。要屏蔽哪些输入？`,[`只有 ${t}`,`只有 −${t}`,`${t} 和 −${t}`],2,`两个数的平方都等于 ${t*t}，都会使分母为零。`,note),
+   q('负根',`把 ${t}、−${t}、0 代入 x/(3x ＋ ${3*t})，哪次会出现除数为零？`,[0,-t,t],1,`3x ＋ ${3*t} ＝ 0 的解是 −${t}。输入 0 得到的是分式的值为 0。`,note),
+   q('原式限制',`分式 (y − ${t})/(y − ${t}) 在 y ＝ ${t} 时取什么值？`,['1','0','无意义'],2,'此时是零除以零。能约成 1 的前提是被约去的因式不为零。',note)
+  ],[
+   q('零点与无意义',`若 (x − ${t})(x ＋ ${m})/(x − ${t}) 的值为零，x 是多少？`,[t,-m,'两个都可以'],1,`${t} 会使分母为零，只保留 −${m}。`,zero,[`(x − ${t})(x ＋ ${m})`,`/(x − ${t})`,'值为零'],1,'哪部分用来排除分子为零的候选数？'),
+   q('零点个数',`计算 (a² − ${t*t})/(a ＋ ${m}) 时，恰好使分式的值为零的实数有几个？`,[0,1,2],2,`两个候选数为 ±${t}，都不会使 a ＋ ${m} 等于零。`,zero,[`a² − ${t*t}`,`a ＋ ${m}`,'有几个'],2,'哪处要求给出数量，而非具体的数？'),
+   q('无解',`给分式 (x ＋ ${t})/(2x ＋ ${2*t}) 找一个使其值为零的输入。你会选哪个？`,[-t,0,'不存在'],2,`唯一让分子为零的 −${t} 同时让分母为零。`,zero,[`x ＋ ${t}`,`2x ＋ ${2*t}`,'值为零'],0,'先令哪部分等于零，才能列出候选输入？')
+  ],[
+   q('约分检验',`用 x ＋ ${t} 代替 (x² − ${t*t})/(x − ${t}) 画函数值表。新表中哪一列必须删掉？`,[`x ＝ −${t}`,`x ＝ ${t}`,'x ＝ 0'],1,`原分母在 ${t} 处为零，不能把简式在那里算出的 ${2*t} 填回原表。`,note),
+   q('系数缩放',`x、y 都为正数。把 x 和 y 同时变为原来的 ${kk} 倍，(x ＋ y)/(xy) 变为原来的多少倍？`,[`${kk} 倍`,`1/${kk} 倍`,'不变'],1,`分子变为 ${kk} 倍，分母变为 ${kk*kk} 倍。相除得到原来的 1/${kk}。`,'分别算分子和分母的变化倍数，再相除。'),
+   q('化简保留限制',`原式 (x² − ${t*t})/[(x − ${t})(x ＋ ${m})] 的分母有两个因式。化简后 x 仍不能取哪两个数？`,[`${t} 和 −${m}`,`−${t} 和 ${m}`,`${t} 和 −${t}`],0,`分母两个因式分别在 ${t}、−${m} 处等于零，约分不能恢复被排除的输入。`,note),
+   q('定位错误',`小猫把 (2a ＋ ${2*t})/(a ＋ ${t}) 化为 2，便说 a 取任何实数都行。哪个输入能推翻它？`,[t,-t,0],1,`a 取 −${t} 时，原分母为 0，不能约分。`,note)
+  ]]
+ }
+ if(i===6||i===7)return motionCases(i,n,q);
+ if(i===8||i===9)return lifeCases(i,n,q);
+ return mapCases(i,n,q)
+}
+
+function lifeCases(i,n,q){
+ const arrow='先找生产者，再沿食物指向取食者的方向逐段检查。';
+ if(i===8){
+  const [a,b,c]=[['水稻','稻飞虱','青蛙'],['白菜','菜青虫','食虫鸟'],['草','野兔','狐狸'],['浮游植物','浮游动物','小鱼'],['草','蚱蜢','青蛙']][n];
+  const facts=`${b}取食${a}，${c}取食${b}。`;
+  const chain=`${a} → ${b} → ${c}`;
+  return [[
+   q('识别生产者',facts+'流程图里只给生产者涂绿色，应涂谁？',[c,a,b],1,a+'能通过光合作用制造有机物，其余两种依赖取食。',arrow),
+   q('箭头含义',`在“${a} → ${b}”这一段，箭头表示什么？`,[a+'吃'+b,b+'吃'+a,'二者互相捕食'],1,'箭头指向获得食物的一方。',arrow),
+   q('食物链起点',facts+'表示这条食物链时，谁放在第一个位置？',[a,b,c],0,'这里的生产者是'+a+'，不能从中间的消费者开始。',arrow)
+  ],[
+   q('反选',facts+'下面哪条记录不符合观察？',[b+'取食'+a,c+'取食'+b,b+'取食'+c],2,'最后一种动物取食中间一种，把这段关系倒过来写就错了。',arrow,[a,b,'不符合'],2,'哪处提示要挑错误记录？'),
+   q('直接关系',facts+'只找直接给'+c+'提供食物的生物，应选谁？',[a,b,c],1,'在这条链上，紧挨着'+c+'左边的是'+b+'。'+a+'只间接提供食物。',arrow,['直接',a,c],0,'哪个限定词让你只能向前找一段？'),
+   q('找错误箭头',`记录为“${a} → ${b} ← ${c}”。已知${facts}只改画反的箭头，要动哪一段？`,['左段','右段','两段'],1,'左边由食物指向取食者，右边也要由'+b+'指向'+c+'。',arrow,['记录','只改画反的箭头',c],1,'哪段规定只处理方向错误的部分？')
+  ],[
+   q('完整链条',facts+'给展签选一条完整食物链。',[chain,`${c} → ${b} → ${a}`,`${a} → ${c} → ${b}`],0,'按两次取食关系首尾相接，箭头方向都指向取食者。',arrow),
+   q('信息边界',facts+'只凭以上两次取食记录，哪种关系尚无直接证据？',[c+'吃'+b,b+'吃'+a,c+'吃'+a],2,'能连成一条链，不等于最右边的生物直接吃最左边的生物。',arrow),
+   q('能量方向',`食物链为“${chain}”。能量通过取食从哪一方流向哪一方？`,[c+'到'+b,b+'到'+c,b+'到'+a],1,'取食者从食物中获得能量，方向和箭头一致。',arrow),
+   q('缺失环节',facts+`展板只写了“${a} → ${c}”。依据记录，怎样补上有证据的完整关系？`,['在中间补上'+b,'只把箭头反过来','把'+b+'放最右边'],0,'两条记录都涉及'+b+'，它必须连接前后两种生物。',arrow)
+  ]]
+ }
+ const note='模型中的硬杆对应骨，活动支点对应关节，能收缩提供拉力的部件对应骨骼肌。';
+ const [rod,pivot,pull]=[['木条','轴钉','松紧带'],['硬纸条','铰链','收缩带'],['塑料杆','转轴','橡皮筋'],['竹片','铜轴','弹性带'],['连杆','轴销','收缩绳']][n];
+ const stem=`${pull}缩短，牵引${rod}绕${pivot}转动。`;
+ return [[
+ q('杠杆',stem+'哪个部件相当于骨？',[pivot,pull,rod],2,'被拉动的硬杆起杠杆作用。',note),
+ q('支点',stem+'哪一件模拟关节？',[rod,pivot,pull],1,'看哪一件是转动中心。',note),
+ q('动力',stem+'撤去哪一件会直接失去主动拉力？',[pull,rod,pivot],0,'能缩短并拉动硬杆的部件提供动力。',note)
+ ],[
+ q('定位被拉部件',stem+'要指出杠杆，应选谁？',[pull,rod,pivot],1,rod+'受到牵引而绕支点转动。',note,[pull+'缩短','牵引'+rod,'绕'+pivot+'转动'],1,'哪处直接说明哪个部件被拉动？'),
+ q('故障定位',stem+'若把转动中心粘死，模型中哪个部件失去活动关节的作用？',[pivot,rod,pull],0,'转动中心失去活动性，即使仍有拉力，硬杆也无法按原方式转动。',note,['转动中心粘死',pull+'缩短',rod],0,'哪处指出这次新加的故障？'),
+ q('类比动力',stem+'找出模拟骨骼肌收缩的部件。',[rod,pivot,pull],2,'肌肉通过收缩提供牵拉力，模型中缩短的部件发挥相同作用。',note,[rod,pivot,pull+'缩短'],2,'哪里写明了动力产生的动作？')
+ ],[
+ q('牵拉方向',stem+'只有一条拉带，模型只能主动弯曲。若要主动伸直，最合适的是哪种设计？',['加粗原拉带','在支点另一侧加反向拉带','锁死支点'],1,'加粗只会增强原方向的拉力，反向运动需要另一方向的牵引。',note),
+ q('附着位置',stem+'若把拉带两端都接在同一根硬杆上，能像原来一样牵动相邻两根杆发生相对转动吗？',['能，只要更短','能，只要用力','不能，拉带没有跨过支点连接两杆'],2,'模拟肌肉牵动相邻骨，拉带应跨过活动连接处。',note),
+ q('故障排除',stem+'实际测试发现硬杆能自由转动，拉带也会缩短，但与硬杆脱钩了。对应哪一环节失效？',['拉力传递','关节转动','肌肉收缩'],0,'能转动、会缩短这两个事实排除了支点卡住和没有收缩，脱钩让拉力传不过去。',note),
+ q('结构迁移',stem+'要把模型中的三件换成人体结构。按动力、支点、杠杆的顺序应怎样排列？',['关节、骨骼肌、骨','骨骼肌、关节、骨','骨、关节、骨骼肌'],1,'先按题目指定的顺序写三个作用，再逐个对应人体结构。',note)
+ ]]
+}
+
+function motionCases(i,n,q){
+ const unit=(list,u)=>list.map(x=>x+' '+u);
+ const v=5+n,t=10+n,d=v*t,u=v*5,h=u*3.6;
+ const calc='先看求哪一段，再用这段的路程除以对应时间。';
+ const convert='m/s 乘 3.6 得 km/h，反过来要除以 3.6。';
+ if(i===6)return [[
+ q('计时差',`秒表从 3 s 开始记，到 ${t+3} s 时小车刚好走了 ${d} m。平均速度是多少？`,unit([v,v+1,d],'m/s'),0,`经过的时间是 ${t+3} − 3 ＝ ${t} s，所以速度是 ${d} ÷ ${t} ＝ ${v} m/s。`,calc),
+ q('等时比较',`每隔 2 秒拍一次小车。相邻照片间小车依次前进 ${v}、${v+4}、${v+2} 米。哪段平均速度最大？`,['第一段','第二段','第三段'],1,'每段时间相同。第二段移动距离最长，和拍照时刻的先后无关。',calc),
+ q('反求时间',`小车匀速通过 ${d} m 用了 ${t} s，同速再行 ${3*d} m 要多久？`,unit([t+3,3*t,3*v],'s'),1,'同速度下，路程为原来的三倍，所用时间也变成三倍。',calc)
+ ],[
+ q('时长换算',`巡检车匀速行驶，速度为 ${v} m/s，持续 2 分钟。求它前进了多少米。`,unit([2*v,60*v,120*v],'m'),2,`2 分钟是 120 s。每秒走 ${v} m，共 ${120*v} m。`,convert,[`${v} m/s`,'2 分钟','多少米'],1,'按米和秒计算，哪项已知量要先换单位？'),
+ q('速度换算',`全长 ${d} m 的路段限速 ${h} km/h。一辆车恰好按限速匀速行驶，速度是多少 m/s？`,unit([u,h,2*u],'m/s'),0,`限速 ${h} 除以 3.6 得 ${u} m/s，路段长度用不上。`,convert,[`${d} m`,`${h} km/h`,'m/s'],1,'哪一处给出了需要换算的速度？'),
+ q('全程与中途停留',`小车在 ${t} s 内驶过 ${2*d} m，随后停留 ${t} s。求含停留的全程平均速度。`,unit([2*v,0,v],'m/s'),2,`总路程不变，总时间是 ${2*t} s，平均速度是 ${v} m/s。`,calc,[`${2*d} m`,`停留 ${t} s`,'含停留的全程'],2,'哪个要求规定了分母必须计入静止的时间？')
+ ],[
+ q('不同起点',`在同一段 ${t} s 内，甲跑 ${d} m，乙跑 ${d-t} m。两人都匀速跑，甲每秒比乙多跑几米？`,[1,t,v],0,`路程差 ${t} m，除以共同的 ${t} s 得 1 m/s。`,calc),
+ q('相同路程',`小车去程 ${2*d} m 用 ${t} s，原路返回用 ${2*t} s。求往返平均速度，单位 m/s。`,[`${4*v}/3`,`${3*v}/2`,v],0,`往返共 ${4*d} m，用时 ${3*t} s，相除得 ${4*v}/3 m/s。两段用时不同，不能直接平均速度。`,calc),
+ q('区间测速',`里程表从 32 km 跳到 ${32+u} km 用时半小时。这一段平均速度是多少？`,unit([u,2*u,2*(32+u)],'km/h'),1,`差值是 ${u} km。半小时为 0.5 h，平均速度是 ${2*u} km/h。`,calc),
+ q('通过全程',`车长 ${v} m，以 ${v} m/s 匀速穿过长 ${d} m 的通道。从车头进入到车尾离开，要几秒？`,[t-1,t,t+1],2,`车头要多走一个车长。(${d} ＋ ${v}) ÷ ${v} ＝ ${t+1} s。`,calc)
+ ]];
+ const a=24+4*n,b=4+n,x=a-b;
+ const cm=l=>unit(l,'cm'),note='画一条垂直镜面的线，标出物点、镜面、像点。先判断所求是半段还是整段。';
+ return [[
+ q('对称位置',`数轴上平面镜位于刻度 ${a} cm，光点在 ${b} cm。数轴垂直镜面，像在哪个刻度？`,cm([x,2*a-b,2*x]),1,`光点到镜面 ${x} cm，镜后再走这么远，读数是 ${a} ＋ ${x} ＝ ${2*a-b} cm。`,note),
+ q('物像间距',`竖直镜面前的小球球心与像相距 ${2*a} cm。球心离镜面多远？`,cm([a,2*a,4*a]),0,'镜面在物点与像点连线的中点，给的是整段，取一半。',note),
+ q('平行移动',`标记点距一块足够大的平面镜 ${a} cm，沿平行于镜面的直线移动 ${b} cm。像距变成多少？`,cm([x,a+b,a]),2,'平行移动没有改变到镜面的垂直距离，像距也不变。',note)
+ ],[
+ q('测量端点',`一枚棋子上的标记距镜面 ${a} cm，沿垂线靠近固定镜面 ${b} cm。此时标记与像相距多少？`,cm([x,2*x,2*a]),1,`物距先减到 ${x} cm。量到像要再加一段相等的像距。`,note,[`距镜面 ${a} cm`,`靠近固定镜面 ${b} cm`,'标记与像'],2,'哪处点明最后测量的两个端点？'),
+ q('移动对象',`光点固定在桌上，起初距竖直平面镜 ${a} cm。镜子沿垂线远离光点 ${b} cm。现在像到镜面有多远？`,cm([a,a+b,a+2*b]),1,`镜面退后 ${b} cm，物距增至 ${a+b} cm。像距与新物距相等。`,note,['光点固定','镜子沿垂线远离光点','像到镜面'],1,'哪处同时说明移动的是谁、朝哪个方向？'),
+ q('距离变化',`模型中心起初离镜面 ${a} cm，沿垂线远离固定镜面 ${b} cm。中心和像的距离增加了多少？`,cm([b,2*(a+b),2*b]),2,'物距、像距各增加相同的一段。问增量，不用加原来的间距。',note,[`${a} cm`,'远离固定镜面','增加了多少'],2,'哪处表明要求变化量而非最终距离？')
+ ],[
+ q('反推位移',`玩偶鼻尖和像的距离从 ${2*a} cm 减为 ${2*x} cm。平面镜固定，玩偶垂直靠近了多远？`,cm([2*b,b,x]),1,`间距缩短 ${2*b} cm，物点和像点各走一半。`,note),
+ q('镜动像动',`光源不动，原来在竖直平面镜前 ${a} cm。镜面平行于自身向光源平移 ${b} cm。像相对地面移动了多少？`,cm([b,2*b,0]),1,'镜面移动一段，像到镜面的距离又缩短同样一段，像相对地面走了两段。',note),
+ q('跨点测距',`A、B 两点在镜前同一条垂线上，离镜面分别为 ${a}、${b} cm。A 点到 B 的像有多远？`,cm([a-b,a+b,2*a]),1,'从 A 到镜面加上 B 的像距。两点分居镜面两侧，不能相减。',note),
+ q('间距与时长',`小车标记点起初与像相距 ${2*a} cm。它以 ${b} cm/s 垂直驶向固定镜面，2 s 后与像相距多少？`,cm([2*a-2*b,a-2*b,2*(a-2*b)]),2,`初始物距 ${a} cm，2 s 走了 ${2*b} cm。剩余物距翻倍才是间距。`,note)
+ ]]
+}
+
+// 地理读数均为模拟资料。
+function mapCases(i,n,q){
+ const pop='先把万人换算为人，再用人口除以面积。';
+ const den='总人数、面积和人口密度是三个不同的量。';
+ const a=2+n,b=100*a,d=200+100*n,x=a*a;
+ if(i===10)return [[
+ q('人数换算',`岛上有 ${x} 万人，陆地面积 ${b} 平方千米。每平方千米平均几人？`,[d/10,d,d*10],1,`${x} 万人等于 ${x*10000} 人。除以 ${b} 得 ${d}。`,pop),
+ q('面积反推',`某镇人口 ${x} 万，平均每平方千米 ${d} 人。如果人口不变，面积是多少平方千米？`,[b,b/10,b*10],0,`把 ${x*10000} 人按每 ${d} 人一组来分，就是 ${b} 平方千米。`,den),
+ q('人口反推',`城区 ${b} 平方千米，每平方千米住 ${d} 人。统计表的人口栏单位为万人，应填什么数？`,[x*10,x*10000,x],2,`人口为 ${b} × ${d} ＝ ${x*10000} 人，表中要填 ${x}。`,pop)
+ ],[
+ q('人口与密度',`甲区有 ${a} 万人，面积 ${b} 平方千米。乙区有 ${2*a} 万人，面积 ${3*b} 平方千米。哪个区人口更密集？`,['甲区','乙区','一样密集'],0,'乙区人口是两倍，面积却是三倍。乙区密度只有甲区的三分之二。',den,['甲区','乙区','人口更密集'],2,'哪几个字要求比较单位面积的人数？'),
+ q('严格上限',`从三镇选出人口密度低于 ${d} 人/平方千米的一镇。甲镇恰好是 ${d}，乙镇比甲多 10，丙镇比甲少 10，单位相同。`,['甲镇','乙镇','丙镇'],2,'低于不包含等于，必须找比甲镇小的。',den,['低于','恰好','单位相同'],0,'哪个词规定筛选时不能取边界数值？'),
+ q('统计范围',`两片居民区互不重叠，共 ${x} 万人。东片 ${b} 平方千米，西片也是 ${b} 平方千米。求两片合计的人口密度，单位为人/平方千米。`,[d,2*d,d/2],2,`分母是两片的总面积 ${b*2} 平方千米，不能拿合计人口只除以东片面积。`,den,[`共 ${x} 万人`,'两片合计','东片'],1,'哪处规定计算面积时要包括西片？')
+ ],[
+ q('合并计算',`甲镇面积 ${a} 平方千米，人口密度 200 人/平方千米。相邻乙镇面积是甲的三倍，密度 600 人/平方千米。合并后每平方千米平均几人？`,[400,500,800],1,`总人口 ${a*2000} 人，总面积 ${4*a} 平方千米。乙的面积更大，不能把两地密度直接平均。`,den),
+ q('分母变化',`一个区的人口保持 ${x} 万不变，管理面积减少到原来的四分之三。人口密度变为原来的多少？`,['3/4','4/3','不变'],1,'分子不变，除以原面积的四分之三，相当于把原密度乘四分之三的倒数。',den),
+ q('人口增量',`面积 ${b} 平方千米的城区，人口密度从 ${d} 升到 ${d+50} 人/平方千米。面积不变，新增多少人？`,[50,b*50,b*(d+50)],1,`每平方千米新增 50 人。乘 ${b} 才是新增的总人数，末期人口不能全算新增。`,den),
+ q('双量变化',`甲区有 ${a} 万人，面积 ${b} 平方千米。乙区的人口为甲的 3 倍，面积为甲的 2 倍。乙区每平方千米平均几人？`,[100,150,300],1,'甲的密度为 100。乙的人口和面积都变了，密度是甲的 3/2。',pop)
+ ]];
+ const hot=22+n,low=4+n,range=hot+low;
+ const note='先在每站内部，用最热月平均气温减去最冷月平均气温，再做站间比较。';
+ const u=arr=>arr.map(x=>x+' ℃');
+ const given=`甲 ${hot} 和 −${low}，乙 ${hot+4} 和 ${low}，丙 ${hot-2} 和 −${low+5}`;
+ return [[
+ q('跨零减法',`站点月均温的最高值为 ${hot} ℃，最低值为 −${low} ℃。求气温年较差。`,u([hot-low,range,hot]),1,`${hot} − (−${low}) ＝ ${range}。从零下数到零上，两段要相加。`,note),
+ q('全负数据',`冰原站一年里没有一个月均温高于 0 ℃。最热月均温 −${low} ℃，最冷月均温 −${hot} ℃。气温年较差是多少？`,u([hot-low,low-hot,range]),0,`−${low} − (−${hot}) ＝ ${hot-low}。两个温度都在零下，比较间距。`,note),
+ q('数据口径',`某站年极端最高温 ${hot+9} ℃，极端最低温 −${low+6} ℃。月均温最高 ${hot} ℃，最低 ${low} ℃。气温年较差为多少？`,u([range+15,hot-low,range+6]),1,`应取月均温的两个极值。${hot} − ${low} ＝ ${hot-low}，极端日温度不参与。`,note)
+ ],[
+ q('三站比较',`三站最热月与最冷月均温（℃）依次为：${given}。找出气温年较差最大的一站。`,['甲','乙','丙'],2,`甲为 ${range} ℃，乙为 ${hot+4-low} ℃，丙为 ${hot-2} − (−${low+5}) ＝ ${range+3} ℃。最热月均温最高的是乙，年较差最大的是丙。`,note,['最热月','最冷月均温','气温年较差最大'],2,'哪处规定先算每站的温差，再从大的一端选？'),
+ q('反向比较',`最热月和最冷月的均温如下（单位 ℃）。${given}。哪个站的气温年较差最小？`,['甲','乙','丙'],1,`甲、乙、丙分别为 ${range}、${hot+4-low}、${range+3} ℃。乙站的最热月虽最热，温差却最小。`,note,['最热月','气温年较差最小','最冷月'],1,'应按哪段要求决定取大值还是小值？'),
+ q('包含端点',`要选出气温年较差不小于 ${range} ℃ 的站。甲站最热月和最冷月均温为 ${hot} ℃、−${low} ℃，乙站为 ${hot} ℃、−${low-1} ℃。谁入选？`,['只有甲','只有乙','两站都入选'],0,`甲刚好 ${range} ℃，乙只有 ${range-1} ℃。不小于包含等于。`,note,['不小于','最热月','最冷月'],0,'哪个词决定刚好达到标准的站也算？')
+ ],[
+ q('反推冷月',`年较差是 ${range} ℃，最热月均温 ${hot} ℃。图中漏掉的最冷月均温是多少？`,u([-low,low,range+hot]),0,`用 ${hot} − ${range} ＝ −${low}，顺序反了会误得正数。`,note),
+ q('反推热月',`冷月均温最低为 −${low} ℃，本站年较差 ${range} ℃。最热月均温是多少？`,u([range+low,hot,-hot]),1,`从 −${low} ℃ 往上加 ${range} ℃，到 ${hot} ℃。`,note),
+ q('同步变动',`去年最热、最冷月均温分别为 ${hot} ℃、−${low} ℃。今年最热月升高 2 ℃，最冷月升高 5 ℃。年较差怎样变？`,['增加 7 ℃','减小 3 ℃','增加 3 ℃'],1,'较差的变化量是 2 − 5 ＝ −3 ℃，最冷月升温更快，差距缩小。',note),
+ q('纠正误判',`甲站最热和最冷月均温为 ${hot} ℃ 和 −${low} ℃，乙站两项都比甲高 3 ℃。两站年较差谁大？`,['甲大','乙大','一样大'],2,'两个数同时增加 3，差值不变。不能只比较最热月。',note)
+ ]]
+}
+
+const variantBooks=new Map(),trialPools=new Map();
+function addedCases(i,cycle=0){return DEEP_HUM[i]||fieldCases(i,cycle)}
+function classicQuestion(i,k,turn){
+ const make=i===2||i===3?repairMath:i<6?repairLanguage:i<10?repairStem:repairSocial;
+ return make(i,patchStep[k],turn)
+}
+// 同一环节按首次出现的题干去重，每种题型各取一道再进入下一轮参数。
+function caseSet(i,j){
+ const tag=i+'-'+j;if(variantBooks.has(tag))return variantBooks.get(tag);
+ const seen=new Set(COURSE[i].items.map(q=>q.stem)),entries=[];
+ function add(code,q){
+  if(!seen.has(q.stem)){seen.add(q.stem);entries.push({...q,code,step:j})}
+ }
+ const first=addedCases(i)[j];
+ for(let n=0;n<48;n++){
+  add('c'+n,classicQuestion(i,[0,1,3][j],n));
+  if(n<5*first.length){
+   const cycle=Math.floor(n/first.length),item=n%first.length;
+   add('d'+cycle+'-'+item,addedCases(i,cycle)[j][item])
+  }
+ }
+ variantBooks.set(tag,entries);return entries
+}
+function patchQuestion(i,k,turn){
+ const bank=caseSet(i,patchStep[k]);
+ return bank[turn%bank.length]
+}
+function currentCase(i,t){
+ if(!t.code)return classicQuestion(i,t.k,t.turn);
+ const set=caseSet(i,patchStep[t.k]);
+ return set.find(q=>q.code===t.code)||patchQuestion(i,t.k,t.turn)
+}
+function gateItems(i,r){
+ const items=COURSE[i].items;
+ if(!r?.transfer)return items;
+ const q=caseSet(+i,2).find(q=>q.code===r.transfer);
+ if(!q)throw Error('无法识别的独立题');
+ return [items[0],items[1],q]
+}
+function chooseTransfer(i){
+ const set=caseSet(i,2).filter(q=>q.code.startsWith('d'));
+ return set[Math.floor(Math.random()*set.length)].code
+}
+function trialPool(c){
+ if(trialPools.has(c))return trialPools.get(c);
+ const pool=new Map();
+ for(const topic of [0,1]){
+  const i=c*2+topic;
+  for(let j=0;j<3;j++)for(const q of caseSet(i,j)){
+   pool.set(i+'/'+j+'/'+q.code,{...q,topic,group:topic,part:[0,2,3][j]})
+  }
+ }
+ trialPools.set(c,pool);return pool
+}
+function paperItems(c,s){return s?.draw?s.draw.map(code=>trialPool(c).get(code)):EXAM_BANK[c]}
+function focusStep(i,q,pick){
+ const action=['判断谁例外','算出新时间','算出合适的边长','检查分子和分母','判断原意','核对材料范围','换算后作答','算出所问的距离','核对食物关系','判断部件作用','比较人口数据','算出年较差再比较','按年份筛选','对照材料作答','核对信息','对照约定作答'][i];
+ return `<div class="focusFlow"><b>同一题 · ② 作答</b><span>已圈「${esc(q.focus[pick])}」</span>${btn('trRefocus','改圈','refocus')}</div><p class="trPrompt">${action}，提交后一起核对。</p>`
+}
+function focusFeedback(q,pick){
+ return `<p class="focusCheck">条件${pick===q.hit?'正确':'需调整'} · ${pick===q.hit?'':'你圈了「'+esc(q.focus[pick])+'」，'}关键是「${esc(q.focus[q.hit])}」。</p>`
 }
 
 // 同一判据，改变已知量、设问或表示方式。turn 从 0 开始。
@@ -3392,16 +3859,13 @@ const patchGoals=[
 function patchGoal(i,k){return (k===1?'圈条件 · ':k===2?'用条件 · ':'')+patchGoals[i][patchStep[k]]}
 function settled(r){return !!r&&(r.pos===3||r.first.length===4)}
 const patchStep=[0,1,1,2];
-function patchQuestion(i,k,turn){
- const make=i===2||i===3?repairMath:i<6?repairLanguage:i<10?repairStem:repairSocial;
- return make(i,patchStep[k],turn)
-}
+
 function validatePatch(p){
  const nat=n=>Number.isSafeInteger(n)&&n>=0&&n<1e9;
  const list=(arr,len,f)=>Array.isArray(arr)&&arr.length===len&&arr.every(f);
  if(!p||!list(p.good,4,x=>typeof x==='boolean')||!list(p.turns,3,nat)||!list(p.due,4,nat))throw Error();
  const t=p.task;
- if(t!==null&&(!t||![0,1,2,3].includes(t.k)||!nat(t.turn)||![-1,0,1,2].includes(t.pick)||
+ if(t!==null&&(!t||(t.code!==undefined&&typeof t.code!=='string')||(t.circled!==undefined&&![0,1,2].includes(t.circled))||![0,1,2,3].includes(t.k)||!nat(t.turn)||![-1,0,1,2].includes(t.pick)||
     !['star','recall','exam','free'].includes(t.mode)||!nat(t.gain)||(t.shift!==undefined&&![0,1,2].includes(t.shift))))throw Error()
 }
 function earnedParts(i,r){
@@ -3426,8 +3890,14 @@ function patchDoor(){
  return i<0?'':btn('trRecall:'+i,icon('retry')+'隔日回想 · '+GATES[i]+' · 1 题'+icon('next',16),'medium wordDue')
 }
 function newPatch(i,p,mode,k){
- const j=patchStep[k],turn=p.turns[j]++;
- p.task={mode,k,turn,pick:-1,gain:0,shift:Math.floor(Math.random()*3)}
+ const j=patchStep[k],bank=caseSet(i,j),skip=new Set();
+ if(j===2)skip.add(gateItems(i,db.training[i])[2].stem);
+ if(p.task)skip.add(currentCase(i,p.task).stem);
+ const ex=db.trials?.[i>>1]?.last;
+ if(ex?.draw)for(const q of paperItems(i>>1,ex))skip.add(q.stem);
+ let turn,q,left=bank.length;
+ do{turn=p.turns[j]++;q=bank[turn%bank.length]}while(skip.has(q.stem)&&--left);
+ p.task={mode,k,turn,code:q.code,pick:-1,gain:0,shift:Math.floor(Math.random()*3)}
 }
 function patchChoices(t,q){
  const focus=t.k===1;
@@ -3447,26 +3917,26 @@ function patchArt(q){
  <text x="255" y="22">${a}+${b}</text><text x="255" y="50">${c}</text><text x="255" y="78">${d}</text></g></svg>`
 }
 function patchScreen(i,r,bar){
- const p=r.patch,t=p.task,k=t.k,q=patchQuestion(i,k,t.turn);
+ const p=r.patch,t=p.task,k=t.k,q=currentCase(i,t);
  const {opts,key,order}=patchChoices(t,q),judged=t.pick>=0,ok=t.pick===key;
- const star=t.mode==='star',both=star&&k===1&&!p.good[2];
+ const star=t.mode==='star',both=star&&k===1&&!p.good[2],paired=t.circled!==undefined,missed=paired&&t.circled!==q.hit;
  const title={star:'补星',recall:'隔日回想',exam:'试卷错点',free:'换题练习'}[t.mode];
  const prompt=k===1?q.prompt:k===2?'用题里的条件选出答案。':'自己判断，再选一项。';
- const call=!ok?'换一道新题':both?'用这个条件作答':star&&p.good.includes(false)?'补下一个错点':t.mode==='exam'?'回到试卷战报':'查看关卡进度';
+ const call=!ok?'换一道新题':star&&p.good.includes(false)?'补下一个错点':t.mode==='exam'?'回到试卷战报':'查看关卡进度';
  const choice=order.map((n,x)=>btn('trSelect:'+n,`<i>${ABC[x]}</i><span>${esc(opts[n])}</span>`,'trChoice '+(n===highlight?'chosen':''),`aria-pressed="${n===highlight}"`)).join('');
- const status=!ok?(star?'星星保留，再试一道':'看清错因，再换一道'):t.gain?'补回一颗星！':both?'条件找对了！':t.mode==='recall'?'隔天也记住了！':'新题答对了！';
+ const status=!ok?(star?'星星保留，再试一道':'看清错因，再换一道'):missed?'答案对了，还差找条件。':t.gain?'补回一颗星！':t.mode==='recall'?'隔天也记住了！':'新题答对了！';
  const why=k===1?'关键在「'+q.focus[q.hit]+'」。'+(i===2?'最短要靠近两边之差，最长要靠近两边之和。整厘米只限制你选整数。':q.note):q.why;
- const feedback=`<div class="verdict ${ok?'ok':''}" aria-live="polite"><b>${status}</b>
-  ${ok?'':`<p>你选了「${esc(opts[t.pick])}」。${k===1?'':'正确答案是「'+esc(opts[key])+'」。'}</p>`}
+ const feedback=`<div class="verdict ${ok&&!missed?'ok':''}" aria-live="polite"><b>${status}</b>
+  ${paired?focusFeedback(q,t.circled):''}${ok?'':`<p>你选了「${esc(opts[t.pick])}」。${k===1?'':'正确答案是「'+esc(opts[key])+'」。'}</p>`}
   ${k===1&&ok?'':`<p>${esc(why)}</p>`}${k===1?'':patchArt(q)+`<div class="memoryLine">${icon('pen',18)}<span>${esc(q.note)}</span></div>`}
   ${t.gain?`<p class="gainLine">新点亮 ${t.gain} 颗拼豆 · 明天换题回想</p>`:''}</div>`;
- return `${bar}${battleScene(starsFor(p.good),judged?ok?'hit':'guard':'idle',courseID)}
+ return `${bar}${battleScene(starsFor(p.good),judged?ok&&!missed?'hit':'guard':'idle',courseID)}
  <article class="panel trainer patchCard">
  <div class="row"><h2>${title} · ${patchNames[k]}</h2>${starRow(p.good)}</div>
  <small>${COURSE[i].name} · ${star?'只补这一步，已得星保留':'不改星数和首卷奖励'}</small>
- <p class="stem">${esc(q.stem)}</p>
+ <p class="stem">${paired?esc(q.stem).replace(esc(q.focus[judged?q.hit:t.circled]),'<mark class="circled">$&</mark>'):esc(q.stem)}</p>
  ${judged?feedback+btn('trPatchNext',call+icon('arrow'),'big')+(t.gain?coreParcel(courseID):''):
- `<p class="trPrompt">${esc(prompt)}</p><div class="choices">${choice}</div>${btn('trConfirm',(k===1?'确认条件':'确定出招')+icon('check'),'big',highlight<0?'disabled':'')}`}
+ `${paired?focusStep(i,q,t.circled):'<p class="trPrompt">'+(both?'① 圈条件 · ':'')+esc(prompt)+'</p>'}<div class="choices">${choice}</div>${btn('trConfirm',(both?'圈好，继续作答':paired?'提交条件和答案':k===1?'确认条件':'确定出招')+icon(both?'arrow':'check'),'big',highlight<0?'disabled':'')}`}
  </article>`
 }
 function patchBegin(a,i,k){
@@ -3477,27 +3947,34 @@ function patchBegin(a,i,k){
  const mode={trRepair:'star',trRecall:'recall',trExam:'exam',trFresh:'free'}[a];
  if(mode==='star')k=p.good.indexOf(false);
  if(mode==='recall')k=firstDue(i);
- if(mode==='free')k=3;
+ if(mode==='free'&&!Number.isInteger(k))k=3;
  if(![0,1,2,3].includes(k)||mode==='exam'&&!db.trials?.[i>>1]?.first)return;
  topicID=i;courseID=i>>1;
  if(!p.task||p.task.mode!==mode||p.task.k!==k)newPatch(i,p,mode,k);
  academyRecent('a'+i);highlight=-1;save();go('drill')
 }
 function patchAct(a,r){
- const i=topicID,p=r.patch,t=p.task,k=t.k,q=patchQuestion(i,k,t.turn),{key}=patchChoices(t,q);
+ const i=topicID,p=r.patch,t=p.task,k=t.k,q=currentCase(i,t),{key}=patchChoices(t,q);
  const star=t.mode==='star';
  if(a==='trConfirm'&&t.pick===-1&&[0,1,2].includes(highlight)){
+  if(star&&k===1&&!p.good[2]){
+   p.task={...t,k:2,circled:highlight,shift:Math.floor(Math.random()*3)};
+   highlight=-1;save();return go('drill')
+  }
+  if(star&&t.circled!==undefined&&t.circled===q.hit){
+   p.good[1]=true;p.due[1]=dateCode()+1
+  }
   t.pick=highlight;
   if(t.pick===key){
    if(star){
     const before=camp.info('A'+courseID).lit;
-    p.good[k]=true;r.best=bestStars(i);
+    p.good[k]=true;r.best=bestStars(i);r.submitted=Date.now();
     t.gain=camp.info('A'+courseID).lit-before;
     p.due[k]=dateCode()+1
    }else if(t.mode==='recall')p.due[k]=0
   }
  }else if(a==='trPatchNext'&&t.pick!==-1){
-  if(t.pick!==key)newPatch(i,p,t.mode,k);
+  if(t.pick!==key)newPatch(i,p,t.mode,star&&!p.good[1]&&t.circled!==undefined?1:k);
   else if(star&&k===1&&!p.good[2])p.task={...t,pick:-1,k:2,gain:0,shift:Math.floor(Math.random()*3)};
   else if(star&&p.good.includes(false))newPatch(i,p,'star',p.good.indexOf(false));
   else p.task=null
@@ -3947,20 +4424,20 @@ function payout(score){
   return PAYOUTS.reduce((amount,[cutoff,yuan])=>score>=cutoff?yuan:amount,0);
 }
 function scoreSheet(c,sheet){
-  return EXAM_BANK[c].reduce((sum,q,i)=>sum+Number(sheet.picks[i]===q.key)*10,0);
+  return paperItems(c,sheet).reduce((sum,q,i)=>sum+Number(sheet.picks[i]===q.key)*10,0);
 }
 function completedCount(draft){return draft.picks.filter(k=>k!==-1).length}
 function validateTrials(data){
   const t=data.trials;
   if(!t||typeof t!=='object'||Array.isArray(t))throw Error();
-  const valid=(s,draft=false)=>s&&Array.isArray(s.picks)&&s.picks.length===EXAM_SIZE&&
+  const valid=(c,s,draft=false)=>s&&validDraw(s,trialPool(c))&&Array.isArray(s.picks)&&s.picks.length===EXAM_SIZE&&
     s.picks.every(x=>[0,1,2].includes(x)||(draft&&x===-1))&&
     (draft?Number.isInteger(s.at)&&s.at>=0&&s.at<EXAM_SIZE:Number.isInteger(s.day));
   for(const [id,x] of Object.entries(t)){
     const c=Number(id);
     if(id!==String(c)||!SUBJECTS[c]||stageStars(c,data)!==6||!x||Array.isArray(x)||
-      (!x.draft&&!x.first)||(x.draft!==undefined&&!valid(x.draft,true))||
-      (x.first!==undefined&&!valid(x.first))||(x.last!==undefined&&(!x.first||!valid(x.last))))throw Error();
+      (!x.draft&&!x.first)||(x.draft!==undefined&&!valid(c,x.draft,true))||
+      (x.first!==undefined&&(!valid(c,x.first)||x.first.draw!==undefined))||(x.last!==undefined&&(!x.first||!valid(c,x.last))))throw Error();
   }
 }
 // 恢复旧备份时，已保存的最高星和本机首卷优先，避免回档再次结算。
@@ -4018,12 +4495,12 @@ function trial(){
   const c=courseID,x=db.trials?.[c];
   if(stageStars(c)!==6||!x)return subject();
   const d=x.draft;
-  if(!d||examView==='savedFirst')return examResult(c,x);
-  const n=completedCount(d),index=d.at,q=EXAM_BANK[c][index],check=examView==='check';
+  if(!d||examView==='savedFirst'||examView==='last'&&x.last)return examResult(c,x);
+  const n=completedCount(d),index=d.at,q=paperItems(c,d)[index],check=examView==='check';
   const header=examBar(c,'已答 '+n+' / 10');
   const progress=`<div class="exIntro"><b>原创阶段卷 · ${x.first?'重练':'首次挑战'}</b><span>每题 10 分</span></div>`;
   const notice=x.first?'本次是重练，首卷成绩和红包保持不变。':'首次交卷即定档，交卷后才能查看解析。';
-  const grid=`<div class="exGrid">${d.picks.map((pick,i)=>btn('exJump:'+i,`${i+1}<b>${ABC[pick]||'·'}</b>`,(pick>=0?'answered ':'')+(!check&&index===i?'current':''),`aria-label="第${i+1}题，${ABC[pick]||'未答'}"`)).join('')}</div>`;
+  const grid=`<div class="exGrid">${d.picks.map((pick,i)=>btn('exJump:'+i,`${i+1}<b>${answerLetter(d,i,pick)}</b>`,(pick>=0?'answered ':'')+(!check&&index===i?'current':''),`aria-label="第${i+1}题，${pick<0?'未答':answerLetter(d,i,pick)}"`)).join('')}</div>`;
   if(check)return `${header}${progress}<article class="panel trainer examSheet">
     <h2>${n===EXAM_SIZE?'最后核对一次':'还有 '+(EXAM_SIZE-n)+' 题没答'}</h2>
     <p>点题号返回修改。<br>${notice}</p>${grid}
@@ -4034,7 +4511,7 @@ function trial(){
   return `${header}${progress}<article class="panel trainer examSheet">
     <div class="row"><h2>第 ${index+1} 题</h2>${btn('exCheck','核对答题卡 '+icon('next',15),'link')}</div>
     <p class="stem">${esc(q.stem)}</p>
-    <div class="choices">${q.opts.map((o,k)=>btn('exPick:'+index+'-'+k,`<i>${ABC[k]}</i><span>${esc(o)}</span>`,'trChoice '+(d.picks[index]===k?'chosen':''),`aria-pressed="${d.picks[index]===k}"`)).join('')}</div>
+    <div class="choices">${choiceOrder(d,index).map((k,pos)=>btn('exPick:'+index+'-'+k,`<i>${ABC[pos]}</i><span>${esc(q.opts[k])}</span>`,'trChoice '+(d.picks[index]===k?'chosen':''),`aria-pressed="${d.picks[index]===k}"`)).join('')}</div>
     <div class="exMove">${btn('exPrev:'+index,'上一题','medium',index===0?'disabled':'')}${btn(index===EXAM_SIZE-1?'exCheck':'exNext:'+index,(index===EXAM_SIZE-1?'去核卷':'下一题')+icon('arrow',17),'big')}</div>
     ${grid}<small>点题号可回改，圆点表示未答。${notice}</small>
   </article>`;
@@ -4055,7 +4532,7 @@ function examPatchPart(c,index){
 function examResult(c,x){
   const first=scoreSheet(c,x.first),practice=!!x.last&&!['savedFirst','first'].includes(examView);
   const sheet=practice?x.last:x.first,score=scoreSheet(c,sheet);
-  const items=EXAM_BANK[c],miss=items.map((q,i)=>sheet.picks[i]!==q.key);
+  const items=paperItems(c,sheet),miss=items.map((q,i)=>sheet.picks[i]!==q.key);
   const reviewOrder=items.map((q,i)=>i).sort((a,b)=>Number(miss[b])-Number(miss[a]));
   return `${examBar(c,'终局战报')}
     <section class="panel exWin">
@@ -4064,7 +4541,7 @@ function examResult(c,x){
       ${[0,1].map(k=>`<div class="row exTopic"><span>${COURSE[c*2+k].name}</span><b>${items.filter((q,i)=>q.topic===k&&!miss[i]).length} / 5</b></div>`).join('')}
       ${[0,1].filter(k=>items.some((q,i)=>miss[i]&&q.topic===k)).map(k=>{
         const i=c*2+k;
-        const part=examPatchPart(c,items.findIndex((q,n)=>miss[n]&&q.topic===k));
+        const index=items.findIndex((q,n)=>miss[n]&&q.topic===k),part=items[index].part??examPatchPart(c,index);
         return btn('trExam:'+i+'-'+part,'换题练 · '+COURSE[i].name+icon('arrow',16),'medium')
       }).join('')}
       ${coreParcel(c)}
@@ -4075,14 +4552,18 @@ function examResult(c,x){
     ${reviewOrder.map(i=>{const q=items[i];return `<details ${miss[i]?'open':''}>
       <summary><b class="${miss[i]?'missed':''}">${miss[i]?'错题':'答对'}</b>第 ${i+1} 题 · ${COURSE[c*2+q.topic].name}</summary>
       <p class="stem">${esc(q.stem)}</p>
-      ${q.opts.map((o,k)=>`<div class="exReviewOption ${k===q.key?'right':sheet.picks[i]===k?'wrong':''}">${ABC[k]}　${esc(o)}${sheet.picks[i]===k?' · 你的选择':''}${q.key===k?' ✓':''}</div>`).join('')}
-      <p><b>答案 ${ABC[q.key]}　</b>${esc(q.why)}</p>
-      ${miss[i]?btn('trExam:'+(2*c+q.topic)+'-'+examPatchPart(c,i),'换题练这个知识点','medium'):''}
+      ${choiceOrder(sheet,i).map((k,pos)=>`<div class="exReviewOption ${k===q.key?'right':sheet.picks[i]===k?'wrong':''}">${ABC[pos]}　${esc(q.opts[k])}${sheet.picks[i]===k?' · 你的选择':''}${q.key===k?' ✓':''}</div>`).join('')}
+      <p><b>答案 ${answerLetter(sheet,i,q.key)}　</b>${esc(q.why)}</p>
+      ${miss[i]?btn('trExam:'+(2*c+q.topic)+'-'+(q.part??examPatchPart(c,i)),'换题练这个知识点','medium'):''}
     </details>`}).join('')}
-    ${x.draft?'':btn('exRetry','整卷重练原题 · 不计奖','link')}${btn('go:subject','回到选关','link')}
+    ${x.draft?'':btn('exRetry','换一份卷 · 不计奖','medium')}${btn('go:subject','回到选关','link')}
     </section>`;
 }
-function newSheet(){return {picks:Array(EXAM_SIZE).fill(-1),at:0}}
+function newSheet(c,previous){
+ const s={picks:Array(EXAM_SIZE).fill(-1),at:0,order:newOrder(10)};
+ if(previous)s.draw=nextDraw(trialPool(c),[0,1],previous);
+ return s
+}
 function examAct(a,v){
   if(a==='exOpen'){
     const c=Number(v);
@@ -4096,7 +4577,7 @@ function examAct(a,v){
   if(screenName!=='trial'||!x||stageStars(c)!==6)return;
   const d=x.draft;
   if(!d){
-    if(a==='exRetry'&&x.first){x.draft=newSheet();examView='write';save()}
+    if(a==='exRetry'&&x.first){x.draft=newSheet(c,x.last||x.first);examView='write';save()}
     else if((a==='exFirst'||a==='exLast')&&x.last)examView=a==='exFirst'?'first':'last';
     else return;
     return go('trial');
@@ -4105,7 +4586,7 @@ function examAct(a,v){
   if(a==='exSubmit'){
     if(examView!=='check'||completedCount(d)!==EXAM_SIZE)return;
     // 单次替换草稿和成绩。后续重复事件没有草稿，不会进入结算。
-    const sheet={picks:d.picks.slice(),day:dateCode()};
+    const sheet={picks:d.picks.slice(),day:dateCode(),submitted:Date.now(),...(d.draw?{draw:d.draw}:{}),...(d.order?{order:d.order}:{})};
     db.trials[c]=x.first?{first:x.first,last:sheet}:{first:sheet};
     examView='result';save();return go('trial');
   }
@@ -4400,7 +4881,7 @@ function finishRun(){
     s.total++;s.day=day;db.stats[k]=s;
   }
   db.won[r.design]=(db.won[r.design]||0)+1;
-  db.log.unshift({day,keys:r.keys,wrong:r.wrong,fixed:r.fixed,design:r.design,extra:r.extra});
+  db.log.unshift({day,submitted:Date.now(),keys:r.keys,wrong:r.wrong,fixed:r.fixed,design:r.design,extra:r.extra});
   db.log.length=Math.min(db.log.length,180);
   db.design=(PATTERNS.find(p=>!db.won[p.id])||pattern(r.design)).id;
   db.run=null;
@@ -4514,20 +4995,50 @@ function makeChart(){
   $('#image').scrollIntoView({block:'start'});
 }
 
+function recentTasks(){
+  const list=[],papers=camp.paperLog();
+  const add=(r,title,result,action)=>{
+    const ms=Number.isSafeInteger(r.submitted)&&r.submitted>0&&r.submitted<8640000000000000?r.submitted:0;
+    const day=ms?dateCode(new Date(ms)):r.day;
+    if(!Number.isInteger(day))return;
+    list.push({day,ms,title,result,action})
+  };
+  for(const r of papers)add(r,r.title,(r.key==='first'?'首卷':'换卷')+' '+r.score+' 分',(r.key==='first'?'recordStage:':'recordLast:')+r.id);
+  COURSE.forEach((t,i)=>{
+    const r=db.training?.[i];if(settled(r))add(r,t.subject+' · '+GATES[i],bestStars(i)+' / 3 星','trGo:'+i)
+  });
+  for(const r of camp.labLog())add(r,(r.id[0]==='p'?'物理':'化学')+' · '+r.title,r.stars+' / 3 星','lab:'+r.id);
+  for(const p of STORIES){
+    const r=db.reads?.[p.id];if(r?.phase==='done')add(r,'阅读 · '+p.title,'已完成','rdOpen:'+p.id)
+  }
+  for(const l of db.log.slice(0,4))add(l,'英语 · 纸上默写',l.keys.length+' 词','go:dictation');
+  const stars=academyTotals();
+  const done=stars.finished===stars.stages.length;
+  const head=done?'卷轴全部集齐！':stars.finished?'已记录 '+stars.finished+' 份首卷':'学习足迹';
+  const count=done?'17 / 17 份首卷 · '+stars.stars+' 颗星':stars.stars+' / '+stars.max+' 星';
+  const rows=list.sort((a,b)=>b.day-a.day||b.ms-a.ms).slice(0,4);
+  return `<section class="panel block academyLog recentLog">
+    <div class="row"><h2>${head}</h2>${icon('trophy',24)}</div>
+    <p class="sub">${count}${done?' · 首卷成绩和红包已记录':''}</p>
+    ${rows.length?'<h3>最近的任务</h3>':!stars.stars&&!papers.length?'<p>完成关卡、阅读、默写或阶段卷后，可在这里回看。</p>':''}
+    ${rows.map(r=>btn(r.action,`<span class="grow"><small>${r.day===dateCode()?'今天':dueNameExact(r.day)}</small>${esc(r.title)}</span><b>${esc(r.result)}</b>`+icon('next',14),'exLog')).join('')}
+    ${papers.some(p=>!p.submitted&&!p.day)?'<small>部分旧卷没有日期，成绩保留在下方九科战报。</small>':''}
+  </section>`
+}
 function records(){
   const keys=Object.keys(db.stats),bad=mistakes(),t=dateCode(),tom=keys.filter(k=>db.stats[k].due===t+1);
   return `${heading('学习记录','',btn('go:backup','备份进度','small'))}
-  <div id="offlineReady" class="hint left" ${offlineReady?"":"hidden"}>游戏已缓存，可离线练习。电子教材需联网。</div>
+  ${recentTasks()}<div id="offlineReady" class="hint left" ${offlineReady?"":"hidden"}>游戏已缓存，可离线练习。电子教材需联网。</div>
   ${marksDoor()}${combinedRecords()}${trainingSummary()}${readSummary(true)}
   <div class="panel">
-    <div class="metrics">${[[keys.length,'练过的词'],[due().length,'今天待复习'],[tom.length,'明天到期']].map(([a,b])=>`<div><b>${a}</b><small>${b}</small></div>`).join('')}</div>
+    <h2>英语默写</h2><div class="metrics">${[[keys.length,'练过的词'],[due().length,'今天待复习'],[tom.length,'明天到期']].map(([a,b])=>`<div><b>${a}</b><small>${b}</small></div>`).join('')}</div>
     <p class="sub">第一次写对后，隔 1、3、7、14、30 天复习，之后每 30 天一次。写错的词明天再来。当天订正不算独立记住。</p>
   </div>
   <div class="panel block"><div class="row"><h2>还要再写的词</h2>${bad.length?btn('retry','练错词 '+icon('retry',16),'small mint'):''}</div>
     ${bad.map(wordLine).join('')||'<p class="sub">目前没有待订正的词。</p>'}</div>
-  <div class="panel block"><h2>最近的任务</h2>
+  ${db.log.length?`<div class="panel block"><h2>默写明细</h2>
     ${db.log.slice(0,14).map(l=>`<details><summary>${l.day===t?'今天':dueNameExact(l.day)} · 首次写对 ${l.keys.length-l.wrong.length} / ${l.keys.length}</summary>
-      ${l.keys.map(k=>`<div class="row item"><strong>${word(k)[0]}</strong><small>${l.fixed.includes(k)?'本局重写正确':l.wrong.includes(k)?'需要再练':'首次写对'}</small></div>`).join('')}</details>`).join('')||'<p class="sub">完成第一局后，这里会留下记录。</p>'}</div>
+      ${l.keys.map(k=>`<div class="row item"><strong>${word(k)[0]}</strong><small>${l.fixed.includes(k)?'本局重写正确':l.wrong.includes(k)?'需要再练':'首次写对'}</small></div>`).join('')}</details>`).join('')}</div>`:''}
     <div class="hint left">纸上默写由自己核对。记录只留在当前设备的这个浏览器和网址，切换设备或地址前请先备份。</div>`;
 }
 function dueNameExact(d){let date=new Date(d*86400000);return `${date.getUTCMonth()+1} 月 ${date.getUTCDate()} 日`}
@@ -4915,8 +5426,8 @@ function academyTotals(){
 }
 function academyAct(a,v){
  if(a==='trSubject'&&(+v===3||+v===8)){a='science';v=+v===3?'P':'C'}
- if(!['wallet','labPlan','science','lab','reviewLab','cover','recordStage','paper'].includes(a))return false;
- academyNav=['wallet','cover'].includes(a)?'album':a==='recordStage'?'history':'home';
+ if(!['wallet','labPlan','science','lab','reviewLab','cover','recordStage','recordLast','paper'].includes(a))return false;
+ academyNav=['wallet','cover'].includes(a)?'album':a.startsWith('record')?'history':'home';
  go('camp');camp.open(a,v);
  return true
 }
@@ -5006,6 +5517,41 @@ const camp=(()=>{
 const CHAPTERS={"p13":{"name":"第十三章 内能","items":["热量、比热容","分子动理论的初步知识","内能"],"book":"物理 · 九年级全一册"},"p14":{"name":"第十四章 内能的利用","items":["能量的转化与守恒","热机","热机的效率","制作简易热机模型"],"book":"物理 · 九年级全一册"},"p15":{"name":"第十五章 电流和电路","items":["两种电荷","电流和电路","串联电路和并联电路","电流的测量","串、并联电路中电流的规律"],"book":"物理 · 九年级全一册"},"p16":{"name":"第十六章 电压 电阻","items":["电压","串、并联电路中电压的规律","电阻","变阻器","制作简易调光台灯"],"book":"物理 · 九年级全一册"},"p17":{"name":"第十七章 欧姆定律","items":["电流与电压、电阻的关系","欧姆定律","电阻的测量","欧姆定律在串、并联电路中的应用"],"book":"物理 · 九年级全一册"},"p18":{"name":"第十八章 电功率","items":["电能、电功","电功率","为家庭节约用电提建议","焦耳定律"],"book":"物理 · 九年级全一册"},"p19":{"name":"第十九章 生活用电","items":["安全用电","家庭电路的基本组成","为家庭电路做设计"],"book":"物理 · 九年级全一册"},"p20":{"name":"第二十章 电与磁","items":["磁现象、磁场","电生磁","电磁铁、电磁继电器","电动机","制作简易直流电动机","磁生电"],"book":"物理 · 九年级全一册"},"p21":{"name":"第二十一章 电磁波及其应用","items":["电磁波的海洋","广播、电视和移动通信","卫星通信和光纤通信"],"book":"物理 · 九年级全一册"},"p22":{"name":"第二十二章 能源与可持续发展","items":["能源利用的现状和面临的挑战","新能源的发展","为节约能源设计方案"],"book":"物理 · 九年级全一册"},"c1":{"name":"第一单元 走进化学世界","items":["物质的变化和性质","化学实验与科学探究"],"book":"化学 · 九年级上册"},"c2":{"name":"第二单元 空气和氧气","items":["我们周围的空气","氧气","制取氧气","氧气的实验室制取与性质","微型空气质量检测站的组装与使用"],"book":"化学 · 九年级上册"},"c3":{"name":"第三单元 物质构成的奥秘","items":["分子和原子","原子结构","元素","制作模型并展示科学家探索物质组成与结构的历程"],"book":"化学 · 九年级上册"},"c4":{"name":"第四单元 自然界的水","items":["水资源及其利用","水的组成","物质组成的表示","水的组成及变化的探究","水质检测及自制净水器"],"book":"化学 · 九年级上册"},"c5":{"name":"第五单元 化学反应的定量关系","items":["质量守恒定律","化学方程式","基于特定需求设计和制作简易供氧器"],"book":"化学 · 九年级上册"},"c6":{"name":"第六单元 碳和碳的氧化物","items":["碳单质的多样性","碳的氧化物","二氧化碳的实验室制取","二氧化碳的实验室制取与性质","基于碳中和理念设计低碳行动方案"],"book":"化学 · 九年级上册"},"c7":{"name":"第七单元 能源的合理利用与开发","items":["燃料的燃烧","化石能源的合理利用","燃烧条件的探究","调查家用燃料的变迁与合理使用"],"book":"化学 · 九年级上册"},"c8":{"name":"第八单元 金属和金属材料","items":["金属材料","金属的化学性质","金属资源的利用和保护","常见金属的物理性质和化学性质","垃圾的分类与回收利用"],"book":"化学 · 九年级下册"},"c9":{"name":"第九单元 溶液","items":["溶液及其应用","溶解度","溶质的质量分数","一定溶质质量分数的氯化钠溶液的配制","粗盐中难溶性杂质的去除","海洋资源的综合利用与制盐"],"book":"化学 · 九年级下册"},"c10":{"name":"第十单元 常见的酸、碱、盐","items":["溶液的酸碱性","常见的酸和碱","常见的盐","常见酸、碱的化学性质","探究土壤酸碱性对植物生长的影响"],"book":"化学 · 九年级下册"},"c11":{"name":"第十一单元 化学与社会","items":["化学与人体健康","化学与可持续发展","调查我国航天科技领域中新型材料、新型能源的应用"],"book":"化学 · 九年级下册"}};
 const SOURCES=[{"title":"人教版 · 物理 · 九年级全一册","url":"https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=tchMaterial","localPages":49,"totalPages":218},{"title":"人教版 · 化学 · 九年级上册","url":"https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial","localPages":49,"totalPages":199},{"title":"人教版 · 化学 · 九年级下册","url":"https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=tchMaterial","localPages":49,"totalPages":127}];
 const CATPIX=[".KK.........KK.",".KSK.......KSK.",".KPPK.....KPPK.",".KPPKKKKKKKPPK.",".KKKKSSSSSKKKK.","KTTTTKWWWKTTTTK","KTTTTKWYWKTTTTK","KKKKKKWWWKKKKKK","KSKKKKKKKKKKKSK","KKKWWYKKKYWWKKK","KKKYYKKPKKYYKKK","KSKKKKSKSKKKKSK",".KKKKKKKKKKKKK.","..KRRRRRRRRRK..","...KKKKKKKKK..."];
+// 两个年级共用。选项按展示顺序换位，作答仍存原索引，旧卷的成绩和显示不变。
+function mixList(list){
+ const xs=[...list];
+ for(let i=xs.length-1;i>0;i--){const k=Math.floor(Math.random()*(i+1));[xs[i],xs[k]]=[xs[k],xs[i]]}
+ return xs
+}
+const optionOrders=[[0,1,2],[1,2,0],[2,0,1],[0,2,1],[2,1,0],[1,0,2]];
+function choiceOrder(sheet,i){return optionOrders[sheet?.order?.[i]]||optionOrders[0]}
+function answerLetter(sheet,i,k){return 'ABC'[choiceOrder(sheet,i).indexOf(k)]||'·'}
+function newOrder(n){return Array.from({length:n},()=>Math.floor(6*Math.random()))}
+function validOrder(a,n){return a===undefined||Array.isArray(a)&&a.length===n&&a.every(x=>Number.isInteger(x)&&x>=0&&x<6)}
+function validDraw(s,pool){
+ if(!validOrder(s.order,10))return false;
+ if(s.draw===undefined)return true;
+ return Array.isArray(s.draw)&&s.draw.length===10&&new Set(s.draw).size===10&&s.draw.every(k=>typeof k==='string'&&pool.has(k))
+}
+// 先排除上次整卷出现的题干，按章配额。题量不足时才从较早的记录中轮换。
+function nextDraw(pool,groups,last){
+ const old=new Set((last?.draw||[]).map(key=>pool.get(key)?.stem));
+ const used=new Set(),chosen=[];
+ groups.forEach((id,i)=>{
+  const options=mixList([...pool].filter(([,q])=>q.group===id));
+  options.sort((a,b)=>Number(old.has(a[1].stem))-Number(old.has(b[1].stem)));
+  let left=Math.floor(10/groups.length)+Number(i<10%groups.length);
+  for(const [code,q] of options){
+   if(used.has(q.stem))continue;
+   used.add(q.stem);chosen.push(code);
+   if(!--left)break
+  }
+  if(left)throw Error('阶段题库缺题 '+id)
+ });
+ return mixList(chosen)
+}
+
+;
 const ARCS=[
  ['P1','熔雪驿站','读懂能量的去向','p13 p14','用热量与效率数据，解释哪台热机更省燃料。'],
  ['P2','雾城来电','让整条街重新亮灯','p15 p16 p17','从电路描述找到测量对象，判断串并联，再用数据验证结论。'],
@@ -6203,7 +6749,7 @@ const PHY_PATCH = {
     {
       stem:'仿真器中同一只定值电阻的温度不变。三条记录中有一条抄错了，哪一条需要更正？',
       opts:['4.5 V、150 mA','1.5 V、75 mA','3.0 V、150 mA'], key:0,
-      why:'把毫安换成安后算 U/I。后两条都得到 20 Ω，第一条却是 30 Ω。4.5 V 对应的电流应为 225 mA。'
+      why:'把毫安换成安后算 U/I。1.5 V 和 3.0 V 两条都得到 20 Ω，4.5 V 这条却是 30 Ω。4.5 V 对应的电流应为 225 mA。'
     }
   ]],
   p18: [[
@@ -6917,10 +7463,278 @@ const CHEM_TESTS = {
 };
 
 ;
+// 九年级物理原创变式，先辨条件，再独立解题。每一题都包含读图所需的文字信息。
+const DEEP_PHY = {
+  p13: [[
+    {"stem":"甲铝块温度为 32 ℃，乙铜块温度为 19 ℃。两者接触时，判断起初热传递的方向，直接依据是什么？","opts":["铝块的体积","铜块的质量","甲比乙温度高"],"key":2,"why":"热量从高温物体传向低温物体。起初甲向乙传热，质量不能决定传热方向。","skill":"热传递方向"},
+    {"stem":"两块表面十分光滑的铅块紧压后能黏在一起。这一现象直接支持哪个判断？","opts":["分子间有引力","分子间只有引力","分子不再运动"],"key":0,"why":"两块铅相互吸引说明有引力。仅凭这个现象不能排除分子间的斥力。","skill":"分子间作用力"},
+    {"stem":"两瓶同种气体的温度分别为 10 ℃ 和 40 ℃。哪个说法正确？","opts":["10 ℃ 时分子静止","40 ℃ 时分子热运动更剧烈","40 ℃ 时所有分子都向上运动"],"key":1,"why":"温度越高，分子热运动越剧烈。热运动没有统一的方向。","skill":"热运动与温度"},
+    {"stem":"隔热良好的气筒内，活塞迅速压缩封闭气体。若忽略传热，气体内能增加的原因是什么？","opts":["活塞对气体做功","气体从外界吸热","气体对活塞做正功"],"key":0,"why":"题设排除了传热。压缩时活塞对气体做功，气体内能增大。","skill":"做功改变内能"}
+  ],[
+    {"stem":"同一杯水的温度记录为 0 分钟时 18 ℃，2 分钟时 26 ℃，5 分钟时 38 ℃。后 3 分钟吸热量是前 2 分钟的几倍？水量和比热容不变。","opts":["2.5 倍","1.5 倍","约 1.46 倍"],"key":1,"why":"两段的温升分别为 8 ℃ 和 12 ℃。同一杯水的吸热量之比为 12÷8＝1.5。","skill":"升温曲线读数"},
+    {"stem":"保温杯中 100 g、70 ℃ 的水与 200 g、25 ℃ 的水混合。忽略杯子吸热和热损失，最终温度是多少？","opts":["47.5 ℃","55 ℃","40 ℃"],"key":2,"why":"热水放热等于冷水吸热。冷水质量是热水的两倍，升温是热水降温的一半。45 ℃ 的温差分成 30 ℃ 和 15 ℃。","skill":"热平衡"},
+    {"stem":"同种液体甲、乙吸收相同热量，分别升温 6 ℃、15 ℃，均无物态变化。两份液体的质量比甲∶乙是多少？","opts":["2∶5","5∶2","1∶1"],"key":1,"why":"同种液体的比热容相同。热量相等时质量与温升成反比，质量比为 15∶6。","skill":"比热容反推质量"},
+    {"stem":"一杯 250 g 的水起初为 24 ℃，吸收 8 400 J 热量，水量不变。取水的比热容为 4.2 J/(g·℃)，末温是多少？","opts":["32 ℃","8 ℃","16 ℃"],"key":0,"why":"升温 8 400÷(4.2×250)＝8 ℃。求末温还要加上初温 24 ℃。","skill":"吸热反推末温"},
+    {"stem":"标准大气压下，一块 0 ℃ 的冰吸热，变成等质量的 0 ℃ 的水。比较熔化前后，哪项正确？","opts":["温度和内能都不变","温度上升，内能减少","温度不变，内能增加"],"key":2,"why":"冰熔化需要吸热，吸收的能量使内能增加。没有升温也可以有内能变化。","skill":"内能与物态"}
+  ]],
+  p14: [[
+    {"stem":"四冲程汽油机模型中，进气门、排气门均关闭，活塞上行，缸内气体体积变小。这是哪个冲程？","opts":["排气冲程","压缩冲程","做功冲程"],"key":1,"why":"两门关闭且活塞上行，气体受到压缩。排气时排气门打开，做功时活塞下行。","skill":"辨认压缩冲程"},
+    {"stem":"资料卡写着某种燃料的热值为 4.0×10⁷ J/kg。这个数值描述的是哪种情况？","opts":["1 kg 该燃料在任意情况下的放热量","1 kg 该燃料能输出的有用功","1 kg 该燃料完全燃烧的放热量"],"key":2,"why":"热值以单位质量的燃料完全燃烧为前提。实际吸收的热量和有用功还与损耗有关。","skill":"热值与燃烧程度"},
+    {"stem":"小车关闭动力后在水平路面逐渐停下，车轮和路面稍有升温。减少的机械能主要去了哪里？","opts":["转化成车轮和路面等的内能","随着速度消失而消失","全部变成小车的重力势能"],"key":0,"why":"摩擦使机械能转化为内能。小车没有升高，减少的机械能也没有凭空消失。","skill":"能量守恒"},
+    {"stem":"某模型只统计排气、散热和有用功三项，三者无重叠。排气占输入的 28%，散热占输入的 37%。效率该怎样求？","opts":["28%＋37%","37%－28%","100%－28%－37%"],"key":2,"why":"两项损耗都按总输入计算。扣掉损耗，剩余的 35% 才是有用功所占比例。","skill":"热机效率口径"}
+  ],[
+    {"stem":"单缸四冲程汽油机稳定运转，曲轴每分钟转 2 400 圈。10 秒内做功冲程有多少次？","opts":["200 次","400 次","100 次"],"key":0,"why":"每秒转 40 圈，10 秒转 400 圈。一个工作循环转两圈，只有一次做功冲程。","skill":"冲程与转速"},
+    {"stem":"一台热机效率为 25%，对外做有用功 2.0×10⁶ J。燃料热值为 4.0×10⁷ J/kg，完全燃烧，需要消耗多少燃料？","opts":["0.05 kg","0.20 kg","0.80 kg"],"key":1,"why":"先求总放热量 2.0×10⁶÷0.25＝8.0×10⁶ J，再除以热值，得 0.20 kg。","skill":"燃料质量反推"},
+    {"stem":"燃料完全燃烧放出 600 kJ 热量，热机把其中 30% 转化为轴输出功。传动机构又消耗轴输出功的 10%。最终传给车轮多少能量？","opts":["162 kJ","120 kJ","180 kJ"],"key":0,"why":"轴输出 180 kJ。传动损耗的 10% 以这 180 kJ 为基数，车轮得到 180×90%＝162 kJ。","skill":"分段能量转化"},
+    {"stem":"测试记录写明，完全燃烧 40 g 某燃料放热 1.2×10⁶ J。按 J/kg 记录，这种燃料的热值是多少？","opts":["3.0×10⁴ J/kg","4.8×10⁴ J/kg","3.0×10⁷ J/kg"],"key":2,"why":"40 g＝0.040 kg。热值等于完全燃烧放出的热量除以燃料质量。","skill":"燃料热值反推"},
+    {"stem":"改进前后燃料完全燃烧都放出 500 kJ 热量。改进前热机效率为 26%，改进后总损耗比原来少 40 kJ。改进后效率是多少？","opts":["18%","34%","66%"],"key":1,"why":"输入不变，损耗少 40 kJ，有用功就多 40 kJ。新效率为 (500×26%＋40)÷500＝34%。","skill":"效率与损耗"}
+  ]],
+  p15: [[
+    {"stem":"金属导线中自由电子从西向东定向移动。约定的电流方向是什么？","opts":["从西向东","从东向西","不能确定"],"key":1,"why":"约定正电荷定向移动的方向为电流方向。电子带负电，电流沿相反方向。","skill":"电流方向"},
+    {"stem":"两件起初都不带电的绝缘物相互摩擦，只有电子在两物体间转移。甲带了正电，说明什么？","opts":["甲失去电子","甲得到电子","甲的原子核数量增加"],"key":0,"why":"甲失去部分带负电的电子，正电荷相对较多。摩擦起电涉及电子转移。","skill":"摩擦起电"},
+    {"stem":"常温下，模型需要一种容易导电的材料。下列三种材料哪种合适？","opts":["干燥的橡胶","普通干燥玻璃","铅笔芯中的石墨"],"key":2,"why":"石墨是能导电的非金属。干燥的橡胶和普通玻璃常用作绝缘材料。","skill":"导体识别"},
+    {"stem":"电流表选用 0～0.6 A 量程，零刻度到满刻度分成 30 个相等小格。读数时每小格表示多少？","opts":["0.1 A","0.02 A","0.2 A"],"key":1,"why":"分度值用所选量程的跨度除以小格数，0.6÷30＝0.02 A。","skill":"电流表量程"}
+  ],[
+    {"stem":"巡游车模型要求任一按钮按下就能响铃，只有两个按钮都松开时才静音。按钮按下闭合，松开断开。应采用哪种模型？","opts":["两个按钮和铃依次串联","一个按钮控制铃，另一个按钮只控制灯","两个按钮并联，组合后与铃串联"],"key":2,"why":"两个按钮分别提供通路，任意一路闭合都能使铃工作。两个按钮串联则需要同时闭合。","skill":"开关逻辑"},
+    {"stem":"某串联模型在灯前、灯后各有一只电流表，表盘都有 30 个等分。灯前用 0～0.6 A 量程，指针偏了 15 格。灯后用 0～3 A 量程，应偏几格？","opts":["3 格","15 格","5 格"],"key":0,"why":"灯前读数为 0.30 A，灯后电流相同。大量程每格表示 0.1 A，故偏 3 格。","skill":"串联读表"},
+    {"stem":"两支路并联，甲路电流是乙路的 3 倍。干路电流为 1.2 A，甲路电流是多少？","opts":["0.3 A","0.4 A","0.9 A"],"key":2,"why":"干路电流共有 3＋1＝4 份，每份 0.3 A。甲路占其中 3 份。","skill":"并联分流"},
+    {"stem":"展牌只有红灯、蓝灯两个并联支路。红灯由开关甲控制，蓝灯由开关乙控制，电源正常。若只希望蓝灯亮，两个开关应是什么状态？","opts":["甲断开，乙闭合","甲闭合，乙断开","甲、乙都闭合"],"key":0,"why":"只保留蓝灯的完整通路，应闭合乙并断开甲。两支路互不依赖。","skill":"两挡选择"},
+    {"stem":"模型只有两条并联支路。三张标签写着 180 mA、0.32 A 和 0.50 A，分别来自两支路和干路。哪张是干路标签？","opts":["180 mA","0.50 A","0.32 A"],"key":1,"why":"180 mA＝0.18 A。0.18 A 与 0.32 A 相加刚好为 0.50 A，满足干路电流等于各支路电流之和。","skill":"电流记录核对"}
+  ]],
+  p16: [[
+    {"stem":"电路图中，灯和电阻依次串联。电压表的两端分别接在灯的两个端点。它测量什么？","opts":["灯两端的电压","电阻两端的电压","流过灯的电流"],"key":0,"why":"先沿两根表线找到端点。只跨过灯，测得的就是灯两端的电压。","skill":"电压表测量对象"},
+    {"stem":"要单独研究金属丝粗细对电阻的影响，温度相同。应比较哪两根？","opts":["粗细和长度相同、材料不同","材料相同、长度和粗细均不同","材料和长度相同、粗细不同"],"key":2,"why":"只改变粗细，还要让材料、长度和温度都相同。","skill":"电阻与横截面积"},
+    {"stem":"一只电压表的表盘有 30 个等分，当前选用 0～15 V 量程。指针每前进一小格，表示电压增大多少？","opts":["0.1 V","0.5 V","2 V"],"key":1,"why":"每格电压为 15÷30＝0.5 V。读双量程表要先看实际采用的量程。","skill":"电压表分度"},
+    {"stem":"模拟电位器中，只有滑片 P 到右端 B 之间的均匀电阻丝接入电路。忽略温度变化，滑片靠近 B 时，接入阻值怎样变？","opts":["减小","增大","不变"],"key":0,"why":"接入的是 PB 段。滑片越靠近 B，参与导电的电阻丝越短。","skill":"滑片有效段"}
+  ],[
+    {"stem":"把一只温度不变的金属定值电阻从模型中取下。它在工作时的阻值为 12 Ω，取下后没有电流通过，此时阻值是多少？","opts":["0 Ω","12 Ω","一定变为原来的两倍"],"key":1,"why":"在材料、尺寸和温度都没变的条件下，电阻不会因停止通电而改变。","skill":"定值电阻辨析"},
+    {"stem":"电压表两排刻度共用同一指针。上排 0～3 V，下排 0～15 V。上排指在 1.8 V 处，实际使用下排量程，电压是多少？","opts":["1.8 V","0.36 V","9 V"],"key":2,"why":"指针所在的位置占全量程的 1.8÷3＝60%。实际电压为 15×60%＝9 V。","skill":"双量程换读"},
+    {"stem":"三个电阻依次串联，总电压为 9 V。已知甲两端为 2 V，乙两端的电压比甲高 1 V。丙两端为多少？","opts":["6 V","3 V","4 V"],"key":2,"why":"乙为 2＋1＝3 V，串联各段电压之和为总电压。丙分得 9－2－3＝4 V。","skill":"串联电压检验"},
+    {"stem":"模拟板上，甲电阻单独占一条支路，乙、丙串联后占另一条支路。甲两端电压为 8 V，乙两端为 3.5 V，丙两端为多少？","opts":["8 V","4.5 V","11.5 V"],"key":1,"why":"两支路并联，乙和丙合计也是 8 V。再用串联关系求出丙分得 4.5 V。","skill":"并联中的串联"},
+    {"stem":"调光模型的电阻丝均匀，总长 60 cm，总阻值 30 Ω。接入的是左端到滑片这一段。要让接入阻值为 20 Ω，滑片距右端多远？","opts":["20 cm","40 cm","10 cm"],"key":0,"why":"接入长度占全长的 20÷30，即 40 cm。题目问到右端的距离，还剩 60－40＝20 cm。","skill":"变阻器刻度反推"}
+  ]],
+  p17: [[
+    {"stem":"模拟串联电路中，电源为 6 V，待测电阻两端为 2.4 V，电流为 0.20 A。计算待测阻值的式子是哪一个？","opts":["6÷0.20","(6－2.4)÷0.20","2.4÷0.20"],"key":2,"why":"用待测电阻自己的电压除以流过它的电流。用 6 V 会算出整个电路的总电阻。","skill":"伏安法选数据"},
+    {"stem":"小灯泡在三个电压下亮度不同，灯丝温度也不同。能否把三次算得的电阻平均，作为额定电压下的阻值？","opts":["能，任何测量都应取平均","不能，应选额定电压对应的数据","能，因为同一灯丝阻值不随温度变"],"key":1,"why":"灯丝温度不同，实际阻值也会变化。不同工作状态的测量值不能直接平均代替指定状态。","skill":"灯丝电阻变化"},
+    {"stem":"传感器手册有 10 ℃ 和 30 ℃ 两条曲线，横轴为湿度，纵轴为电阻。要单独看温度的影响，怎样选点？","opts":["在两条曲线上取湿度相同的点","只在同一曲线上取不同湿度的点","两条曲线各任取一个湿度不同的点"],"key":0,"why":"要改变温度，须跨曲线比较。同时保持横轴的湿度不变。","skill":"控制变量读图"},
+    {"stem":"研究通过电阻的电流与阻值的关系，记录表只有电流 I 和阻值 R。哪项在各组中相同，说明电阻两端电压保持不变？","opts":["I 与 R 的比值","I 与 R 的乘积","I 与 R 的和"],"key":1,"why":"由 U＝IR，各组的乘积就是相应电压。实验时看这个乘积是否保持不变。","skill":"恒压判断"}
+  ],[
+    {"stem":"光敏电阻与 20 Ω 定值电阻串联，电源恒为 6 V。记录表显示弱光、普通光、强光时光敏电阻依次为 40、20、10 Ω。电流为 0.15 A 时是哪种光照？","opts":["弱光","强光","普通光"],"key":2,"why":"总电阻为 6÷0.15＝40 Ω。扣除固定的 20 Ω，光敏电阻为 20 Ω，对应普通光。","skill":"光敏传感器"},
+    {"stem":"两个电阻串联，甲为 15 Ω，甲两端电压为 3 V。乙两端电压为 5 V。乙的阻值是多少？","opts":["25 Ω","9 Ω","40 Ω"],"key":0,"why":"通过甲的电流为 3÷15＝0.2 A。串联各处电流相同，乙的阻值为 5÷0.2＝25 Ω。","skill":"串联分压反推"},
+    {"stem":"12 Ω 和 6 Ω 的两个电阻并联，两端电压为 6 V。这个组合的等效电阻是多少？","opts":["4 Ω","18 Ω","9 Ω"],"key":0,"why":"两条支路电流分别为 0.5 A 和 1 A，干路共 1.5 A。等效电阻为 6÷1.5＝4 Ω。","skill":"并联总电阻"},
+    {"stem":"横轴为电压，纵轴为电流。甲、乙两条直线均过原点，电压为 4 V 时，甲为 0.2 A，乙为 0.5 A。甲电阻是乙电阻的几倍？","opts":["0.4 倍","2.5 倍","1.5 倍"],"key":1,"why":"同一电压下，电流越小，电阻越大。甲阻值为 20 Ω，乙为 8 Ω，20÷8＝2.5。","skill":"电流图线斜率"},
+    {"stem":"模拟器中，电源为 9 V，30 Ω 的定值电阻和变阻器串联。要让定值电阻两端电压稳定在 6 V，变阻器接入的阻值应为多少？","opts":["45 Ω","60 Ω","15 Ω"],"key":2,"why":"电流为 6÷30＝0.2 A。变阻器分得 3 V，接入的阻值为 3÷0.2＝15 Ω。","skill":"电压控制反推"}
+  ]],
+  p18: [[
+    {"stem":"计量记录中的 1 度电，换成焦耳应写成多少？","opts":["3.6×10³ J","3.6×10⁶ J","1.0×10³ J"],"key":1,"why":"1 度电是 1 kW·h。1 000 W 乘 3 600 s，得到 3 600 000 J。","skill":"电能单位"},
+    {"stem":"灯泡标有“6 V  3 W”。要直接用 3 W 计算这盏灯工作的耗电量，还需确认哪一项？","opts":["灯泡始终在额定电压下正常发光","灯泡接在电路中","灯泡和其他灯的颜色相同"],"key":0,"why":"铭牌上的功率对应额定工作状态。仅知道接入电路，不能确定实际功率。","skill":"额定功率条件"},
+    {"stem":"模拟实验要探究电流大小对电热的影响。除通电时间相同外，还应怎样安排？","opts":["阻值不同，电流相同","阻值和电流都不同","阻值相同，电流不同"],"key":2,"why":"电热与电流、阻值和时间有关。要单独研究电流，需固定阻值和时间。","skill":"焦耳热控制变量"},
+    {"stem":"电扇正常转动并向外吹风。电能表记录了风扇消耗的总电能。能否把它全部算作电机线圈产生的热量？","opts":["能，因为有电流通过","能，因为叶片匀速转动","不能，还有机械能输出"],"key":2,"why":"电扇推动空气运动，消耗的电能还有一部分转化为机械能。","skill":"电功与电热"}
+  ],[
+    {"stem":"电能表标注 1 600 次/(kW·h)。只有一台设备工作，6 分钟内闪烁 80 次。该设备的平均功率是多少？","opts":["500 W","50 W","800 W"],"key":0,"why":"消耗 80÷1 600＝0.05 kW·h。6 分钟等于 0.1 h，平均功率为 0.5 kW。","skill":"电能表脉冲"},
+    {"stem":"两段阻值均为 5 Ω 的电阻丝，甲通过 0.4 A 电流共 10 s，乙通过 0.2 A 电流共 20 s。甲产生的热量是乙的几倍？","opts":["4 倍","2 倍","1 倍"],"key":1,"why":"由 Q＝I²Rt，电流加倍让热量变为四倍，但时间减半，所以甲产生的热量是乙的两倍。","skill":"电热比值"},
+    {"stem":"虚拟加热盘有两段阻值相同的发热丝。低挡只接通一段，高挡两段并联，电源电压不变。低挡为 45 W，高挡为多少？","opts":["22.5 W","90 W","180 W"],"key":1,"why":"并联后每段仍承受原电压，各消耗 45 W，总功率为 90 W。","skill":"并联功率变化"},
+    {"stem":"一台实际功率为 500 W 的加热器工作 100 s，水吸收 42 000 J 热量。把水吸热作为有用能量，效率是多少？","opts":["16%","42%","84%"],"key":2,"why":"消耗电能 500×100＝50 000 J，水吸热占 42 000÷50 000＝84%。","skill":"电热效率"},
+    {"stem":"一个纯电阻元件正常工作时电压为 12 V，5 分钟消耗 3 600 J 电能。正常工作时通过它的电流是多少？","opts":["1 A","5 A","12 A"],"key":0,"why":"5 分钟是 300 s，功率为 3 600÷300＝12 W。由 P＝UI，电流为 12÷12＝1 A。","skill":"铭牌反推"}
+  ]],
+  p19: [[
+    {"stem":"住宅配电模型中，过大的电流触发空气开关断开。它在这里起什么作用？","opts":["记录累计消耗的电能","提高电源电压","切断过大电流所在的通路"],"key":2,"why":"空气开关可在过流时切断通路。累计电能由电能表记录。","skill":"保护装置"},
+    {"stem":"照明模型中，唯一的开关能同时控制两盏并联灯。它应位于哪里？","opts":["仅在餐厅灯支路中","两灯共用的通路中","仅在玄关灯支路中"],"key":1,"why":"两盏灯都受它控制，说明两路电流都要经过它。","skill":"公共路径"},
+    {"stem":"住宅模型中风扇与灯并联。风扇停止，灯仍亮。只凭这些现象能确定什么？","opts":["共用的供电路径仍接通","风扇电机一定损坏","风扇开关一定断开"],"key":0,"why":"灯亮能排除共用路径完全断开。风扇停转有多种可能，不能直接定位到电机或开关。","skill":"故障证据"},
+    {"stem":"故障日志中，一条电阻极小的通路直接把电源两端连通，电流骤增。模型发生了什么？","opts":["短路","断路","正常工作"],"key":0,"why":"这条通路绕过了用电器，电阻很小，电流很大。断路时该路径没有电流。","skill":"短路识别"}
+  ],[
+    {"stem":"卧室灯由 S1 控制，客厅灯由 S2 控制，两灯并联，总开关闭合。上午 S1 闭、S2 断，晚上 S1 断、S2 闭。哪项与记录相符？","opts":["上午两灯都亮，晚上都灭","上午只亮客厅灯，晚上只亮卧室灯","上午只亮卧室灯，晚上只亮客厅灯"],"key":2,"why":"先看总开关，再逐段读各自的开关。两次接通的支路不同。","skill":"开关状态表"},
+    {"stem":"总开关后分两路，一路有甲灯，另一路经过开关 K 后再分到乙、丙两灯。原来三灯都亮，现只有一处断开，甲亮而乙、丙灭。断点可能在哪里？","opts":["只在乙灯处","开关 K 处","总开关处"],"key":1,"why":"断点应在乙、丙的公共路径且不影响甲，开关 K 符合。","skill":"故障位置反推"},
+    {"stem":"虚拟住宅里两台纯电阻设备并联，电源恒为 220 V。同时工作时干路为 7 A，一台停止后为 4 A。停掉的设备原来功率多大？","opts":["880 W","660 W","1 540 W"],"key":1,"why":"停止的支路原来通过 7－4＝3 A。功率为 220×3＝660 W。","skill":"干路电流记录"},
+    {"stem":"恒压电源模型中三个纯电阻支路并联，电流分别为 2 A、3 A 和 4 A。一条支路断开后干路为 5 A。哪条支路断开？","opts":["4 A 支路","2 A 支路","3 A 支路"],"key":0,"why":"原干路为 9 A，少了 4 A。其他支路电压不变，电流也不变。","skill":"负载变化"},
+    {"stem":"住宅模型电压恒为 220 V，全部负载按纯电阻处理。监控按“干路电流大于 8 A”标红。早、中、晚总功率依次为 1 320 W、1 760 W、1 980 W。何时标红？","opts":["中午和晚上","三个时段都标红","仅晚上"],"key":2,"why":"临界功率为 220×8＝1 760 W。中午恰好等于临界值，只有晚上超过它。","skill":"过载时段判断"}
+  ]],
+  p20: [[
+    {"stem":"甲、乙都是条形磁体，甲的 N 极与乙的某一端相互排斥。乙的这一端是什么极？","opts":["S 极","N 极","没有磁极"],"key":1,"why":"同名磁极互相排斥，异名磁极互相吸引。排斥可以用来判断同名磁极。","skill":"磁极相互作用"},
+    {"stem":"只看条形磁体外部的磁感线，箭头从哪一极出发，指向哪一极？","opts":["从 S 极到 N 极","同时从两极向外","从 N 极到 S 极"],"key":2,"why":"磁体外部的磁感线从北极出来，进入南极。注意限定了磁体外部。","skill":"磁感线方向"},
+    {"stem":"一段导体在磁场中切割磁感线，回路中有一处断开。为什么此时回路中没有持续的感应电流？","opts":["电路未闭合","导体没有运动","缺少供电的电池"],"key":0,"why":"导体虽在切割磁感线，但回路未闭合。产生感应电流不要求另有电池供电。","skill":"感应电流条件"},
+    {"stem":"继电器的线圈通电后吸引衔铁，触点闭合使另一个电源供电的灯亮。什么部件直接改变灯所在通路的通断？","opts":["控制线圈的铁芯","触点","控制电路的电源"],"key":1,"why":"控制线圈产生磁性带动衔铁，工作电路中的触点决定灯的通断。","skill":"继电器分路"}
+  ],[
+    {"stem":"滑块左端为 S 极，右端为 N 极。滑块左边的电磁铁靠近它的一端为 N 极。只考虑两相邻磁极间的作用，滑块从静止开始向哪边运动？","opts":["向左","向右","保持静止"],"key":0,"why":"滑块左端的 S 极与左边的 N 极相吸，滑块趋向左边的电磁铁。","skill":"磁极与运动"},
+    {"stem":"同一电磁铁吸引相同铁钉。电流为 0.1、0.2、0.3 A 时，吸起数量为 3、7、10 枚。其他条件相同。哪项结论有数据支持？","opts":["吸起数量严格与电流成正比","匝数增加使吸起数量增加","在这些测量点，电流越大吸起数量越多"],"key":2,"why":"电流由 0.1 A 加倍到 0.2 A，数量没有正好加倍。实验也没有改变匝数。","skill":"电磁铁数据解释"},
+    {"stem":"磁场中一段通电直导线原来受力向上。保持位置不变，同时反转电流和磁场方向，受力方向怎样变化？","opts":["仍向上","变为向下","受力一定消失"],"key":0,"why":"单独反转其中一个方向，受力会反转。两个方向都反转，受力方向恢复原样。","skill":"受力方向叠加"},
+    {"stem":"手摇发电机中，外力输入 50 J 机械能，产生 36 J 电能，其余转化为内能。发电机效率是多少？","opts":["28%","约 139%","72%"],"key":2,"why":"输入是机械能，有用输出是电能。36÷50＝72%，另有 28% 对应损耗。","skill":"发电机能量账"},
+    {"stem":"从螺线管左端看，线圈中的电流逆时针绕行。忽略其他磁场，小磁针在左端外侧轴线上静止。磁针 N 极朝哪边？","opts":["向右，指向螺线管","向左，远离螺线管","垂直于轴线"],"key":1,"why":"按安培定则，从左端看电流逆时针，左端为 N 极。外部磁场由 N 极向外，磁针 N 极指向左方。","skill":"线圈磁极反推"}
+  ]],
+  p21: [[
+    {"stem":"光纤示意图中，光在内芯边界多次改变方向，却一直留在内芯中向前传播。这主要利用了什么现象？","opts":["光的反射","光的色散","光沿任意曲线自行转弯"],"key":0,"why":"光可在内芯与包层的界面发生全反射，经过多次反射沿光纤传送。","skill":"光纤传输"},
+    {"stem":"广播接收器的频率标尺以 MHz 为单位。电台给出的频率为 9.6×10⁷ Hz，应在标尺上找哪个数？","opts":["9.6","96","960"],"key":1,"why":"1 MHz＝10⁶ Hz。将 9.6×10⁷ 除以 10⁶，得到 96。","skill":"频率换算"},
+    {"stem":"两组频率不同的无线电波都在真空中传播。哪项相同？","opts":["波长","振动周期","传播速度"],"key":2,"why":"真空中电磁波的传播速度相同。频率不同，波长和周期随之不同。","skill":"波速条件"},
+    {"stem":"一条无线指令从发出到设备开始动作共用 9 毫秒，其中设备处理用时 7 毫秒，没有其他延迟。求无线电波的单程传播时间，取哪个值？","opts":["9 毫秒","1 毫秒","2 毫秒"],"key":2,"why":"总时间中要扣掉设备处理时间。这里只有单向指令，不用再折半。","skill":"传播时间与延迟"}
+  ],[
+    {"stem":"接收器手册将 30～300 MHz 标作甲段，300～3 000 MHz 标作乙段，3～30 GHz 标作丙段。2.4 GHz 的信号属于哪一段？","opts":["甲段","乙段","丙段"],"key":1,"why":"2.4 GHz＝2 400 MHz，在 300～3 000 MHz 之间。先统一单位再查区间。","skill":"频段查表"},
+    {"stem":"真空中某电磁波波长为 2.5 m，传播速度为 3.0×10⁸ m/s。用波速等于频率乘波长求频率，结果是多少？","opts":["1.2×10⁸ Hz","7.5×10⁸ Hz","1.2×10⁶ Hz"],"key":0,"why":"频率等于波速除以波长，3.0×10⁸÷2.5＝1.2×10⁸ Hz。","skill":"波长反推频率"},
+    {"stem":"料仓顶部探头距仓底 15 m。脉冲竖直发出，到物料表面反射后返回，共用 60 纳秒。每纳秒传播 0.30 m，物料表面离仓底多高？","opts":["9 m","6 m","18 m"],"key":1,"why":"探头到物料表面是 60×0.30÷2＝9 m。题目求从仓底起的高度，要用 15－9。","skill":"雷达高度反推"},
+    {"stem":"信号沿长 120 km 的光纤从甲站发往乙站，实际传播速度为 2×10⁵ km/s。忽略设备延迟，单程需要多少毫秒？","opts":["0.4 毫秒","1.2 毫秒","0.6 毫秒"],"key":2,"why":"使用光纤中给出的实际波速。120÷200 000＝0.0006 s，换算成毫秒是 0.6。","skill":"光纤传播时间"},
+    {"stem":"桥上固定探头向下发射脉冲。水面平静，两次测量的往返时间从 80 纳秒缩短到 70 纳秒，波速为 0.30 m/纳秒。水面怎样变化？","opts":["上升 1.5 m","下降 1.5 m","上升 3 m"],"key":0,"why":"往返少用 10 纳秒，单程距离减少 10×0.30÷2＝1.5 m。探头不动，水面向上靠近。","skill":"回波变化判断"}
+  ]],
+  p22: [[
+    {"stem":"下列哪种能源通常需要把其他形式的能转化后获得，属于二次能源？","opts":["电能","天然气","风能"],"key":0,"why":"电能通常由其他能源转化获得。天然气和风能可以直接从自然界获取。","skill":"一次与二次能源"},
+    {"stem":"同一屋顶有光伏板和太阳能集热器。哪种装置工作时能把太阳能直接转化为电能？","opts":["集热器中的水管","储存热水的保温罐","光伏板"],"key":2,"why":"光伏板将太阳能转化为电能。集热器主要让水等物质的内能增加。","skill":"太阳能利用路径"},
+    {"stem":"科普展板描述“两个较轻的原子核结合成较重的原子核并释放能量”。这属于哪类过程？","opts":["核裂变","核聚变","化学燃烧"],"key":1,"why":"较轻原子核结合对应聚变。裂变是较重的原子核分裂为较轻的原子核。","skill":"核能辨析"},
+    {"stem":"资料员要挑出一种既可再生、又主要由太阳辐射造成地表受热不均而形成的能源。哪种符合？","opts":["煤炭","风能","潮汐能"],"key":1,"why":"地表受热不均会引起空气流动。煤炭不可再生，潮汐主要与月球、太阳的引力有关。","skill":"能源双条件"}
+  ],[
+    {"stem":"某小风机从 8 时到 10 时的实际功率为 1.5 kW，从 10 时到 13 时为 0.6 kW，其余时间停机。当天一共发电多少？","opts":["4.8 kW·h","2.1 kW·h","7.5 kW·h"],"key":0,"why":"各段功率乘各自的时长，再相加。1.5×2＋0.6×3＝4.8 kW·h。","skill":"发电功率曲线"},
+    {"stem":"基地电池可供出 3.6 kW·h 电能，要求保留初始可供电量的 25% 不用。其余全部供给总功率恒为 150 W 的设备，可持续多久？","opts":["24 h","6 h","18 h"],"key":2,"why":"可使用 3.6×75%＝2.7 kW·h。设备功率为 0.15 kW，工作时间为 2.7÷0.15＝18 h。","skill":"储能余量"},
+    {"stem":"某天光伏板接收的太阳辐射能为 36 MJ，输出电能为 2 kW·h。已知 1 kW·h＝3.6 MJ，转换效率是多少？","opts":["约 5.6%","50%","20%"],"key":2,"why":"输出电能换算为 2×3.6＝7.2 MJ。效率为 7.2÷36＝20%。","skill":"光伏效率"},
+    {"stem":"阅览室一周总用电量为 100 kW·h，其中照明占 40%。若照明耗电减少四分之一，其余不变，全室一周总用电量下降百分之几？","opts":["10%","25%","40%"],"key":0,"why":"照明原用电 40 kW·h，减少 10 kW·h。以全室原总量 100 kW·h 为基数，下降 10%。","skill":"节电方案反推"},
+    {"stem":"一天内光伏只在白天供电，共发 30 kW·h。白天需 18 kW·h，夜间需 12 kW·h。系统不能储能，也没有其他电源。哪项判断正确？","opts":["白天和夜间都够用","总量相等，夜间仍缺 12 kW·h","夜间只缺 6 kW·h"],"key":1,"why":"发电与用电的时段不同。白天的富余电量无法留到夜间，夜间需求全部缺口为 12 kW·h。","skill":"供需时段判断"}
+  ]]
+};
+
+;
+// 九年级化学拓展题。题内数值、观察记录及模型均为原创练习数据。
+// 每组前半为条件辨析，后半为独立挑战。解析不依赖选项顺序。
+const DEEP_CHEM = {
+  c1: [[
+    {skill:'现象与结论',stem:'展柜记录中，哪句话只描述能直接看到的现象，没有推断物质的身份？',opts:['表面生成了一种盐','杯底出现白色固体','溶液里的糖消失了，变成了水'],key:1,why:'位置、颜色和状态能直接记录。白色固体究竟是什么，还需要其他证据。'},
+    {skill:'变化与性质',stem:'小组要摘录一条已经发生的化学变化。哪张卡合适？',opts:['木材容易燃烧','木板有一定硬度','木桩在泥中腐烂了'],key:2,why:'腐烂时有新物质生成。“容易燃烧”描述可能表现出的性质，“硬度”也是性质。'},
+    {skill:'控制变量',stem:'两种纸宽度相同，吸水高度不同。记录显示甲观察了1分钟，乙观察了3分钟。要比较相同时间内的吸水高度，缺哪项条件？',opts:['观察时长相同','最后高度相同','纸的品种相同'],key:0,why:'要比较的因素是纸的品种，高度是结果。时间不同也可能造成高度不同。'}
+  ],[
+    {skill:'分段辨变化',stem:'陶艺记录分三段。甲把湿泥捏成杯，乙烧制时检测到新的矿物成分，丙把成品磨平。哪一段有发生化学变化的直接证据？',opts:['甲','乙','丙'],key:1,why:'乙出现新的矿物成分。捏成杯和磨平只能说明外形改变。'},
+    {skill:'证据边界',stem:'两种外观相同的白色粉末，报告称都能溶于水。仅凭这些信息，哪项结论可靠？',opts:['两者一定是同一种物质','两者一定是不同物质','两者有相同的外观特征，身份仍待核实'],key:2,why:'不同物质也可能同为白色且能溶于水。只有这些共同特征，不能确认身份。'},
+    {skill:'重复测量',stem:'相同条件下，三次测得某物体质量为12.1、12.0、21.1克。原始表中末次数字有涂改。怎样处理最有依据？',opts:['保留记录，核对原始数据并复测','把21.1直接写成12.1','只挑最小值当结果'],key:0,why:'偏离较大的读数值得复核，但不能凭猜测改动数据，也不能随意挑单次读数。'},
+    {skill:'比较反应快慢',stem:'虚拟记录显示，起始条件除温度外完全相同。甲产生30毫升气体用60秒，乙产生同体积用40秒。只比较这段的平均产气速度，结果怎样？',opts:['甲是乙的1.5倍','乙是甲的1.5倍','两者相同'],key:1,why:'平均速度用体积除以时间。甲每秒0.5毫升，乙每秒0.75毫升，乙是甲的1.5倍。'}
+  ]],
+  c2: [[
+    {skill:'空气微观图',stem:'同温同压下，用100个分子近似表示空气中的氮气和氧气，忽略其他成分。哪组最接近实际组成？',opts:['氮分子约79个，氧分子约21个','氮分子约21个，氧分子约79个','两种各约50个'],key:0,why:'空气中氮气约占78%，氧气约占21%。只在这两者间分配，氮分子约占78÷99，接近79%。'},
+    {skill:'性质与用途',stem:'某食品包装要求填充的气体在常温下不易与食品成分反应。选用氮气主要看中什么？',opts:['无色','难溶于水','常温下化学性质较稳定'],key:2,why:'要减少包装内的化学反应，关键要看气体的化学性质。颜色不能说明反应难易。'},
+    {skill:'助燃与可燃',stem:'资料说氧气能支持许多物质燃烧。哪句改写保留了原意？',opts:['氧气本身就是燃料','氧气具有助燃性','任何物质在氧气中都能燃烧'],key:1,why:'支持别的物质燃烧叫助燃。不能把“支持燃烧”改成“自身可燃”，也不能把许多改成全部。'}
+  ],[
+    {skill:'混合物与纯净物',stem:'三个透明模型中，甲只有O₂分子，乙只有O₃分子，丙同时有O₂和O₃分子。哪一个表示混合物？',opts:['甲','乙','丙'],key:2,why:'氧气与臭氧都只含氧元素，却是不同物质。丙同时含两种物质。'},
+    {skill:'空气质量读表',stem:'两个季度监测天数相同。某站细颗粒物平均浓度由每立方米30微克降至24微克。以原值为基准，下降了百分之几？',opts:['20%','25%','6%'],key:0,why:'减少6微克每立方米，降幅要除以原值30。6÷30＝20%，不能用新值作分母。'},
+    {skill:'稀释后体积分数',stem:'在同温同压的气体模型里，原有400毫升空气，氧气按体积占21%。额外计入100毫升纯氮气，气体总体积按相加计算。氧气现在占多少？',opts:['21%','16.8%','26.25%'],key:1,why:'氧气还是400×21%＝84毫升。总量变成500毫升，84÷500＝16.8%。'},
+    {skill:'催化剂证据',stem:'资料表明物质X改变了反应速率，反应前后回收的X质量相同。要按催化剂的定义作判断，还应确认什么？',opts:['X与反应物颜色相同','反应前后X的化学性质不变','X使产物的最终质量一定变大'],key:1,why:'催化剂改变反应速率，反应前后自身的质量和化学性质不变。只核对质量还不充分。'}
+  ]],
+  c3: [[
+    {skill:'元素周期表',stem:'元素卡上印有“14、Si、硅、28.09”，其中14是原子序数。能直接确定一个硅原子有多少个质子？',opts:['28个','28.09个','14个'],key:2,why:'原子序数等于质子数。28.09是相对原子质量，不能拿来数质子。'},
+    {skill:'元素符号书写',stem:'校刊要写钴元素的符号。资料给出字母依次为c和o。哪种大小写正确？',opts:['Co','CO','co'],key:0,why:'两个字母组成的元素符号首字母大写、第二个小写。CO表示一氧化碳。'},
+    {skill:'分子运动',stem:'在没有明显气流的房间里，远处也能闻到花香。模型中哪种解释直接对应这种扩散现象？',opts:['香味分子不断变大','香味分子不断运动','空气分子全部变成香味分子'],key:1,why:'分子不断运动，可以逐渐分散到更远的地方。气味传开不要求分子变大或变成另一种分子。'}
+  ],[
+    {skill:'离子反推原子序数',stem:'一张单原子离子卡写着“带3个单位正电荷，有10个电子”。该元素在周期表中的原子序数是多少？',opts:['7','10','13'],key:2,why:'带3个单位正电荷说明质子比电子多3个。10＋3＝13，原子序数就是13。'},
+    {skill:'粒子间隔',stem:'同样数目的气体分子被画在两个模型框里。相同温度下，乙框的体积只有甲框的一半，分子没有发生变化。乙框应怎样画？',opts:['分子大小不变，平均间隔更小','每个分子缩小一半','分子个数减半'],key:0,why:'体积减小而粒子数不变，粒子排列更紧密。不能把气体体积变化画成分子大小变化。'},
+    {skill:'相对质量比较',stem:'甲、乙两种原子的相对原子质量分别取24和16。若两组原子的总质量相等，甲与乙的原子个数比是多少？',opts:['3∶2','2∶3','1∶1'],key:1,why:'2个甲的相对质量合计48，3个乙也合计48。单个原子较重，相同总质量下个数较少。'},
+    {skill:'电子层与电荷',stem:'某原子核内有17个质子，核外三层电子依次为2、8、7个。若最外层变成8个，其他各层和原子核未变，所得粒子怎样带电？',opts:['带1个单位负电荷','不带电','带1个单位正电荷'],key:0,why:'电子变成2＋8＋8＝18个，比17个质子多1个，所以带1个单位负电荷。'}
+  ]],
+  c4: [[
+    {skill:'水资源读表',stem:'某区用水总量增加，农业用水占比下降。只凭这两条变化，能否确定农业用水量减少？',opts:['一定减少','一定增加','还需比较两期总量与占比的乘积'],key:2,why:'实际用量＝总量×占比。两个因素一升一降，只看变化方向无法确定乘积怎样变。'},
+    {skill:'水质指标',stem:'报告只测了浊度，数值越小表示水越清。处理后浊度从60降到12。哪种表述有证据支持？',opts:['水中已没有溶解物','水比原来清澈','水已经成为纯净物'],key:1,why:'浊度下降支持清澈度提高。没有检测溶解物的种类和含量，无法据此判断是否纯净。'},
+    {skill:'宏观与微观',stem:'题签要求从微观角度描述“一个水分子的构成”。哪种说法符合要求？',opts:['含2个氢原子和1个氧原子','由氢元素和氧元素组成','含1个氢分子和1个氧原子'],key:0,why:'一个分子由原子构成。用元素描述的是物质组成，水分子内部也没有完整的氢分子。'}
+  ],[
+    {skill:'化合价反推',stem:'化合物X₂O₃中氧为−2价。若X在另一种化合物中保持相同价态，且只与−1价的氯结合，化学式应是什么？',opts:['X₂Cl₃','XCl₃','X₃Cl'],key:1,why:'3个氧合计−6，2个X合计＋6，每个X为＋3价。一个X需要配三个−1价的氯。'},
+    {skill:'元素质量比',stem:'葡萄糖的化学式是C₆H₁₂O₆，C、H、O的相对原子质量取12、1、16。碳元素和氢元素的质量比是多少？',opts:['6∶1','1∶2','12∶1'],key:0,why:'碳的质量份数为6×12＝72，氢为12×1＝12。72∶12＝6∶1，不能只比下标。'},
+    {skill:'元素质量分数',stem:'某纯净物的化学式是H₂O₂。氢、氧的相对原子质量取1、16。其中氧元素的质量分数最接近多少？',opts:['50.0%','88.9%','94.1%'],key:2,why:'相对分子质量为2＋32＝34，氧占32份。32÷34约为94.1%，式中有两个氧原子。'},
+    {skill:'用水量反推',stem:'城市用水档案显示，去年总用水500万立方米，生活用水占30%。今年生活用水量不变，占比降到25%。今年总用水多少？',opts:['375万立方米','600万立方米','525万立方米'],key:1,why:'生活用水一直是500×30%＝150万立方米。它占今年的四分之一，总量为150÷25%＝600万立方米。'}
+  ]],
+  c5: [[
+    {skill:'质量守恒的范围',stem:'反应图中有气体离开容器。记录员只统计容器内剩余的固体和液体，发现质量减少。查验质量守恒时还要计入哪部分？',opts:['反应持续时间','离开容器的气体质量','空容器的容积'],key:1,why:'生成的气体即使离开容器，仍然有质量。比较反应前后时，要把进入和离开统计范围的物质都算清。'},
+    {skill:'分子数比',stem:'模型反应3A＋B → 2C中，A、B、C代表三种分子。系数3∶1∶2直接表示什么？',opts:['参加反应和生成的分子个数比','三种物质的质量比','每个分子中的原子个数比'],key:0,why:'系数表示反应时各分子按怎样的个数比配合。求质量比还要考虑每种分子的相对质量。'},
+    {skill:'实际参加的质量',stem:'记录写着“甲原有25克，反应结束后还剩7克”。把甲的质量代入反应物与生成物的质量比，应使用哪个数？',opts:['25克','7克','18克'],key:2,why:'只有发生变化的部分参加了反应。25－7＝18克，剩下的7克不参与这次比例计算。'}
+  ],[
+    {skill:'反推分子组成',stem:'用字母代指原子。模型2XY₂ → 2XY＋Z恰好配平，Z代表一个分子。Z的组成是什么？',opts:['X₂','Y₂','XY₂'],key:1,why:'左边有2个X、4个Y，两个XY用完2个X和2个Y。剩下的2个Y组成一个Y₂。'},
+    {skill:'反应质量比',stem:'模型反应2A＋B → C中，A、B的相对分子质量分别为10和30。若有12克A恰好全部反应，需要B多少克？',opts:['18克','36克','6克'],key:0,why:'参加反应的A和B质量比为（2×10）∶30＝2∶3。12克A对应18克B。'},
+    {skill:'守恒反推初始量',stem:'密闭模型内甲分解成乙和丙。反应前已经有4克乙，没有丙。反应后剩3克甲、10克乙和5克丙。反应前甲有多少克？',opts:['11克','18克','14克'],key:2,why:'反应后总质量18克。反应前原有4克乙，所以甲原有18－4＝14克。11克是消耗量。'},
+    {skill:'按比例找限量',stem:'模型中每3个甲分子和2个乙分子恰好生成2个丙分子。现有甲10个、乙8个，最多生成多少个丙分子？',opts:['6个','8个','10个'],key:0,why:'甲只够3组，乙够4组。按较少的3组计算，每组生成2个丙，共6个。'}
+  ]],
+  c6: [[
+    {skill:'碳单质的用途',stem:'一块石墨既能导电，又很软。制作电极需要让电流通过，直接用到哪条性质？',opts:['质地软','颜色深','能导电'],key:2,why:'用途的要求是通过电流，应对应导电性。材料拥有的其他性质未必与该用途有关。'},
+    {skill:'辨认氧化物',stem:'下列三种含碳物质中，哪一种属于氧化物？',opts:['CO₂','CaCO₃','CH₄'],key:0,why:'氧化物只含两种元素，其中一种是氧。碳酸钙有三种元素，甲烷不含氧。'},
+    {skill:'碳循环边界',stem:'展板已列出这片林地全年吸收的二氧化碳总量。要判断该年是否有净吸收，还需核对什么？',opts:['去年树木的平均高度','同一年林地向外释放的二氧化碳总量','林地的道路长度'],key:1,why:'净吸收要在同一范围、同一时段比较吸收量和释放量。只知道有吸收还不够。'}
+  ],[
+    {skill:'碳元素化合价',stem:'氧通常为−2价，钙为＋2价。下列物质中，哪一组里的碳元素化合价相同？',opts:['CO与CO₂','金刚石与CO','CO₂与CaCO₃'],key:2,why:'CO₂中的碳为＋4价。CaCO₃中钙为＋2价，三个氧共−6价，碳也为＋4价。单质碳为0价。'},
+    {skill:'含碳质量比较',stem:'甲、乙分别代表28克CO和44克CO₂。C、O的相对原子质量取12、16。两份物质中碳元素的质量怎样比较？',opts:['甲多','两份相同','乙多'],key:1,why:'甲含碳28×12÷28＝12克，乙含碳44×12÷44＝12克。总质量大不代表其中的碳更多。'},
+    {skill:'捕集量与净减排',stem:'某模型原本直接排放100吨二氧化碳。新方案捕集了其中35吨并永久封存，额外耗电又带来8吨排放。其他条件不变，净减排多少？',opts:['27吨','35吨','43吨'],key:0,why:'捕集减少35吨，额外耗电增加8吨。净减排35－8＝27吨，不能只报捕集量。'},
+    {skill:'吸附量比较',stem:'同种气体在相同条件下，甲样品2克吸附了30毫克，乙样品5克吸附了60毫克。按每克样品吸附量比较，哪个更高？',opts:['乙更高','一样高','甲更高'],key:2,why:'甲每克吸附15毫克，乙每克吸附12毫克。样品质量不同，需先换成每克的吸附量。'}
+  ]],
+  c7: [[
+    {skill:'缓慢氧化',stem:'资料卡记录“铁制品长期接触潮湿空气，逐渐生成铁锈，没有明显发光”。哪项归类合理？',opts:['缓慢氧化','剧烈燃烧','单纯形状变化'],key:0,why:'铁与环境中的氧气等发生缓慢的化学反应，形成新物质。氧化反应不一定伴随明显的火焰。'},
+    {skill:'能源分类',stem:'展板把天然气标成可再生能源，理由是名称中有“天然”。应根据什么纠正这项判断？',opts:['运输时的颜色','使用时有没有声音','能否在较短时期内通过自然过程得到补充'],key:2,why:'天然气是化石能源，形成需要很长时间。天然存在与能够快速再生是两件事。'},
+    {skill:'有效能量',stem:'供热档案只写了两种燃料每千克完全燃烧放出的热量。若比较每千克实际送入房间的热量，还缺哪项数据？',opts:['燃料包装大小','各系统的热量利用率','燃料价格'],key:1,why:'实际送出的热量只占放热量的一部分。利用率不同，放热多的系统未必送入房间的热量更多。'}
+  ],[
+    {skill:'燃烧条件推断',stem:'虚拟记录中，同种可燃物分三组。甲、乙都有足量氧气，甲达到着火点，乙未达到。丙和甲同温但无氧。其余条件相同。研究温度的影响，应比较哪两组？',opts:['甲与丙','乙与丙','甲与乙'],key:2,why:'甲、乙的氧气条件相同，只有温度条件不同。乙与丙同时改了温度和氧气。'},
+    {skill:'能源结构计算',stem:'校园模型年用电量不变。过去风电占15%、光伏占20%，现在风电占22%、光伏占28%。两者合计占比上升了多少个百分点？',opts:['15个百分点','50个百分点','35个百分点'],key:0,why:'合计占比由35%升到50%。把两个百分数相减得到15个百分点。'},
+    {skill:'按同等供热比较',stem:'模型中甲每千克放热40兆焦，利用率50%。乙每千克放热30兆焦，利用率80%。都要提供120兆焦有效热量，哪项正确？',opts:['甲少用1千克','乙少用1千克','两者用量相同'],key:1,why:'甲每千克提供20兆焦，需6千克。乙每千克提供24兆焦，需5千克。乙少用1千克。'},
+    {skill:'比较排放强度',stem:'甲站供电200千瓦时，直接排放二氧化碳120千克。乙站供电300千瓦时，直接排放150千克。按每千瓦时计算，哪项正确？',opts:['甲少0.1千克','乙少30千克','乙少0.1千克'],key:2,why:'甲每千瓦时排放0.6千克，乙为0.5千克。乙总量较高，但每千瓦时少0.1千克。'}
+  ]],
+  c8: [[
+    {skill:'合金的分类',stem:'一枚纪念章由铜和镍熔合制成，整体具有金属特性。按材料类别和物质类别分别判断，它属于什么？',opts:['金属材料、纯净物','金属材料、混合物','合成高分子材料、混合物'],key:1,why:'铜镍合金属于金属材料，里面含有不止一种物质。外观均一也可以是混合物。'},
+    {skill:'金属延展性',stem:'模型设计要把金属制成很细的长丝。筛选材料时，哪项数据与这个要求最直接相关？',opts:['拉伸成细丝的能力','表面反光程度','颜色深浅'],key:0,why:'金属能拉成细丝体现延性，能压成薄片体现展性。反光和颜色不能说明能否拉丝。'},
+    {skill:'金属活动性',stem:'模拟档案显示，金属X能把铜从硫酸铜溶液中置换出来。题设中X不与水反应。只凭这条记录能确定什么？',opts:['X的活动性弱于铜','X一定是铁','X的活动性强于铜'],key:2,why:'能从铜盐溶液中置换出铜，说明X比铜活泼。满足这个条件的金属不止一种。'}
+  ],[
+    {skill:'矿石含量反推',stem:'某批矿石含氧化铁75%，氧化铁中铁元素占70%，杂质不含铁。若铁元素全部进入产品，要得到105吨纯铁，理论上需要多少矿石？',opts:['200吨','150吨','140吨'],key:0,why:'矿石中铁占75%×70%＝52.5%。105÷52.5%＝200吨，两个百分数都要用。'},
+    {skill:'合金组成反推',stem:'一份铜锡合金只含铜和锡，锡占总质量的20%，其中铜有240克。锡的质量是多少？',opts:['48克','60克','300克'],key:1,why:'铜占80%，总质量为240÷80%＝300克，锡为60克。不能把铜的质量当成合金总质量。'},
+    {skill:'活动性排序',stem:'假设三种金属都不与水反应。模拟中，甲能从乙的可溶性盐中置换出乙，丙能从甲的可溶性盐中置换出甲。活动性从强到弱怎么排？',opts:['甲、乙、丙','乙、甲、丙','丙、甲、乙'],key:2,why:'甲比乙活泼，丙又比甲活泼。把两条相对关系连起来，就能得到完整顺序。'},
+    {skill:'防护效果读表',stem:'同种铁件在相同环境中放置相同时间。甲组有防护层，40件中4件生锈。乙组无防护层，30件中6件生锈。只看这批记录，哪项有依据？',opts:['甲组生锈比例低10个百分点','甲组绝不会生锈','甲组生锈比例低2个百分点'],key:0,why:'甲、乙两组生锈比例分别为10%和20%，相差10个百分点。件数相差2件不等于比例差2个百分点。'}
+  ]],
+  c9: [[
+    {skill:'溶液的均一性',stem:'一瓶静置后仍然均一的糖水，上半部分和下半部分温度相同，没有蒸发或析出。两部分糖的质量分数怎样比较？',opts:['下半部分更大','上半部分更大','两部分相等'],key:2,why:'溶液具有均一性。只要仍是同一份均匀溶液，各处的组成比例就相同。'},
+    {skill:'饱和判断',stem:'记录写着“一份糖水里看不到未溶的糖”。要判断它是否刚好饱和，最需要补充哪条信息？',opts:['同温下这份糖水还能否继续溶解糖','杯子的颜色','糖水放在桌子哪一侧'],key:0,why:'刚好达到溶解限度时也可能没有剩余固体。温度一定时，能否继续溶解同种溶质才是判据。'},
+    {skill:'粗盐提纯',stem:'工艺示意图中，盐水含有未溶泥沙和已溶解的其他盐。流程只经过普通过滤。哪项说法有依据？',opts:['滤液中只剩纯水','能除去泥沙，已溶解的其他盐仍可能存在','所有杂质都已除尽'],key:1,why:'普通过滤适合分离不溶性固体和液体。已经溶解的盐会随滤液通过。'}
+  ],[
+    {skill:'溶质与溶剂之比',stem:'一种只有糖和水的糖水中，糖的质量分数为12%。糖与水的质量比是多少？',opts:['3∶25','3∶22','22∶3'],key:1,why:'按100克糖水算，糖12克、水88克。12∶88＝3∶22，100克是溶液的质量。'},
+    {skill:'饱和溶液反推',stem:'某温度下固体X的溶解度为40克。该温度下，210克X的饱和水溶液中含多少克水？',opts:['84克','126克','150克'],key:2,why:'100克水与40克X组成140克饱和溶液。210克是它的1.5倍，水为150克。'},
+    {skill:'稀释反推加水量',stem:'模拟账本中，120克质量分数为15%的糖水只因水量增加变为10%，糖没有损失。增加了多少克水？',opts:['60克','180克','6克'],key:0,why:'糖有18克。新溶液总质量为18÷10%＝180克，增加的水只有180－120＝60克。'},
+    {skill:'结晶后质量分数',stem:'某温度下，100克水最多溶解25克X。现有100克水和40克X，达到平衡后仍有固体剩余。液体部分的溶质质量分数是多少？',opts:['25%','20%','40%'],key:1,why:'只有25克X进入溶液，余下15克不计。溶液质量125克，25÷125＝20%。'}
+  ]],
+  c10: [[
+    {skill:'酸碱性与物质类别',stem:'25℃时，某盐的水溶液pH为5。根据这条记录，下列哪种说法成立？',opts:['盐溶液可以显酸性','该盐一定属于酸','所有盐溶液都显酸性'],key:0,why:'pH为5说明该溶液显酸性。溶液的酸碱性与溶质所属类别要分开判断，单个例子也不能代表全部盐。'},
+    {skill:'中和的微观实质',stem:'盐酸与氢氧化钠溶液的中和模型中，Na⁺和Cl⁻只作旁观离子。哪两种离子直接结合成水分子？',opts:['Na⁺与Cl⁻','Na⁺与OH⁻','H⁺与OH⁻'],key:2,why:'酸中的氢离子和碱中的氢氧根离子结合生成水。钠离子和氯离子仍分散在溶液里。'},
+    {skill:'盐的组成',stem:'标本卡只给出组成离子。哪组离子对应的物质是硫酸钠？',opts:['Na⁺和Cl⁻','Na⁺和SO₄²⁻','Ca²⁺和SO₄²⁻'],key:1,why:'“钠”对应钠离子，“硫酸”在盐名中对应硫酸根。两种离子都要核对。'}
+  ],[
+    {skill:'酸碱性逆推',stem:'25℃时，甲的pH比乙大3，乙的pH为5。哪项判断正确？',opts:['甲、乙都呈酸性','甲呈中性，乙呈酸性','甲呈碱性，乙呈酸性'],key:2,why:'甲的pH为5＋3＝8，大于7。乙为5，小于7。先算读数，再和7比较。'},
+    {skill:'离子电荷配比',stem:'一种盐只含Ca²⁺和Cl⁻。一张示意图中画有8个Ca²⁺，要让两类离子的总电荷为零，应有多少个Cl⁻？',opts:['16个','8个','4个'],key:0,why:'8个钙离子总共带16个单位正电荷。每个氯离子带1个单位负电荷，需要16个。'},
+    {skill:'指示剂证据',stem:'颜色资料表写着“紫色石蕊遇酸变红、遇碱变蓝，遇中性溶液仍为紫色”。三张无色水样卡中，甲使它变红，乙使它变蓝，丙不变色。25℃时哪组pH可能依次对应甲、乙、丙？',opts:['3、7、10','4、9、7','10、4、7'],key:1,why:'甲呈酸性，pH小于7。乙呈碱性，pH大于7。丙按题给色表呈中性，pH为7。'},
+    {skill:'同离子对照',stem:'模拟档案显示，等浓度的NaCl、Na₂CO₃溶液分别呈中性和碱性。有人说“只要有钠离子，溶液就一定显碱性”。哪条记录直接反驳了这句话？',opts:['碳酸钠溶液中有钠离子','碳酸钠溶液显碱性','氯化钠溶液中有钠离子却呈中性'],key:2,why:'要反驳“只要有就一定”，找满足前提却不符合结论的例子。氯化钠溶液正是这样的反例。'}
+  ]],
+  c11: [[
+    {skill:'营养素分类',stem:'食品展将成分卡分到糖类、蛋白质、油脂三个展位。淀粉卡应放在哪里？',opts:['油脂','糖类','蛋白质'],key:1,why:'淀粉属于糖类。判断营养素类别要看物质组成，不能只凭尝起来甜不甜。'},
+    {skill:'合成材料辨认',stem:'文具盒由竹片外壳、聚乙烯内衬和铝扣组成。哪一部分使用了有机合成材料？',opts:['聚乙烯内衬','竹片外壳','铝扣'],key:0,why:'聚乙烯是合成塑料。竹片是天然材料，铝扣属于金属材料。'},
+    {skill:'源头减废',stem:'设计任务只考查“生产时少产生边角料”。哪条记录能直接证明达到目标？',opts:['旧边角料的回收车增加','成品包装换了图案','生产同样多同规格产品，边角料由8千克降至5千克'],key:2,why:'同等产出下产生的废料减少，才能直接说明源头减废。增加回收车只涉及后续处理。'}
+  ],[
+    {skill:'成分表换算',stem:'两份模拟食品标签都按每100克标注蛋白质。甲每100克含8克，一份150克。乙每100克含10克，一份100克。按一份比较，哪项正确？',opts:['甲多2克','乙多2克','两份一样多'],key:0,why:'甲一份含8×1.5＝12克，乙一份含10克。每100克的含量不能直接当成每份含量。'},
+    {skill:'循环材料损耗',stem:'工厂计划交付90千克合格材料。库存有80千克回收料，其中只有75%能转为合格材料。新料全部可用，至少还要多少千克新料？',opts:['10千克','30千克','60千克'],key:1,why:'先计算可用回收料80×75%＝60千克。订单缺90－60＝30千克，不能把全部库存都算作合格材料。'},
+    {skill:'重复使用临界值',stem:'一次性袋每只用料12克，可重复使用的袋子每只用料60克。每次运输用一个袋子，可重复使用的袋子足够耐用。只比投入的袋子材料，至少使用几次才严格更省？',opts:['4次','5次','6次'],key:2,why:'5次对应一次性袋用料60克，只能打平。6次要72克，这时重复使用才严格更省。'},
+    {skill:'节水指标比较',stem:'两厂生产相同规格的零件。甲用新水120吨生产600件，乙用新水150吨生产1000件。按每件耗用的新水量比较，哪项有证据支持？',opts:['乙每件少用0.05吨新水','甲每件少用30吨新水','乙的总用水量一定更少'],key:0,why:'甲每件用新水0.20吨，乙每件0.15吨。相差0.05吨。记录只给了新水量，不能推断全部用水量。'}
+  ]]
+};
+
+;
+const extraLab={...DEEP_PHY,...DEEP_CHEM};
+const drillSets=new Map();
+function labPool(id){
+ if(drillSets.has(id))return drillSets.get(id);
+ const pool=new Map();
+ for(const group of part(id).ids){
+  for(const [name,sets] of [['new',extraLab[group]],['alt',PATCH[group]],['base',[QUIZ[group].slice(0,1),QUIZ[group].slice(1)]]]){
+   sets.forEach((items,j)=>items.forEach((q,n)=>pool.set([group,name,j,n].join('/'),{...q,id:group,group,step:j+1})))
+  }
+ }
+ drillSets.set(id,pool);return pool
+}
+function labItems(id,sheet){
+ if(!sheet.draw)return TEST[id];
+ const pool=labPool(id);
+ return sheet.draw.map(code=>pool.get(code))
+}
+function labSheet(id){
+ const sheet={picks:Array(10).fill(-1),at:0,order:newOrder(10)};
+ if(state.first[id])sheet.draw=nextDraw(labPool(id),part(id).ids,state.last[id]);
+ return sheet
+}
+function labChoices(id,step){
+ return step===1?[...PATCH[id][0],...extraLab[id][0]]:[...QUIZ[id].slice(1),...PATCH[id][1],...extraLab[id][1]]
+}
+
+;
 // Every non-empty cell stands for one bead. Shade borders are added inside the 13×13 frames.
 const COLORS={K:['墨蓝','#182e44'],W:['奶白','#fff6d9'],Y:['柠黄','#ffce49'],R:['朱红','#ef6544'],T:['薄荷','#57dcaf'],B:['湖蓝','#4ba6e0'],P:['樱粉','#ff98ac'],D:['松绿','#188579']};
 const PRIMES={
- P1:['炉火','等量热传给等质量的两种物质，谁升温更多？',[
+ P1:['炉火','等质量的两种物质吸收相同热量，物态不变，谁升温更多？',[
  '.....R.....','.....RR....','....RYR....','..R.RYYR...','..RRRYYR.R.','.RRYRYYRRR.','.RYYYWWRYR.','.RYYWWWYYR.','.RRYYWYYRR.','..RRYYYRR..','...RRRRR...']],
  P2:['夜行闪电','电阻不变，电压变成两倍，电流怎么变？',[
  '....YYYYY..','....YWYY...','...YWYY....','..YWYY.....','.YYYYYYYYYY','YYYYYYYYYY.','....YYYYY..','...YYYY....','...YYY.....','..YY.......','..Y........']],
@@ -6930,7 +7744,7 @@ const PRIMES={
  '.......BBB.','......BWWBB','......BWWBB','..YYY.BBBB.','..YWWYKK...','..YYYWWYY..','...KKYWWY..','.BBBB.YYY..','BBWWB......','BBWWB......','.BBB.......']],
  C1:['云瓶','只看到冒气泡，能证明生成了新物质吗？',[
  '...BBBBB...','....WWW....','....WBW....','....WWW....','...WWWBW...','...WTTTW...','..WTTWWTW..','.WTTTTTDTW.','WTTWTTTDDTW','WTTTTDDDDDW','.WWWWWWWWW.']],
- C2:['水滴搭档','化学式里的下标和前面的系数，各自管什么？',[
+ C2:['水滴搭档','在 3H₂O 里，化学式里的下标和前面的系数，各自管什么？',[
  '....RRR....','...RWWRR...','..RRWRRRR..','..RRRRRRR..','..RRRRRRR..','...RRRRR...','.TTTRRRTTT.','TWWTT.TWWTT','TWTTT.TWTTT','TTTTT.TTTTT','.TTT...TTT.']],
  C3:['炭火团子','比较氧气对燃烧的影响，什么条件要相同？',[
  '....RRR....','...RYYR....','..RRYYRR...','..RYYYYRR..','.RRYYWYYR..','..RYYYYRR..','...RRRRR...','.KKKKKKKKK.','KKKKKKKKKKK','KKWPKKKPWKK','.KKKKKKKKK.']],
@@ -6950,21 +7764,121 @@ function chart(id){
  for(let r of grid)for(let ch of r)if(ch!=='.')shade[ch]=(shade[ch]||0)+1;
  return {name,ask,grid,shade}
 }
+// 三个色号取自本图。每题依次为题干（空串沿用封面）、答案下标、三组“选项与回应”。
+// 不写入存档。每颗彩豆有各自的反馈，学生可以继续尝试或换题。
+const BEAD_RECALL = {
+ A0:['BPY',
+  ['',1,['五点','instead of 后面是被替换的时间。'],['三点','at three 写明新的碰面时间。五点是原计划。'],['三点和五点','instead of 表示替换，只保留一个时间。']],
+  ['The shop closes at six instead of eight. 原来几点关门？',2,['六点','六点是新时间，题目问原来。'],['两点','相差两小时，问的是原定钟点。'],['八点','instead of eight 说明被替换的是八点。']]],
+ A1:['RWT',
+  ['',2,['能，3＋5＝8','刚好相等只会排成直线，围不出面积。'],['能，8比5长','只比两根的长短不够，要把两条短边加起来。'],['不能，两短边之和不够大','3＋5＝8，两短边之和必须严格大于8。']],
+  ['两根木条长5和8厘米。再选一根，哪根能围成三角形？',0,['4厘米','第三边要大于3又小于13，4在区间内。'],['3厘米','3＋5刚好等于8，还差一点才能围成。'],['13厘米','5＋8＝13，最长边碰到了不能取的上限。']]],
+ A2:['RBW',
+  ['',0,['不能，只能确定有人不赞成','否定“所有人都赞成”只需有一个例外。'],['能，两句都是否定','前一句允许有人赞成，后一句排除了这种可能。'],['不能，恰好一人反对','找对了否定范围，但原句没有说明反对人数。']],
+  ['“并非每份稿件都有插图。”哪项一定成立？',1,['没有一份有图','“并非每份”没有说全部无图。'],['至少一份没图','只要有一份没图，就不能说每份都有图。'],['只有一份有图','材料没有交代有图的份数。']]],
+ A3:['YBR',
+  ['',1,['5厘米','这是人到镜面的变化量，还要考虑像也在靠近。'],['10厘米','人和像从镜面两侧各靠近5厘米，间距缩短10厘米。'],['2.5厘米','已知的是人移动的距离，不是原来的物像间距。']],
+  ['小灯垂直远离固定平面镜8厘米，灯和像之间的距离怎样变？',0,['增加16厘米','小灯和像各退8厘米，间距增加16厘米。'],['增加8厘米','像也在镜后远离镜面，不能只算小灯这一边。'],['缩短16厘米','移动方向是远离，两边间距会增大。']]],
+ A4:['WKP',
+  ['',2,['兔吃鹰','箭头由食物指向取食者。兔在箭尾。'],['兔和鹰互相吃','这段只有一个方向，没表示相互捕食。'],['鹰吃兔','把“兔 → 鹰”读成“兔被鹰吃”。']],
+  ['瓢虫吃蚜虫，蚜虫吸食月季的汁液。哪一段箭头正确？',1,['瓢虫 → 蚜虫','箭头应指向吃蚜虫的瓢虫。'],['月季 → 蚜虫','月季提供食物，蚜虫是取食者。'],['月季 → 瓢虫','题中没说瓢虫直接取食月季。']]],
+ A5:['BTW',
+  ['',0,['27 ℃','24－（−3）＝27 ℃，两个月的均温分居零点两侧。'],['21 ℃','减去负数相当于加上它的相反数。'],['−27 ℃','要用最高月均温减最低月均温，别颠倒。']],
+  ['高山站最热月均温为−1 ℃，最冷月为−13 ℃，气温年较差是多少？',2,['14 ℃','两个温度都低于零，不能把绝对值相加。'],['−12 ℃','−1 ℃更高，应放在减号前面。'],['12 ℃','−1－（−13）＝12 ℃。']]],
+ A6:['YBR',
+  ['',1,['武昌起义最早，排在第一','武昌起义在1911年，倒序要从最晚的事件开始。'],['五四 → 新文化 → 武昌','倒序是1919年、1915年、1911年，从晚到早。'],['新文化 → 五四 → 武昌','新文化运动兴起于1915年，早于1919年的五四运动。']],
+  ['中共一大召开、五四运动爆发、新文化运动兴起，从早到晚排，第二件是什么？',0,['五四运动爆发','三个年份从早到晚为1915、1919、1921。'],['中共一大召开','中共一大召开于1921年，是三者中最晚的。'],['新文化运动兴起','1915年排在最前，题目问第二件。']]],
+ A7:['YTD',
+  ['',2,['三条，看转发数量','三次转发可能共用一份原文。'],['一条，只读群里评论','找对了来源数，但评论不能代替原通知。'],['一条，核对发布方的原文','追到同一份原文，还应看发布单位、日期和适用范围。']],
+  ['甲、乙转载同一份通知，丙又转发了乙的截图。三人一共提供了几份不同的原通知？',1,['三份','账号数和原通知的数量不同。'],['一份','沿转载关系追溯，三条信息都来自同一份通知。'],['两份','把转发截成图片没有增加新来源。']]],
+ P1:['RYW',
+  ['',0,['比热容小的','升温量＝吸收的热量÷（比热容×质量）。分母小，升温多。'],['比热容大的','比热容大，升高同样温度需要的热量更多。'],['升温一定相同','吸热和质量相同，比热容还可能不同。']],
+  ['两杯等质量液体吸热相同，物态不变。甲升温4 ℃，乙升温8 ℃。甲的比热容是乙的几倍？',2,['半倍','升温少，说明同质量每升高1 ℃需要更多热量。'],['一倍','若比热容相同，两杯的升温量也应相同。'],['两倍','比热容之比是升温量之比的倒数，8÷4＝2。']]],
+ P2:['YKW',
+  ['',2,['变成一半','阻值不变时，电流和电压同方向变化。'],['不变','电阻不变，电压加倍时电流也会变。'],['变成两倍','由 I＝U/R 可知，分母不变，电压加倍，电流也加倍。']],
+  ['定值电阻两端电压从6 V降到2 V，原电流为0.6 A。阻值不变，现在电流多大？',0,['0.2 A','电压变成原来的三分之一，电流也变成三分之一。'],['0.3 A','6降到2，是除以3，不是减半。'],['1.8 A','电压降低时，阻值不变的电流也减小。']]],
+ P3:['RYW',
+  ['',1,['只把瓦换成千瓦','还需要把分钟换成小时。'],['瓦换千瓦，分钟换小时','功率除以1000，分钟除以60，相乘得到千瓦时。'],['瓦不变，分钟换秒','瓦乘秒得到焦耳，题目要求千瓦时。']],
+  ['一盏灯功率20 W，亮了30分钟，用电多少千瓦时？',2,['0.6','30分钟应先换成0.5小时。'],['10','20瓦乘0.5小时得到10瓦时，还要换成千瓦时。'],['0.01','0.02千瓦乘0.5小时，得到0.01千瓦时。']]],
+ P4:['BYW',
+  ['',1,['时间再乘2','记录已含去、回两程，不要再翻倍。'],['先取往返时间的一半','去、回速度相同且路程相等时，各用一半时间。'],['直接用完整时间','乘完整时间算出的是往返总路程。']],
+  ['静止目标的雷达回波往返用时12微秒，波速每微秒300米。目标多远？',0,['1800米','单程6微秒，300×6＝1800米。'],['3600米','这是波走过的往返总路程。'],['900米','往返时间只需折半一次。']]],
+ C1:['TBW',
+  ['',2,['能，气泡就是新物质','气泡可能只是原来物质的状态改变。'],['能，气泡越多越确定','气泡数量不能说明气体身份。'],['不能，水沸腾也冒泡','气泡只是现象。还要有证据说明出现了新物质。']],
+  ['动画中液体从无色变成蓝色，未给其他信息。能否据此判定发生化学变化？',1,['能，颜色改变就够了','有色物质混入也会改变外观。'],['还要核实是否生成新物质','颜色是现象，判断变化类型要看物质种类是否改变。'],['不能，液体一定没反应','证据不足时也不能断定没有反应。']]],
+ C2:['RTW',
+  ['',0,['2指每个分子的氢原子数，3指水分子数','下标2跟在H后，每个水分子有2个氢原子。系数3管整个水分子。'],['2指分子数，3指元素种类数','下标紧跟元素符号，表示每个分子中该原子的个数。'],['两者都数元素种类','元素种类要看不同的元素符号。']],
+  ['模型里写着4CO₂。氧原子总数是多少？',1,['2个','这是一个二氧化碳分子里的氧原子数。'],['8个','4个分子，每个有2个氧原子，合计8个。'],['4个','4是分子数，每个分子里还有2个氧原子。']]],
+ C3:['YRP',
+  ['',1,['氧气条件相同，温度不同','这组改变的是温度，无法单独研究氧气。'],['材料相同且同温，均达到着火点','其余条件一致，只改变有无氧气，才能看清氧气的影响。'],['只要材料颜色相同','颜色相同不代表材料和温度条件相同。']],
+  ['模拟里同种可燃物温度都达到着火点。甲有氧，乙无氧，其余相同。两组在比较什么？',2,['着火点高低','材料相同，着火点没有改变。'],['可燃物种类','两组是同一种材料。'],['有无氧气的影响','只有氧气条件不同，正好能单独比较它的影响。']]],
+ C4:['BTW',
+  ['',2,['10 g','这是食盐的质量，题目问水量。'],['100 g','100 g是食盐与水的总质量。'],['90 g','100 g中食盐占10 g，水是剩下的90 g。']],
+  ['一瓶80 g的糖水，糖占总质量的15%。水有多少克？',0,['68克','糖有80×15%＝12克，水有80－12＝68克。'],['12克','12克是糖的质量。'],['65克','15%是比例，不能直接当作15克。']]],
+ C5:['DTW',
+  ['',1,['回收得多就一定更好','回收后可能有材料不能再用，先看实际利用量。'],['还要看总投入和实际利用量','同样回收46颗，全部可用和只用了一半，效果就不同。'],['只需看回收料颜色','颜色不能说明节约了多少材料。']],
+  ['按图数豆。薄荷豆回收后只有一半可用，松绿豆全部可用。哪种能再用的颗数多？',0,['松绿豆','松绿有29颗全能用，薄荷能用46÷2＝23颗。'],['薄荷豆','薄荷共46颗，这次只能再用其中一半。'],['两种一样多','要比的是能用的颗数，先把薄荷的总数折半。']]]
+};
+
 function diagram(id){
  const a=part(id);if(!a||!full(a))return shelf();
  const {name,ask,grid,shade}=chart(id);
  const circle=(ch)=>ch==='.'?'<span></span>':`<span data-pigment="${ch}" style="--pigment:${COLORS[ch][1]}"></span>`;
  frame(intro(a.name+' · 拼豆红包',name,btn('shelf','红包册','pill'))+wrapCard(a,'detail')+wrapAction(a)+
- `<section class="box"><div class="line"><h3>封面图纸 · 13 × 13</h3><b>${Object.values(shade).reduce((a,b)=>a+b,0)} 颗</b></div>
- <div class="pegboard" aria-label="${name} 拼豆图案">${grid.map((r,i)=>`<div class="pegs"><small>${i+1}</small>${r.map(circle).join('')}</div>`).join('')}</div>
- <p class="soft">点下方颜色，单独查看该色的位置。再点一次恢复。</p>
- <div class="palette">${Object.entries(shade).map(([c,n])=>`<button data-shade="${c}" aria-pressed="false">${circle(c)}${COLORS[c][0]}　${n}</button>`).join('')}</div></section>
- <div class="box"><h3>拼的时候，考考自己</h3><p class="note">${ask}</p><p class="soft">照着图纸拼一份实物是选做，领红包只看本阶段首卷。</p>${(a.core?linked.sheet(a)?.first:state.first[id])?btn('score:'+id+':first','回看首卷','flat'):''}</div>`);
- root.querySelectorAll('[data-shade]').forEach(b=>b.onclick=()=>{
-   const pick=b.getAttribute('aria-pressed')==='true'?'':b.dataset.shade;
-   root.querySelectorAll('[data-shade]').forEach(k=>k.setAttribute('aria-pressed',k.dataset.shade===pick));
-   root.querySelectorAll('.pegs [data-pigment]').forEach(p=>p.classList.toggle('dimmed',!!pick&&pick!==p.dataset.pigment))
- })
+ `<section class="box beadStudio" data-bead-cover="${id}">
+ <div class="line beadHeading"><h3>拼豆回想 <small>选练</small></h3><button type="button" data-bead-next>换一题 ↻</button></div>
+ <p class="beadQuestion" aria-live="polite"></p>
+ <div class="beadPair">
+   <div class="pegboard" aria-label="${name} 拼豆图案">${grid.map((r,i)=>`<div class="pegs"><small>${i+1}</small>${r.map(circle).join('')}</div>`).join('')}</div>
+   <div class="beadAnswers" role="group" aria-label="选彩豆答题"></div>
+ </div>
+ <div class="beadReply" role="status" aria-live="polite" aria-atomic="true"></div>
+ <div class="line beadSize"><b>封面图纸 · 13 × 13 · ${Object.values(shade).reduce((a,b)=>a+b,0)} 颗</b><button type="button" data-bead-zoom aria-pressed="false">放大图纸</button></div>
+ <div class="palette" role="group" aria-label="筛选拼豆颜色，不参与答题">${Object.entries(shade).map(([c,n])=>`<button type="button" data-shade="${c}" aria-pressed="false">${circle(c)}${COLORS[c][0]} ${n}颗</button>`).join('')}</div>
+ <p class="soft">色板只筛色，再点一次还原。回想和实物拼豆都可选，不影响星星和红包。</p>
+ ${(a.core?linked.sheet(a)?.first:state.first[id])?btn('score:'+id+':first','回看首卷','flat'):''}</section>`);
+ const studio=root.querySelector('.beadStudio');
+ const [colors,...cards]=BEAD_RECALL[id];
+ const answers=studio.querySelector('.beadAnswers'),reply=studio.querySelector('.beadReply');
+ const swatches=studio.querySelectorAll('[data-shade]'),pegs=studio.querySelectorAll('.pegs [data-pigment]');
+ let current=0,byAnswer=false;
+ function highlight(pick,fromAnswer=false){
+   byAnswer=fromAnswer;
+   for(const b of swatches)b.setAttribute('aria-pressed',String(b.dataset.shade===pick));
+   for(const p of pegs){
+     p.classList.toggle('dimmed',!!pick&&pick!==p.dataset.pigment);
+     p.classList.toggle('beadEcho',fromAnswer&&pick===p.dataset.pigment);
+   }
+ }
+ function showCard(){
+   const [stem,,...options]=cards[current];
+   studio.querySelector('.beadQuestion').textContent=stem||ask;
+   answers.innerHTML=options.map(([label],i)=>{
+     const c=colors[i];
+     return `<button type="button" data-bead-choice="${i}" data-bead-color="${c}" aria-pressed="false"><i style="--token:${COLORS[c][1]}"></i><span><small>${COLORS[c][0]}</small>${text(label)}</span></button>`;
+   }).join('');
+   delete reply.dataset.result;
+   reply.textContent='选一颗彩豆答题，图上会亮起同色豆。';
+   if(byAnswer)highlight('');
+ }
+ for(const b of swatches)b.onclick=()=>highlight(b.getAttribute('aria-pressed')==='true'?'':b.dataset.shade);
+ answers.onclick=e=>{
+   const chosen=e.target.closest('[data-bead-choice]');
+   if(!chosen)return;
+   const i=Number(chosen.dataset.beadChoice),c=colors[i],card=cards[current],ok=i===card[1];
+   for(const b of answers.children)b.setAttribute('aria-pressed',String(b===chosen));
+   highlight(c,true);
+   reply.dataset.result=ok?'right':'retry';
+   reply.innerHTML=`<b>${ok?'答对了':'再试试'} · ${COLORS[c][0]}${shade[c]}颗</b>　${text(card[2+i][1])}`;
+ };
+ studio.querySelector('[data-bead-next]').onclick=()=>{current=(current+1)%cards.length;showCard()};
+ const zoom=studio.querySelector('[data-bead-zoom]');
+ zoom.onclick=()=>{
+   const large=studio.classList.toggle('beadLarge');
+   zoom.setAttribute('aria-pressed',String(large));
+   zoom.textContent=large?'缩小图纸':'放大图纸';
+ };
+ showCard();
 }
 
 ;
@@ -7055,7 +7969,7 @@ const money=n=>n===100?50:n>=90?15:n>=80?10:n>=70?5:n>=60?3:0;
 const subj=id=>id.startsWith('A')&&linked?linked.subjects[+id.slice(1)]:id.toUpperCase().startsWith('P')?'物理':'化学';
 const part=id=>allArcs.find(x=>x.ids.includes(id)||x.id===id);
 const dayNumber=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)};
-const blank=()=>({receipts:{},recall:{},subject:'P',opened:{P:'P2',C:'C2'},stars:{},seeds:{},try3:{},repair:{},first:{},draft:{},last:{},current:''});
+const blank=()=>({edition:2,receipts:{},recall:{},subject:'P',opened:{P:'P2',C:'C2'},stars:{},seeds:{},try3:{},repair:{},first:{},draft:{},last:{},current:''});
 function read(snapshot){
  try{
  const data=snapshot===undefined?JSON.parse(localStorage.getItem(KEY)):snapshot;
@@ -7064,6 +7978,7 @@ function read(snapshot){
  for(let k of ['P','C'])if(ARCS.some(a=>a.id===data.opened?.[k]&&a.id.startsWith(k)))result.opened[k]=data.opened[k];
  for(let id of Object.keys(META))for(let f of ['stars','seeds','try3']){
  let n=data[f]?.[id];if(Number.isInteger(n)&&n>=0&&(f!=='stars'||n<=3))result[f][id]=n}
+ 
  if(Object.hasOwn(META,data.current))result.current=data.current;
  for(const id of Object.keys(META)){
   let r=data.recall?.[id];
@@ -7075,7 +7990,11 @@ function read(snapshot){
  const obj=data[kind]?.[id];
  if(!Array.isArray(obj?.picks)||obj.picks.length!==10||obj.picks.some(p=>![0,1,2].includes(p)&&!(kind==='draft'&&p===-1)))continue;
  if(kind==='last'&&!result.first[id])continue;
- result[kind][id]={picks:obj.picks.slice(),at:Number.isInteger(obj.at)&&obj.at>=0&&obj.at<10?obj.at:0};
+ if(!validDraw(obj,labPool(id))||(obj.draw&&!result.first[id]))continue;
+ const copy=result[kind][id]={picks:obj.picks.slice(),at:Number.isInteger(obj.at)&&obj.at>=0&&obj.at<10?obj.at:0};
+ if(obj.draw)copy.draw=obj.draw.slice();
+ if(obj.order)copy.order=obj.order.slice();
+ if(Number.isSafeInteger(obj.submitted)&&obj.submitted>0)copy.submitted=obj.submitted;
  }
  if(result.first[id]&&data.receipts?.[id]===true)result.receipts[id]=true;
  }
@@ -7083,10 +8002,10 @@ function read(snapshot){
  for(const id of Object.keys(META)){
   const r=data.repair?.[id],best=result.stars[id]||0;
   if(!r||!['','adjust','check'].includes(r.lab)||typeof r.focus!=='boolean'||
-    !['','practice','first','last'].includes(r.challenge)||![0,1,2].includes(r.slot))continue;
+    !['','practice','first','last'].includes(r.challenge)||!Number.isInteger(r.slot)||r.slot<0||r.slot>=labChoices(id,1).length)continue;
   if((r.lab&&best!==0&&best!==3)||(r.focus&&best!==1)||(r.challenge&&best<2))continue;
   if(['first','last'].includes(r.challenge)&&!result[r.challenge][part(id).id])continue;
-  result.repair[id]={lab:r.lab,focus:r.focus,challenge:r.challenge,slot:r.slot};
+  result.repair[id]={...(Number.isSafeInteger(r.submitted)?{submitted:r.submitted}:{}),...(r.legacy===true||data.edition!==2?{legacy:true}:{}),lab:r.lab,focus:r.focus,challenge:r.challenge,slot:r.slot,...(validOrder(r.order,1)&&r.order?{order:r.order}: {})};
  }
  if(linked)for(const a of linked.arcs)if(data.receipts?.[a.id]===true)result.receipts[a.id]=true;
  return result
@@ -7162,12 +8081,14 @@ function repairLabel(id){
  return r?.lab==='check'?'继续复验':r?.lab?'继续调整实验':r?.focus?'只补找条件':r?.challenge?'继续独立挑战':''
 }
 const hasRepair=id=>!!repairLabel(id);
-const challenges=id=>[...QUIZ[id].slice(1),...PATCH[id][1]];
+const challenges=id=>labChoices(id,2);
 function advanceChallenge(id,fromPaper=false){
- const n=state.try3[id]||0, size=challenges(id).length;
- // 战报优先出新增变式。上一题刚好做过它时，取另一道独立题。
- const jump=fromPaper&&n%size!==size-1?size-1-n%size:1;
- state.try3[id]=n+jump;
+ const n=state.try3[id]||0,set=challenges(id),size=set.length,a=part(id),r=repairFor(id);
+ const blocked=new Set(state.last[a.id]?.draw?labItems(a.id,state.last[a.id]).map(q=>q.stem):[]);
+ let jump=fromPaper&&n===0?2:1;
+ while(jump<size-1&&blocked.has(set[(n+jump)%size].stem))jump++;
+ if(r.legacy&&(n+jump)%size===n%3)jump++;
+ delete r.legacy;state.try3[id]=n+jump;
 }
 function practiceChallenge(id,source='practice'){
  if(!Object.hasOwn(META,id)||count(id)!==3)return;
@@ -7212,18 +8133,20 @@ function openLevel(id,step,repeat=false){
   if(r.lab==='adjust')node.insertAdjacentHTML('beforeend','<p class="soft">调对后再答一道新题。</p>');
  }else{
   const change=verify||(step===1&&r.focus),pool=challenges(id);
-  const q=change?PATCH[id][0][r.slot]:step===1?QUIZ[id][0]:pool[(state.try3[id]||0)%pool.length];
+  if(!r.order){r.order=newOrder(1);save()}
+  const q=change?labChoices(id,1)[r.slot]:step===1?QUIZ[id][0]:pool[(state.try3[id]||0)%(r.legacy?3:pool.length)];
   const tag=verify?'实验已通过 · 再验一道':change?'只补找条件':step===2&&['last','first'].includes(r.challenge)?'战报补练 · 不改首卷成绩':step===2&&(r.challenge||state.try3[id])?'换题 · 独立挑战':'';
-  node.innerHTML=`${tag?'<p class="soft">'+tag+'</p>':''}<p class="instructions">${text(q.stem)}</p><div class="options">${options(q,-1,'answer')}</div><div id="feed" aria-live="polite"></div>${btn('grade','确认判断','main check',true)}`;
+  node.innerHTML=`${tag?'<p class="soft">'+tag+'</p>':''}<p class="instructions">${text(q.stem)}</p><div class="options">${options(q,-1,'answer',choiceOrder(r,0))}</div><div id="feed" aria-live="polite"></div>${btn('grade','确认判断','main check',true)}`;
   turn.q=q;turn.pick=-1;turn.change=change;
  }
 }
-function options(q,pick,act){return q.opts.map((o,i)=>`<button class="opt ${pick===i?'sel':''}" data-act="${act}:${i}" aria-pressed="${pick===i}"><i>${'ABC'[i]}</i><span>${text(o)}</span></button>`).join('')}
+function options(q,pick,act,order=[0,1,2]){return order.map((i,pos)=>`<button class="opt ${pick===i?'sel':''}" data-act="${act}:${i}" aria-pressed="${pick===i}"><i>${'ABC'[pos]}</i><span>${text(q.opts[i])}</span></button>`).join('')}
 function grade(){
  const t=active;if(!t?.q||t.pick<0||t.marked)return;t.marked=true;
  const r=repairFor(t.id);
  // 第一星复验与第二星补题共用题池，提交即轮换，跨星也不连出同一题。
- if(t.change)r.slot=(r.slot+1)%PATCH[t.id][0].length;
+ delete r.order;
+ if(t.change)r.slot=(r.slot+1)%labChoices(t.id,1).length;
  if(t.pick===t.q.key){rewardStep(t,t.q.why);return}
  if(t.step===1)r.focus=true;
  if(t.step===2){
@@ -7231,7 +8154,7 @@ function grade(){
   if(count(t.id)===3)revise(t.id,true)
  }
  save();
- root.querySelectorAll('.opt').forEach((b,i)=>{b.disabled=true;b.classList.toggle('fail',i===t.pick)});
+ root.querySelectorAll('.opt').forEach((b,i)=>{b.disabled=true;b.classList.toggle('fail',b.dataset.act==='answer:'+t.pick)});
  root.querySelector('#feed').innerHTML=`<p class="caution"><b>这一次漏了什么？</b><br>${text(t.q.why)}</p>`;
  const label=['换一道复验','再找一次条件','再试独立挑战'][t.step];
  root.querySelector('[data-act="grade"]').outerHTML=btn('repeat',t.step===0?label:'换题 · '+label,'main check')
@@ -7241,7 +8164,11 @@ function rewardStep(t,why){
  const id=t.id,fresh=t.step+1>count(id),r=repairFor(id);
  const reportSource=t.step===2&&['first','last'].includes(r.challenge)?r.challenge:'';
  if(t.step===0)r.lab='';
- if(t.step===1)r.focus=false;
+ if(t.step===1){
+  r.focus=false;
+  if(fresh&&state.try3[id]===undefined)state.try3[id]=Math.floor(Math.random()*challenges(id).length)
+ }
+ if(fresh)r.submitted=Date.now();
  if(t.step===2)r.challenge='';
  state.stars[id]=Math.max(count(id),t.step+1);
  if(t.step===2)revise(id);
@@ -7269,7 +8196,7 @@ function pad(el,hint){
  cv.onpointerup=cv.onpointercancel=cv.onlostpointercapture=()=>writing=false;
  el.querySelector('button').onclick=()=>c.clearRect(0,0,cv.width,cv.height)
 }
-function score(id,sheet){return TEST[id].reduce((n,q,i)=>n+10*(q.key===sheet.picks[i]),0)}
+function score(id,sheet){return labItems(id,sheet).reduce((n,q,i)=>n+10*(q.key===sheet.picks[i]),0)}
 function openTest(id){
  let a=part(id);
  if(!a||!full(a))return;
@@ -7283,12 +8210,12 @@ function openTest(id){
 function exam(id,check=false){
  const d=state.draft[id],a=part(id);
  if(!d||!full(a))return;
- let n=d.picks.filter(k=>k!==-1).length,q=TEST[id][d.at],retry=!!state.first[id];
+ let n=d.picks.filter(k=>k!==-1).length,q=labItems(id,d)[d.at],retry=!!state.first[id];
  active={exam:id,check,at:d.at};
- const grid=`<div class="examGrid">${d.picks.map((v,i)=>btn('jump:'+i,(i+1)+'　'+('ABC'[v]||'·'),(v!==-1?'picked ':'')+(!check&&i===d.at?'on':''))).join('')}</div>`;
+ const grid=`<div class="examGrid">${d.picks.map((v,i)=>btn('jump:'+i,(i+1)+'　'+answerLetter(d,i,v),(v!==-1?'picked ':'')+(!check&&i===d.at?'on':''))).join('')}</div>`;
  const body=check?`<h2>${n===10?'最后核对一次':'还有 '+(10-n)+' 题未答'}</h2><p class="soft">点击题号回改。${retry?'本次为重练，红包档位不变。':'交卷后按本次成绩确定「'+PRIMES[id][0]+'」红包的金额。'}</p>${grid}
  ${n<10?btn('jump:'+d.picks.indexOf(-1),'回到未答题'):btn('finish',retry?'提交重练':'确认交卷 · 揭晓红包')+btn('jump:'+d.at,'返回检查','flat')}`:
- `<div class="line"><b>第 ${d.at+1} 题 / 10</b><button data-act="review">核对答题卡 ›</button></div><p class="instructions" style="margin-top:12px">${text(q.stem)}</p>${options(q,d.picks[d.at],'choose')}
+ `<div class="line"><b>第 ${d.at+1} 题 / 10</b><button data-act="review">核对答题卡 ›</button></div><p class="instructions" style="margin-top:12px">${text(q.stem)}</p>${options(q,d.picks[d.at],'choose',choiceOrder(d,d.at))}
  <div class="buttons">${btn('jump:'+(d.at-1),'上一题','outline',d.at===0)+btn(d.at===9?'review':'jump:'+(d.at+1),d.at===9?'检查答卷':'下一题')}</div><div id="scratch"></div>${grid}`;
  frame(`${intro('原创阶段卷 · '+(retry?'重练不计奖':'首次挑战'),a.name,'已答 '+n+' / 10')}<div class="box">${body}</div>${btn('home','保存进度，稍后再做','flat')}`);
  if(!check)pad(root.querySelector('#scratch'),'把条件、单位或推理依据写下来。')
@@ -7297,7 +8224,7 @@ function report(id,recent=false){
  if(part(id)?.core)return linked.result(part(id),recent);
  const a=part(id),first=state.first[id];if(!first)return home();
  const s=recent&&state.last[id]||first;const n=score(id,s),firstMark=score(id,first);
- const items=TEST[id].map((q,i)=>({q,i,right:q.key===s.picks[i]})).sort((a,b)=>Number(a.right)-Number(b.right));
+ const items=labItems(id,s).map((q,i)=>({q,i,right:q.key===s.picks[i]})).sort((a,b)=>Number(a.right)-Number(b.right));
  const missed=[...new Set(items.filter(x=>!x.right).map(x=>x.q.id))];
  const details=items.map(({q,i,right})=>`<details class="review" ${right?'':'open'}><summary class="${right?'success':'warn'}">${right?'✓':'×'}　第 ${i+1} 题 · ${META[q.id][0]}</summary><p>${text(q.stem)}</p><p>你的答案　${text(q.opts[s.picks[i]])}</p>${right?'':'<p><b>参考答案　'+text(q.opts[q.key])+'</b></p>'}<p class="correct">${text(q.why)}</p></details>`).join('');
  frame(`${intro(subj(id)+' · 阶段战报',a.name)}<div class="box result finalCard"><div class="line"><h1>${n} 分</h1><b class="stepCash">${recent?'重练 · 金额不变':'终局首卷'}</b></div>
@@ -7306,7 +8233,7 @@ function report(id,recent=false){
  ${btn('chart:'+id,'查看「'+PRIMES[id][0]+'」封面图纸','flat')}
  ${state.last[id]?btn('score:'+id+':'+(recent?'first':'last'),recent?'查看首次答卷':'查看最近重练','flat'):''}</div>
  <div class="box"><h2>${missed.length?'错题换练 · 每章一道':'全对 · 已点亮这片街区'}</h2>${missed.map(k=>btn('vary:'+k+':'+(recent?'last':'first'),META[k][0]+' · 换题练习 ›','rowgrade')).join('')}
- <div class="divider"></div>${details}<div class="buttons">${btn('retry:'+id,'重练这张卷 · 不计奖','outline')}</div></div>`)
+ <div class="divider"></div>${details}<div class="buttons">${btn('retry:'+id,'换一份卷 · 不计奖','outline')}</div></div>`)
 }
 function reports(){
  frame(`${intro('九年级 · 本机记录','试炼战报')+rewards()}<div class="box"><p class="soft">每张红包只看首卷。重练保留最近一次成绩。兑现标记仅在当前浏览器有效。</p>
@@ -7358,14 +8285,14 @@ document.addEventListener('click',e=>{
  if(act==='complete')return completeLevel(k);
  if(act==='repeat'&&t?.marked)return openLevel(t.id,t.step,t.repeat);
  if(act==='answer'&&t?.q&&!t.marked){
-  t.pick=+k;root.querySelectorAll('.opt').forEach((b,i)=>{b.setAttribute('aria-pressed',i===t.pick);b.classList.toggle('sel',i===t.pick)});root.querySelector('[data-act="grade"]').disabled=false;return
+  t.pick=+k;root.querySelectorAll('.opt').forEach(b=>{const on=b===el;b.setAttribute('aria-pressed',on);b.classList.toggle('sel',on)});root.querySelector('[data-act="grade"]').disabled=false;return
  }
  if(act==='grade')return grade();
  if(act==='test')return openTest(k);
  if(act==='score')return report(k,z==='last');
  if(['start','retry'].includes(act)&&full(part(k))){
   if(state.first[k]&&act==='start')return report(k);
-  state.draft[k]??={picks:Array(10).fill(-1),at:0};save();return exam(k)
+  state.draft[k]??=labSheet(k);save();return exam(k)
  }
  if(!t?.exam||!state.draft[t.exam])return;
  const id=t.exam,s=state.draft[id];
@@ -7373,12 +8300,12 @@ document.addEventListener('click',e=>{
  if(act==='jump'&&+k>=0&&+k<10){s.at=+k;save();return exam(id)}
  if(act==='choose'&&!t.check&&s.at===t.at){
   s.picks[s.at]=+k;save();
-  root.querySelectorAll('.opt').forEach((b,i)=>{b.setAttribute('aria-pressed',i===+k);b.classList.toggle('sel',i===+k)});
-  let b=root.querySelector('.examGrid .on');b.classList.add('picked');b.textContent=(s.at+1)+'　'+'ABC'[+k];
+  root.querySelectorAll('.opt').forEach(b=>{const on=b===el;b.setAttribute('aria-pressed',on);b.classList.toggle('sel',on)});
+  let b=root.querySelector('.examGrid .on');b.classList.add('picked');b.textContent=(s.at+1)+'　'+answerLetter(s,s.at,+k);
   root.querySelector('.intro').lastChild.textContent='已答 '+s.picks.filter(v=>v!==-1).length+' / 10';return
  }
  if(act==='finish'&&t.check&&s.picks.every(v=>[0,1,2].includes(v))&&full(part(id))){
-  const again=!!state.first[id];state[again?'last':'first'][id]=s;TEST[id].forEach((q,i)=>{if(q.key!==s.picks[i])revise(q.id,true)});delete state.draft[id];active=null;save();return report(id,again)
+  const again=!!state.first[id];s.submitted=Date.now();state[again?'last':'first'][id]=s;labItems(id,s).forEach((q,i)=>{if(q.key!==s.picks[i])revise(q.id,true)});delete state.draft[id];active=null;save();return report(id,again)
  }
 });
 if(!linked){
@@ -7481,7 +8408,7 @@ function stageMap(sub){
    if(mode==='wallet')return shelf();
    if(mode==='labPlan')return plan();
    if(mode==='cover')return diagram(id);
-   if(mode==='recordStage'){if(id[0]!=='A'){state.subject=id[0];state.opened[id[0]]=id}return report(id)}
+   if(mode==='recordStage'||mode==='recordLast'){if(id[0]!=='A'){state.subject=id[0];state.opened[id[0]]=id}return report(id,mode==='recordLast')}
    if(mode==='paper')return openTest(id);
    if(mode==='lab'||mode==='reviewLab'){
      return mode==='reviewLab'?practiceChallenge(id):openLevel(id)
@@ -7493,12 +8420,21 @@ function stageMap(sub){
   return allArcs.map(a=>({...envelope(a),stage:a.name,subject:subj(a.id),ids:a.ids,core:a.core,
      draft:!!(a.core?linked.sheet(a)?.draft:state.draft[a.id])}))
  }
+ function labLog(){
+  return Object.keys(META).filter(id=>state.repair[id]?.submitted).map(id=>({id,submitted:state.repair[id].submitted,title:META[id][0],stars:count(id)}))
+ }
+ function paperLog(){
+   return allArcs.flatMap(a=>['first','last'].flatMap(key=>{
+    const s=a.core?linked.sheet(a)?.[key]:state[key][a.id];
+    return s?[{key,id:a.id,title:a.core?a.name:subj(a.id)+' · '+a.name,score:a.core?linked.mark(a,s):score(a.id,s),submitted:s.submitted,day:s.day}]:[]
+   }))
+ }
  function nextLevel(id){
    if(!Object.hasOwn(META,id))return '';
    if(count(id)<3||hasRepair(id))return id;
    return part(id).ids.find(k=>count(k)<3)||''
  }
- return {host,open,stats,validate,importState,due:dueIDs,nextLevel,
+ return {host,open,stats,labLog,paperLog,validate,importState,due:dueIDs,nextLevel,
    snapshot:()=>JSON.parse(JSON.stringify(state)),title:id=>META[id]?.[0],
    picture:id=>sealPicture(envelope(part(id))),info:id=>envelope(part(id)),
    current:()=>state.current};
@@ -7652,7 +8588,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':46c366934841f1ee';
+    const cacheName = 'neko-beads:' + scope + ':77e7a3a9ea2bfaa0';
     const ready = !!(await caches.match(scope, {cacheName})) &&
                   !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
