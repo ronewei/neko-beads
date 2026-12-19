@@ -1,0 +1,2865 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff9ec">
+<meta name="referrer" content="no-referrer">
+<title>忍猫拼豆社 · 八年级学习工坊</title>
+<style>
+:root{--ink:#232039;--paper:#fff9ec;--muted:#6c6372;--white:#fffefa;--gold:#ffcc4b;--mint:#72e5c3;--line:#e5ddcd;--radius:23px;--edge:2.5px solid var(--ink);--hard:0 5px 0 var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;color:var(--ink);background:var(--paper);font-size:16px;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+button,a{touch-action:manipulation;cursor:pointer;font:inherit;font-weight:750;color:inherit;appearance:none;border:0;background:transparent;text-decoration:none;display:inline-flex;gap:7px;align-items:center;justify-content:center;line-height:1.3;transition:background .15s,transform .15s,box-shadow .15s}
+button{padding:0}
+button:active,a:active{transform:translateY(2px)}
+button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #7060ec;outline-offset:3px}
+body{margin:0;background-image:radial-gradient(#eae0cb .95px,transparent 1px);background-size:16px 16px;min-height:100vh}
+header{background:var(--paper);border-bottom:var(--edge);padding-top:env(safe-area-inset-top)}
+.bar,.row,.step,.muted,.metrics,.ribbon,.gameBar,.stash,.wordLine{display:flex;align-items:center}
+.bar,.row,.gameBar,.metrics{justify-content:space-between;gap:10px}
+.bar{max-width:1110px;margin:auto;padding:17px 32px}
+.brand{font-size:23px;font-weight:950;letter-spacing:-.8px;gap:10px}
+.pixel,#sky{image-rendering:pixelated}
+.logo{width:44px}
+nav,.tabs,.pair,.targets,.colors,.gallery,.bookGrid,.packGrid,.homeGrid{display:grid;gap:12px}
+nav{grid-template-columns:repeat(4,1fr);gap:10px}
+nav button,.tabs button{min-height:42px;padding:0 17px;border:2px solid transparent;border-radius:13px;font-size:15px}
+nav button.sel,.tabs button.sel{background:var(--gold);border-color:var(--ink);box-shadow:0 2px var(--ink)}
+svg{flex-shrink:0}
+h1,h2,p{margin:0}
+h1,h2{letter-spacing:-.6px;line-height:1.32;font-weight:900}
+h1{font-size:26px}h2{font-size:22px}
+.small,.medium,.big,.square,.glass,.panel,.scene,.packBtn,.tabs{border:var(--edge);border-radius:var(--radius);background:var(--white);box-shadow:var(--hard)}
+.small,.square,.glass{border-width:2px;font-size:14px;padding:0 14px;min-height:40px;box-shadow:0 2px var(--ink);border-radius:12px}
+.square{width:42px;height:42px;padding:0}
+.medium,.big{width:100%;min-height:52px;border-radius:15px;box-shadow:0 3px var(--ink);font-size:16px;padding:8px}
+.big{background:var(--gold);font-size:19px;min-height:58px;font-weight:900;box-shadow:inset 0 -4px #efa938,0 4px var(--ink);letter-spacing:.6px}
+.big:active{box-shadow:inset 0 -2px #efa938,0 1px var(--ink)}
+.link,.textLink{font-size:14px;min-height:38px;color:#584a75;gap:3px}
+.link:active,.textLink:active{color:#3525a5}
+.mint{background:var(--mint)}
+.muted,.hint,.sub,small{color:var(--muted);font-weight:500;line-height:1.65}
+.muted{gap:5px;font-size:14px}
+.hint{font-size:14px;text-align:center;margin:16px 0 0}
+.sub{font-size:15px;margin:12px 0}
+small{font-size:13px;display:block}
+.grow{flex:1;min-width:0;overflow-wrap:anywhere}
+.left{text-align:left;margin:16px 0}
+.center{justify-content:center}
+main{width:calc(100% - 56px);margin:0 auto;padding:36px 0 60px}
+.wide{max-width:1040px;padding-top:clamp(36px,7vh,84px)}
+.normal{max-width:740px}
+.homeGrid{gap:24px;grid-template-columns:minmax(0,1.6fr) minmax(336px,1fr)}
+.panel{padding:24px;min-width:0}
+.scene{position:relative;overflow:hidden;isolation:isolate;min-height:320px;color:white;background:#2e2654}
+#sky,.glaze{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.glaze{background:linear-gradient(90deg,rgba(22,18,58,.79) 0%,rgba(34,25,64,.47) 39%,transparent 65%);z-index:-1}
+.heroText{position:absolute;top:48%;transform:translateY(-50%);left:6%;width:58%}
+.badge,.tile i{display:inline-flex;align-items:center;gap:6px;font-size:14px;letter-spacing:.4px;font-weight:800;color:var(--ink);background:var(--mint);border-radius:8px;border:2px solid var(--ink);padding:5px 10px;box-shadow:0 2px var(--ink)}
+.badge i{width:7px;height:7px;background:var(--ink);transform:rotate(45deg)}
+.heroText h1{font-size:clamp(32px,4.1vw,50px);line-height:1.08;margin:21px 0 25px;text-shadow:0 4px #201838;letter-spacing:-1.5px;overflow-wrap:break-word}
+.heroText h1.long{font-size:clamp(27px,3.3vw,40px)}
+.glass{color:white;font-size:14px;background:#261f48b3;box-shadow:none;border:1.5px solid #fffa;border-radius:30px;backdrop-filter:blur(3px)}
+.flare{position:absolute;right:13%;top:13%;background:white;clip-path:polygon(50% 0%,60% 38%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 38%);width:20px;height:24px;animation:blink 3.2s ease-in-out infinite}
+.launch{display:flex;flex-direction:column;justify-content:center;padding:28px;gap:18px}
+.launch h2:before,.choose h2:before{content:"";display:inline-block;width:9px;height:18px;margin-right:10px;border:2px solid var(--ink);transform:skewX(-10deg) translateY(2px);border-radius:3px;background:var(--mint)}
+.choose h2:before{background:var(--gold)}
+.numbers{display:flex;align-items:center;background:#f7f4ea;padding:14px 4px;border-radius:15px}
+.numbers span{flex:1;font-size:15px;text-align:center;font-weight:650}
+.numbers span+span{border-left:2px dashed #d1c8bd}
+.numbers b{font-size:32px;margin:0 4px;vertical-align:-2px;line-height:1;font-variant-numeric:tabular-nums}
+.guide{font-size:15px;line-height:1.5;color:#554e5d}
+.step{gap:6px;justify-content:center}
+.choose{grid-column:1/-1;padding:18px 28px}
+.targets{grid-template-columns:repeat(4,1fr);gap:18px;margin-top:13px}
+.targets button{position:relative;flex-direction:row;gap:18px;min-width:0;border-radius:16px;border:2px solid #e1dbd4;background:#faf8f0;padding:16px 6px;font-size:16px}
+.targets .pixel{width:62px}
+.targets .picked{border-color:var(--ink);background:#c6f6e6;box-shadow:0 3px var(--ink)}
+.targets i{display:grid;place-items:center;position:absolute;right:-5px;top:-7px;background:var(--mint);width:24px;height:24px;border-radius:50%;border:2px solid var(--ink)}
+.heading{margin:0 0 24px}
+.heading h1{flex:1}
+.tabs{grid-template-columns:repeat(3,1fr);padding:5px;border-width:2px;border-radius:16px;box-shadow:none;gap:4px}
+.tabs button{padding:0;font-size:15px}
+.packGrid,.bookGrid,.gallery,.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.packGrid,.bookGrid,.gallery{gap:18px}
+.packBtn{padding:14px;width:100%;text-align:left;gap:13px;border-radius:16px;border-width:2px;box-shadow:0 3px var(--ink);min-height:84px}
+.packBtn i{width:44px;height:44px;display:grid;place-items:center;background:#eae4fc;border-radius:11px;font-weight:900;font-style:normal}
+.packBtn.current{background:#cdffee}
+.packBtn.current i{background:var(--mint)}
+.packBtn strong{font-size:17px}
+.packBtn small{margin-top:4px}
+.empty,.tile{display:flex;flex-direction:column;align-items:center;gap:14px}
+.empty .pixel{width:90px}
+.wordLine{gap:10px;padding:11px 0;border-top:1px dashed #d9cec4;text-align:left}
+.wordLine strong{font-size:20px}
+.wordLine .listen{padding:0;width:43px;min-height:43px;box-shadow:none}
+textarea,input{width:100%;padding:15px 12px;font:inherit;font-size:16px;line-height:1.6}
+textarea{height:230px;resize:vertical;border:2px solid;border-radius:14px;color:var(--ink);background:var(--paper)}
+hr{border:none;border-top:2px dashed var(--line);margin:30px 0}
+.book{padding:20px}
+.book .pair{margin:14px 0 6px}
+.book .medium{min-height:44px}
+.book:first-child{background:#cefaeb}
+.tile{gap:5px;position:relative;padding:15px 15px 20px}
+.tile strong{font-size:18px;margin-top:8px}
+.tile i{position:absolute;top:5px;right:6px;font-size:12px;font-style:normal;padding:4px 7px}
+.beadBoard{width:100%;max-width:420px;border-radius:12px;display:block;margin:0 auto}
+.chart{max-width:540px;margin:auto}
+.chart .row{margin:15px 0}
+.colors{grid-template-columns:repeat(3,1fr);gap:10px;font-size:14px;margin-bottom:22px}
+.colors span{display:flex;align-items:center;gap:6px}
+.colors i{width:16px;height:16px;border-radius:50%;border:1.5px solid var(--ink)}
+#image img{display:block;width:100%;margin:14px 0}
+.metrics>div{flex:1;text-align:center;padding:12px 0;background:#f3edff;border-radius:12px}
+.metrics>div:nth-child(2){background:#fff2b8}
+.metrics>div:last-child{background:#cef9ed}
+.metrics b{font-size:27px}
+.block{margin-top:22px}
+.block h2{margin-bottom:8px}
+summary{padding:14px 0;cursor:pointer;font-weight:700}
+details{border-top:1px dashed #d9cec4}
+.item{margin-bottom:8px}
+#toast{position:fixed;left:50%;bottom:calc(95px + env(safe-area-inset-bottom));transform:translate(-50%,12px);z-index:10;background:var(--ink);color:#fff;border-radius:13px;box-shadow:0 6px 20px #20113325;padding:13px 18px;font-weight:650;font-size:14px;pointer-events:none;opacity:0;transition:.2s;max-width:90%;width:max-content;text-align:center}
+#toast.show{transform:translate(-50%,0);opacity:1}
+.warning{background:#ffc9b8;padding:10px;margin:12px 0;border-radius:12px;font-size:14px}
+.game{max-width:528px;padding-top:max(26px,env(safe-area-inset-top))}
+.gameBar{margin-bottom:22px}
+.gameBar b{font-size:18px}
+.gameBar span{font-size:14px;font-weight:680}
+.gameBar .small{padding:0 12px}
+.card{overflow:hidden;padding:0;text-align:center}
+.ribbon{background:#ece6ff;padding:14px 18px;gap:12px;border-bottom:2px solid var(--ink);text-align:left;font-size:15px;font-weight:650;line-height:1.6}
+.ribbon .pixel{width:38px}
+.write .ribbon{background:#ffecae}
+.show .ribbon{background:#bff4df}
+.spell .ribbon{background:#ffd8c5}
+.face{padding:25px 21px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:305px}
+.word{font-family:Arial,sans-serif;font-weight:800;line-height:1.2;font-size:clamp(22px,calc(min(100vw - 90px,445px) / var(--len) * 1.55),55px);overflow-wrap:anywhere;max-width:100%;letter-spacing:.2px}
+.meaning{font-size:23px;font-weight:800;margin:8px 0 15px;overflow-wrap:anywhere;max-width:100%}
+.meaning small{display:inline;font-size:16px}
+.write .meaning{font-size:32px}
+.paperIcon{display:grid;place-items:center;width:53px;height:53px;background:var(--gold);border:2px solid var(--ink);border-radius:50%;transform:rotate(-8deg);box-shadow:0 3px var(--ink);margin-bottom:10px}
+.listen{border-width:1.5px;background:#ede9ff}
+.example{width:100%;margin-top:23px;background:#f7f3eb;padding:16px;border-radius:14px;line-height:1.55}
+.example [lang]{font-family:Arial,sans-serif;font-size:19px}
+.example div+div{color:#675e6b;font-size:14px;margin-top:5px}
+mark{background:linear-gradient(transparent 60%,#a4efd8 0);font-weight:bold;color:inherit}
+.gap{display:inline-block;border-bottom:2px solid;line-height:1.05}
+.actions{padding:12px 20px 20px;display:flex;flex-direction:column;align-items:center;gap:12px}
+article:not(.card) .actions{padding:16px 0 0}
+.stash{gap:16px;margin:24px auto;max-width:94%}
+.stash canvas{max-width:79px;border:2px solid var(--ink)}
+.stash span{font-size:13px;color:var(--muted)}
+.meter{display:flex;gap:5px;margin-top:10px}
+.meter i{flex:1;height:14px;background:white;border:2px solid var(--ink);border-radius:5px}
+.meter .filled{background:var(--mint)}
+.slots,.pool,.missList{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center}
+.slots{margin:12px 0 18px}
+.slots b{height:36px;min-width:22px;border-bottom:3px solid var(--ink);font:700 26px Arial}
+.pool{gap:10px;max-width:335px}
+.letter{width:45px;height:45px;border:2px solid var(--ink);background:#ffd15f;border-radius:50%;font:700 25px Arial;box-shadow:inset 0 -5px #f9a03a,0 3px var(--ink)}
+.letter:nth-child(even){background:#8eefd6;box-shadow:inset 0 -5px #39ceb3,0 3px var(--ink)}
+.gone{visibility:hidden}
+#msg{min-height:22px;font-weight:bold;color:#7351a2}
+.win{text-align:center}
+.win h1{font-size:25px}
+.win canvas{width:min(65%,238px);margin:22px auto 16px;animation:pop .36s ease-out}
+.win .hint{margin:8px 0 0}
+.win .big{margin:20px auto 8px}
+.win p{margin-top:16px}
+.missList{margin-top:14px}
+.wiggle{animation:wiggle .25s ease}
+.pop{animation:pop .25s ease-out}
+@keyframes pop{0%{transform:scale(.8)}65%{transform:scale(1.1)}100%{transform:scale(1)}}
+@keyframes wiggle{30%{transform:translateX(-5px)}70%{transform:translateX(5px)}}
+@keyframes blink{0%,100%{opacity:.1;transform:scale(.5)}50%{opacity:1;transform:scale(1.08)}}
+
+@media(hover:hover){
+  .medium:hover,.small:hover,.targets button:not(.picked):hover,.packBtn:hover,.tile:hover{background:#fff3bf}
+  .big:hover{background:#ffdb73}
+  nav button:not(.sel):hover,.tabs button:not(.sel):hover{background:#ece5d8}
+  .link:hover,.textLink:hover{text-decoration:underline}
+}
+@media(max-width:950px){
+  .bar{padding:14px 23px}
+  nav{gap:4px}
+  nav button{padding:0 10px;font-size:14px}
+  .homeGrid{gap:18px;grid-template-columns:1.45fr 1fr}
+  .launch{padding:18px}
+  .scene{min-height:290px}
+  .targets button{gap:10px;font-size:14px}
+  .targets .pixel{width:52px}
+}
+@media(max-width:800px){
+  :root{--edge:2px solid var(--ink);--radius:19px;--hard:0 4px var(--ink)}
+  .bar{max-width:576px;padding:11px 16px}
+  .brand{font-size:20px;gap:8px}
+  .logo{width:37px}
+  header{border:none}
+  .shelf{font-size:13px;min-height:35px;border-radius:20px;padding:0 12px;gap:5px;box-shadow:0 1px var(--ink)}
+  nav{position:fixed;bottom:0;left:0;right:0;z-index:5;padding:7px max(10px,calc((100% - 550px)/2)) calc(8px + env(safe-area-inset-bottom));background:var(--paper);border-top:var(--edge);gap:7px}
+  nav button{flex-direction:column;gap:3px;font-size:12px;height:50px;padding:0 9px;color:var(--muted)}
+  nav button.sel{color:var(--ink)}
+  main{width:calc(100% - 32px);max-width:544px!important;padding:12px 0 calc(105px + env(safe-area-inset-bottom))}
+  .homeGrid{grid-template-columns:100%;gap:16px}
+  .wide{padding-top:4px}
+  .panel{padding:17px}
+  .scene{min-height:0;aspect-ratio:1.83}
+  .heroText h1{font-size:clamp(26px,8.2vw,45px);margin:14px 0 17px;letter-spacing:-1px;text-shadow:0 3px #201838}
+  .heroText h1.long{font-size:clamp(22px,6vw,32px)}
+  .heroText{top:49%;width:57%}
+  .badge{font-size:12px;letter-spacing:0;padding:4px 8px;gap:6px;border-radius:7px}
+  .badge i{width:6px;height:6px}
+  .glass{font-size:13px;min-height:34px;padding:0 11px;gap:6px}
+  h1{font-size:22px}
+  h2{font-size:18px}
+  .launch{gap:12px;padding:16px 17px 19px}
+  .launch h2:before,.choose h2:before{width:7px;height:15px;margin-right:9px}
+  .numbers{padding:10px 3px;border-radius:10px}
+  .numbers span{font-size:14px}
+  .numbers b{font-size:24px}
+  .guide{font-size:14px}
+  .big{min-height:52px;font-size:18px}
+  .choose{padding:9px 14px 14px}
+  .targets{gap:8px;margin-top:8px}
+  .targets button{flex-direction:column;font-size:12px;gap:6px;letter-spacing:-.3px;padding:10px 0 8px;border-radius:12px}
+  .targets .pixel{width:clamp(36px,11.5vw,64px)}
+  .targets i{width:21px;height:21px}
+  .hint{font-size:13px}
+  .choose .hint{margin:12px auto 0;font-size:12px}
+  .muted{font-size:13px}
+  .heading{margin-bottom:18px}
+  .packGrid,.bookGrid{grid-template-columns:1fr;gap:13px}
+  .packBtn{min-height:76px}
+  .gallery{gap:14px}
+  .tile{padding:10px;gap:3px}
+  .tile small{font-size:12px}
+  .tile strong{font-size:16px}
+  .colors{grid-template-columns:repeat(2,1fr)}
+  .card{padding:0}
+  .game{padding-top:calc(18px + env(safe-area-inset-top));padding-bottom:calc(24px + env(safe-area-inset-bottom))}
+  .gameBar{margin-bottom:16px}
+  .gameBar b{font-size:17px}
+  .gameBar span{font-size:13px}
+  .ribbon{font-size:14px;padding:11px 14px;gap:9px}
+  .face{min-height:clamp(245px,38vh,315px);padding:22px 16px 12px}
+  .actions{padding:10px 16px 18px}
+  .stash{margin-top:19px}
+  .example{padding:13px;margin-top:20px}
+  .example [lang]{font-size:18px}
+  .medium{font-size:15px}
+  .card .pair{width:100%;gap:9px}
+}
+@media(max-width:365px){
+  .small,.gameBar span{font-size:12px}
+  .heroText h1{margin:9px 0 10px}
+  .heroText h1.long{font-size:19px}
+  .targets button{font-size:11px}
+  .targets{gap:6px}
+  .choose{padding:8px 9px 12px}
+  .launch{gap:9px;padding:14px}
+  .ribbon,.guide,.hint,.link{font-size:13px}
+  .gameBar{gap:3px}
+  .gameBar b{font-size:15px}
+  .wordLine{gap:6px}
+  .wordLine strong{font-size:17px}
+  .medium{font-size:14px}
+  .metric small{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* 阅读大厅 */
+.readerIntro{display:flex;align-items:center;gap:17px;background:#d7f8eb;border:var(--edge);border-radius:var(--radius);padding:17px 22px}
+.readerIntro .pixel{width:55px;flex:none;transform:rotate(-6deg)}
+.readerIntro strong,.story strong{font-size:19px;line-height:1.45;font-weight:900}
+.readerIntro small,.story small{font-size:14px;margin-top:4px}
+.readerIntro small{color:#34574e}
+.stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:20px 0 26px}
+.stories .story{--tint:#ffe1d5;display:grid;grid-template-columns:1fr auto auto 1fr;gap:12px 5px;padding:18px 10px;justify-items:center}
+.stories .story:nth-child(2){--tint:#e7e3ff}
+.stories .story:nth-child(3){--tint:#fff1bf}
+.story .pixel{width:86px;padding:10px;border-radius:20px;background:var(--tint);grid-column:1/-1}
+.story .grow{grid-column:1/-1}
+.story b{grid-column:2;font-size:15px;font-weight:850}
+.story svg{grid-column:3}
+.stories+.big+.readSum{margin-top:24px}
+
+/* 读文与做题共用顶部切换条 */
+.readPage{max-width:750px;padding:0 0 calc(38px + env(safe-area-inset-bottom))}
+.readBar{position:sticky;z-index:4;top:0;background:var(--paper);padding:calc(18px + env(safe-area-inset-top)) 0 10px}
+.readBar>.row{margin-bottom:13px}
+.readBar .square{height:44px;width:44px;flex:none}
+.readBar h2{flex:1;min-width:0;overflow-wrap:anywhere}
+.readBar b{border-radius:9px;background:#e6e0ff;color:#4d3a85;font-size:14px;white-space:nowrap;padding:7px 11px}
+.readBar .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.readBar .tabs button{min-height:44px;font-size:16px}
+.readPage>.info{font-size:15px;line-height:1.65;margin:5px 3px 15px;color:#51485d}
+.readPage>.center{margin-top:10px}
+.readPage>.center .link{min-height:44px}
+.readPage :is(.tok,.pick,.question,.big,.link){scroll-margin-top:calc(155px + env(safe-area-inset-top))}
+
+/* 每行是一句，尽量保留正常英文的字间距和基线。 */
+.readPage>.prose{background:var(--white);border:var(--edge);border-radius:var(--radius);box-shadow:var(--hard);padding:10px 26px;margin-bottom:24px}
+.prose .line{display:grid;grid-template-columns:29px minmax(0,1fr);gap:15px;padding:10px 0}
+.prose .line+.line{border-top:1px dashed var(--line)}
+.prose .line>i{background:#eee9ff;color:#58418c;text-align:center;border-radius:8px;font:700 15px/29px Arial,sans-serif;align-self:start;margin-top:5px}
+.prose .line span[lang],.question h3,.question .option>span,.question .evidence p,.question .rightAnswer,.review h2[lang],#lex strong[lang]{font-family:'Segoe UI',Arial,sans-serif;letter-spacing:normal;overflow-wrap:anywhere}
+.prose .line span[lang]{display:block;font-size:21px;line-height:1.88}
+.prose .translation{font-size:15px;line-height:1.7;color:var(--muted);margin:3px 0 6px}
+.tok[data-a]{display:inline-block;vertical-align:baseline;max-width:100%;min-width:.86em;margin:0 -.055em;padding:0 .08em;font:inherit;line-height:1.75;letter-spacing:inherit;overflow-wrap:anywhere;border-radius:5px}
+.tok[data-a].seen{background:linear-gradient(transparent 24%,#ffe89f 24% 86%,transparent 86%)}
+.tok[data-a].kept{background:linear-gradient(transparent 24%,#acfade 24% 86%,transparent 86%);text-decoration:underline 2px #14765c;text-underline-offset:.19em}
+.tok[data-a]:focus-visible{outline-offset:1px}
+.tok[data-a]:active{background:#ded6ff;transform:none}
+
+/* 选择答案与查看证据 */
+.panel.question{margin-bottom:23px}
+.question>small,.panel.review>small{font-size:14px;font-weight:750;color:#654e95}
+.question h3{font-size:21px;margin:5px 0 14px;line-height:1.7}
+.question .option{display:grid;grid-template-columns:46px minmax(0,1fr);align-items:center;gap:13px;background:#f9f6ee;border:2px solid #e9e2d7;border-radius:15px;padding:8px 13px 8px 8px}
+.question .option+.option{margin-top:10px}
+.question .option>span{font-size:19px;line-height:1.8}
+.question .pick{background:var(--white);border:2px solid var(--ink);border-radius:12px;box-shadow:0 2px var(--ink);font:700 19px Arial,sans-serif;min-height:46px}
+.question .pick:active{box-shadow:none}
+.question .option.marked{background:#d4f9eb;border-color:var(--ink)}
+.question .marked .pick{background:var(--mint)}
+.question .evidence{border-left:4px solid #e8ab2e;background:#fff5d7;padding:12px 16px;border-radius:0 13px 13px 0;margin:14px 0}
+.question .evidence:last-child{margin-bottom:0}
+.question .evidence b{display:block;font-size:14px;color:#705021;margin-bottom:5px}
+.question .evidence p{font-size:18px;line-height:1.78}
+.question .evidence p+p{margin-top:7px}
+
+/* 原生词典对话框 */
+#lex{width:min(410px,calc(100% - 32px));max-width:none;max-height:85vh;max-height:85dvh;overflow:auto;overscroll-behavior:contain;margin:auto;padding:24px;color:var(--ink);border:var(--edge);border-radius:var(--radius);background:var(--white);box-shadow:var(--hard)}
+#lex::backdrop{background:#221d3f85}
+#lex strong[lang]{font-size:clamp(24px,6vw,34px);line-height:1.2;min-width:0}
+#lex p{margin:18px 0;font-size:17px;line-height:1.72;overflow-wrap:anywhere}
+#lex .small{min-height:44px;flex-shrink:0}
+#lex p+.row{display:grid;grid-template-columns:1fr 1.15fr}
+#lex small{margin-top:16px}
+#lex .mint svg{fill:currentColor}
+
+/* 阅读报告、学习记录与收藏回读 */
+.readSum{margin-bottom:23px}
+.readSum>.row{flex-wrap:wrap}
+.readSum .prize{min-height:44px;padding:4px 12px}
+.readSum .pixel{width:30px}
+.readSum .metrics{margin:16px 0}
+.readSum>p,.question>p,.review p{font-size:15px;line-height:1.75;margin-top:9px}
+.readSum>small{margin-top:10px}
+.readSum .tok{font:500 18px/1.85 'Segoe UI',Arial,sans-serif}
+.readSum>.medium{margin-top:14px}
+.question .trail{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;color:#544a63}
+.question .trail span{border-radius:7px;background:#f1ecfd;padding:5px 7px;font-weight:650}
+.question .rightAnswer{margin-top:14px;font-size:19px;font-weight:700;line-height:1.8;background:#d6faeb;border-radius:12px;padding:9px 13px}
+.question+details.panel{padding-block:5px}
+.question+details.panel>summary,.review summary{font-size:16px;min-height:48px}
+.panel.review h2[lang]{font-size:clamp(23px,4vw,31px);font-weight:650;line-height:1.65;margin:18px 0 13px}
+.panel.review mark{text-decoration:underline #168664 2px;text-underline-offset:4px}
+.panel.review>p{color:var(--muted)}
+.panel.review details{margin:18px 0;border-bottom:1px dashed var(--line)}
+.panel.review details[open]{padding-bottom:17px}
+.panel.review details p:empty{display:none}
+.panel.review details p b{font:700 20px 'Segoe UI',Arial,sans-serif}
+.panel.review .small{margin-top:15px;min-height:44px}
+
+@media(hover:hover){
+  .stories .story:hover{background:var(--tint)}
+  .question .option:not(.marked) .pick:hover{background:var(--gold)}
+  .tok[data-a]:hover{background:#e6e0ff}
+}
+@media(max-width:800px){
+  .readerIntro{padding:14px;gap:12px}
+  .readerIntro .pixel{width:45px}
+  .readerIntro strong,.story strong{font-size:17px}
+  .readerIntro small,.story small{font-size:13px}
+  .stories{grid-template-columns:1fr;gap:15px;margin:16px 0 22px}
+  .stories .story{grid-template-columns:auto minmax(0,1fr) auto auto;gap:6px;justify-items:start;text-align:left;padding:14px 12px}
+  .story .pixel,.story .grow,.story b,.story svg{grid-column:auto}
+  .story .pixel{width:clamp(47px,14vw,64px);padding:6px;border-radius:13px;margin-right:5px}
+  .story b{font-size:14px}
+  .readBar{padding-top:calc(10px + env(safe-area-inset-top));padding-bottom:8px}
+  .readBar>.row{margin-bottom:10px}
+  .readBar b{padding:6px 9px;font-size:13px}
+  .readBar .tabs button{font-size:15px}
+  .readPage>.info{margin:4px 2px 12px;font-size:14px}
+  .readPage>.prose{padding:5px 15px}
+  .prose .line{grid-template-columns:23px minmax(0,1fr);gap:10px;padding:9px 0}
+  .prose .line>i{font-size:13px;line-height:23px;margin-top:7px;border-radius:6px}
+  .prose .line span[lang]{font-size:20px}
+  .question h3{font-size:20px}
+  .question .option{gap:10px;padding:6px 9px 6px 6px}
+  .question .option>span,.question .rightAnswer{font-size:18px}
+  .question .evidence{padding:10px 12px}
+  .question .trail{gap:4px}
+  .question .trail span{padding:4px}
+  #lex{padding:18px}
+  #lex .small{padding:0 8px;gap:5px}
+}
+@media(max-width:365px){
+  .readerIntro{gap:10px;padding:12px}
+  .readerIntro strong,.story strong{font-size:16px}
+  .stories .story{padding:12px 9px;gap:4px}
+  .story .pixel{width:41px;padding:4px}
+  .story small{font-size:12px}
+  .story b{font-size:13px}
+  .readPage{width:calc(100% - 22px)}
+  .readPage>.prose,.panel.question{padding-inline:12px}
+  .prose .line span[lang],.question h3{font-size:19px}
+  .prose .line,.question .option{gap:8px}
+  .readSum{padding-inline:12px}
+  .readSum .prize{padding:3px 8px}
+  .readSum .metrics{gap:6px}
+  .readSum .metrics small,.question .trail{font-size:12px}
+  .question .trail{gap:3px}
+  .question .trail span{padding-inline:3px}
+  .question .evidence p,.question .option>span{font-size:17px}
+}
+
+nav{grid-template-columns:repeat(5,1fr)}
+nav button{padding:0 12px}
+.wide:has(.hub){padding-top:30px}
+.hub{gap:20px}
+.hub .scene{min-height:292px}
+.hub .launch{gap:15px}
+.trName{background:#f5efe1;border-radius:14px;padding:14px 16px}
+.trName strong{display:block;margin-top:4px;font-size:20px}
+.miniDoors,.coursePanel,.wordDue{grid-column:1/-1}
+.miniDoors{display:grid;gap:20px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.door{width:100%;text-align:left;justify-content:space-between;padding:16px 22px;gap:16px;background:#c4f6e9}
+.door+.door{background:#ece6ff}
+.door .pixel{width:49px}
+.door strong{font-size:18px}
+.door small{margin-top:3px;color:#564f61;font-size:14px}
+.normal>.door,.skillSum,.normal>.readSum,.normal>.miniDoors{margin-bottom:22px}
+.skillSum h2{margin-bottom:16px}
+.skillSum progress{accent-color:#167c68;width:60%}
+.skillSum .row{font-size:14px;padding:5px 0}
+.skillSum small{margin-top:10px}
+.coursePanel{padding:14px 24px 22px}
+.subjects,.scoreGrid,.trResults{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:8px}
+.subjectTile,.paperCell{padding:11px 8px;border-radius:13px;gap:11px;border:1.5px solid #e4d9ca;background:#faf8f2;justify-content:flex-start;text-align:left;font-size:16px}
+.subjectTile i,.trChoice i{width:40px;height:40px;font:900 21px/40px 'Segoe UI','Microsoft YaHei',sans-serif;border-radius:11px;display:block;text-align:center;background:#ffe09a;flex:none}
+.subjectTile:nth-child(4n+2) i{background:#e5dcff}
+.subjectTile:nth-child(4n+3) i{background:#baf6df}
+.subjectTile:nth-child(4n+4) i{background:#ffd8c9}
+.subjectTile small{font-size:12px}
+.subjectTile span{font-weight:850}
+.trBar{margin-bottom:14px}
+.trBar b{flex:1;text-align:center;line-height:1.35}
+.trBar small{white-space:nowrap}
+.drillPage{max-width:620px;padding-top:max(20px,env(safe-area-inset-top));padding-bottom:max(25px,env(safe-area-inset-bottom))}
+.trainer,.victory{margin-top:18px}
+.trainer p,.victory p,.sheetItem p,.editScore p{line-height:1.65;margin:12px 0;overflow-wrap:anywhere}
+.stem{font-size:18px;font-weight:600;white-space:pre-line}
+.trPrompt{font-size:15px;color:#554289}
+.choices{display:grid;gap:10px}
+.trChoice{width:100%;background:#faf8f3;justify-content:flex-start;text-align:left;line-height:1.45;padding:10px;gap:12px;border:2px solid #e8ded4;border-radius:13px;font-weight:600}
+.trChoice i{font:800 16px/31px Arial;width:31px;height:31px;background:#ece6dc;border-radius:9px}
+.trChoice.chosen{border-color:var(--ink);background:#fff2bb}
+.trChoice.chosen i{background:var(--gold)}
+.trainer .big,.victory .big,.editScore .big,.nbJump{margin:18px 0 5px}
+.trainer .big:disabled{background:#eee9e0;box-shadow:none;border-color:#b7ada4;color:#726974;cursor:default}
+.verdict{background:#fff1d1;padding:14px 16px;font-size:15px;border-radius:16px;margin-top:12px}
+.verdict.ok{background:#d9faef}
+.verdict b{font-size:17px}
+.keytip{background:#d9faef;border-radius:10px;font-size:15px;padding:10px}
+.memoryLine{display:flex;align-items:flex-start;gap:8px;border-top:1px dashed #9a9078;padding-top:12px;line-height:1.55}
+.victory{text-align:center}
+.victory details{text-align:left}
+.victory .trResults div{font-size:14px;padding:11px 3px;border-radius:10px;background:#ffead4}
+.victory .trResults .pass{background:#d1f5e9}
+.trResults b{display:block;margin-top:4px}
+.blankSheet,.sheetItem,.scoreGrid{margin-top:20px}
+.sheetItem h2{font-size:18px;overflow-wrap:anywhere;flex:1}
+.paperCell{display:grid;justify-content:center;text-align:center;gap:2px}
+.paperCell b{font-size:20px}
+.paperScore{margin-top:14px}
+.paperScore strong{font-size:25px}
+.meterBar{display:flex;position:relative;margin:14px 0 8px;border-radius:7px;height:16px;border:1.5px solid var(--ink)}
+.meterBar:after{position:absolute;left:95%;width:2px;top:-4px;bottom:-4px;background:var(--ink);content:""}
+.meterBar i:first-child{background:#60ddbb;border-radius:6px 0 0 6px}
+.meterBar i:last-child{border-radius:0 6px 6px 0}
+.meterBar i:nth-child(2),.labels span:first-child:before{background:#ffac83}
+.meterBar i:nth-child(3),.labels span:nth-child(2):before{background:#ae96f8}
+.meterBar i:last-child,.labels span:last-child:before{background:#e5e2d6}
+.labels{font-size:13px;display:flex;flex-wrap:wrap;gap:10px}
+.labels span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}
+.editScore label{display:block;font-weight:650;font-size:14px;margin:6px 0 16px}
+.editScore input,.editScore select{padding:11px 12px;display:block;margin-top:8px;border:1.5px solid #938799;background:var(--white);border-radius:10px;color:var(--ink);width:100%;font-size:16px}
+@media(hover:hover){.door:hover,.subjectTile:hover,.paperCell:hover,.trChoice:hover{border-color:var(--ink);background:#fff2c5}}
+@media(min-width:801px) and (max-width:950px){nav button{padding:0 6px}.door{gap:9px;padding:12px}.door small{font-size:12px}}
+@media(max-width:800px){
+ nav{gap:3px}nav button{padding:0 2px}.wide:has(.hub){padding-top:4px}
+ .hub{gap:14px}.hub .scene{min-height:0;aspect-ratio:2.06}
+ .hub .launch{gap:9px;padding:13px 16px 16px}
+ .trName{padding:0;background:none}.trName strong{font-size:18px;margin:0}.trName small{display:none}
+ .mission .guide{font-size:13px}
+ .miniDoors{gap:10px}
+ .door{gap:6px;padding:12px 10px;align-items:center;box-shadow:0 3px var(--ink);border-radius:14px}
+ .door .pixel{width:36px}
+ .door strong{font-size:15px}
+ .door small{font-size:12px;line-height:1.4}
+ .miniDoors .door strong{font-size:14px}
+ .miniDoors .door .pixel{width:29px}
+ .miniDoors .door b,.miniDoors .door svg{display:none}
+ .coursePanel{padding:6px 12px 13px}
+ .subjects{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:3px}
+ .subjectTile{font-size:14px;gap:9px;padding:7px}
+ .subjectTile i{height:33px;width:33px;line-height:33px;font-size:17px}
+ .trResults{grid-template-columns:1fr 1fr;gap:7px}
+ .trBar b{font-size:15px}
+ .drillPage{padding-top:max(10px,env(safe-area-inset-top))}
+ .trainer,.victory{margin-top:14px;padding:15px}
+ .stem{font-size:17px}
+ .trChoice{font-size:15px;padding:8px}
+ .scoreGrid{gap:7px}
+ .paperCell{padding:8px 2px}
+ .paperCell small{font-size:12px}
+ .skillSum progress{width:48%}
+}
+@media(max-width:365px){.miniDoors .door .pixel{display:none}.subjectTile{font-size:13px;gap:5px}.scoreGrid{grid-template-columns:repeat(2,1fr)}}
+
+.btStage{width:100%;aspect-ratio:3.28;min-height:112px;max-height:160px;overflow:hidden;border:2px solid #19142f;border-radius:16px;background:#34265a}
+.btStage>svg{display:block;width:100%;height:100%}
+.btStage .btFloat{animation:btFloat 2.25s ease-in-out infinite alternate}
+.btStage .btBreathe{animation:btBreathe 1.65s steps(2,end) infinite alternate;transform-origin:108px 63px}
+.btStage .btScarf{animation:btWave .72s steps(3,end) infinite alternate;transform-origin:100px 52px}
+.btStage .btTwinkle{animation:btBlink 1.9s steps(3,end) infinite alternate}
+.btStage .btCloud{animation:btDrift 16s linear infinite alternate}
+.btStage .btCat{transform-origin:108px 62px}
+.btStage.btHit .btCat,.btStage.btGuard .btCat{animation:btThrow .66s ease-out}
+.btStage .btShot,.btStage .btFlash,.btStage .btBits,.btStage .btBlock{opacity:0}
+.btStage .btShot{animation:btFly .51s linear both}
+.btStage.btGuard .btShot{animation:btReflect .85s linear both}
+.btStage .btSpin{animation:btSpin .85s linear}
+.btStage .btFlash{transform-origin:217px 41px;animation:btFlash .34s .43s ease-out both}
+.btStage .btBits{animation:btBurst .46s .44s ease-out both}
+.btStage.btHit .btFoe{animation:btDamage .44s .44s steps(6,end)}
+.btStage.btHit .btBreak{animation:btBreak .34s .46s both}
+.btStage.btHit .btDefeat{transform-origin:234px 35px;animation:btVanish .32s .45s ease-out both}
+.btStage.btHit .btLoot{transform-origin:232px 42px;animation:btReward .56s .69s ease-out both}
+.btStage .btBlock{animation:btBlock .6s .21s ease-out both}
+@keyframes btFloat{from{transform:translateY(-1px)}to{transform:translateY(2px)}}
+@keyframes btBreathe{to{transform:scaleY(.96)}}
+@keyframes btWave{from{transform:rotate(4deg)}to{transform:rotate(-6deg)}}
+@keyframes btBlink{from{opacity:.35}to{opacity:1}}
+@keyframes btDrift{from{transform:translateX(-5px)}to{transform:translateX(7px)}}
+@keyframes btThrow{0%,100%{transform:none}19%{transform:translateX(-3px) rotate(-8deg)}41%{transform:translate(7px,-4px) rotate(9deg)}70%{transform:translateX(3px) rotate(5deg)}}
+@keyframes btFly{
+  0%,30%{transform:translate(120px,49px) scale(.25);opacity:0}
+  40%{transform:translate(135px,44px) scale(.78);opacity:1}
+  68%{transform:translate(182px,36px);opacity:1}
+  91%{transform:translate(218px,41px);opacity:1}
+  100%{transform:translate(219px,41px);opacity:0}
+}
+@keyframes btReflect{
+  0%,18%{transform:translate(120px,49px) scale(.25);opacity:0}
+  24%{transform:translate(135px,44px) scale(.78);opacity:1}
+  41%{transform:translate(182px,36px);opacity:1}
+  54%{transform:translate(215px,41px);opacity:1}
+  59%{transform:translate(208px,37px) rotate(212deg);opacity:1}
+  100%{transform:translate(157px,-10px) rotate(225deg);opacity:0}
+}
+@keyframes btSpin{to{transform:rotate(1380deg)}}
+@keyframes btFlash{0%{transform:scale(.2);opacity:0}29%{transform:scale(1.25);opacity:1}100%{transform:scale(.5) rotate(35deg);opacity:0}}
+@keyframes btBurst{0%{transform:translateY(3px);opacity:0}20%{opacity:1}100%{transform:translateY(29px) scale(.45);opacity:0}}
+@keyframes btDamage{0%,100%{transform:none}22%{transform:translate(8px,-2px);filter:brightness(2.4)}50%{transform:translateX(-2px)}70%{transform:translateX(3px)}}
+@keyframes btBreak{0%{opacity:1}42%{transform:translateY(-2px);filter:brightness(2)}100%{transform:translateY(4px);opacity:0}}
+@keyframes btVanish{0%{opacity:1}25%{filter:brightness(2.4);transform:scale(1.13)}100%{transform:scale(.2) rotate(26deg);opacity:0}}
+@keyframes btReward{0%{transform:translateY(-11px) scale(.1);opacity:0}57%{transform:translateY(8px) scale(1.15);opacity:1}82%{transform:translateY(-2px)}100%{transform:none;opacity:1}}
+@keyframes btBlock{0%,100%{opacity:0}35%,70%{opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  .btStage *{animation:none!important}
+  .btStage .btBreak,.btStage .btDefeat{display:none}
+  .btStage.btGuard .btBlock{opacity:1}
+}
+
+.nb .panel+.panel{margin-top:20px}
+.nb .nb-line{display:flex;width:100%;text-align:left;gap:12px;padding:12px 0}
+.nb .nb-line+.nb-line{border-top:1px dashed var(--line)}
+.nb .nb-line strong{display:-webkit-box;overflow:hidden;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.55}
+.nb .nb-line>span:last-child{font-size:14px;color:#584a75}
+.nb .nb-edit,.nb label{display:grid;gap:15px;min-width:0}
+.nb label{gap:6px;font-size:15px;font-weight:700}
+.nb select,.nb textarea{width:100%;font-family:inherit;font-weight:400;font-size:16px;line-height:1.55;padding:10px;background:var(--paper);color:var(--ink);border:2px solid;border-radius:13px}
+.nb select{min-height:46px}
+.nb textarea{height:100px}
+.nb .nb-delete{color:#9d3227;min-height:44px}
+.nb .nb-question,.nb .nb-answer p{overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.75}
+.nb .nb-question{font-size:18px;font-weight:700;margin:10px 0 18px}
+.nb .nb-answer{border-radius:14px;background:#e2f8eb;padding:14px}
+.nb .nb-answer p{margin-top:5px}
+@media(max-width:374px){.nb .heading h1{font-size:18px}.nb .small{padding-inline:8px}.nb select{padding:6px}}
+
+</style>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="apple-mobile-web-app-title" content="忍猫行动">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="apple-touch-icon" sizes="180x180" href="./cat.png">
+<link rel="icon" type="image/png" href="./cat.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<!-- neko-shell:f11b6dd3d43995fc -->
+</head>
+<body>
+<div id="app"></div>
+<div id="toast" role="status"></div>
+<noscript>请在浏览器中启用 JavaScript 后打开。</noscript>
+<script>
+'use strict';
+const bookIDs={"道德与法治上":"5a29b928-d6da-4131-a69e-4c54941f7651","道德与法治下":"f1db2a19-2513-4626-8e6c-275cf549bdf2","语文上":"4f64356a-8df7-4579-9400-e32c9a7f6718","语文下":"8f907d12-14b5-44ba-b042-0ffbc46e085b","数学上":"81264e9e-22bc-4289-8389-13b40433b5ba","数学下":"e91a6f80-2a9a-4452-a47e-b9ec164156ff","英语下":"d9587713-66bd-4f85-806f-cc2fa5619cd3","物理上":"e5618f17-c06e-4c4c-944e-0ee8ced25391","物理下":"aec6de38-33d2-417a-bbdb-e39154a046a9","生物学上":"5a29010d-b2f0-4bf0-9e05-e311168cd929","生物学下":"f4e7eb1c-2a75-4bc5-8fb9-404a108e1b84","历史上":"c1becbb7-300c-4ded-9310-f4444788b998","历史下":"c91cf483-b7ca-4ab5-a9c8-7e64a90158ac","地理上":"4e916d49-8495-4606-9a97-672ba6489eb8","地理下":"f02521c3-69db-4125-ab18-16e2232863ea","英语上":"90442b57-1067-ae52-9aa6-92fdcc4b8589"};
+const PATTERNS = [
+  {
+    id: 'cat', name: '影猫',
+    rows: [
+      '.KK.........KK.',
+      '.KSK.......KSK.',
+      '.KPPK.....KPPK.',
+      '.KPPKKKKKKKPPK.',
+      '.KKKKSSSSSKKKK.',
+      'KTTTTKWWWKTTTTK',
+      'KTTTTKWYWKTTTTK',
+      'KKKKKKWWWKKKKKK',
+      'KSKKKKKKKKKKKSK',
+      'KKKWWYKKKYWWKKK',
+      'KKKYYKKPKKYYKKK',
+      'KSKKKKSKSKKKKSK',
+      '.KKKKKKKKKKKKK.',
+      '..KRRRRRRRRRK..',
+      '...KKKKKKKKK...'
+    ]
+  },
+  {
+    id: 'fox', name: '狐面',
+    rows: [
+      '.KK.........KK.',
+      '.KRK.......KRK.',
+      '.KWRKKKKKKKRWK.',
+      'KWRRWWWRWWWRRWK',
+      'KRWWWWRRRWWWWRK',
+      'KWWWWWWRWWWWWWK',
+      'KWWWWRWWWRWWWWK',
+      'KRWKWWWWWWWKWRK',
+      'KWWKKKWWWKKKWWK',
+      'KRRWWWWWWWWWRRK',
+      '.KWRWWWKWWWRWK.',
+      '..KWWWWKWWWWK..',
+      '...KWWKWKWWK...',
+      '....KWWWWWK....',
+      '.....KKKKK.....'
+    ]
+  },
+  {
+    id: 'rice', name: '饭团',
+    rows: [
+      '......KKK......',
+      '.....KWWWK.....',
+      '....KWWWWWK....',
+      '...KWWWWWWWK...',
+      '...KWWWWWWWK...',
+      '..KWWWWWWWWWK..',
+      '.KWWKWWWWWKWWK.',
+      '.KWWKWWKWWKWWK.',
+      'KWWPPWWWWWPPWWK',
+      'KWWWWKKKKKWWWWK',
+      'KWWWWKSSSKWWWWK',
+      'KWWWWKSKSKWWWWK',
+      'KLWWWKKKKKWWWLK',
+      '.KLLLKKKKKLLLK.',
+      '..KKKKKKKKKKK..'
+    ]
+  },
+  {
+    id: 'star', name: '四角手里剑',
+    rows: [
+      '.......K.......',
+      '......KLK......',
+      '......KWK......',
+      '.....KWSWK.....',
+      '....KWWKWWK....',
+      '...KWKKYKKWK...',
+      '.KKWWKYYYKWWKK.',
+      'KLWSKYYKYYKSWLK',
+      '.KKSSKYYYKSSKK.',
+      '...KSKKYKKSK...',
+      '....KSLKLSK....',
+      '.....KLSLK.....',
+      '......KLK......',
+      '......KSK......',
+      '.......K.......'
+    ]
+  }
+];
+
+const INK = '#232039';
+const PALETTE = { K:[INK,'墨黑'],S:['#565278','灰蓝'],W:['#fff4d6','奶白'],R:['#ff674d','珊瑚红'],Y:['#ffbf39','金黄'],T:['#39ceb3','青绿'],P:['#ff9bab','樱粉'],L:['#aca5ef','浅紫'] };
+const tint = (hex, a) => '#' + hex.slice(1).match(/../g).map(x=>{
+  const b=parseInt(x,16);
+  return Math.round(a>0 ? b+(255-b)*a : b*(1+a)).toString(16).padStart(2,'0');
+}).join('');
+
+// 所有图都用同一套色号与坐标，第一行对应图纸的上方。
+function pixel(canvas, rows, scale=5) {
+  canvas.width=rows[0].length*scale;
+  canvas.height=rows.length*scale;
+  const g=canvas.getContext('2d');
+  rows.forEach((row,y)=>[...row].forEach((k,x)=>{
+    if(!PALETTE[k])return;
+    g.fillStyle=PALETTE[k][0];
+    g.fillRect(x*scale,y*scale,scale,scale);
+  }));
+}
+
+// 拼豆顶面、侧壁和中孔，随画布分辨率缩放。
+function drawBead(ctx,x,y,unit,key) {
+  const c=PALETTE[key][0];
+  ctx.save();
+  ctx.translate(x,y);ctx.scale(unit,unit);
+  function circle(r,fill,dy=0) {
+    ctx.fillStyle=fill;ctx.beginPath();ctx.arc(0,dy,r,0,Math.PI*2);ctx.fill();
+  }
+  circle(.49,'rgba(28,25,58,.22)',.062);
+  circle(.477,tint(c,-.3),.014);
+  const top=ctx.createLinearGradient(-.09,-.53,.09,.4);
+  top.addColorStop(0,tint(c,key==='K'?.34:.26));top.addColorStop(.42,c);top.addColorStop(1,tint(c,-.06));
+  circle(.473,top,-.048);
+  circle(.18,tint(c,.38),-.023);
+  circle(.173,tint(c,-.55),-.055);
+  circle(.115,'rgba(30,23,54,.53)',-.033);
+  ctx.beginPath();ctx.arc(0,-.048,.394,3.65,4.62);ctx.lineCap='round';ctx.lineWidth=.044;
+  ctx.strokeStyle='rgba(255,255,255,.48)';ctx.stroke();ctx.restore();
+}
+function inventory(rows) {
+  const tally={};
+  for (const k of rows.join('')) if (PALETTE[k]) tally[k]=(tally[k]||0)+1;
+  return Object.entries(tally).sort((a,b)=>b[1]-a[1]);
+}
+
+// 以 256×144 的像素网格绘制暮色下的屋顶。无需下载字体或图片。
+function nightScene(canvas) {
+  const c=canvas.getContext('2d');
+  canvas.width=256; canvas.height=144;
+  let seed=24;
+  const rnd=n=>{seed=seed*16807%2147483647;return Math.floor(n*seed/2147483647)};
+  function rect(x,y,w,h,color){c.fillStyle=color;c.fillRect(Math.floor(x),Math.floor(y),Math.round(w),Math.round(h))}
+  function disc(x,y,r,color){
+    for(let i=-r;i<=r;i++){
+      let s=Math.floor(Math.sqrt(r*r-i*i));
+      rect(x-s,y+i,2*s+1,1,color);
+    }
+  }
+  function line(x,y,X,Y,k,color){
+    let steps=Math.max(Math.abs(X-x),Math.abs(Y-y));
+    for(let i=0;i<=steps;i++)rect(x+(X-x)*i/steps,y+(Y-y)*i/steps,k,k,color)
+  }
+  const dk='#211d41', deep='#141533',light='#ffe483';
+  const bg=c.createLinearGradient(0,0,0,125);
+  ['#25204f','#433782','#7451b4','#cc75ab','#ff987a','#ffdc8d'].forEach((s,i)=>bg.addColorStop(i/5,s));
+  rect(0,0,256,144,bg);
+  for(let i=0;i<135;i++){
+    const x=rnd(256),y=rnd(86);
+    const color=['#ffdfa4','#eee2ff','#a198df','#8372cb'][rnd(4)];
+    rect(x,y,1,1,color);
+    if(i%15===1){rect(x-1,y,3,1,color);rect(x,y-2,1,5,color)}
+  }
+  c.globalAlpha=.09;disc(194,52,48,'#ffe0ab');disc(194,52,43,'#fff3b1');c.globalAlpha=1;
+  disc(194,52,38,'#ffcb75');disc(194,51,37,'#fff1ac');
+  for(let i=0;i<14;i++){
+    let x=rnd(40)-20,y=rnd(52)-26;
+    rect(194+x,51+y,rnd(9)+2,2,'#ffe8a0')
+  }
+  function cloud(x,y,u,color,top){
+    for(let i=0;i<u;i++){
+      let h=1+rnd(5);
+      rect(x+i*5,y-h,12,h,color);rect(x+i*5,y,11,1,top)
+    }
+    rect(x-9,y,16,1,top);rect(x+u*4,y+3,21,1,top);
+  }
+  cloud(7,26,7,'#6751a4','#9672c6');cloud(114,40,6,'#9262b5','#cd8ec8');
+  cloud(226,45,9,'#b36ab7','#e78db4');cloud(154,64,8,'#e2819e','#ffaca3');
+  cloud(208,72,13,'#ec8c97','#ffbb92');cloud(70,74,11,'#d771a7','#f295ac');
+  for(let i=0;i<2;i++){
+    for(let x=0;x<256;x++){
+      const curve=Math.sin(x*.06+i*6)*8+Math.sin(x*.16+i*2)*4;
+      rect(x,95+curve+i*10+rnd(3),1,58,['#955699','#694886'][i])
+    }
+  }
+  function roof(x,y,w,col,rim) {
+    for(let i=-w;i<=w;i++){
+      let h=y-Math.max(0,Math.abs(i)-(w*.64))*.36;
+      let top=Math.min(h-1,y-10+Math.sqrt(Math.abs(i)/w)*10);
+      rect(x+i,top,1,h-top+3,col);rect(x+i,top,1,1,rim);
+    }
+    rect(x-w+3,y+2,w*2-5,1,col);
+  }
+  function tower(x,y,s,col,rim){
+    rect(x,y-20,1,20,col);for(let i=0;i<5;i++)rect(x-1,y-15+i*2,3,1,col);
+    for(let i=0;i<s;i++){
+      let w=7+i*2;
+      rect(x-w,y,w*2,14,col);
+      for(let j=x-w+3;j<x+w-2;j+=4)rect(j,y+4,2,3,i%2?'#ff9870':'#ffcd7a');
+      roof(x,y,12+3*i,col,rim);y+=11;
+    }
+  }
+  for(let i=0;i<32;i++){
+    let x=rnd(255),y=98+rnd(26);
+    rect(x,y,14,42,'#4a3570');
+    rect(x-2,y,18,2,'#392b64');rect(x+2,y-4,3,4,'#4a3570');
+    for(let w=0;w<4;w++)rect(x+2+w*3,y+5,1,2,w%3?'#b57593':'#ffd086')
+  }
+  tower(124,80,4,'#3a295f','#c37baa');tower(245,87,4,'#2d2157','#b980ab');
+  tower(17,88,4,'#34265b','#72497b');
+  for(let x=-6;x<260;x+=25){
+    let y=123+rnd(9);
+    rect(x,y,27,23,dk);roof(x+14,y,18,dk,'#684782');
+    for(let w=0;w<5;w++)rect(x+3+w*4,y+5,3,4,rnd(2)?'#a65373':'#ff9463')
+  }
+  for(let x=0;x<146;x++)rect(x,97+10*Math.sin(Math.PI*x/148),1,1,dk);
+  rect(70,94,2,40,dk);rect(65,98,12,2,dk);
+  // 前景的屋檐和瓦片。
+  for(let i=0;i<130;i++){
+    let x=127+i,y=116+Math.abs(i-63)*.29;
+    rect(x,y,1,36,deep);rect(x,y,1,2,'#9c607f');
+    rect(x,y+3,1,2,'#513a6a');
+    if(i%5===0)line(x,y+7,x-10,y+30,2,'#302651')
+  }
+  rect(170,111,51,8,dk);rect(170,111,51,2,'#f78c69');rect(172,114,47,2,'#6a4768');
+  // 迎风的红围巾、尾巴、忍猫身形。
+  const red='#f64e42',gold='#ff924b',shade='#ad3050',fur='#302c50',lit='#57517a';
+  for(let i=0;i<52;i++){
+    let y=80-Math.sin(i/8)*5-i*.26;
+    rect(211+i,y-1,1,10,dk);rect(211+i,y,1,7,red);rect(211+i,y,1,2,gold);
+    if(i>9){rect(211+i,y+10,1,5,dk);rect(211+i,y+11,1,3,shade)}
+  }
+  [[211,98,223,103],[223,103,232,96],[232,96,230,91]].forEach(r=>line(...r,7,deep));
+  line(232,95,230,91,6,'#ece0b0');
+  line(180,98,216,57,6,deep);
+  for(let i=0;i<5;i++)line(214-3*i,59+3*i,217-3*i,62+3*i,2,'#b8bbc9');
+  rect(182,80,27,27,deep);rect(185,86,19,19,fur);
+  rect(175,98,15,13,deep);rect(172,105,12,6,deep);rect(201,99,15,12,deep);
+  rect(177,99,9,4,lit);rect(205,100,6,3,lit);
+  line(182,86,173,102,7,deep);rect(174,97,6,4,'#e3e0c4');
+  line(201,87,193,101,7,deep);rect(194,99,7,4,'#e3e0c4');
+  rect(183,93,19,4,'#8f3948');rect(189,92,5,5,'#ffbe40');
+  rect(173,76,37,9,deep);rect(175,77,34,6,red);rect(178,82,24,4,shade);rect(202,76,9,6,gold);
+  const head=[
+    '.KK..........KK.',
+    '.KSK........KSK.',
+    '.KPSK.KKKK.KSPK.',
+    '.KPPKKSSSSKKPPK.',
+    '.KKKSSSSSSSSKKK.',
+    'KKSSSSSSSSSSSSK.',
+    'KTTTTTWWWWWTTTTK',
+    'KTTTTTWKYKWTTTTK',
+    'KKKKKKWWWWWKKKKK',
+    'KSKKKKKKKKKKKKKK',
+    'KKKWWYKKKYWWKKKK',
+    'KKKYYKKPKKYYKKSK',
+    '.KKKKKKSKKKKKKK.',
+    '..KKKKKKKKKKKK..'
+  ];
+  const colors={K:deep,S:fur,T:'#36d7b2',Y:'#ffcc40',W:'#fff5cc',P:'#fa897a'};
+  head.forEach((row,y)=>[...row].forEach((v,x)=>{if(colors[v])rect(167+x*3,39+y*3,3,3,colors[v])}));
+  rect(171,42,2,9,'#ed9f75');rect(208,42,2,9,'#ffb373');
+  rect(167,57,47,1,'#7ff5cf');rect(169,66,10,1,'#655873');
+  // 边缘飘入的花瓣。
+  for(let i=0;i<20;i++){
+    const x=rnd(256),y=rnd(132);
+    if((x>160&&x<222)||(x<136&&y<74))continue;
+    rect(x,y,3,1,'#ffa2af');rect(x+2,y-1,2,1,'#ffbca7')
+  }
+}
+
+// 新版沪教八上各单元各选 5 个词。来源页供核对词头与单元，例句和翻译为原创。
+const HJ = [
+  {
+    id: 'u1', name: 'Look it up!',
+    words: [
+      ['notebook', 'n.', '笔记本', 'I open my notebook.', '我翻开笔记本。'],
+      ['dinosaur', 'n.', '恐龙', 'A green dinosaur jumps out!', '一只绿色的恐龙跳了出来！'],
+      ['whole', 'adj.', '整个的', 'The whole class goes quiet.', '全班都安静了下来。'],
+      ['artist', 'n.', '画家', 'The artist is a ninja cat.', '画这幅画的是只忍者猫。'],
+      ['perhaps', 'adv.', '也许', 'Perhaps I should close the book!', '也许我该把本子合上！']
+    ],
+    source: 'https://zy.21cnjy.com/23851412'
+  },
+  {
+    id: 'u2', name: 'Amazing numbers',
+    words: [
+      ['prize', 'n.', '奖品', 'The prize is a jar of beads.', '奖品是一罐拼豆。'],
+      ['wonder', 'v.', '想知道', 'I wonder how many beads are inside.', '我想知道里面有多少颗拼豆。'],
+      ['promise', 'v.', '保证', 'I promise not to open the jar.', '我保证不打开罐子。'],
+      ['check', 'v.', '检查', 'I check my answer twice.', '我把答案检查了两遍。'],
+      ['exactly', 'adv.', '正好，恰好', 'There are exactly fifty beads!', '正好有五十颗拼豆！']
+    ],
+    source: 'https://zy.21cnjy.com/23678630'
+  },
+  {
+    id: 'u3', name: 'Our digital lives',
+    words: [
+      ['laptop', 'n.', '笔记本电脑', 'I open my laptop.', '我打开笔记本电脑。'],
+      ['message', 'n.', '消息', 'A friend sends me a message.', '朋友给我发来一条消息。'],
+      ['download', 'v.', '下载', 'I download a drawing app.', '我下载了一个画画软件。'],
+      ['app', 'n.', '应用程序', 'This app can make my drawings move.', '这个应用程序能让我的画动起来。'],
+      ['screen', 'n.', '屏幕', 'A ninja cat runs across the screen!', '一只忍者猫从屏幕上跑过！']
+    ],
+    source: 'https://zy.21cnjy.com/23287257'
+  },
+  {
+    id: 'u4', name: 'Inventions',
+    words: [
+      ['wheel', 'n.', '车轮', 'I build a toy car with one wheel.', '我做了一辆只有一个车轮的玩具车。'],
+      ['attach', 'v.', '固定，装上', 'I attach a fan to the back.', '我把一个风扇装在车尾。'],
+      ['press', 'v.', '按下', 'I press the green button.', '我按下绿色按钮。'],
+      ['path', 'n.', '小路', 'The car races down the path.', '小车沿着小路飞奔。'],
+      ['avoid', 'v.', '避开', 'It turns to avoid a snail!', '它拐了个弯，避开了一只蜗牛！']
+    ],
+    source: 'https://zy.21cnjy.com/24222136'
+  },
+  {
+    id: 'u5', name: 'Going on an exchange trip',
+    words: [
+      ['exchange', 'n.', '交流', 'I’m on a school exchange.', '我正在参加校际交流活动。'],
+      ['nervous', 'adj.', '紧张的', 'I feel nervous on my first day.', '第一天我有点紧张。'],
+      ['tour', 'n.', '参观，游览', 'A girl gives me a tour of the school.', '一个女孩带我参观学校。'],
+      ['accept', 'v.', '接受', 'I accept her invitation to lunch.', '我接受了她一起吃午饭的邀请。'],
+      ['lonely', 'adj.', '孤单的', 'I no longer feel lonely.', '我不再觉得孤单了。']
+    ],
+    source: 'https://zy.21cnjy.com/23283953'
+  },
+  {
+    id: 'u6', name: 'Wisdom counts',
+    words: [
+      ['midnight', 'n.', '午夜', 'Our game starts at midnight.', '我们的游戏在午夜开始。'],
+      ['hide', 'v.', '躲藏', 'I hide in a big box.', '我躲进一个大箱子里。'],
+      ['empty', 'adj.', '空的', 'My friends think the box is empty.', '朋友们以为箱子是空的。'],
+      ['except', 'prep.', '除了……以外', 'Everyone walks past except the dog.', '除了那只狗，大家都走过去了。'],
+      ['trick', 'n.', '计谋，花招', 'My trick doesn’t fool him!', '我的小花招没能骗过它！']
+    ],
+    source: 'https://zy.21cnjy.com/26175095'
+  },
+  {
+    id: 'u7', name: 'The secret of memory',
+    words: [
+      ['list', 'n.', '清单', 'I make a list of five words.', '我列了一张有五个单词的清单。'],
+      ['repeat', 'v.', '重复', 'I repeat each word out loud.', '我把每个单词都大声重复一遍。'],
+      ['image', 'n.', '图像', 'I draw a funny image for each word.', '我给每个词配一幅有趣的图。'],
+      ['normal', 'adj.', '正常的', 'It’s normal to forget a word.', '忘记一个单词很正常。'],
+      ['relax', 'v.', '放松', 'I relax and try again.', '我放松下来，再试一次。']
+    ],
+    source: 'https://zy.21cnjy.com/25852429'
+  },
+  {
+    id: 'u8', name: 'Pets and us',
+    words: [
+      ['flat', 'n.', '公寓', 'A kitten lives in our flat.', '我们家公寓里住着一只小猫。'],
+      ['awake', 'adj.', '醒着的', 'She’s wide awake at night.', '她夜里可精神了。'],
+      ['indoors', 'adv.', '在室内', 'She likes to play indoors.', '她喜欢在室内玩。'],
+      ['among', 'prep.', '在……中间', 'Can you see her among the toys?', '你能在玩具堆里看到她吗？'],
+      ['hold', 'v.', '抱着', 'I hold her in my arms.', '我把她抱在怀里。']
+    ],
+    source: 'https://zy.21cnjy.com/25139333'
+  }
+];
+
+// 初中基础体验词。按词头、词性、本句词义、例句、译文排列。
+const PACKS = [
+  {
+    id: 'p1', name: '屋顶密信',
+    words: [
+      ['night', 'n.', '夜晚', 'I’m a ninja cat, and I work at night.', '我是一只忍者猫，夜里出任务。'],
+      ['roof', 'n.', '屋顶', 'I jump onto the roof.', '我跳上屋顶。'],
+      ['find', 'v.', '发现', 'I find a small red box.', '我发现一个红色的小盒子。'],
+      ['letter', 'n.', '信件', 'There is a letter inside.', '里面有一封信。'],
+      ['friend', 'n.', '朋友', 'My friend needs help!', '我的朋友需要帮助！']
+    ]
+  },
+  {
+    id: 'p2', name: '狐面背后的地图',
+    words: [
+      ['gate', 'n.', '大门', 'I see a fox mask by the gate.', '我在大门旁看到一张狐狸面具。'],
+      ['back', 'n.', '背面', 'There’s a map on the back.', '面具背面有一张地图。'],
+      ['river', 'n.', '河流', 'A red line leads to a river.', '一条红线通向一条河。'],
+      ['follow', 'v.', '沿着……走', 'I follow the red line on the map.', '我沿着地图上的红线走。'],
+      ['hear', 'v.', '听见', 'I hear a cry for help.', '我听见一声呼救。']
+    ]
+  },
+  {
+    id: 'p3', name: '桥下救援',
+    words: [
+      ['bridge', 'n.', '桥', 'I look under the bridge.', '我往桥下看。'],
+      ['water', 'n.', '水', 'My friend is in the water!', '我的朋友在水里！'],
+      ['throw', 'v.', '扔，抛', 'I throw her a rope.', '我扔给她一根绳子。'],
+      ['pull', 'v.', '拉', 'She holds on, and I pull her out.', '她紧紧抓住绳子，我把她拉了上来。'],
+      ['safe', 'adj.', '安全的', 'She is safe now.', '她现在安全了。']
+    ]
+  },
+  {
+    id: 'p4', name: '飞走的饭团',
+    words: [
+      ['hungry', 'adj.', '饥饿的', 'My friend and I are hungry.', '我和朋友都饿了。'],
+      ['shop', 'n.', '商店', 'We stop at a little shop.', '我们在一家小店前停下来。'],
+      ['buy', 'v.', '买', 'I buy two rice balls.', '我买了两个饭团。'],
+      ['sit', 'v.', '坐', 'We sit under a tree to eat.', '我们坐在树下吃饭团。'],
+      ['bird', 'n.', '鸟', 'A bird flies off with my rice ball!', '一只鸟叼着我的饭团飞走了！']
+    ]
+  },
+  {
+    id: 'p5', name: '花园追踪',
+    words: [
+      ['chase', 'v.', '追赶', 'We chase the bird.', '我们追赶那只鸟。'],
+      ['garden', 'n.', '花园', 'It flies into a garden.', '它飞进了一座花园。'],
+      ['behind', 'prep.', '在……后面', 'We hide behind a tree.', '我们躲在树后。'],
+      ['count', 'v.', '数出', 'I count three baby birds in the tree.', '我数了数，树上有三只雏鸟。'],
+      ['leave', 'v.', '留下', 'We leave the rice ball for them.', '我们把饭团留给了它们。']
+    ]
+  },
+  {
+    id: 'p6', name: '银色四角星',
+    words: [
+      ['silver', 'adj.', '银色的', 'A silver star falls from the tree.', '一颗银色的星星从树上掉下来。'],
+      ['catch', 'v.', '接住', 'I catch it in my hat.', '我用帽子接住了它。'],
+      ['sharp', 'adj.', '尖的', 'It has four sharp points.', '它有四个尖角。'],
+      ['key', 'n.', '钥匙', 'A small key is tied to the star.', '星星上绑着一把小钥匙。'],
+      ['number', 'n.', '号码', 'I see a number on the key.', '我看到钥匙上有个号码。']
+    ]
+  },
+  {
+    id: 'p7', name: '神秘门牌号',
+    words: [
+      ['remember', 'v.', '想起', 'I remember where I saw that number!', '我想起在哪儿见过那个号码了！'],
+      ['school', 'n.', '学校', 'It’s on a door at our school.', '它就在我们学校的一扇门上。'],
+      ['hurry', 'v.', '匆忙赶往', 'We hurry back to school.', '我们匆忙赶回学校。'],
+      ['turn', 'v.', '转动', 'I turn the key in the lock.', '我转动锁里的钥匙。'],
+      ['music', 'n.', '音乐', 'I hear music inside.', '我听见里面传来音乐声。']
+    ]
+  },
+  {
+    id: 'p8', name: '最后的惊喜',
+    words: [
+      ['slowly', 'adv.', '慢慢地', 'I slowly open the door.', '我慢慢地打开门。'],
+      ['surprise', 'n.', '惊喜', 'A big surprise is waiting for me!', '一个大惊喜正等着我！'],
+      ['birthday', 'n.', '生日', 'My friends sing a birthday song.', '朋友们唱起生日歌。'],
+      ['present', 'n.', '礼物', 'I open my first present.', '我拆开第一份礼物。'],
+      ['tiny', 'adj.', '极小的', 'It’s a tiny ninja cat made of beads!', '是一只用珠子拼成的迷你忍者猫！']
+    ]
+  }
+];
+
+// 人民教育出版社「教材电子版」六三学制八年级学生用书，逐册取自 https://jc.pep.com.cn/ 的在线阅读入口。
+// 给读者使用 catalog。upper、lower 留作书目核验，阅读器会拒绝来自本地文件的直达访问。
+const PEP_BOOKS = [
+  {
+    subject: '语文', edition: '统编 · 人教社',
+    catalog: 'https://jc.pep.com.cn/?filed=%E5%88%9D%E4%B8%AD&subject=%E8%AF%AD%E6%96%87',
+    upper: 'https://book.pep.com.cn/1311001201241/',
+    lower: 'https://book.pep.com.cn/1311001202251/',
+    note: '义务教育 · 六三学制'
+  },
+  {
+    subject: '数学', edition: '人教版',
+    catalog: 'https://jc.pep.com.cn/?filed=%E5%88%9D%E4%B8%AD&subject=%E6%95%B0%E5%AD%A6',
+    upper: 'https://book.pep.com.cn/1321001201251/',
+    lower: 'https://book.pep.com.cn/1321001202251/',
+    note: '义务教育 · 六三学制'
+  },
+  {
+    subject: '物理', edition: '人教版',
+    catalog: 'https://jc.pep.com.cn/?filed=%E5%88%9D%E4%B8%AD&subject=%E7%89%A9%E7%90%86',
+    upper: 'https://book.pep.com.cn/1341001201241/',
+    lower: 'https://book.pep.com.cn/1341001202241/',
+    note: '义务教育 · 六三学制'
+  },
+  {
+    subject: '生物学', edition: '人教版',
+    catalog: 'https://jc.pep.com.cn/?filed=%E5%88%9D%E4%B8%AD&subject=%E7%94%9F%E7%89%A9%E5%AD%A6',
+    upper: 'https://book.pep.com.cn/1343001201251/',
+    lower: 'https://book.pep.com.cn/1343001202251/',
+    note: '义务教育 · 六三学制'
+  },
+  {
+    subject: '地理', edition: '人教版',
+    catalog: 'https://jc.pep.com.cn/?filed=%E5%88%9D%E4%B8%AD&subject=%E5%9C%B0%E7%90%86',
+    upper: 'https://book.pep.com.cn/1338001201251/',
+    lower: 'https://book.pep.com.cn/1338001202251/',
+    note: '义务教育 · 六三学制'
+  },
+  {
+    subject: '历史', edition: '统编 · 人教社',
+    catalog: 'https://jc.pep.com.cn/?filed=%E5%88%9D%E4%B8%AD&subject=%E5%8E%86%E5%8F%B2',
+    upper: 'https://book.pep.com.cn/1337001201251/',
+    lower: 'https://book.pep.com.cn/1337001202251/',
+    note: '中国历史 · 六三学制'
+  },
+  {
+    subject: '道德与法治', edition: '统编 · 人教社',
+    catalog: 'https://jc.pep.com.cn/?filed=%E5%88%9D%E4%B8%AD&subject=%E9%81%93%E5%BE%B7%E4%B8%8E%E6%B3%95%E6%B2%BB',
+    upper: 'https://book.pep.com.cn/1384001201251/',
+    lower: 'https://book.pep.com.cn/1384001202251/',
+    note: '义务教育 · 六三学制'
+  }
+];
+
+const R1 = {
+  id: 'r1',
+  title: '消失的拼豆',
+  lines: [
+    ['Mia needs twelve red beads to finish a little fox.', '米娅还需要十二颗红色拼豆，才能把小狐狸拼完。'],
+    ['Before lunch, she leaves all twelve beside her notebook.', '午饭前，她把这十二颗拼豆都放在笔记本旁边。'],
+    ['After lunch, she finds only nine on the table.', '午饭后，她发现桌上只剩九颗了。'],
+    ['She lifts the round mat by the door.', '她掀起门边的圆形地垫。'],
+    ['There is only dust under it.', '下面只有灰尘。'],
+    ['Mia walks across the room to check her school bag.', '米娅穿过房间，想看看书包里有没有。'],
+    ['She hears a little click with every step.', '每走一步，她就听到轻轻的咔嗒声。'],
+    ['She takes off her shoes and walks back in her socks.', '她脱了鞋，穿着袜子走回来。'],
+    ['This time, the whole room is quiet.', '这一次，整个房间都静悄悄的。']
+  ],
+  qs: [
+    {
+      kind: '细节', ask: 'How many beads are missing after lunch?',
+      opts: ['Three.', 'Nine.', 'Twelve.'], key: 0, lines: [1, 3],
+      why: '要十二颗，桌上只剩九颗，还差三颗。'
+    },
+    {
+      kind: '指代', ask: 'What does “it” in line 5 refer to?',
+      opts: ['The table.', 'The door.', 'The mat.'], key: 2, lines: [4, 5],
+      why: '她刚掀起地垫，接着看到的是地垫下面。'
+    },
+    {
+      kind: '推断', ask: 'Where should Mia look next?',
+      opts: ['In her school bag.', 'Inside her shoes.', 'Beside her notebook.'], key: 1, lines: [7, 8, 9],
+      why: '走一步响一下，脱鞋后就不响了。先找鞋里最有道理。'
+    }
+  ],
+  gloss: {
+    mia: '米娅（人名）', needs: '需要（need 的第三人称单数）', twelve: '十二', red: '红色的',
+    beads: '拼豆（bead 的复数）', to: '为了，去；refer to 意为指代', finish: '完成，拼完',
+    a: '一只，一声', little: '小的，轻微的', fox: '狐狸', before: '在……之前', lunch: '午饭',
+    she: '她', leaves: '留下，放在（leave 的第三人称单数）', all: '全部，都', beside: '在……旁边',
+    her: '她的', notebook: '笔记本', after: '在……之后', finds: '发现（find 的第三人称单数）',
+    only: '只有', nine: '九', on: '在……上面', the: '这个，那个（特指）', table: '桌子',
+    lifts: '掀起（lift 的第三人称单数）', round: '圆形的', mat: '地垫', by: '在……旁边', door: '门',
+    there: 'there is 表示有', is: '是；there is 表示有', dust: '灰尘', under: '在……下面', it: '它',
+    walks: '走（walk 的第三人称单数）', across: '从一边到另一边', room: '房间', check: '查看',
+    school: '学校；school bag 是书包', bag: '包', hears: '听见（hear 的第三人称单数）',
+    click: '咔嗒声', with: '随着', every: '每一', step: '脚步', takes: 'take 的第三人称单数，和 off 连用表示脱下',
+    off: '与 take 连用表示脱下', shoes: '鞋子（shoe 的复数）', and: '然后，和', back: '回来',
+    in: '穿着，在……里面', socks: '袜子（sock 的复数）', this: '这', time: '次，回', whole: '整个的',
+    quiet: '安静的', how: '怎样；how many 表示多少', many: '许多；how many 表示多少',
+    more: '还要的，另外的', does: '构成疑问句的助动词', need: '需要', three: '三', what: '什么',
+    line: '句，行', refer: 'refer to 表示指代', where: '哪里', should: '应该', look: '寻找',
+    next: '接下来', inside: '在……里面', are:'是（用于复数）', missing:'不见了的'
+  }
+};
+
+const R2 = {
+  id: 'r2',
+  title: '雨中的包裹',
+  lines: [
+    ['Shadow the ninja cat has three boxes to deliver on a rainy day.', '这天下着雨，忍者猫“影猫”有三个包裹要送。'],
+    ['He gives the first box to a girl at the library.', '他在图书馆把第一个包裹交给一个女孩。'],
+    ['Her brother gets the next one at school.', '她的哥哥在学校收到了下一个包裹。'],
+    ['Shadow cannot find a name on the last box.', '影猫在最后一个包裹上找不到收件人的名字。'],
+    ['He stops to check his phone and sees a message on the screen.', '他停下来看手机，发现屏幕上有一条消息。'],
+    ['It says, “Open the last box under the big tree.”', '上面写着“到大树下打开最后一个包裹”。'],
+    ['Inside, he finds four tiny boots and a note.', '他发现里面有四只小靴子和一张纸条。'],
+    ['“Thank you for keeping our books dry!”', '“谢谢你没让我们的书淋湿！”'],
+    ['Shadow looks down at his wet feet and smiles.', '影猫低头看看自己湿漉漉的脚，笑了。']
+  ],
+  qs: [
+    {
+      kind: '细节', ask: 'Where does Shadow deliver the second box?',
+      opts: ['At the library.', 'At school.', 'Under the tree.'], key: 1, lines: [2, 3],
+      why: '女孩拿到第一箱，哥哥在学校收到的下一箱就是第二箱。'
+    },
+    {
+      kind: '指代', ask: 'What does “It” in line 6 refer to?',
+      opts: ['The message.', 'The note.', 'The last box.'], key: 0, lines: [5, 6],
+      why: '影猫刚看到手机消息，下一句接着说消息的内容。'
+    },
+    {
+      kind: '推断', ask: 'Who are the boots most likely for?',
+      opts: ['The girl.', 'Her brother.', 'Shadow.'], key: 2, lines: [7, 8, 9],
+      why: '四只小靴子配上感谢纸条，正好给四只脚都湿了的影猫穿。'
+    }
+  ],
+  gloss: {
+    shadow: '影猫（名字）', the: '这个，那个（特指）', ninja: '忍者', cat: '猫',
+    has: '有（have 的第三人称单数）', three: '三', boxes: '箱子，包裹（box 的复数）',
+    to: '去，给；refer to 意为指代', deliver: '递送', on: '在某一天，在……上面',
+    a: '一个，一条', rainy: '下雨的', day: '日子，天', he: '他', gives: '给（give 的第三人称单数）',
+    first: '第一', box: '箱子，包裹', girl: '女孩', at: '在；look at 表示看',
+    library: '图书馆', her: '她的', brother: '兄弟，这里译作哥哥', gets: '收到（get 的第三人称单数）',
+    next: '下一个的', one: '一个，代指前面提到的物品', school: '学校', cannot: '不能，没法',
+    find: '找到', name: '名字', last: '最后的', stops: '停下（stop 的第三人称单数）',
+    check: '查看', his: '他的', phone: '手机', and: '和，然后', sees: '看见（see 的第三人称单数）',
+    message: '消息', screen: '屏幕', it: '它', says: '写着（say 的第三人称单数）', open: '打开', under: '在……下面',
+    big: '大的', tree: '树', inside: '在里面', finds: '发现（find 的第三人称单数）', four: '四',
+    tiny: '很小的', boots: '靴子（boot 的复数）', note: '便条，纸条', thank: '感谢', you: '你',
+    for: '因为；给……的', keeping: '使……保持（keep 的动名词）', our: '我们的', books: '书（book 的复数）',
+    dry: '干燥的，没淋湿的', looks: '看（look 的第三人称单数）', down: '向下', wet: '湿的',
+    feet: '脚（foot 的复数）', smiles: '微笑（smile 的第三人称单数）', where: '哪里',
+    does: '构成疑问句的助动词', second: '第二', what: '什么', in: '在……中', line: '句，行',
+    refer: 'refer to 表示指代', who: '谁', are: '是（用于复数）', most: '最', likely: '有可能的'
+  }
+};
+
+const R3 = {
+  id: 'r3',
+  title: '漫画社的选择',
+  lines: [
+    ['Our comic club needed a poster for the school fair.', '我们漫画社要为校园游园会做一张海报。'],
+    ['Mei drew a dinosaur wearing a red school tie.', '小梅画了一只系着红色校服领带的恐龙。'],
+    ['I drew a sleepy cat in my notebook.', '我在笔记本上画了一只打瞌睡的猫。'],
+    ['Ten club members chose between our two drawings, and four picked mine.', '十名社员在我们的两幅画里做选择，其中四个人选了我的画。'],
+    ['Mei took out a pair of scissors, and I felt nervous.', '小梅拿出一把剪刀，我紧张起来。'],
+    ['She cut out my cat and put it on the head of her dinosaur.', '她把我画的猫剪下来，放到了她画的恐龙头上。'],
+    ['The next morning, our poster was up by the school gate.', '第二天早上，我们的海报就贴在了校门旁。'],
+    ['The whole class laughed at our new title, “Free Rides for Sleepy Students!”', '看到我们的新标题，全班都笑了。“犯困的同学免费搭车！”']
+  ],
+  qs: [
+    {
+      kind: '细节', ask: 'How many members chose the drawing by Mei?',
+      opts: ['Four.', 'Six.', 'Ten.'], key: 1, lines: [2, 3, 4],
+      why: '两幅画，十人各选一幅。四人选了我的，剩下六人选小梅的。'
+    },
+    {
+      kind: '指代', ask: 'What does “it” refer to in sentence six?',
+      opts: ['The cat.', 'The tie.', 'The notebook.'], key: 0, lines: [6],
+      why: '先剪下猫，再把剪下来的东西放到恐龙头上。'
+    },
+    {
+      kind: '推断', ask: 'What can we tell about Mei from the final poster?',
+      opts: ['She wanted another vote.', 'She liked working alone.', 'She saw value in both drawings.'],
+      key: 2, lines: [4, 6, 8],
+      why: '小梅的画得票更多，她仍把两幅画拼成了一个笑点。'
+    }
+  ],
+  gloss: {
+    our: '我们的', comic: '漫画的', club: '社团', needed: '需要（need 的过去式）',
+    a: '一（个、张、只等）', poster: '海报', for: '为，给', the: '这、那（特指）',
+    school: '学校，学校的', fair: '游园会', mei: '小梅（人名）',
+    drew: '画了（draw 的过去式）', dinosaur: '恐龙', wearing: '穿着，戴着（wear 的现在分词）',
+    red: '红色的', tie: '领带', i: '我', sleepy: '困倦的', cat: '猫',
+    in: '在……中', my: '我的', notebook: '笔记本', ten: '十',
+    members: '成员（member 的复数）', each: '每人', chose: '选择了（choose 的过去式）',
+    one: '一幅', drawing: '画，图画', and: '和，又', four: '四',
+    picked: '选了（pick 的过去式）', mine: '我的（画）',
+    took: '拿（take 的过去式，took out 表示拿出）', out: '出来，下来',
+    pair: '一双，一对（a pair of scissors 指一把剪刀）', of: '……的', scissors: '剪刀',
+    felt: '感到（feel 的过去式）', nervous: '紧张的', she: '她',
+    cut: '剪（cut 的过去式，cut out 表示剪下）', put: '放（put 的过去式）',
+    it: '它', on: '在……上面', head: '头', her: '她的',
+    next: '接下来的', morning: '早上', was: '是，处于（be 的过去式）',
+    up: '张贴着（was up 表示已贴好）', by: '在……旁边，也可表示由某人创作', gate: '大门',
+    whole: '整个的', class: '全班同学', laughed: '笑了（laugh 的过去式）',
+    at: '因……（laugh at 表示看到或听到某事而笑）', new: '新的', title: '标题',
+    free: '免费的', rides: '搭车（ride 的复数）', students: '学生（student 的复数）',
+    how: '怎样（how many 询问数量）', many: '许多', six: '六',
+    what: '什么', does: '构成疑问句的助动词（do 的第三人称单数）',
+    refer: '指的是（与 to 连用）', to: '指向（与 refer 连用）', sentence: '句子',
+    can: '能', we: '我们', tell: '看出，判断', about: '关于', from: '从……中',
+    final: '最终的', wanted: '想要（want 的过去式）', another: '再一次的', vote: '投票',
+    liked: '喜欢（like 的过去式）', working: '做事（work 的动名词）', alone: '独自',
+    saw: '看到了（see 的过去式）', value: '价值', both: '两者都',
+    drawings: '画（drawing 的复数）', between:'在两者之间', two:'二，两幅'
+  }
+};
+
+const STORIES=[R1,R2,R3];
+const ABC=['A','B','C'];
+let readingID='r1',readSection='text',lookupTerm='',lookupPart='',reviewIndex=0;
+const story=()=>STORIES.find(p=>p.id===readingID);
+const rs=()=>db.reads?.[readingID];
+const readCount=(p,arr)=>p.qs.filter((q,i)=>q.key===arr[i]).length;
+const readWords=(p)=>p.lines.map(l=>l[0]).join(' ').match(/[a-z]+/gi).length;
+const readProgress=()=>STORIES.filter(p=>db.reads?.[p.id]?.phase==='done');
+function validateReads(reads){
+  const answers=a=>Array.isArray(a)&&a.length===3&&a.every(k=>[-1,0,1,2].includes(k));
+  if(!reads||typeof reads!=='object'||Array.isArray(reads))throw Error();
+  for(const [id,r] of Object.entries(reads)){
+    const p=STORIES.find(s=>s.id===id);
+    if(!p||!['solo','words','clues','done'].includes(r.phase)||![r.picks,r.first,r.second].every(answers)||
+      ![r.saved,r.body,r.quiz].every(a=>Array.isArray(a)&&a.every(w=>typeof w==='string'&&Object.hasOwn(p.gloss,w)))||r.saved.length>3||!Number.isInteger(r.day))throw Error();
+  }
+}
+function readingDoor(){
+  const n=readProgress().length;
+  return btn('go:reading',mini('fox')+`<div class="grow"><strong>英语阅读</strong><small>${n===3?'回原句复习生词':'点词读故事'}</small></div><b>${n}/3</b>`+icon('next'),'door panel')
+}
+function readSummary(short=false){
+  const ps=readProgress();
+  if(!ps.length)return '';
+  let free=0,answered=0,blank=0,changed=0,later=0,help=0,post=0,untouched=0;
+  for(const p of ps){
+    const r=db.reads[p.id];
+    p.qs.forEach(({key},i)=>{
+      if(r.first[i]===key)free++;
+      if(r.first[i]!==-1)answered++;
+      if(r.first[i]===-1&&r.second[i]===key)blank++;
+      if(r.first[i]!==-1&&r.first[i]!==key&&r.second[i]===key){
+        if(r.body.length+r.quiz.length)changed++;else untouched++;
+      }
+      if(r.second[i]!==key&&r.picks[i]===key)later++;
+      if(r.picks[i]!==key)post++;
+    });
+    help+=r.body.length+r.quiz.length;
+  }
+  return `<section class="panel readSum"><div class="row"><h2>英语阅读 · ${ps.length} 篇</h2>${short?btn('go:reading','看每一篇 '+icon('next',15),'link'):''}</div>
+    <p>独立答了 ${answered} 题，答对 ${free} 题，未答 ${ps.length*3-answered} 题。</p>
+    <p>查过词的篇目中，重读改对 ${changed} 题。${untouched?'没查词、只重读改对 '+untouched+' 题。':''}原先没答、重读答对 ${blank} 题。看原句线索后又答对 ${later} 题。</p>
+    <small>${post?'还有 '+post+' 题可以翻回解析，试着说出依据。':''}${help?'查词和多读一遍都可能有帮助，不能据此推算词汇量。':'还没有查词记录。'}</small></section>`;
+}
+function readingHall(){
+  return `${heading('英语阅读','home',btn('go:dictation','单词默写 '+icon('next',15),'small'))}
+    <div class="readerIntro">${mini('cat')}<div><strong>先读懂一句，再读下一句。</strong><small>读不下去就点单词。可以随时查，不必先猜答案。</small></div></div>
+    <div class="stories">${STORIES.map((p,i)=>{
+      let r=db.reads?.[p.id];return btn('rdOpen:'+p.id,mini(['fox','cat','rice'][i])+`<div class="grow"><strong>${p.title}</strong><small>原创 · ${readWords(p)} 词 · 3 道题</small></div><b>${r?r.phase==='done'?'看解析':'接着读':'开始'}</b>`+icon('next',16),'panel story');
+    }).join('')}</div>
+    ${savedReview().length?btn('rdReview','回到原句复习 · '+savedReview().length+' 词 '+icon('arrow'),'big'):''}
+    ${readSummary()}<p class="hint left">首次作答、查词重读和看线索后的答案分别保留。每篇完成后可以反复读，第一次的记录不会被刷掉。</p>`;
+}
+function rdWords(s,part='body'){
+  const r=rs();
+  return s.replace(/[a-z]+/gi,raw=>{
+    let k=raw.toLowerCase(),lit=r.saved.includes(k)?'kept':r.body.includes(k)||r.quiz.includes(k)?'seen':'';
+    return `<button type="button" class="tok ${lit}" data-a="rdLookup:${k}" data-source="${part}" lang="en">${raw}</button>`;
+  });
+}
+function rdText(p,withCn=false){
+  return `<div class="prose">${p.lines.map(([s,cn],i)=>`<div class="line"><i>${i+1}</i><div><span lang="en">${rdWords(s)}</span>${withCn?`<div class="translation">${cn}</div>`:''}</div></div>`).join('')}</div>`;
+}
+function rdOptions(q,i,proof){
+  let r=rs(),pick=r.picks[i];
+  return `<section class="panel question" id="question${i}"><small>第 ${i+1} 题 · ${q.kind}</small><h3 lang="en">${rdWords(q.ask,'quiz')}</h3>
+    ${proof?`<div class="evidence"><b>看这几句，再选一次</b>${q.lines.map(n=>`<p>${n}　${rdWords(story().lines[n-1][0])}</p>`).join('')}</div>`:''}
+    ${q.opts.map((o,j)=>`<div class="option ${pick===j?'marked':''}">${btn('rdPick:'+i+'-'+j,ABC[j],'pick',`aria-label="第 ${i+1} 题选 ${ABC[j]}" aria-pressed="${pick===j}"`)}<span lang="en">${rdWords(o,'quiz')}</span></div>`).join('')}</section>`;
+}
+function readSession(){
+  const r=rs(),p=story(),solo=r.phase==='solo',clues=r.phase==='clues';
+  const count=r.picks.filter(k=>k>=0).length;
+  const tab=readSection==='text',info=solo?'独立读':clues?'找线索':'点词读';
+  return `<div class="readBar"><div class="row">${btn('go:reading',icon('back',18),'square','aria-label="暂离阅读"')}<h2>${p.title}</h2><b>${info}</b></div>
+  <div class="tabs">${btn('rdText','原文 '+p.lines.length+' 句',tab?'sel':'')}${btn('rdQuiz',clues?'回看线索':`答题 ${count}/3`,tab?'':'sel')}</div></div>
+  ${tab?`<p class="info">${solo?'先自己试试。哪里卡住了就点那个词，随时切换到点词读。':'点单词看意思，试着把一句话连起来。金色是查过的词，绿色是收藏的词。'}</p>
+    ${rdText(p)}${btn('rdQuiz',clues?'回到线索':'去答题 '+icon('arrow'),'big')}`:
+    `<p class="info">点左边的字母选答案，再点取消。点英文可以查词。${clues?'只列出需要再读的题。':'不会的可以先空着。'}</p>
+    ${p.qs.map((q,i)=>!clues||r.second[i]!==q.key?rdOptions(q,i,clues):'').join('')}
+    ${solo?btn('rdWords','保留首答，点词重读 '+icon('arrow'),'big')+`<div class="center row">${btn('rdCheck','不用查词，直接核对','link')}</div>`:btn('rdCheck',clues?'看解析和拼豆奖励':'答好了，核对答案 '+icon('check'),'big')}`}
+    <dialog id="lex"></dialog>`;
+}
+function wordPopup(){
+  const r=rs(),p=story(),w=lookupTerm,d=$('#lex'),solo=r.phase==='solo';
+  const liked=r.saved.includes(w);
+  d.innerHTML=`<div class="row"><strong lang="en">${w}</strong>${btn('rdClose','关闭','small')}</div>
+  ${solo?`<p>现在查词，会保留你已经选的答案。没做的题记作未答，之后可以接着做。</p>${btn('rdUnlock','看这个词的意思','big')}`:
+    `<p>${esc(p.gloss[w])}</p><div class="row">${btn('rdSpeak',icon('sound')+'听发音','small listen')}${btn('rdKeep',icon('star',17)+(liked?'已收藏':'收藏')+' '+r.saved.length+'/3',liked?'small mint':'small')}</div>
+    <small>选最影响你理解的 3 个词，读完后回到句子里复习。</small>`}`;
+  if(!d.open)d.showModal();
+}
+function addLookup(){
+  const r=rs();
+  if(r.phase==='words'&&!r[lookupPart].includes(lookupTerm))r[lookupPart].push(lookupTerm);
+  save();
+  document.querySelectorAll(`[data-a="rdLookup:${lookupTerm}"]`).forEach(b=>{
+    b.classList.toggle('kept',r.saved.includes(lookupTerm));b.classList.toggle('seen',!r.saved.includes(lookupTerm));
+  });
+  wordPopup();
+}
+function checkReading(){
+  const r=rs(),p=story();
+  if(r.phase==='solo')r.first=r.picks.slice();
+  if(r.phase!=='clues'){
+    r.reRead=r.phase==='words';r.second=r.picks.slice();
+    if(readCount(p,r.second)<3){r.phase='clues';readSection='quiz';save();go('reader');return}
+  }
+  r.phase='done';r.day=dateCode();
+  const reward=['fox','cat','rice'][STORIES.indexOf(p)];
+  db.won[reward]=(db.won[reward]||0)+1;
+  save();go('report');
+}
+function readReport(){
+  const r=rs(),p=story(),reward=['fox','cat','rice'][STORIES.indexOf(p)];
+  const labels=['独立','重读','线索后'];
+  const used=[r.first.some(k=>k>=0),r.reRead,readCount(p,r.second)<3];
+  const options=[r.first,r.second,r.picks];
+  return `${heading(p.title,'reading')}
+    <section class="panel readSum"><div class="row"><h2>读完一篇了！</h2>${btn('pic:'+reward,mini(reward)+'领图纸','small prize')}</div>
+    <div class="metrics">${options.map((a,j)=>`<div><b>${used[j]?readCount(p,a):'—'}</b><small>${labels[j]}答对</small></div>`).join('')}</div>
+    <small>共 3 题，独立阶段未答 ${r.first.filter(i=>i<0).length} 题。重读时查了 ${r.body.length} 个正文词、${r.quiz.length} 个题目或选项词。数字为该阶段结束时答对的总题数。横线表示未作答或跳过。</small>
+    ${[['正文',r.body],['题目',r.quiz]].map(([tag,words])=>words.length?`<p>${tag}　${words.map(w=>rdWords(w)).join(' · ')}</p>`:'').join('')}
+    ${r.saved.length?`<p>收藏　${r.saved.map(w=>rdWords(w)).join(' · ')}</p>${btn('rdReview','回到原句复习','medium mint')}`:'<small>点下方英文单词，可以收藏 3 个回到原句复习。</small>'}</section>
+    ${p.qs.map((q,i)=>`<article class="panel question"><small>${i+1} · ${q.kind}</small><h3>${rdWords(q.ask)}</h3>
+      <div class="trail">${options.map((a,j)=>j===0||used[j]&&(j!==2||r.second[i]!==q.key)?`<span>${labels[j]} ${ABC[a[i]]||'未答'}</span>`:'').filter(Boolean).join(' → ')}</div>
+      <div class="rightAnswer">${ABC[q.key]}　${rdWords(q.opts[q.key])}</div><p>${q.why}</p>
+      <div class="evidence">${q.lines.map(n=>`<p>${n}　${rdWords(p.lines[n-1][0])}</p>`).join('')}</div></article>`).join('')}
+    <details class="panel"><summary>重读全文 · 逐句对照</summary>${rdText(p,true)}</details><dialog id="lex"></dialog>`;
+}
+function savedReview(){
+  return readProgress().flatMap(p=>db.reads[p.id].saved.map(w=>[p,w]));
+}
+function readReview(){
+  const all=savedReview(),[p,w]=all[reviewIndex];
+  const seek=new RegExp('\\b'+w+'\\b','i');
+  const [en,zh]=p.lines.find(l=>seek.test(l[0]))||[p.qs.flatMap(q=>[q.ask,...q.opts]).find(t=>seek.test(t)),''];
+  return `${heading('生词回读','reading',`<b>${reviewIndex+1} / ${all.length}</b>`)}
+    <article class="panel review"><small>${p.title} · ${zh?'原句':'题干或选项'}</small>
+    <h2 lang="en">${en.replace(seek,'<mark>$&</mark>')}</h2><p>试着说出划线词的意思，再用自己的话讲一遍。</p>
+    <details><summary>翻开对照</summary><p><b>${w}</b>　${p.gloss[w]}</p><p>${zh}</p>${btn('rdAdd','加入听写本 '+icon('plus',16),'small mint')}</details>
+    ${reviewIndex+1<all.length?btn('rdNext','下一个词 '+icon('arrow'),'big'):btn('go:reading','今天读到这里','big')}</article>`;
+}
+function readAct(a,v,b){
+  if(a==='rdOpen'){
+    readingID=v;db.reads??={};
+    if(!rs())db.reads[v]={phase:'solo',picks:[-1,-1,-1],first:[-1,-1,-1],second:[-1,-1,-1],body:[],quiz:[],saved:[],day:dateCode()};
+    readSection=rs().phase==='clues'?'quiz':'text';save();return go(rs().phase==='done'?'report':'reader');
+  }
+  if(a==='rdReview'){reviewIndex=0;return go('reread')}
+  if(a==='rdNext'){reviewIndex++;return go('reread')}
+  if(a==='rdAdd'){
+    const [p,w]=savedReview()[reviewIndex];
+    if(!WRE.test(w))return notify('这个词太短，可以先在原句里读');
+    if(db.added.some(item=>item[0]===w))return notify('这个词已经在听写本里了');
+    if(db.added.length>=200)return notify('听写本已满');
+    db.added.unshift([w,'',p.gloss[w].split(/[（；]/)[0].slice(0,24),'','']);save();return notify('已加入「词本 → 自己加的」');
+  }
+  const r=rs();
+  if(a==='rdLookup'){
+    lookupTerm=v;lookupPart=b.dataset.source;
+    return r.phase==='solo'?wordPopup():addLookup();
+  }
+  if(a==='rdClose')return $('#lex').close();
+  if(a==='rdSpeak')return say(null,lookupTerm);
+  if(a==='rdKeep'){
+    let i=r.saved.indexOf(lookupTerm);
+    if(i>=0)r.saved.splice(i,1);
+    else if(r.saved.length>=3){$('#lex small').textContent='已收满 3 个。先点一个绿色词取消收藏，再换这个词。';return}
+    else r.saved.push(lookupTerm);
+    return addLookup();
+  }
+  if(a==='rdUnlock'||a==='rdWords'){
+    r.first=r.picks.slice();r.phase='words';save();
+    if(a==='rdUnlock'){go('reader',true);return addLookup()}
+    readSection='text';return go('reader');
+  }
+  if(a==='rdPick'){
+    const [i,k]=v.split('-').map(Number);r.picks[i]=r.picks[i]===k?-1:k;
+    save();go('reader',true);return;
+  }
+  if(a==='rdText'||a==='rdQuiz'){readSection=a==='rdText'?'text':'quiz';return go('reader')}
+  if(a==='rdCheck')return checkReading();
+}
+
+const STEM = [
+  {
+    subject: '数学', name: '三角形边长',
+    items: [
+      {
+        stem: '三角形的两边长分别为 4 cm 和 7 cm。第三边长可以是下列哪个值？',
+        opts: ['3 cm', '8 cm', '11 cm'], key: 1,
+        why: '第三边要大于 7 − 4，也要小于 7 + 4。3 和 11 都在边界上，只有 8 符合。',
+        note: '两边之差的绝对值 < 第三边 < 两边之和。'
+      },
+      {
+        stem: '三角形的两边长分别为 5 cm 和 8 cm，第三边长是整数厘米。第三边最短是多少厘米？',
+        focus: ['5 cm 和 8 cm', '整数厘米', '最短'], hit: 2,
+        prompt: '哪一处决定要从取值范围较小的一端开始找？',
+        opts: ['4 cm', '3 cm', '12 cm'], key: 0,
+        why: '第三边大于 3 cm 且小于 13 cm。3 不能取，符合要求的最小整数是 4。12 是最大值。',
+        note: '先写出两个严格不等号，再从范围内挑最小的整数。'
+      },
+      {
+        stem: '用三根直木条首尾相接围成三角形。两根分别长 6 cm、10 cm，第三根长整数厘米，最长能有多长？',
+        opts: ['16 cm', '14 cm', '15 cm'], key: 2,
+        why: '第三根要比 16 cm 短。选 16 cm 时三根只能排在一条直线上，15 cm 才是能取的最大长度。',
+        note: '两短边之和必须大于最长边，刚好相等围不成三角形。'
+      }
+    ]
+  },
+  {
+    subject: '数学', name: '分式的取值',
+    items: [
+      {
+        stem: '当 x 取下列哪个值时，分式 (x + 2)/(x − 4) 没有意义？',
+        opts: ['−2', '0', '4'], key: 2,
+        why: 'x = 4 时分母为 0。代入 −2 只是分子为 0，此时分式仍有意义。',
+        note: '分式有意义的条件是分母不为 0。'
+      },
+      {
+        stem: '若分式 (x² − 9)/(x − 3) 的值为 0，x 应取什么值？',
+        focus: ['x² − 9', 'x − 3', '值为 0'], hit: 1,
+        prompt: '令分子为零得到两个候选值，还要检查哪一处才能排除无效的值？',
+        opts: ['3', '−3', '3 和 −3 都可以'], key: 1,
+        why: '3 和 −3 的平方都是 9，但 x = 3 会让分母也变成 0。只有 −3 可以。',
+        note: '分式值为 0，必须同时满足分子为 0、分母不为 0。'
+      },
+      {
+        stem: '小安把分式 (a² − 25)/(a + 5) 化成 a − 5。代入下列哪个数时，只有化简后的式子有意义？',
+        opts: ['−5', '5', '0'], key: 0,
+        why: '代入 −5，原式的分母为 0，化简后的式子却能算出 −10。代入 5 或 0，两式都有意义。',
+        note: '约分后仍要保留原分母不为 0 的限制。'
+      }
+    ]
+  },
+  {
+    subject: '物理', name: '速度和单位',
+    items: [
+      {
+        stem: '小车沿直线匀速行驶，15 s 内通过 90 m。小车的速度是多少？',
+        opts: ['6 m/s', '15 m/s', '90 m/s'], key: 0,
+        why: '每秒通过的路程是 90 ÷ 15 = 6 米。90 米是整段路程。',
+        note: '速度 = 路程 ÷ 时间。用米除以秒，单位是 m/s。'
+      },
+      {
+        stem: '校车以 36 km/h 的速度匀速行驶，20 s 内驶过多少米？',
+        focus: ['36 km/h', '20 s', '多少米'], hit: 0,
+        prompt: '要直接用秒和米计算，哪一处给出的量需要先换单位？',
+        opts: ['720 m', '72 m', '200 m'], key: 2,
+        why: '36 km/h = 10 m/s，再乘 20 s 得 200 m。直接用 36 乘 20 混用了小时和秒。',
+        note: 'km/h 换成 m/s，数值除以 3.6。路程 = 速度 × 时间。'
+      },
+      {
+        stem: '一名骑手匀速骑行，15 s 通过 75 m。他的速度是多少千米每小时？',
+        opts: ['5 km/h', '18 km/h', '75 km/h'], key: 1,
+        why: '75 ÷ 15 得到的是 5 m/s。题目要千米每小时，还要乘 3.6，得到 18 km/h。',
+        note: '1 m/s = 3.6 km/h。写答案前对一次题目要求的单位。'
+      }
+    ]
+  },
+  {
+    subject: '物理', name: '平面镜中的距离',
+    items: [
+      {
+        stem: '一个发光点到平面镜的距离是 80 cm。它的像到镜面的距离是多少？',
+        opts: ['40 cm', '80 cm', '160 cm'], key: 1,
+        why: '发光点和像到镜面的距离相等。160 cm 是发光点与像之间的距离。',
+        note: '物体和像关于平面镜的镜面对称。'
+      },
+      {
+        stem: '发光点在固定的水平平面镜上方，距镜面 20 cm。将它竖直上移 5 cm 后，发光点与它的像相距多少？',
+        focus: ['距镜面 20 cm', '发光点与它的像', '竖直上移 5 cm'], hit: 1,
+        prompt: '哪一处指明了最后要量哪两点之间的距离？',
+        opts: ['25 cm', '40 cm', '50 cm'], key: 2,
+        why: '上移后，发光点距镜面 25 cm，像在镜面下方 25 cm。两段相加得 50 cm。',
+        note: '先算移动后物体到镜面的距离，再看要不要加上像到镜面的距离。'
+      },
+      {
+        stem: '玩具车头的标记点距固定的竖直平面镜 1.8 m。车沿垂直于镜面的方向向镜面驶近 0.4 m 后，标记点与它的像相距多少？',
+        opts: ['2.8 m', '1.4 m', '3.6 m'], key: 0,
+        why: '驶近后标记点距镜面 1.8 − 0.4 = 1.4 米。像在镜后同样远，两点相距 2.8 米。',
+        note: '一个点与它在平面镜中的像相距多远？用该点到镜面的距离乘 2。'
+      }
+    ]
+  },
+  {
+    subject: '生物学', name: '食物链与箭头',
+    items: [
+      {
+        stem: '在食物链“青草 → 野兔 → 狐狸”中，哪一种生物是生产者？',
+        opts: ['青草', '野兔', '狐狸'], key: 0,
+        why: '青草能通过光合作用制造有机物。野兔和狐狸都要靠摄食获取有机物。',
+        note: '从绿色植物开始的食物链中，绿色植物是生产者。'
+      },
+      {
+        stem: '菜园里，菜青虫吃白菜，麻雀吃菜青虫。根据这些信息，下列说法中不正确的是哪一项？',
+        focus: ['菜青虫吃白菜', '麻雀吃菜青虫', '不正确'], hit: 2,
+        prompt: '哪一处决定你要选出符合事实还是违背事实的说法？',
+        opts: ['白菜是生产者', '食物链的箭头应从麻雀指向菜青虫', '菜青虫是消费者'], key: 1,
+        why: '题目要选错误说法。麻雀吃菜青虫，这段应写成“菜青虫 → 麻雀”。',
+        note: '箭头从被吃的生物指向吃它的生物。遇到“不正确”先圈出“不”。'
+      },
+      {
+        stem: '池塘里，小虾吃藻类，小鱼吃小虾。根据这两种取食关系，下面哪一段食物链写错了？',
+        opts: ['藻类 → 小虾', '小虾 → 小鱼', '小鱼 → 小虾'], key: 2,
+        why: '要找写错的一段。小虾被小鱼吃，箭头应指向小鱼。“小鱼 → 小虾”把方向画反了。',
+        note: '把“A → B”读作“A 被 B 吃”，再与题干的取食关系核对。'
+      }
+    ]
+  },
+  {
+    subject: '生物学', name: '骨、关节和肌肉',
+    items: [
+      {
+        stem: '人在屈肘时，哪种结构能主动收缩，牵动前臂的骨运动？',
+        opts: ['骨', '关节', '骨骼肌'], key: 2,
+        why: '骨骼肌收缩时牵拉骨，骨绕关节运动。骨和关节都不能主动收缩。',
+        note: '骨起杠杆作用，关节起支点作用，骨骼肌提供动力。'
+      },
+      {
+        stem: '小组用两根硬纸条做手臂模型。拉动细绳时，两根纸条绕按扣转动。按扣模拟的是哪种结构？',
+        focus: ['绕按扣转动', '两根硬纸条', '拉动细绳'], hit: 0,
+        prompt: '哪一处直接说明了按扣在运动中起什么作用？',
+        opts: ['关节', '骨骼肌', '骨'], key: 0,
+        why: '纸条绕按扣转动，按扣是转动的支点，所以它模拟关节。',
+        note: '判断模型中的支点，先找硬杆绕哪个部位转动。'
+      },
+      {
+        stem: '展馆里的机械臂用转轴连接两根金属杆。电动拉索缩短时，牵动其中一根杆绕转轴转动。按运动中的作用，电动拉索相当于人体的哪种结构？',
+        opts: ['关节', '骨骼肌', '骨'], key: 1,
+        why: '题目问拉索。拉索缩短并牵动金属杆，对应骨骼肌收缩并牵拉骨。转轴才对应关节。',
+        note: '先圈出要判断的部件，再看它是提供动力、充当支点，还是被带动的杠杆。'
+      }
+    ]
+  }
+];
+
+const LANGUAGE = [
+  {
+    subject: '语文', name: '读懂否定句',
+    items: [
+      {
+        stem: '“今天的班会上，没有一个同学缺席。”哪句话与原句意思相同？',
+        opts: ['今天只有一个同学缺席。', '今天全班同学都缺席了。', '今天全班同学都出席了。'], key: 2,
+        why: '“没有一个”说的是缺席的人数为零。别把“没有一个”读成“有一个”。',
+        note: '先看否定的是哪个动作。无人缺席，等于全员出席。'
+      },
+      {
+        stem: '漫画社要求每个小组都参加彩排。下面哪句话与这一要求的意思不一致？',
+        focus: ['每个小组', '参加彩排', '不一致'], hit: 2,
+        prompt: '哪一处决定了要选意思不同的那一句？',
+        opts: ['各组都不得缺席彩排。', '并非每个小组都必须参加彩排。', '没有哪个小组可以不参加彩排。'], key: 1,
+        why: '题目要找意思不同的一句。“并非每个小组都必须”允许有例外，原要求不允许。',
+        note: '“并非人人都要”允许有人不做。“没有人可以不做”表示人人都要做。'
+      },
+      {
+        stem: '图书馆规定，每位读者进馆时都要出示读者证。哪句话与这一规定的意思不一致？',
+        opts: ['有些读者进馆时可以不出示读者证。', '没有哪位读者进馆时可以不出示读者证。', '所有读者进馆时都必须出示读者证。'], key: 0,
+        why: '原规定适用于每位读者，允许有些人免出示就改变了原意。注意“没有……可以不……”仍然要求人人出示。',
+        note: '把各句换成大白话，再核对题目要找相同还是不同。'
+      }
+    ]
+  },
+  {
+    subject: '语文', name: '结论要有依据',
+    items: [
+      {
+        stem: '校报写道，“八年级二班的40名同学中，有26人参加了校运会。”这条数据直接说明了什么？',
+        opts: ['八年级二班超过一半的同学参赛。', '八年级超过一半的同学参赛。', '全校共有26人参赛。'], key: 0,
+        why: '26人超过40人的一半。材料只给了一个班的数据，不能扩大到全年级或全校。',
+        note: '先圈出数据说的是谁，再判断结论能说到多大范围。'
+      },
+      {
+        stem: '学校有1200名学生。校报记者只采访了读书社的80名学生，其中50人更喜欢纸质书，30人更喜欢电子书。哪一项不能由材料推出？',
+        focus: ['1200名学生', '读书社的80名学生', '50人更喜欢纸质书'], hit: 1,
+        prompt: '哪一处说明了本次采访实际覆盖的是哪些人？',
+        opts: ['受访者中，多数人更喜欢纸质书。', '受访者中，更喜欢纸质书的比更喜欢电子书的多20人。', '全校学生中，多数人更喜欢纸质书。'], key: 2,
+        why: '50人超过受访者的一半。其余1120人没有受访，不能替他们判断偏好。',
+        note: '材料没有提供足够证据的结论，即使听起来合理，也不能直接推出。'
+      },
+      {
+        stem: '八年级共有600人。体育委员只调查了参加校队选拔的60名八年级学生，其中36人想练篮球，24人想练排球，每人只选一项。哪一项不能由材料推出？',
+        opts: ['受访者中，想练篮球的比想练排球的多12人。', '八年级多数学生想练篮球。', '受访者中，超过一半的人想练篮球。'], key: 1,
+        why: '36人是受访60人的多数。没有另外540人的选择，无法判断整个八年级的偏好。',
+        note: '比较选项与材料中的人群。不能把受访者的多数直接当成全年级的多数。'
+      }
+    ]
+  },
+  {
+    subject: '英语', name: '读懂 except',
+    items: [
+      {
+        stem: 'Everyone except Leo brought a notebook. 句中 except Leo 的意思是什么？',
+        opts: ['包括利奥在内', '除利奥以外，不包括他', '和利奥一起'], key: 1,
+        why: 'except 把利奥排除在带了笔记本的人之外。只看到 everyone 就会误以为人人都带了。',
+        note: 'everyone except A 表示除了 A 以外的所有人。'
+      },
+      {
+        stem: 'Mia, Ben and Sue formed a group of three. Everyone in the group except Sue brought a laptop. Who brought a laptop?',
+        focus: ['except', 'Everyone', 'formed'], hit: 0,
+        prompt: '哪个词提醒你要从小组名单中去掉一个人？',
+        opts: ['Mia and Ben.', 'Ben and Sue.', 'Mia and Sue.'], key: 0,
+        why: '问题问谁带了笔记本电脑。except 后的 Sue 没带，剩下 Mia 和 Ben。',
+        note: '列出全体成员，划掉 except 后的人，再看问题问的是谁做了这件事。'
+      },
+      {
+        stem: 'The three members of our tour group were Tom, Lily and Jack. Everyone in the group except Tom took photos. Who took photos?',
+        opts: ['Tom and Jack.', 'Tom and Lily.', 'Lily and Jack.'], key: 2,
+        why: '三个人都参加了参观，但拍照的人不包括 Tom。题目问的是拍照的人。',
+        note: '注意 except 出现在哪一句。参加活动的人和完成某个动作的人可能不同。'
+      }
+    ]
+  },
+  {
+    subject: '英语', name: '读懂时间变更',
+    items: [
+      {
+        stem: 'The school tour starts at half past three in the afternoon. What time does it start?',
+        opts: ['3:30 p.m.', '2:30 p.m.', '3:15 p.m.'], key: 0,
+        why: 'past 表示过了某个整点。三点过半小时是三点半，别往前减。',
+        note: 'half past three 是三点半。half an hour 是半小时，也就是30分钟。'
+      },
+      {
+        stem: 'A message from the comic club says, “We planned to meet at 3:00, but we will now meet half an hour later. The film starts at 4:00.” What time will the club meet?',
+        focus: ['planned to meet at 3:00', 'half an hour later', 'The film starts at 4:00'], hit: 1,
+        prompt: '哪一处说明集合时间往哪个方向改了多久？',
+        opts: ['4:00', '3:00', '3:30'], key: 2,
+        why: '原定三点集合，later 表示推迟，往后加半小时。四点是电影开场时间。',
+        note: '先认清问题问的活动，再用原定时间加上推迟的时长。'
+      },
+      {
+        stem: 'A message from the art club says, “The bus leaves at 1:00. Our museum tour was set for 2:00, but it will now start half an hour earlier.” What time will the tour start?',
+        opts: ['2:00', '1:30', '1:00'], key: 1,
+        why: '参观原定两点开始，earlier 表示提前，往前减半小时。一点是发车时间。',
+        note: 'later 往后加，earlier 往前减。用问题所指活动的原定时间来算。'
+      }
+    ]
+  }
+];
+
+// 近代史纪年和因果核对资料
+// https://www.cppcc.gov.cn/zxww/xinhai100/tansuo/index.shtml
+// https://www.cppcc.gov.cn/zxww/xinhai100/shouye/index.shtml
+// https://www.mod.gov.cn/gfbw/qwfb/4888306.html?big=fan
+// 地理读数为练习用模拟数据，校园和社区情境为虚构。题目均为原创。
+const SOCIAL = [
+  {subject:'历史',name:'近代史时间轴',items:[
+    {
+      stem:'展签上有三件事。五四运动爆发于1919年，戊戌变法开始于1898年，武昌起义爆发于1911年。按时间从早到晚，哪件排第二？',
+      opts:['五四运动','武昌起义','戊戌变法'],key:1,
+      why:'1898＜1911＜1919。1911年的武昌起义排第二，展签上的书写顺序会干扰判断。',
+      note:'记一条时间线，1898戊戌变法 → 1911武昌起义 → 1919五四运动。'
+    },
+    {
+      stem:'学校历史社团办近代史展，第一展柜只收录1911年之后、1919年之前发生的事。哪张卡片应放进第一展柜？',
+      focus:['近代史展','1911年之后、1919年之前','第一展柜只收录'],hit:1,
+      prompt:'哪处同时规定了年份的上下界？',
+      opts:['1911年，武昌起义爆发','1919年，五四运动爆发','1915年，新文化运动兴起'],key:2,
+      why:'同时满足“晚于1911”和“早于1919”的只有1915。两个边界年份本身都要排除。',
+      note:'题目按年份限定时，把“之后、之前”写成两个严格不等号。'
+    },
+    {
+      stem:'档案袋标有“事件发生年份晚于1915年，早于1921年”。哪份大事记应归入这个袋子？',
+      opts:['1919年，五四运动爆发','1921年，中共一大召开','1915年，新文化运动兴起'],key:0,
+      why:'1915＜1919＜1921。中共一大召开于1921年，恰好在右边界上，不符合“早于”。',
+      note:'先排年份，再核对左右两端能不能取。'
+    }
+  ]},
+  {subject:'历史',name:'从材料辨因果',items:[
+    {
+      stem:'1898年，维新派为救亡图存，推动变法，主张改革教育、发展农工商业。哪一项概括了他们的目的？',
+      opts:['救亡图存','改革教育','发展农工商业'],key:0,
+      why:'“为”后面写的是希望达到的目标。改革教育和发展农工商业是为实现目标提出的做法。',
+      note:'目的回答“想实现什么”，措施回答“准备怎么做”。'
+    },
+    {
+      stem:'甲午战败后，民族危机加深。为挽救危局，维新派推动变法，提出改革教育等主张。材料中，推动变法的背景是什么？',
+      focus:['为挽救危局','改革教育等主张','推动变法的背景'],hit:2,
+      prompt:'哪处要求找当时面临的局面？',
+      opts:['挽救危局的愿望','甲午战败后民族危机加深','改革教育的主张'],key:1,
+      why:'题目要找当时的客观局面。民族危机加深是背景，挽救危局是愿望，改革教育是具体主张。',
+      note:'背景写当时的局面，目的写行动者想达到的目标。'
+    },
+    {
+      stem:'巴黎和会上中国外交失败的消息传回国内。北京学生为维护国家权益举行示威，随后上海工人罢工声援。材料中，直接引发学生示威的事件是什么？',
+      opts:['上海工人罢工声援','北京学生希望维护国家权益','巴黎和会上中国外交失败的消息传回'],key:2,
+      why:'外交失败的消息直接引发示威。维护国家权益是学生的目的，工人声援发生在示威之后。',
+      note:'找直接原因时，锁定题中那次行动，追问哪件事触发了它。'
+    }
+  ]},
+  {subject:'地理',name:'人口总量与密度',items:[
+    {
+      stem:'某县常住人口为12万人，面积为400平方千米。该县的平均人口密度是多少？',
+      opts:['30人/平方千米','3000人/平方千米','300人/平方千米'],key:2,
+      why:'12万人是120000人。用120000除以400得300。换算“万”时少写或多写一个零都会错。',
+      note:'人口密度＝人口数（人）÷面积（平方千米）。'
+    },
+    {
+      stem:'三县统计表的两列依次是人口（万人）和面积（平方千米）。甲县为12、200，乙县为18、600，丙县为8、160。哪一县的人口密度最大？',
+      focus:['人口密度最大','人口（万人）','面积（平方千米）'],hit:0,
+      prompt:'哪处决定了要比较每平方千米的人数？',
+      opts:['甲县','乙县','丙县'],key:0,
+      why:'甲、乙、丙依次为600、300、500人/平方千米。乙人口总数最多，丙面积最小，密度最大的是甲。',
+      note:'各地面积不同，要先分别算出人口密度，再比较大小。'
+    },
+    {
+      stem:'三座岛屿的常住人口和面积分别为东岛24万人、800平方千米，南岛15万人、300平方千米，西岛8万人、200平方千米。哪座岛平均每平方千米住的人最多？',
+      opts:['东岛','南岛','西岛'],key:1,
+      why:'东岛、南岛、西岛分别为300、500、400人/平方千米。东岛人口最多，但面积也大。',
+      note:'看到“平均每平方千米住多少人”，就用人数除以面积。'
+    }
+  ]},
+  {subject:'地理',name:'气温年较差',items:[
+    {
+      stem:'某地一年中最热月的平均气温是25℃，最冷月的平均气温是5℃。气温年较差是多少？',
+      opts:['30℃','15℃','20℃'],key:2,
+      why:'25－5＝20℃。相加得到30℃，两数求平均得到15℃，都没有算出温差。',
+      note:'气温年较差＝最热月平均气温－最冷月平均气温。'
+    },
+    {
+      stem:'三站最热月和最冷月的平均气温依次为甲28℃、6℃，乙26℃、−3℃，丙19℃、−5℃。哪一站的气温年较差最大？',
+      focus:['最热月','最冷月','气温年较差最大'],hit:2,
+      prompt:'哪处说明要比较两个数的差？',
+      opts:['甲站','乙站','丙站'],key:1,
+      why:'甲为22℃，乙为26－（−3）＝29℃，丙为19－（−5）＝24℃。甲最热月气温最高，但年较差最小。',
+      note:'减去负数相当于加上它的相反数。26－（−3）＝29。'
+    },
+    {
+      stem:'气候卡上记录了最热月与最冷月的平均气温。东城为24℃、−6℃，南城为30℃、10℃，西城为18℃、−9℃。哪座城市的气温年较差最大？',
+      opts:['东城','南城','西城'],key:0,
+      why:'东城30℃，南城20℃，西城27℃。西城最冷月气温最低，但最热月也较凉，年较差小于东城。',
+      note:'先在同一地点算出年较差，再把不同地点的结果放在一起比。'
+    }
+  ]},
+  {subject:'道德与法治',name:'辨别网络信息',items:[
+    {
+      stem:'班群转来一张没有日期的“明天闭馆”截图。想确认图书馆明天是否闭馆，以下哪种依据最可靠？',
+      opts:['几位同学分别转来的同一张截图','图书馆官方账号发布的、写明明天日期的闭馆公告','图书馆官网去年同月发布的闭馆公告'],key:1,
+      why:'要同时确认消息出处和适用日期。多人转发可能只有一个来源，去年的公告也不能说明明天的安排。',
+      note:'判断消息是否适用，要核对发布者、时间和适用范围。'
+    },
+    {
+      stem:'美术馆官网公告写着“本周六下午，二楼展厅暂停开放，其他区域照常开放”。转述给同学时，哪条消息把受影响的区域说大了？',
+      focus:['受影响的区域说大了','美术馆官网公告','本周六下午'],hit:0,
+      prompt:'哪处要求专找扩大了空间范围的转述？',
+      opts:['本周六下午，整座美术馆暂停开放。','本周六全天，二楼展厅暂停开放。','本周六下午，只有二楼展厅暂停开放。'],key:0,
+      why:'“二楼展厅”变成“整座美术馆”扩大了区域。“下午”变成“全天”也有误，但它改的是时间。',
+      note:'核对转述时，把时间、地点、对象分开检查。'
+    },
+    {
+      stem:'校网通知“周三午休，八年级合唱队到礼堂排练”。下列班群转述中，哪一条扩大了参加人员的范围？',
+      opts:['周三全天，八年级合唱队到礼堂排练。','周三午休，八年级合唱队到礼堂排练。','周三午休，八年级全体同学到礼堂排练。'],key:2,
+      why:'“合唱队”变成“全体同学”扩大了参与范围。“午休”变成“全天”改动的是时段。',
+      note:'限定对象的词不能随意删去，“一部分人”和“所有人”含义不同。'
+    }
+  ]},
+  {subject:'道德与法治',name:'承诺与责任',items:[
+    {
+      stem:'志愿者小南报名整理社区书架，后来临时有事不能到场。哪种做法最能体现她对原有承诺负责？',
+      opts:['提前联系负责人并协助安排交接','活动结束后再说明原因','默默报名下次活动补上'],key:0,
+      why:'及时说明并协助交接，能让负责人有时间补位。事后解释或另报活动，都没解决本次缺人的问题。',
+      note:'承诺难以兑现时，要及时说明原因，主动想办法减少影响。'
+    },
+    {
+      stem:'社区书屋约定，志愿者换班须在周五前联系到接班人，并由负责人确认。小禾周末不能值班，哪种做法符合约定？',
+      focus:['在周五前','并由负责人确认','周末不能值班'],hit:1,
+      prompt:'哪处说明仅有接班人答应还不够？',
+      opts:['周四同伴答应接班，双方私下换班。','周六才找到接班人，随即得到负责人确认。','周四找到愿意接班的同伴，当天也得到负责人确认。'],key:2,
+      why:'周四已办妥两件事，符合约定。私下换班缺少确认，周六才找到人则错过了期限。',
+      note:'履行约定时，逐项核对期限、要做的事和谁来确认。'
+    },
+    {
+      stem:'运动会志愿组规定，临时离岗前须向组长报备，并等替班同学到岗。哪位志愿者的离岗做法符合规定？',
+      opts:['小宇向组长报备后离岗，替班同学还在路上。','小林向组长报备，等替班同学到岗才离开。','小安等替班同学到岗后离开，回家后才向组长报备。'],key:1,
+      why:'小林离岗前已报备且有人接班。小宇没等人到岗，小安虽然报备了，时间却晚了。',
+      note:'“之前”限定完成时间，“并”连接的条件要同时满足。'
+    }
+  ]}
+];
+
+// 338 × 80 原创像素舞台。角色与光效共用同一坐标系，窄屏只裁两侧远景。
+function battleScene(hits, anim, theme) {
+  const won = hits === 3, launch = anim === 'hit' || anim === 'guard';
+  const mode = launch ? (anim === 'hit' ? 'btHit' : 'btGuard') : 'btIdle';
+  const [top, mid, horizon, ridge] = [
+    ['#201e54','#7555b5','#fe967d','#57408d'],
+    ['#192851','#4067b8','#71e5e3','#2d517e'],
+    ['#251955','#9d4b9a','#ffae73','#703576'],
+    ['#162c54','#327891','#6aefcc','#305471'],
+    ['#261853','#6651bd','#dfa3fb','#4e3f85'],
+    ['#25225b','#4a60a6','#ffc997','#363b7e'],
+    ['#2d1947','#a3497c','#ff9076','#773559'],
+    ['#111f49','#464c98','#89dbef','#33346a']
+  ][theme] || ['#201e54','#7555b5','#fe967d','#57408d'];
+  const palette = {"K":"#17112c","X":"#272443","S":"#4c4b7b","L":"#99a4e6","W":"#fff9d9","P":"#ffacbf","M":"#078d96","T":"#58ffe5","Y":"#ffed68","G":"#ffae2b","E":"#ff743d","R":"#f73744","D":"#a81d4f"};
+  const cat = [
+    '..KKK...............KKK..',
+    '..KLKKK...........KKLLK..',
+    '..KLSSKKKKKKKKKKKKKSPPK..',
+    '..KLKPPKKLLLSSSSSSKPPPK..',
+    '..KLKPPSSSSSSSSSSSSKPKK..',
+    '..KLSKSSSXXXXXXXXXSSSKKK.',
+    '.KKLSSSSSXXXXXXXXXXSSSSK.',
+    '.KSSSSSSSKKKKKKKKKKKKKSK.',
+    '.KSKKKKKKTTTTTWWWWWWTTTK.',
+    'KKTTTTTTTMMMMTWGGGGWMMTKK',
+    'KSTMMMMMMTTTTTWGYYGWTTTTK',
+    'KSSKKKKKKKKKKKWWWWWWKKKKK',
+    'KXSSKXXXXXXXXXXXXXXXXXXSK',
+    'KXXKXXXXXWWWXXXXXXXWWWSKK',
+    'KXXKXXXXXXGYYXXXXXYYGXXKK',
+    'KKXSKXXXXXXYYXXXXXYYXXSK.',
+    '.KKXSKKXXXXXXXXXPXXXXKKK.',
+    '..KKXXXKKKXXXXXXXXXKKKK..',
+    '...KKKXXXXXXXXXXXXKKK....',
+    '..KRRRKKKKKKKKKKKKKK.....',
+    '..KERREEEEEEERRRRRRK.....',
+    '...KKRRRRRRRREEEEEK......',
+    '.....KSKKKKKKKKRKKKK.....',
+    '....KLSXKXXSSSKXKKSSK....',
+    '...KLSXKXSXXXXXSKSSXK....',
+    '...KSSKKXXXSSSXXKKKK.....',
+    '....KKKRRRRRRRYGK........',
+    '....KSXKKKKKKKKSKK.......',
+    '...KSXXXKKKKKKXXSKK......',
+    '..KSXXKKK...KKKXXXSK.....',
+    '..KKKKKK.....KKKKKKK.....'
+  ];
+  const lantern = [
+    '........KKKKKKK........',
+    '.......KYYKKKYYK.......',
+    '.......KGK...KGK.......',
+    '.....KKKKKKKKKKKKK.....',
+    '.....KSLSSSSSSSSSK.....',
+    '...KKKKKKKKKKKKKKKKK...',
+    '..KDRRRREEEEEEERRRRDK..',
+    '.KDRREEGGYYYYYGGERRRDK.',
+    '.KDKKKKKKKKKKKKKKKKKDK.',
+    'KDRRRREGEGGGGGEGERRRRDK',
+    'KDRREEGEEEYYYEEEGERRRDK',
+    'KDRREEGEEEYYYEEEGERRRDK',
+    'KDKKKKKEEEEEEEEEKKKKKDK',
+    'KDRKWWWKKEEEEEKKWWWKRDK',
+    'KDRRKKYYKKKEKKKYYKKRRDK',
+    'KDRERRKKKRRERRKKKRREEDK',
+    'KDRPPPERRRRERRREREPPPDK',
+    'KDRRRRRRRKKKKKRRRRRRRDK',
+    'KDRRRRRRKWWKWWKRRRRRRDK',
+    'KDDRDRRDRRRRRRRDRRDRDDK',
+    '.KDKKKKKKKKKKKKKKKKKDK.',
+    '.KDDDRRRRREEERRRRDDDDK.',
+    '..KDDDRRRRRRRRRRDDDDK..',
+    '...KKKKKKKKKKKKKKKKK...',
+    '.....KSXXXSLSSXXSK.....',
+    '.....KKKKKKKKKKKKK.....',
+    '.........KYYYK.........',
+    '........KKKGKKK........',
+    '........KGRRRGK........',
+    '........KGRRRGK........',
+    '........KRKDKRK........',
+    '........KK.K.KK........'
+  ];
+  function sprite(rows) {
+    const colors = {};
+    rows.forEach((line,y) => {
+      for(const m of line.matchAll(/([A-Z])\1*/g)){
+        const c=m[1], n=m[0].length;
+        colors[c]=(colors[c]||'')+`M${m.index} ${y}h${n}v1h-${n}z`;
+      }
+    });
+    return Object.entries(colors).map(([c,d])=>`<path fill="${palette[c]}" d="${d}"/>`).join('');
+  }
+  const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+  const box=(x,y,w,h,c)=>`<path fill="${c}" d="M${x} ${y}h${w}v${h}h-${w}z"/>`;
+  const sun=(r,c)=>`<path fill="${c}" d="${repeat(2*r,i=>{
+    const span=Math.round(Math.sqrt(r*r-(i-r+.5)**2));
+    return `M${148-span} ${22+i-r}h${2*span}v1h-${2*span}z`;
+  })}"/>`;
+  const shine=(x,y,c)=>`<path fill="${c}" d="M${x} ${y-3}h1v2h1v1h1v1h-2v3h-1v-2h-1v-1h-1v-1h2z"/>`;
+  function cloud(x,y,fill) {
+    return `<g transform="translate(${x} ${y})"><path fill="${fill}" d="M0 0h5v-2h7v-2h4v-2h10v2h5v3h8v1h6v2H0zM27 4h14v1H27zM-6 2h10v1H-6z"/></g>`;
+  }
+  const tower = x=>`<g transform="translate(${x} 0)">
+    <path fill="#292144" d="M-1 11h1v5h1v3h2v2H1v3H-2v-3h-2v-2h2v-3h1z"/>
+    ${repeat(4,i=>{
+      const y=24+i*11, n=6+i*2;
+      return `<g transform="translate(0 ${y})">
+        ${box(-n,5,2*n,8,'#312550')}
+        ${repeat(2*i+3,j=>box(4*j-5-4*i,8,2,3,j%2?'#ff9765':'#ffe898'))}
+        <path fill="#1e193a" d="M${-n-6} 2h2v2h4v-1h4v-2h4v-2h${2*n-12}v2h4v2h4v1h4v-2h2v3h-2v2h-${2*n+8}V5h-2z"/>
+        ${box(-n-3,5,2*n+6,1,'#665193')}
+      </g>`;
+    })}</g>`;
+  const sky = `<defs><linearGradient id="btSky${theme}" x2="0" y2="1">
+      <stop stop-color="${top}"/><stop offset=".42" stop-color="${mid}"/><stop offset=".8" stop-color="${horizon}"/>
+    </linearGradient></defs>
+    ${box(0,0,338,80,'url(#btSky'+theme+')')}
+    ${repeat(84,i=>box((i*53)%338,(i*i*7+i*5)%44,1,1,i%3?'#dfd3ff':'#ffdb92'))}
+    <g class="btTwinkle">${[34,86,117,170,210,254,288,316].map((x,i)=>shine(x,8+(i*13)%23,'#fff3cb')).join('')}</g>
+    <g opacity=".1">${sun(22,'#ffeaac')}${sun(18,'#fff6be')}</g>
+    ${sun(14,'#ffc85c')}${sun(13,'#fff2b2')}
+    <path fill="#ffe19a" d="M139 16h4v2h-4zM151 12h4v2h-4zM154 25h5v1h-5zM143 30h6v2h-6z"/>
+    <g class="btCloud" opacity=".8">${cloud(25,19,mid)}${cloud(117,31,'#e599c4')}${cloud(190,25,mid)}${cloud(267,30,'#d48ebc')}</g>
+    ${repeat(43,i=>box(i*8,39+Math.round(6*Math.cos(i*.81)+4*Math.sin(i*1.52)),8,24,ridge))}
+    ${tower(182)}
+    ${repeat(18,i=>{
+      const x=i*20-6,y=50+(i*i+13*i)%9;
+      return `<g transform="translate(${x} ${y})">
+        <path fill="#242042" d="M0 0h3v-2h4v-2h6v2h4v2h3v2h-2v12H2V2H0z"/>
+        ${box(4,3,3,3,i%2?'#ffc675':'#9567a1')}${box(9,3,2,3,i%3?'#ff9869':'#9567a1')}
+      </g>`;
+    })}
+    ${box(0,62,338,18,'#151631')}
+    ${repeat(2,r=>`<g transform="translate(${r?-7:0} ${63+r*9})">${repeat(23,i=>`<g transform="translate(${i*16} 0)">
+      <path fill="#383568" d="M0 2h2V0h11v2h2v4h-2v1H2V6H0z"/>
+      <path fill="#6f71b5" d="M2 0h11v1H2zM1 2h2v3H1z"/>
+      <path fill="#29244b" d="M5 3h8v2H5z"/></g>`)}</g>`)}
+    ${box(0,62,338,1,'#a9b8ed')}`;
+  const hero = `<path fill="#151631" d="M90 62h39v2H90z"/>
+    <g class="btCat"><g class="btBreathe">
+      <path fill="#17112c" d="M103 58H92v-2h-3v-3h-2v-7h6v6h4v1h7z"/>
+      <path fill="#565083" d="M88 47h3v6h3v1h6v2h-7v-1h-3v-2h-2z"/>
+      <g class="btScarf">
+        <path fill="#8e214c" d="M100 52h-8v-2h-9v2h-7v2h5v2h9v-2h6v2h5z"/>
+        <path fill="#ff5940" d="M100 52h-7v-2h-8v-2h-6v-4h7v2h5v2h5v2h4z"/>
+        <path fill="#ffa553" d="M79 44h7v1h-7zM86 46h5v1h-5z"/>
+      </g>
+      <g transform="translate(96 32)">${sprite(cat)}</g>
+    </g></g>`;
+  function shield(i){
+    const live=i<3-hits, falling=anim==='hit'&&i===3-hits;
+    const full=`<path fill="#68f5dd" d="M1 1h8v5H7v2H5v1H4V8H2V6H1z"/><path fill="#e7fffc" d="M2 2h6v1H3v2H2z"/>`;
+    return `<g transform="translate(${216+i*13} 4)">
+      <path fill="#181530" d="M0 0h10v7H8v2H6v1H4V9H2V7H0z"/>
+      ${live?full:falling?'<g class="btBreak">'+full+'</g>':''}
+    </g>`;
+  }
+  const foe = won && !launch ? '' : `<g class="${won?'btDefeat':'btFoe'}">
+      <g class="btFloat">
+        <g transform="translate(222 20)">${sprite(lantern)}</g>
+        <path fill="#ffbe45" d="M229 55h2v3h-2zM233 57h1v3h-1zM237 55h1v2h-1z"/>
+      </g>
+    </g>`;
+  const scroll=won?`<g class="btLoot"><g class="btFloat">
+    ${shine(216,36,'#fffdda')}${shine(246,31,'#fffdda')}${shine(242,55,'#ffea70')}
+    <g transform="translate(220 27)">${sprite([
+      '..KKKKKKKKKKKKKKKKKKKK..',
+      '.KKGGGGGGGGGGGGGGGGGGKK.',
+      'KKGWYYYYYYYYYYYYYYYYWGKK',
+      'YGWYYYYYYYYYYYYYYYYYYWGY',
+      'KKGEEEEEEEEEEEEEEEEEEGKK',
+      '.KKKKKKKKKKKKKKKKKKKKKK.',
+      '...KGWWWWWWWWWWWWWWGK...',
+      '...KGWYYYYYYYYYYYYWGK...',
+      '...KGWYYYYYEEYYYYYWGK...',
+      '...KGWYYYYEEEEYYYYWGK...',
+      '...KGWYYYERRRREYYYWGK...',
+      '...KGWYYERRYYRREYYWGK...',
+      '...KGWYYERRYYRREYYWGK...',
+      '...KGWYYYERRRREYYYWGK...',
+      '...KGWYYYYEEEEYYYYWGK...',
+      '...KGWYYYYYEEYYYYYWGK...',
+      '...KGWYYYYYYYYYYYYWGK...',
+      '...KGWWWWWWWWWWWWWWGK...',
+      '.KKKKKKKKKKKKKKKKKKKKKK.',
+      'KKGWYYYYYYYYYYYYYYYYWGKK',
+      'YGWYYYYYYYYYYYYYYYYYYWGY',
+      'KKGEEEEEEEEEEEEEEEEEEGKK',
+      '..KKKKKKKKKKKKKKKKKKKK..'
+    ])}</g></g></g>`:'';
+  const effects=launch?`<g class="btShot">
+    <path fill="#f8ffe8" d="M-31 0h27v1h-27zM-20 -3h12v1h-12zM-17 3h12v1h-12z"/>
+    <g class="btSpin"><path fill="#171534" d="M0 -10L3 -3L10 0L3 3L0 10L-3 3L-10 0L-3 -3Z"/>
+    <path fill="#fff8d8" d="M0 -7L2 -2L7 0L2 2L0 7L-2 2L-7 0L-2 -2Z"/>
+    <path fill="#ff932d" d="M-2 -2h4v4h-4z"/></g></g>
+    <g class="btFlash"><path fill="${anim==='hit'?'#fff795':'#bcfff6'}" d="M218 22l2 12 12-6-9 11 13 5-14 1 2 13-8-11-10 8 6-13-14-3 15-2z"/></g>
+    ${repeat(9,i=>`<g transform="translate(217 41) rotate(${i*40})"><path class="btBits" fill="${i%2?'#faffdc':anim==='hit'?'#ffca47':'#63eeff'}" d="M0 0h3v6H0z"/></g>`)}
+    ${anim==='guard'?'<path class="btBlock" fill="#81fff7" d="M226 17h-4v4h-4v5h-4v6h-3v15h3v6h4v4h4v3h4v-2h-3v-5h-3v-6h-3V32h3v-6h3v-5h3z"/>':''}`:'';
+  const alt=won?'影猫赢得金色卷轴':(anim==='guard'?'灯笼妖挡下了星镖':'影猫对战灯笼妖')+'，剩余护盾 '+(3-hits)+' 层';
+  return `<div class="btStage ${mode}" role="img" aria-label="${alt}">
+    <svg viewBox="0 0 338 80" preserveAspectRatio="xMidYMid slice" aria-hidden="true" shape-rendering="crispEdges">
+      ${sky}${hero}${foe}${repeat(3,shield)}${scroll}${effects}
+    </svg>
+  </div>`;
+}
+
+const SUBJECTS=['英语','数学','语文','物理','生物学','地理','历史','道德与法治'];
+const COURSE=SUBJECTS.flatMap(s=>[...LANGUAGE,...STEM,...SOCIAL].filter(c=>c.subject===s));
+const SYMBOLS=['Aa','π','文','v','叶','北','史','法'];
+const phases=['基础快答','读准条件','换题独立做'];
+let courseID=0,topicID=0,highlight=-1;
+function validateTraining(t){
+  if(!t||typeof t!=='object'||Array.isArray(t))throw Error();
+  for(const [k,r] of Object.entries(t)){
+    if(!COURSE[+k]||k!==String(+k)||!Number.isInteger(r.pos)||r.pos<0||r.pos>3||
+      !Number.isInteger(r.day)||!Number.isInteger(r.times)||r.times<0||r.times>99999||!Array.isArray(r.answers)||r.answers.length!==3||
+      r.answers.some((a,i)=>![-1,0,1,2].includes(a)||(i<r.pos&&a<0)||(i>r.pos&&a>=0))||
+      ![-1,0,1,2].includes(r.focus)||r.pos>1&&r.focus===-1||typeof r.fixed!=='boolean'||
+      !Array.isArray(r.first)||![0,4].includes(r.first.length)||!r.first.every(x=>typeof x==='boolean')||
+      (r.retry!==undefined&&typeof r.retry!=='boolean'))throw Error();
+  }
+}
+function flags(i,r=db.training[i]){
+  let l=COURSE[i].items;
+  return [r.answers[0]===l[0].key,r.focus===l[1].hit,r.answers[1]===l[1].key,r.answers[2]===l[2].key];
+}
+function trainingSummary(){
+  const all=Object.values(db.training||{}).filter(r=>r.first.length===4);
+  if(!all.length)return '';
+  const nums=[0,1,2,3].map(i=>all.filter(r=>r.first[i]).length);
+  return `<div class="panel skillSum"><h2>闯关首轮 · ${all.length} 组</h2>
+  ${['基础题','读准条件','提示后答题','独立换题'].map((s,i)=>`<div class="row"><span>${s}</span><progress max="${all.length}" value="${nums[i]}"></progress><b>${nums[i]} / ${all.length}</b></div>`).join('')}
+  <small>只统计各组第一次完成的结果，重试不会覆盖。学校的成绩记在卷面记录中。</small></div>`;
+}
+function topicStatus(i){
+  const r=db.training?.[i];
+  if(!r)return '未挑战';
+  if(r.pos<3)return '继续';
+  return flags(i,r).every(Boolean)?'已通过':r.day<dateCode()?'待重练':'回看';
+}
+function nextTask(){
+  const list=COURSE.map((_,i)=>i);
+  const priority=i=>{
+    const t=topicStatus(i);
+    const paper=lastPaper(COURSE[i].subject);
+    const weight=paper?(paper.base+paper.read)*100/paper.total:0;
+    return ({'继续':600,'待重练':400,'未挑战':200,'回看':50,'已通过':0})[t]+Math.min(99,weight);
+  };
+  return list.sort((a,b)=>priority(b)-priority(a)||(a%2-b%2)||a-b)[0];
+}
+function home(){
+  const next=nextTask(),lesson=COURSE[next],done=Object.values(db.training||{}).filter(r=>r.pos===3).length;
+  const today=Object.values(db.training||{}).filter(r=>r.day===dateCode()&&r.pos===3).length;
+  const rn=nbDueCount(),st=topicStatus(next);
+  const hint=st==='继续'?'还有一关没打完':st==='待重练'?'昨天卡住的题，再试一遍':today?'今天已完成 '+today+' 组':'先做一组，慢慢读题';
+  return `<div class="homeGrid hub">
+    <section class="scene"><canvas id="sky" aria-hidden="true"></canvas><div class="glaze"></div>
+      <div class="heroText"><div class="badge"><i></i><span id="cacheState" aria-live="polite">${offlineReady?"八年级 · 可离线玩":"八年级 · 全科"}</span></div>
+      <h1>忍猫行动</h1>${btn('go:marks',icon('stats',16)+'目标 95 · 看卷面','glass')}</div><i class="flare"></i></section>
+    <section class="panel launch mission"><div class="row"><h2>今日挑战</h2><span class="muted">${done} / 16 组</span></div>
+      <div class="trName"><small>${hint}</small><strong>${lesson.subject} · ${lesson.name}</strong></div>
+      <div class="guide">答对出招，订正也能破盾。每关 3 题。</div>
+      ${btn('trGo:'+next,`${st==='继续'?'继续挑战':st==='回看'?'看上次战报':st==='已通过'?'查看战报':'进入关卡'} ${icon('arrow')}`,'big')}
+    </section>
+    <section class="miniDoors">${readingDoor()}${btn('go:notebook',mini('star')+`<div class="grow"><strong>原卷错题</strong><small>${rn?'有 '+rn+' 道到期，先在纸上重做':'记一道真错题，遮住答案重做'}</small></div>`+icon('next'),'panel door')}</section>
+    <section class="panel coursePanel"><div class="row"><h2>选择学科</h2>${btn('go:marks','卷面记录 '+icon('next',16),'link')}</div>
+    <div class="subjects">${SUBJECTS.map((s,i)=>btn('trSubject:'+i,`<i>${SYMBOLS[i]}</i><span>${s}<small>${[i*2,i*2+1].filter(k=>db.training?.[k]?.pos===3).length} / 2 组</small></span>`,'subjectTile')).join('')}</div></section>
+    ${db.run||due().length?btn('go:dictation',icon('pen')+(db.run?'继续上次默写':'英语到期复习 '+due().length+' 词')+icon('next',16),'medium wordDue'):''}
+  </div>`;
+}
+function subject(){
+  let s=SUBJECTS[courseID],p=lastPaper(s);
+  return `${heading(s,'home',btn('mkNew:'+courseID,'记卷面','small'))}
+    <div class="readerIntro">${mini('cat')}<div><b>先试基础，再找条件，最后独立做。</b><small>${p?'最近一张试卷折合 '+toPoints(p.score*100/p.total)+' 分。':'每组 3 题。备好纸笔，先写下依据。'}</small></div></div>
+    <div class="stories">${[courseID*2,courseID*2+1].map((i,j)=>btn('trGo:'+i,mini(j?'star':'fox')+`<div class="grow"><strong>${COURSE[i].name}</strong><small>第 ${j+1} 关 · ${topicStatus(i)}</small></div>`+icon('next'),'panel story')).join('')}</div>
+    ${courseID===0?readingDoor()+btn('go:dictation','听词和默写 '+icon('pen'),'medium') : ''}
+    ${btn('go:notebook','用自己的错题练习 '+icon('arrow'),'medium nbJump')}`;
+}
+const replyTypes=['先在纸上写下答案，再选一项。','按刚才选出的条件作答。','这次不提示。自己找出关键条件，再作答。'];
+function drill(){
+  const r=db.training[topicID],t=COURSE[topicID],j=r.pos;
+  const passed=flags(topicID,r);
+  const bar=`<div class="row trBar">${btn('go:subject',icon('back',18),'square','aria-label="返回选关"')}<b>${t.subject} · ${t.name}</b><small>${j<3?(j+1)+' / 3':'战报'}</small></div>`;
+  if(j===3){
+    let missed=passed.map((ok,k)=>ok?'':['基础','读条件','用条件','独立换题'][k]).filter(Boolean);
+    return `${bar}${battleScene(3,'idle',courseID)}<article class="panel victory">
+    <h1>拿到卷轴了！</h1><div class="trResults">${['基础题','找条件','用条件','独立换题'].map((s,i)=>`<div class="${passed[i]?'pass':''}">${s}<b>${passed[i]?'首答正确':'需巩固'}</b></div>`).join('')}</div>
+    <p>${!missed.length?'本轮四步都过了。试着不用看答案，讲出最后一题的依据。':'明天再试，先留意「'+missed.join('、')+'」。订正保留在这次记录里。'}</p>
+    ${t.items.map((item,i)=>`<details><summary>${i+1} · ${phases[i]}</summary><p>${esc(item.stem)}</p><p>你选了 ${ABC[r.answers[i]]} · 正确选项 ${ABC[item.key]}　${esc(item.opts[item.key])}</p><p>${esc(item.why)}</p></details>`).join('')}
+    ${btn('go:home','收好卷轴，回首页','big')}${btn('trReplay','再练这组','link')}</article>`;
+  }
+  let q=t.items[j],locate=j===1&&r.focus<0,picked=r.answers[j],judged=picked>=0&&!r.retry,correct=picked===q.key;
+  const repaired=!correct&&r.fixed;
+  const hits=j+Number(judged&&(correct||repaired));
+  const anim=judged?(correct||repaired?'hit':'guard'):'idle';
+  let prompt=r.retry?'提示收好了，选项顺序也换了。重新算一遍再出招。':locate?q.prompt:replyTypes[j],variants=locate?q.focus:q.opts;
+  let stem=esc(q.stem);
+  if(j===1&&r.focus>=0)stem=stem.replace(esc(q.focus[q.hit]),'<mark>$&</mark>');
+  let focusTip=j===1&&r.focus>=0?`<div class="keytip">${r.focus===q.hit?'找对了':'再看这处'} · ${esc(q.focus[q.hit])}</div>`:'';
+  if(r.retry){stem=esc(q.stem);focusTip=''}
+  let choice=(r.retry?[2,0,1]:[0,1,2]).map((k,n)=>btn('trSelect:'+k,`<i>${ABC[n]}</i><span>${esc(variants[k])}</span>`,'trChoice '+(k===highlight?'chosen':''),`aria-pressed="${k===highlight}"`)).join('');
+  let explain=judged?`<div class="verdict ${correct?'ok':''}"><b>${correct?'答对了，破一层盾！':repaired?'完成订正，破一层盾！':'被挡住了。先找出漏掉的地方。'}</b>
+    <p>${!correct?'首答选了 '+ABC[picked]+'。':''}正确答案　${esc(q.opts[q.key])}</p>
+    <p>${esc(q.why)}</p><div class="memoryLine">${icon('pen',18)}<span>${esc(q.note)}</span></div></div>`:'';
+  return `${bar}${battleScene(hits,anim,courseID)}
+    <article class="panel trainer"><div class="row"><h2>${locate?'圈出关键条件':phases[j]}</h2><small>已破 ${hits} / 3 层盾</small></div>
+    <p class="stem">${stem}</p>${focusTip}
+    ${judged?explain:`<p class="trPrompt">${esc(prompt)}</p><div class="choices">${choice}</div>`}
+    ${judged?(!correct&&!repaired?btn('trFix','收起提示，重新出招 '+icon('star'),'big mint'):btn('trNext',(j===2?'打开卷轴':'下一题')+icon('arrow'),'big')):
+      btn('trConfirm',(locate?'确认条件':'确定出招')+icon(locate?'check':'star'),'big',highlight<0?'disabled':'')}
+    </article>`;
+}
+function trainAct(a,v){
+  if(a==='trSubject'){courseID=Number(v);return go('subject')}
+  if(a==='trGo'||a==='trReplay'){
+    if(a==='trGo')topicID=Number(v);
+    courseID=SUBJECTS.indexOf(COURSE[topicID].subject);
+    db.training??={};
+    const last=db.training[topicID];
+    if(!last||a==='trReplay'||topicStatus(topicID)==='待重练')db.training[topicID]={pos:0,focus:-1,answers:[-1,-1,-1],fixed:false,retry:false,day:dateCode(),first:last?.first||[],times:last?.times||0};
+    highlight=-1;save();return go('drill');
+  }
+  const r=db.training[topicID],j=r.pos;
+  if(a==='trSelect'){
+    highlight=Number(v);document.querySelectorAll('.trChoice').forEach(el=>{const on=el.dataset.a==='trSelect:'+v;el.classList.toggle('chosen',on);el.setAttribute('aria-pressed',String(on))});
+    $('[data-a="trConfirm"]').disabled=false;return;
+  }
+  if(a==='trConfirm'&&highlight>=0){
+    if(r.retry){r.retry=false;r.fixed=highlight===COURSE[topicID].items[j].key}
+    else if(j===1&&r.focus<0)r.focus=highlight;else r.answers[j]=highlight;
+    highlight=-1;
+  }else if(a==='trFix')r.retry=true;
+  else if(a==='trNext'){
+    r.pos++;r.fixed=false;
+    if(r.pos===3){if(!r.first.length)r.first=flags(topicID,r);r.times++;r.day=dateCode()}
+  }else return;
+  save();go('drill');
+}
+
+const toPoints=x=>Number(x.toFixed(1));
+const lastPaper=s=>(db.papers||[]).find(p=>p.subject===s);
+let editingPaper=-1,markSubject=0;
+function validatePapers(list){
+  if(!Array.isArray(list)||list.length>200)throw Error();
+  for(let p of list)if(!SUBJECTS.includes(p.subject)||typeof p.label!=='string'||p.label.length>36||
+    ![p.total,p.score,p.base,p.read].every(v=>Number.isFinite(v)&&v>=0&&v<=1000)||
+    p.total===0||p.score+p.base+p.read>p.total+.00001||!Number.isInteger(p.day)||p.day<0||p.day>100000)throw Error();
+}
+function marksDoor(){
+  return `<div class="miniDoors">${btn('go:marks',mini('fox')+'<div class="grow"><strong>卷面记录</strong><small>离 95 还差多少分</small></div>'+icon('next'),'panel door')}${btn('go:notebook',mini('star')+`<div class="grow"><strong>原卷错题</strong><small>${nbDueCount()} 道待复习</small></div>`+icon('next'),'panel door')}</div>`;
+}
+function paperDetail(p,i){
+  const pct=n=>n*100/p.total;
+  const gap=Math.max(0,p.total*.95-p.score),unexplained=Math.max(0,p.total-p.score-p.read-p.base);
+  const extra=Math.max(0,gap-p.read-p.base);
+  const highlight=p.base>p.read?'先把基础题的规则写出来，再闭卷做同类题。':p.base<p.read?'逐题圈出范围、单位或否定词，再用自己的话说一遍题目要什么。':'把这两类错题各拿一道，分别检查知识点和题干条件。';
+  return `<article class="panel sheetItem">
+  <div class="row"><h2>${esc(p.subject)} · ${esc(p.label)||dueNameExact(p.day)}</h2>${btn('mkEdit:'+i,icon('edit',15)+'编辑','link')}</div>
+  <div class="row paperScore"><strong>${p.score} / ${p.total}</strong><span>折合 ${toPoints(pct(p.score))} 分</span></div>
+  <div class="meterBar">${[p.score,p.base,p.read,unexplained].map(x=>`<i style="width:${pct(x)}%"></i>`).join('')}</div>
+  <div class="labels"><span>基础 ${p.base}</span><span>审题 ${p.read}</span><span>其他或待核对 ${toPoints(unexplained)}</span></div>
+  <p>${gap<.00001?'本次已达到 95 分目标。':`按这张卷的分值，到 95% 还差 <b>${toPoints(gap)} 分</b>。${p.base+p.read>0?(extra>.00001?`即使补回基础和审题两类，仍差 ${toPoints(extra)} 分。`:'这两类失分合计已覆盖差距。'):'先把错题分分类。'}`}</p>
+  <small>${p.base+p.read?highlight:'不确定怎么归类的先留在待核对里。'}</small>
+  <div class="row">${btn('trSubject:'+SUBJECTS.indexOf(p.subject),'进本学科练习 '+icon('next',15),'link')}${btn('mkDelete:'+i,'移除这次记录','link')}</div></article>`;
+}
+function marks(){
+  const data=db.papers||[];
+  return `${heading('卷面记录','home',btn('mkNew:0',icon('plus',16)+'记一次','small mint'))}
+    <div class="readerIntro">${mini('cat')}<div><strong>各科目标 · 百分制 95 分</strong><small>只用学校真实成绩。分科看差距，练习结果单独记。</small></div></div>
+    ${data.length?`<div class="scoreGrid">${SUBJECTS.map((s,i)=>{const p=lastPaper(s);return btn('mkNew:'+i,`<small>${s}</small><b>${p?toPoints(p.score*100/p.total):'＋'}</b>`,'paperCell')}).join('')}</div><p class="hint left">上面是每科最近录入的百分制分数。点学科可再记一张。</p>`:
+    `<div class="panel blankSheet"><h2>先拿最近一张试卷</h2><p class="sub">圈出两类丢分。看懂题还不会做，先记基础。提醒一个条件就能做对，先记审题。同一分只记一次。</p>${btn('mkNew:0','记录第一张试卷','big')}</div>`}
+    ${btn('go:notebook','原卷错题 · '+nbDueCount()+' 道待复习 '+icon('next'),'medium nbJump')}
+    ${data.map(paperDetail).join('')}`;
+}
+function editSheet(){
+  let p=db.papers?.[editingPaper]||{subject:SUBJECTS[markSubject],label:'',score:'',total:100,base:'',read:''};
+  const num=(k,label)=>`<label>${label}<input inputmode="decimal" type="number" step="any" min="0" max="1000" id="mark${k}" value="${p[k]}" placeholder="${k==='score'?'必填':'0'}"></label>`;
+  return `${heading(editingPaper<0?'记录试卷':'编辑记录','marks')}
+  <div class="panel editScore">
+  <label>学科<select id="markSubject">${SUBJECTS.map(s=>`<option ${p.subject===s?'selected':''}>${s}</option>`).join('')}</select></label>
+  <label>卷名或日期<input maxlength="36" id="markLabel" value="${esc(p.label)}" placeholder="例如 12 月单元测"></label>
+  <div class="pair">${num('score','实际得分')}${num('total','满分')}</div>
+  <p class="sub">下面填写这张卷扣掉的原始分数。同一分只计一次，拿不准可留空。</p>
+  <div class="pair">${num('base','基础丢分')}${num('read','审题丢分')}</div>
+  <small>基础包括单词、公式、概念等。审题包括漏看单位、否定词、时间和条件等。其余扣分自动归入其他或待核对。</small>
+  ${btn('mkSave','保存并查看差距 '+icon('arrow'),'big')}</div>`;
+}
+function markAct(a,v){
+  if(a==='mkNew'||a==='mkEdit'){
+    editingPaper=a==='mkEdit'?Number(v):-1;markSubject=Number(v);
+    return go('editSheet');
+  }
+  if(a==='mkDelete'&&confirm('移除本次考试记录？原卷错题会保留。')){db.papers.splice(Number(v),1);save();go('marks')}
+  if(a==='mkSave'){
+    const val=k=>$('#mark'+k).value.trim();
+    if(!val('score')||!val('total'))return notify('请填写实际得分和满分');
+    if(['score','total','base','read'].some(k=>!$('#mark'+k).validity.valid))return notify('请填写 0 到 1000 间的数字');
+    const p={subject:val('Subject'),label:val('Label'),score:+val('score'),total:+val('total'),base:+val('base'),read:+val('read'),day:db.papers?.[editingPaper]?.day??dateCode()};
+    try{validatePapers([p])}catch{return notify('请检查满分，得分与两类丢分相加不能超过满分')}
+    db.papers??=[];
+    if(editingPaper<0){
+      if(db.papers.length>=200)return notify('已有 200 条记录，请先备份并移除旧记录');
+      db.papers.unshift(p)
+    }else db.papers[editingPaper]=p;
+    save();go('marks');
+  }
+}
+
+// 原卷错题只保留题目、订正和下次复习安排。练习与编辑中的界面状态不写入备份。
+const NB_CAUSES=['基础','审题','计算表达','综合','待核对'],NB_GAPS=[1,1,3,7,14];
+function validateNotebook(notes){
+  if(notes===undefined)return;
+  if(!Array.isArray(notes)||notes.length>500)throw Error();
+  const text=(x,max)=>typeof x==='string'&&x.trim()&&x.length<=max;
+  const day=x=>Number.isInteger(x)&&x>=0&&x<=100000;
+  for(const n of notes){
+    if(!n||typeof n!=='object'||Array.isArray(n)||Object.keys(n).length!==7||
+      !SUBJECTS.includes(n.subject)||!NB_CAUSES.includes(n.cause)||!text(n.q,320)||!text(n.tip,200)||
+      !day(n.due)||!Number.isInteger(n.level)||n.level<0||n.level>4||
+      (n.day===null?n.level!==0:!day(n.day)||n.due!==n.day+NB_GAPS[n.level]))throw Error();
+  }
+}
+function nbDueCount(){
+  const t=dateCode();
+  return (db.notes||[]).filter(n=>n.due<=t).length;
+}
+function notebook(){
+  const now=dateCode(),notes=db.notes||[];
+  const sorted=notes.map((n,i)=>({n,i})).sort((a,b)=>a.n.due-b.n.due);
+  const group=(label,list)=>`<div class="panel"><h2>${label} · ${list.length}</h2>
+    ${list.map(({n,i})=>btn('nbtry:'+i,`<span class="grow"><small>${esc(n.subject)} · ${esc(dueName(n.due))}</small>
+      <strong>${esc(n.q)}</strong></span><span>${n.due<=now?'重做':'查看'} ›</span>`,'nb-line')).join('')||
+      '<p class="sub">今天的错题已复习完。</p>'}</div>`;
+  const later=sorted.filter(x=>x.n.due>now);
+  return `<section class="nb">${heading('我的原卷错题','marks',btn('nbedit:new','＋ 记一题','small mint'))}
+    ${notes.length?`<p class="sub">先在纸上重做，再翻开订正。提前练习不会推迟复习。</p>
+      ${group('待复习',sorted.filter(x=>x.n.due<=now))}${later.length?group('未到期',later):''}`:
+      `<div class="panel"><h2>从最近丢分的一题开始</h2><p class="sub">写下卷名和题号，再记一句下次要注意什么。重做时先遮住订正。</p>
+      ${btn('nbedit:new','记下第一题','big')}</div>`}
+    <p class="hint">只在本机浏览器保存。换设备前请先备份进度。</p></section>`;
+}
+function nbEditor(v,n){
+  const options=(choices,pick)=>choices.map(x=>`<option${x===pick?' selected':''}>${esc(x)}</option>`).join('');
+  return `${heading(n?'编辑错题':'记一题','notebook')}
+    <div class="panel nb-edit">
+      <div class="pair">
+        <label>学科<select id="nbSubject">${options(SUBJECTS,n?.subject)}</select></label>
+        <label>错因<select id="nbCause">${options(NB_CAUSES,n?.cause||'待核对')}</select></label>
+      </div>
+      <label>题干或卷名、题号<textarea id="nbQ" maxlength="320" placeholder="例如，期中卷第 16 题第 2 问">${esc(n?.q||'')}</textarea></label>
+      <label>正确做法或容易漏掉的条件<textarea id="nbTip" maxlength="200" placeholder="例如，先圈出“不正确的”，再逐项判断。">${esc(n?.tip||'')}</textarea></label>
+      ${btn('nbsave:'+v,'保存错题','big')}
+      ${n?btn('nbdelete:'+v,'删除这道题','link nb-delete'):''}
+    </div>`;
+}
+function nbStudy(i,n,flip){
+  return `${heading('独立重做','notebook',btn('nbedit:'+i,'编辑','small'))}
+    <div class="panel">
+      <small>${esc(n.subject)} · ${esc(dueName(n.due))}</small>
+      <p class="nb-question">${esc(n.q)}</p>
+      ${flip?`<div class="nb-answer"><b>错因 · ${esc(n.cause)}</b><p>${esc(n.tip)}</p></div>
+        <p class="sub">对照纸上的过程和答案，刚才独立做对了吗？</p>
+        <div class="pair">${btn('nbagain:'+i,'还不稳','medium')}${btn('nbok:'+i,'会了','medium mint')}</div>
+        <p class="hint">${n.due>dateCode()?'未到期，选“会了”保留原计划。':'独立做对后，隔 1、3、7、14 天再练。'}<br>选“还不稳”，明天再做。</p>`:
+        `<p class="sub">先在纸上写完步骤和答案。卡住了，也可以翻开看看漏了什么。</p>
+         ${btn('nbflip:'+i,'翻开订正','big')}`}
+    </div>`;
+}
+function notebookAction(a,v,b){
+  const root=b.closest('.nb');if(!root)return;
+  const notes=db.notes||[],i=Number(v),n=notes[i],t=dateCode();
+  if(!n&&!(v==='new'&&['nbedit','nbsave'].includes(a)))return;
+  if(a==='nbedit'||a==='nbtry'||a==='nbflip'){
+    root.innerHTML=a==='nbedit'?nbEditor(v,n):nbStudy(i,n,a==='nbflip');
+    window.scrollTo(0,0);return;
+  }
+  let msg;
+  if(a==='nbsave'){
+    const val=id=>root.querySelector('#nb'+id).value.trim();
+    const row={subject:val('Subject'),cause:val('Cause'),q:val('Q'),tip:val('Tip')};
+    if(!row.q||!row.tip)return notify('请填好题目和订正，再保存');
+    if(n)Object.assign(n,row);
+    else{
+      if(notes.length>=500)return notify('已记满 500 题，请先整理旧题');
+      notes.unshift({...row,level:0,day:null,due:t});db.notes=notes;
+    }
+    msg=n?'已更新，复习日期不变':'已记下，今天可以独立重做';
+  }else if(a==='nbdelete'){
+    if(!confirm('确定删除这道错题和它的复习记录？'))return;
+    notes.splice(i,1);msg='已删除';
+  }else if(a==='nbok'||a==='nbagain'){
+    if(a==='nbok'&&(n.due>t||n.day===t))msg='这次只练习，复习日期不变';
+    else{
+      n.level=a==='nbok'?Math.min(4,n.level+1):0;
+      n.day=t;n.due=t+NB_GAPS[n.level];
+      msg=dueName(n.due)+'再做一次';
+    }
+  }else return;
+  save();go('notebook');if(canSave)notify(msg);
+}
+
+const STORE='ninjaneko.words.v1';
+const FIRST={version:1,active:'u1', design:'cat', added:[], stats:{}, won:{}, log:[], run:null};
+let canSave=true;
+function dateCode(d=new Date()){return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)}
+function dueName(day){
+  let d=new Date(day*86400000),delta=day-dateCode();
+  return delta<0?'待复习':delta===0?'今天':delta===1?'明天':`${d.getUTCMonth()+1} 月 ${d.getUTCDate()} 日`;
+}
+const WRE=/^[a-z]{2,15}$/;
+function parseSave(v){
+  if(v.reads!==undefined)validateReads(v.reads);
+  if(v.notes!==undefined)validateNotebook(v.notes);
+  if(v.training!==undefined)validateTraining(v.training);
+  if(v.papers!==undefined)validatePapers(v.papers);
+  if(v.version!==1||!Array.isArray(v.added)||v.added.length>200||!v.added.every(a=>Array.isArray(a)&&a.length===5&&typeof a[0]==='string'&&WRE.test(a[0])&&typeof a[2]==='string'&&a[2].length<=24&&a[1]+a[3]+a[4]===''))throw Error();
+  let dict=Object.fromEntries([...HJ,...PACKS,{id:'own',words:v.added}].flatMap(p=>p.words.map(w=>[p.id+'-'+w[0],w])));
+  const valid=k=>Object.hasOwn(dict,k);
+  if(![...HJ,...PACKS,{id:'own'}].some(p=>p.id===v.active)||!PATTERNS.some(p=>p.id===v.design)||!Array.isArray(v.log)||!Object.entries(v.stats).every(([k,s])=>valid(k)&&[s.day,s.due,s.level,s.right,s.total,s.misses].every(Number.isInteger)&&s.level>=0&&s.level<=5)||!PATTERNS.every(p=>v.won[p.id]===undefined||Number.isInteger(v.won[p.id])))throw Error();
+  if(v.log.some(l=>!Number.isInteger(l.day)||!Array.isArray(l.keys)||!l.keys.every(valid)||!Array.isArray(l.wrong)||!l.wrong.every(valid)||!Array.isArray(l.fixed)||!l.fixed.every(valid)))throw Error();
+  const r=v.run;
+  if(r&&(!['learn','write','show','spell'].includes(r.stage)||![r.fresh,r.queue,r.keys,r.wrong,r.fixed,r.done].every(a=>Array.isArray(a)&&a.every(valid))||r.queue.length<1||!r.keys.length||!PATTERNS.some(p=>p.id===r.design)||!Number.isInteger(r.cursor)||(r.stage==='learn'&&!r.fresh[r.cursor])))throw Error();
+  if(r&&r.stage==='spell'){
+    const text=dict[r.queue[0]][0];
+    if(!Array.isArray(r.pool)||r.pool.length!==text.length||r.pool.some(c=>typeof c!=='string'||!/^[a-z]?$/.test(c))||
+      r.pool.filter(c=>c==='').length!==r.hit||r.pool.slice().sort().join('')!==[...text.slice(r.hit)].sort().join(''))throw Error();
+  }
+  if(r&&(!Array.isArray(r.order)||r.order.length!==r.keys.length||!r.keys.every(k=>r.order.includes(k))))throw Error();
+  return v;
+}
+function restore(){
+  try{const raw=localStorage.getItem(STORE);if(raw)return parseSave(JSON.parse(raw))}catch(e){canSave=false}
+  return JSON.parse(JSON.stringify(FIRST));
+}
+let db=restore();
+function save(){
+  if(!canSave)return;
+  try{localStorage.setItem(STORE,JSON.stringify(db))}catch(e){canSave=false;notify('浏览器无法保存，离开前请先备份进度')}
+}
+function packs(){return [...HJ,...PACKS,...(db.added.length?[{id:'own',name:'我的听写本',words:db.added}]:[])]}
+const pack=id=>packs().find(p=>p.id===id)||HJ[0];
+const active=()=>pack(db.active);
+const wordKeys=p=>p.words.map(w=>p.id+'-'+w[0]);
+function word(k){const [id,lemma]=k.split('-');return pack(id).words.find(w=>w[0]===lemma)}
+const pattern=id=>PATTERNS.find(p=>p.id===id)||PATTERNS[0];
+const due=()=>Object.keys(db.stats).filter(k=>db.stats[k].due<=dateCode()).sort((a,b)=>db.stats[a].due-db.stats[b].due||db.stats[a].level-db.stats[b].level);
+const freshKeys=p=>wordKeys(p).filter(k=>!db.stats[k]);
+function plan(){
+  const old=due().slice(0,5),fresh=freshKeys(active()).slice(0,5-old.length);
+  return {old,fresh,keys:old.concat(fresh)};
+}
+function shuffle(a){
+  let out=[...a];
+  for(let i=out.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[out[i],out[j]]=[out[j],out[i]]}
+  return out;
+}
+function begin(keys,extra=false){
+  if(db.run||!keys.length)return;
+  const fresh=keys.filter(k=>!db.stats[k]);
+  const queue=shuffle(keys);
+  if(queue.length>1&&fresh.at(-1)===queue[0])queue.push(queue.shift());
+  db.run={keys,fresh,queue,order:queue.slice(),stage:fresh.length?'learn':'write',cursor:0,done:[],wrong:[],fixed:[],extra,design:db.design,skip:false};
+  save();
+}
+function mistakes(){
+  return Object.keys(db.stats).filter(k=>db.stats[k].level===0).sort((a,b)=>db.stats[a].due-db.stats[b].due);
+}
+function checkPaper(ok){
+  const r=db.run,k=r.queue[0];
+  if(!ok&&!r.wrong.includes(k)){
+    r.wrong.push(k);
+    const letters=[...word(k)[0]];
+    r.pool=shuffle(letters);
+    if(r.pool.join('')===letters.join(''))r.pool.push(r.pool.shift());
+    r.hit=0;r.stage='spell';r.missteps=0;
+    return;
+  }
+  if(ok&&r.wrong.includes(k))r.fixed.push(k);
+  finishCard();
+}
+function finishCard(){
+  const r=db.run,k=r.queue.shift();
+  if(r.stage==='spell'){
+    // 两道其他题之后再测一次。若本局已经没有别的词，留到次日回忆。
+    if(r.queue.length)r.queue.splice(Math.min(2,r.queue.length),0,k);
+    else r.done.push(k);
+  }else r.done.push(k);
+  r.skip=false;r.stage='write';
+  if(!r.queue.length)finishRun();
+}
+function finishRun(){
+  const r=db.run,day=dateCode();
+  for(const k of r.keys){
+    const s=db.stats[k]||{day:-1,level:0,due:day,total:0,right:0,misses:0};
+    const wrong=r.wrong.includes(k);
+    if(wrong){s.level=0;s.due=day+1;s.misses++}
+    else {
+      s.right++;
+      if(s.due<=day&&s.day!==day){
+        s.level=Math.min(5,s.level+1);
+        s.due=day+[1,1,3,7,14,30][s.level];
+      }
+    }
+    s.total++;s.day=day;db.stats[k]=s;
+  }
+  db.won[r.design]=(db.won[r.design]||0)+1;
+  db.log.unshift({day,keys:r.keys,wrong:r.wrong,fixed:r.fixed,design:r.design,extra:r.extra});
+  db.log.length=Math.min(db.log.length,180);
+  db.design=(PATTERNS.find(p=>!db.won[p.id])||pattern(r.design)).id;
+  db.run=null;
+}
+
+function list(){
+  let ps=subPage==='u'?HJ:PACKS;
+  return `${heading('我的词本','',btn('go:custom',icon('plus',17)+'加单词','small mint'))}
+  <div class="tabs">${[['u','沪教八上'],['p','基础故事'],['own','自己加的']].map(([k,t])=>btn('tab:'+k,t,k===subPage?'sel':'')).join('')}</div>
+  <div class="hint left">${subPage==='u'?'每单元选 5 个词，配原创例句。可按学校进度换组。':subPage==='p'?'8 个小故事，从常用短词开始。':'把老师今天听写的词加进来，每局最多 5 词。'}</div>
+  ${subPage==='own'?db.added.length?packButton(pack('own')):`<div class="panel empty">${mini('rice')}还没有自己的词。${btn('go:custom','添加听写词','medium')}</div>`:`<div class="packGrid">${ps.map(packButton).join('')}</div>`}
+  <div class="hint left">换组不影响以前的记录。当天到期的旧词优先。</div>`;
+}
+function packButton(p){
+  const n=p.words.length;
+  return btn('detail:'+p.id,`<i>${p.id==='own'?icon('pen'):p.id.slice(1).padStart(2,'0')}</i><div class="grow"><strong>${esc(p.name)}</strong><small>${n-freshKeys(p).length} / ${n} 词练过 ${db.active===p.id?' · 当前词包':''}</small></div>${icon('next')}`,'packBtn '+(p.id===db.active?'current':''));
+}
+function detail(){
+  const p=pack(viewId);
+  return `${heading(packName(p),'list')}<article class="panel">
+    <h2>${esc(p.name)}</h2><p class="sub">点小喇叭听单词，用纸笔试着拼写。</p>
+    ${wordKeys(p).map(wordLine).join('')}
+    <div class="actions">
+    ${freshKeys(p).length?btn('set:'+p.id,'选用这组新词 '+icon('check'),'big'):''}
+    ${btn('practice:'+p.id,'单独练这组'+(p.words.length>5?'（随机 5 词）':''),'medium')}
+    ${p.source?external(p.source,'核对这组词的单元来源'):''}</div>
+    </article><div class="hint">单独练习会记录结果。同一天重复答对不会推迟复习。</div>`;
+}
+function wordLine(k){
+  let w=word(k);
+  return `<div class="wordLine"><div class="grow"><strong lang="en">${w[0]}</strong><small>${w[1]} ${esc(w[2])}</small></div><small>${sideLabel(k)}</small>${audioBtn(k,'')}</div>`;
+}
+function custom(){
+  return `${heading('添加听写词','list')}<div class="panel">
+  <h2>今天听写什么？</h2><p class="sub">每行写一个英文单词和中文意思，用空格分开。支持一次粘贴多行。</p>
+  <textarea id="newWords" spellcheck="false" placeholder="bead 拼豆&#10;memory 记忆&#10;practice 练习" autocomplete="off" autocapitalize="off" aria-label="自选词和中文"></textarea>
+  <div class="hint left">单词限 2 至 15 个英文字母，自动转成小写。已添加 ${db.added.length} / 200 词。已存在的自选词会更新释义。</div>
+  ${btn('add','加入我的听写本 '+icon('plus'),'big')}</div>`;
+}
+function add(){
+  const t=$('#newWords').value.trim().split(/\r?\n/);
+  let fresh=[];
+  for(let i=0;i<t.length;i++){
+    const s=t[i].trim();if(!s)continue;
+    let match=s.match(/^([a-z]{2,15})[\s,，：:]+(.{1,24})$/i);
+    if(!match||!match[2].trim())return notify(`第 ${i+1} 行请写单词、空格和简短释义`);
+    fresh.push([match[1].toLowerCase(),'',match[2].trim(),'','']);
+  }
+  if(!fresh.length)return notify('先填一个单词吧');
+  const words=Array.from(new Map([...fresh,...db.added.filter(w=>!fresh.some(e=>e[0]===w[0]))].map(w=>[w[0],w])).values());
+  if(words.length>200)return notify('自选词最多 200 个');
+  db.added=words;subPage='own';viewId=db.active='own';save();go('detail');notify('已经选用你的听写本');
+}
+function books(){
+  const url=(s,v)=>`https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=${bookIDs[s+v]}&catalogType=tchMaterial&subCatalog=dzjc`;
+  return `${heading('八年级教材书架','home')}
+    <p class="sub">普通初中 · 2022 年版课标修订。上下册均在国家中小学智慧教育平台阅读，需联网登录。</p>
+    <div class="bookGrid">${[{subject:'英语',edition:'沪教版 · 八上选 2026 年度'},...PEP_BOOKS].map(p=>`<article class="panel book"><h2>${p.subject==='历史'?'中国历史':p.subject}</h2><small>${p.edition}</small>
+      <div class="pair">${['上','下'].map(v=>external(url(p.subject,v),v+'册','medium')).join('')}</div>
+      ${p.catalog?external(p.catalog,'人教社目录'):btn('tab:u','练习八上精选词 '+icon('next',16),'link')}</article>`).join('')}</div>
+    <div class="hint left">进入人教社目录后选择八年级，按封面选册，再点「在线阅读」。英语请选沪教版普通初中，留意与五四学制区分。以学校发的书为准。</div>`;
+}
+function album(){
+  return `${heading('拼豆图鉴','',`<small>已收集 ${Object.keys(db.won).length} / 4</small>`)}
+    <div class="gallery">${PATTERNS.map(p=>btn('pic:'+p.id,board(p.id)+(db.won[p.id]?'<i>已获得</i>':'')+`<strong>${p.name}</strong><small>${db.won[p.id]?'看图纸和用量':'选它做下一局'}</small>`,'panel tile')).join('')}</div>
+    <div class="hint">每张图都是 15 × 15 格。完成默写和订正就可以收集。</div>`;
+}
+function pic(){
+  const p=pattern(selectedPic),inv=inventory(p.rows),total=inv.reduce((s,kv)=>s+kv[1],0);
+  return `${heading(p.name,'album',`<small>15 × 15 格</small>`)}
+    <div class="panel chart">${board(p.id,1,1)}
+    <div class="row"><h2>配色清单</h2><b>共 ${total} 颗</b></div>
+    <div class="colors">${inv.map(([k,n])=>`<span><i style="background:${PALETTE[k][0]}"></i>${PALETTE[k][1]} <b>${n}</b></span>`).join('')}</div>
+    ${btn('image','生成整张图纸','big')}<div id="image"></div></div>`;
+}
+function makeChart(){
+  const p=pattern(selectedPic),g=$('.chart canvas');
+  const out=document.createElement('canvas');out.width=1200;out.height=1580;
+  const c=out.getContext('2d');c.fillStyle='#fdfbf6';c.fillRect(0,0,1200,1580);
+  function label(s,x,y,f){c.fillStyle=INK;c.font='bold '+f+'px sans-serif';c.fillText(s,x,y)}
+  const inv=inventory(p.rows);
+  label('忍猫拼豆社   /   '+p.name,72,94,54);
+  label(`15 × 15    ·    ${inv.reduce((s,v)=>s+v[1],0)} 颗`,830,90,34);
+  c.drawImage(g,72,139);inv.forEach(([k,n],i)=>{
+    let x=105+i%3*360,y=1290+Math.floor(i/3)*93;
+    drawBead(c,x,y,57,k);label(PALETTE[k][1]+'  ×  '+n,x+48,y+12,36);
+  });
+  const img=out.toDataURL('image/png');
+  $('#image').innerHTML=`<div class="hint">手机可长按下图保存，电脑可点击图片下载。</div><a download="忍猫拼豆社-${p.name}.png" href="${img}"><img alt="${p.name}完整图纸" src="${img}"></a>`;
+  $('#image').scrollIntoView({block:'start'});
+}
+
+function records(){
+  const keys=Object.keys(db.stats),bad=mistakes(),t=dateCode(),tom=keys.filter(k=>db.stats[k].due===t+1);
+  return `${heading('学习记录','',btn('go:backup','备份进度','small'))}
+  <div id="offlineReady" class="hint left" ${offlineReady?"":"hidden"}>游戏已缓存，可离线练习。电子教材需联网。</div>
+  ${marksDoor()}${trainingSummary()}${readSummary(true)}
+  <div class="panel">
+    <div class="metrics">${[[keys.length,'练过的词'],[due().length,'今天待复习'],[tom.length,'明天到期']].map(([a,b])=>`<div><b>${a}</b><small>${b}</small></div>`).join('')}</div>
+    <p class="sub">第一次写对后，隔 1、3、7、14、30 天复习，之后每 30 天一次。写错的词明天再来。当天订正不算独立记住。</p>
+  </div>
+  <div class="panel block"><div class="row"><h2>还要再写的词</h2>${bad.length?btn('retry','练错词 '+icon('retry',16),'small mint'):''}</div>
+    ${bad.map(wordLine).join('')||'<p class="sub">目前没有待订正的词。</p>'}</div>
+  <div class="panel block"><h2>最近的任务</h2>
+    ${db.log.slice(0,14).map(l=>`<details><summary>${l.day===t?'今天':dueNameExact(l.day)} · 首次写对 ${l.keys.length-l.wrong.length} / ${l.keys.length}</summary>
+      ${l.keys.map(k=>`<div class="row item"><strong>${word(k)[0]}</strong><small>${l.fixed.includes(k)?'本局重写正确':l.wrong.includes(k)?'需要再练':'首次写对'}</small></div>`).join('')}</details>`).join('')||'<p class="sub">完成第一局后，这里会留下记录。</p>'}</div>
+    <div class="hint left">纸上默写由自己核对。记录只留在当前设备的这个浏览器和网址，切换设备或地址前请先备份。</div>`;
+}
+function dueNameExact(d){let date=new Date(d*86400000);return `${date.getUTCMonth()+1} 月 ${date.getUTCDate()} 日`}
+function backup(){
+  return `${heading('备份进度','history')}<div class="panel">
+  <h2>存一份到自己的设备</h2><p class="sub">包含各科练习、试卷分数、原卷错题、阅读与默写进度和图纸。请自行保管，换设备或网址前先下载一份。</p>
+  ${btn('export','下载进度文件','big')}
+  <hr><h2>恢复进度</h2><p class="sub">从之前保存的 JSON 文件恢复。确认前不会替换当前记录。</p>
+  <input id="file" type="file" accept=".json,application/json" aria-label="选择备份文件">
+  ${btn('import','从文件恢复','medium')}</div>`;
+}
+async function importFile(){
+  const f=$('#file').files[0];if(!f||f.size>1000000)return notify('请选择小于 1 MB 的备份文件');
+  try{
+    const incoming=parseSave(JSON.parse(await f.text()));
+    if(confirm('这份备份有 '+Object.keys(incoming.stats).length+' 个练过的词。用它替换当前所有进度？')){
+      db=incoming;canSave=true;save();go('history');notify(canSave?'已恢复进度':'进度暂时无法保存');
+    }
+  }catch{notify('无法读取这份备份，请选择原始文件')}
+}
+function extraAction(a,v){
+  if(a==='detail'){viewId=v;subPage=v==='own'?'own':v[0];go('detail')}
+  if(a==='tab'){subPage=v;go('list')}
+  if(a==='add')add();
+  if(a==='set'){db.active=v;save();go('dictation');if(db.run)notify('当前任务完成后会切换词包')}
+  if(a==='practice'){const keys=wordKeys(pack(v));start(keys.length>5?shuffle(keys).slice(0,5):keys,true)}
+  if(a==='retry')start(mistakes().slice(0,5),true);
+  if(a==='pic'){
+    if(db.won[v]){selectedPic=v;go('pic')}
+    else if(db.run)notify('先完成手上这局吧');
+    else{db.design=v;save();go('dictation');notify('本局图案已换成'+pattern(v).name)}
+  }
+  if(a==='image')makeChart();
+  if(a==='export'){
+    const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify(db)],{type:'application/json'}));
+    link.download='忍猫进度-'+new Date(dateCode()*86400000).toISOString().slice(0,10)+'.json';
+    document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
+  }
+  if(a==='import')importFile();
+}
+
+function board(id,frac=1,grid=0){
+  return `<canvas data-id="${id}" data-frac="${frac}" data-grid="${grid}" class="beadBoard" role="img" aria-label="${pattern(id).name}拼豆图，完成 ${Math.round(frac*100)}%"></canvas>`;
+}
+function drawBoard(c,p,frac,grid){
+  const u=grid?64:24,offset=grid?1.25:.5;
+  c.width=c.height=u*(grid?16.5:15);
+  const g=c.getContext('2d');
+  g.fillStyle=grid?'#fdfbf6':'#f4efdf';g.fillRect(0,0,c.width,c.height);
+  if(grid) {
+    g.font='bold 29px sans-serif';g.fillStyle=INK;g.textAlign='center';g.textBaseline='middle';
+    for(let i=0;i<15;i++){g.fillText(i+1,(i+offset)*u,24);g.fillText(i+1,24,(i+offset)*u)}
+    for(let i=0;i<=15;i++){
+      g.fillStyle=i%5?'#e2dacf':'#937b8c';const pos=(i+offset-.5)*u;
+      g.fillRect(pos,48,i%5?2:4,15*u);g.fillRect(48,pos,15*u,i%5?2:4);
+    }
+  }
+  const total=inventory(p.rows).reduce((n,x)=>n+x[1],0);
+  let num=0;
+  for(let y=14;y>=0;y--)for(let x=0;x<15;x++){
+    const cx=(x+offset)*u,cy=(y+offset)*u,k=p.rows[y][x];
+    if(k!=='.'){
+      num++;
+      if(num<=Math.round(total*frac))drawBead(g,cx,cy,u*.94,k);
+      else{g.globalAlpha=.15;drawBead(g,cx,cy,u*.94,k);g.globalAlpha=1}
+    }else if(!grid){g.beginPath();g.arc(cx,cy,u*.1,0,Math.PI*2);g.fillStyle='#dfdaca';g.fill()}
+  }
+}
+function example(w,cloze=false){
+  if(!w[3])return '';
+  const at=w[3].toLowerCase().indexOf(w[0]),end=at+w[0].length;
+  const en=esc(w[3].slice(0,at))+(cloze?'<span class="gap">　　　</span>':'<mark>'+esc(w[3].slice(at,end))+'</mark>')+esc(w[3].slice(end));
+  return `<div class="example"><div lang="en">${en}</div>${cloze?'':'<div>'+esc(w[4])+'</div>'}</div>`;
+}
+function round(){
+  const r=db.run,n=r.keys.length;
+  const learn=r.stage==='learn',k=learn?r.fresh[r.cursor]:r.queue[0],w=word(k);
+  const repeat=r.wrong.includes(k)&&r.stage!=='spell';
+  const meanings=`<div class="meaning"><small>${w[1]}</small> ${esc(w[2])}</div>`;
+  const name=learn?'先认一遍':repeat?'再默写一次':({write:'纸上默写',show:'核对拼写',spell:'字母拼豆'})[r.stage];
+  const counters=learn?`${r.cursor+1} / ${r.fresh.length}`:`${r.done.length} / ${n} 词已收集`;
+  let body,action,caption;
+  const eng=`<div class="word" lang="en" style="--len:${w[0].length}">${w[0]}</div>`;
+  if(learn){
+    caption='读一遍，再用手遮住单词，试着拼出来。';
+    body=eng+meanings+audioBtn(k)+example(w);
+    action=btn('nextLearn',`${r.cursor+1===r.fresh.length?'准备好了，开始默写':'下一个词'} ${icon('arrow')}`,'big')+(r.cursor?btn('prevLearn','上一个词','link'):'');
+  }else if(r.stage==='write'){
+    const lineNumber=r.order.indexOf(k)+1;
+    caption=repeat?`盖住第 ${lineNumber} 行的答案，右边再写一次。`:`第 ${lineNumber} 行 · 先在纸上写英文，再核对。`;
+    body=`<div class="paperIcon">${icon('pen',28)}</div>`+meanings+audioBtn(k,'听单词')+example(w,true);
+    action=btn('reveal','写好了，核对 '+icon('check'),'big')+btn('skip','想不起来，先学一遍','link');
+  }else if(r.stage==='show'){
+    caption=r.skip?'看清字母顺序，在纸上写一遍。':'和纸上的答案逐个字母对一遍。';
+    body=eng+meanings+audioBtn(k)+example(w);
+    action=r.skip?btn('bad',repeat?'留到明天再练':'盖住答案，拼字母豆','big'):
+      `<div class="pair">${btn('bad',repeat?'还没记牢':'写错了，重拼','medium')}${btn('good',icon('check')+'完全写对','medium mint')}</div>`;
+  }else{
+    const ready=r.hit===w[0].length;
+    caption=ready?'再看一遍，把错的部分圈在纸上。':'按单词的顺序点字母豆。拼错了可以再试。';
+    body=meanings+`<div class="slots">${[...w[0]].map((c,i)=>`<b>${i<r.hit?c:''}</b>`).join('')}</div><div class="pool">${r.pool.map((s,i)=>btn('tap:'+i,s,'letter '+(s?'':'gone'),s?'':'disabled')).join('')}</div>
+    <div class="hint" id="msg" aria-live="polite">${ready?'拼好了！':r.missteps?'下一颗是 '+w[0][r.hit]:' '}</div>`;
+    action=ready?btn('spellDone',r.queue.length>1?'待会再默写一次':'明天再默写一次','big'):btn('prompt','提示下一个字母','medium');
+  }
+  return `<div class="gameBar">${btn('go:home',icon('back',18)+' 暂离','small')}<b>${name}</b><span>${counters}</span></div>
+  <article class="panel card ${r.stage}"><div class="ribbon">${mini('cat')}${caption}</div>
+    <div class="face">${body}</div>
+    <div class="actions">${action}</div>
+  </article><div class="stash">${board(r.design,r.done.length/n)}<div class="grow"><div class="row"><strong>${pattern(r.design).name}</strong><span>拼豆进度</span></div><div class="meter">${r.keys.map((v,i)=>`<i class="${i<r.done.length?'filled':''}"></i>`).join('')}</div></div></div>`;
+}
+function playAction(a,v){
+  let r=db.run;if(!r)return;
+  if(a==='nextLearn'){
+    if(++r.cursor===r.fresh.length)r.stage='write';
+  }else if(a==='prevLearn'&&r.cursor>0)r.cursor--;
+  else if(a==='reveal'||a==='skip'){r.skip=a==='skip';r.stage='show'}
+  else if(a==='bad'||a==='good')checkPaper(a==='good'&&!r.skip);
+  else if(r.stage==='spell'){
+    const lemma=word(r.queue[0])[0],next=lemma[r.hit];
+    if(a==='tap'){
+      if(r.pool[v]===next){
+        r.pool[v]='';r.hit++;r.missteps=0;save();go('play',true);
+        const slots=document.querySelectorAll('.slots b');
+        slots[r.hit-1].classList.add('pop');return;
+      }
+      r.missteps++;
+      $('#msg').textContent=r.missteps>=2?`找一找字母 ${next}`:'换一颗试试，已经拼好的会保留。';
+      const key=document.querySelector(`[data-a="tap:${v}"]`);key.classList.remove('wiggle');void key.offsetWidth;key.classList.add('wiggle');return;
+    }else if(a==='prompt'){$('#msg').textContent='下一颗是 '+next;return}
+    else if(a==='spellDone'&&!next)finishCard();
+    else return;
+  }else return;
+  advance();
+}
+function result(){
+  const l=db.log[0],right=l.keys.length-l.wrong.length;
+  const desc=l.wrong.length?`还有 ${l.wrong.length} 个词明天再写，${l.fixed.length} 个已在本局重写正确。`:'这组都写对了。下次复习已经排好。';
+  return `<div class="win panel"><div class="row center">${icon('trophy',25)} <h1>图纸到手！</h1></div>${board(l.design)}
+    <h2>「${pattern(l.design).name}」</h2>
+    <p>首次默写正确 <b>${right} / ${l.keys.length}</b></p>
+    <div class="hint">${desc}</div>
+    ${l.wrong.length?`<div class="missList">${l.wrong.map(k=>btn('sound:'+k,word(k)[0]+' '+icon('sound',16),'small')).join('')}</div>`:''}
+    ${btn('pic:'+l.design,'打开拼豆图纸 '+icon('arrow'),'big')}
+    ${btn('go:home','今天就到这儿','link')}</div>`;
+}
+
+const $=s=>document.querySelector(s),app=$('#app');
+const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const icons={
+  today:'M3 11l9-8 9 8M5 10v11h5v-6h4v6h5V10',
+  book:'M12 6c-3-2-6-2-10-2v15q6-1 10 2 4-3 10-2V4q-6 0-10 2v15',
+  art:'M3 3h7v7H3z M14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+  stats:'M4 20V9h4v11z M10 20V4h4v16z M16 20v-8h4v8z',
+  plus:'M12 4v16M4 12h16',back:'M20 12H4m7-7-7 7 7 7',arrow:'M4 12h16m-7-7 7 7-7 7',
+  next:'M9 5l7 7-7 7',swap:'M3 8h17l-4-4M21 16H4l4 4',
+  check:'M4 12l5 5L20 6',retry:'M4 5v6h6M4 10a8 8 0 1 1 2 8',
+  pen:'M4 15L16 3l5 5-12 12-6 1zM13 6l5 5M4 15l5 5',
+  sound:'M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14',
+  trophy:'M6 3h12v6q0 6-6 6T6 9ZM6 5H2q0 7 5 7m11-7h4q0 7-5 7m-5 3v5m-5 1h10',
+  time:'M12 3a9 9 0 1 1-.01 0M12 7v5l3 2',edit:'M3 21l5-1L21 7l-4-4L4 16zM14 6l4 4',
+  link:'M14 4h6v6m0-6L10 14m0-9H4v15h15v-6', down:'M5 9l7 7 7-7',
+  star:'M12 2l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1Z'
+};
+function icon(id,size=20){return `<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[id]}"/></svg>`}
+function mini(id,cl=''){return `<canvas class="pixel ${cl}" data-pixel="${id}" aria-hidden="true"></canvas>`}
+function btn(action,text,cl='',other=''){return `<button type="button" class="${cl}" data-a="${action}" ${other}>${text}</button>`}
+function external(url,t,cl='textLink'){return `<a class="${cl}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${t}${icon('link',15)}</a>`}
+let screenName='home',subPage='u',viewId='u1',selectedPic='cat',tipTimer,shown='',timer=0;
+let utterance;
+function notify(t){const n=$('#toast');clearTimeout(tipTimer);n.textContent=t;n.className='show';tipTimer=setTimeout(()=>n.className='',2700)}
+function say(k,term){
+  if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){notify('这台设备暂时无法朗读，先看拼写吧');return}
+  try{
+    speechSynthesis.cancel();
+    utterance=new SpeechSynthesisUtterance(term||word(k)[0]);utterance.lang='en-US';utterance.rate=.79;
+    const v=speechSynthesis.getVoices().find(v=>v.localService&&/^en[-_]/i.test(v.lang));
+    if(v){utterance.voice=v;utterance.lang=v.lang}
+    utterance.onerror=e=>{if(!['canceled','interrupted'].includes(e.error))notify('未能朗读，请检查音量和系统英语语音')};
+    speechSynthesis.speak(utterance);
+  }catch{notify('系统朗读暂不可用')}
+}
+function audioBtn(k,txt='听发音'){return btn('sound:'+k,icon('sound')+txt,'small listen','aria-label="听英语发音"')}
+icons.read='M3 4h12v7M3 4v16h9M6 8h6M6 12h3M18 18l4 4m-2-7a4 4 0 1 1-8 0 4 4 0 0 1 8 0';
+const groups=[['home','today','全科'],['reading','read','阅读'],['dictation','pen','默写'],['album','art','拼豆'],['history','stats','记录']];
+function chrome(){
+  let current=({subject:'home',list:'dictation',detail:'dictation',custom:'dictation',pic:'album',marks:'history',notebook:'history',backup:'history',report:'reading',reread:'reading'})[screenName]||screenName;
+  return `<header><div class="bar">${btn('go:home',mini('cat','logo')+'忍猫拼豆社','brand')}
+    <nav>${groups.map(([id,ic,label])=>btn('go:'+id,icon(ic,21)+label,id===current?'sel':'',id===current?'aria-current="page"':'')).join('')}</nav>
+    ${btn('go:books',icon('book',17)+'教材书架','small shelf')}</div></header>`;
+}
+function heading(t,back,add=''){
+  return `<div class="row heading">${back?btn('go:'+back,icon('back'),'square','aria-label="返回"'):''}<h1>${t}</h1>${add}</div>`;
+}
+function packName(p){
+  return p.id==='own'?'自选错词':p.id[0]==='u'?`沪教八上 · Unit ${p.id.slice(1)}`:`基础故事 · 第 ${p.id.slice(1)} 话`;
+}
+function sideLabel(k){
+  const s=db.stats[k];
+  return !s?'未练':s.level===0?'再练一次':dueName(s.due);
+}
+function dictation(){
+  const p=active(),pl=plan(),r=db.run;
+  const done=db.log.filter(l=>l.day===dateCode()).length;
+  const noTask=!pl.keys.length&&!r;
+  const pic=r?r.design:db.design;
+  const review=!r&&pl.old.length>0&&pl.fresh.length===0;
+  const count=r?r.keys.length:pl.keys.length;
+  let next=packs().find(p=>p.id[0]===db.active[0]&&freshKeys(p).length)||packs().find(p=>freshKeys(p).length);
+  let call,wordTitle,guide;
+  if(r){
+    wordTitle='上次的任务';guide=`进度已保留，已完成 ${r.done.length} / ${count} 词。`;call=btn('resume',`继续任务 ${icon('arrow')}`,'big');
+  }else if(noTask){
+    wordTitle='这组练完了';guide='复习会按日期自动排好，今天可以收工。';
+    call=next?btn('detail:'+next.id,`看看下一组 ${icon('arrow')}`,'big'):btn('go:history','查看学习记录','big');
+  }else{
+    wordTitle=done?'再练一局':'单词默写';
+    guide=`<div class="step">${icon('pen',19)} 准备纸和笔，先默写，再核对。</div>`;
+    call=btn('start',`${done?'再来一局':'开始任务'} ${icon('arrow',23)}`,'big')
+  }
+  const title=review?'旧词回访':r?'继续修炼':esc(p.name);
+  return `<div class="homeGrid">
+    <section class="scene"><canvas id="sky" aria-hidden="true"></canvas><div class="glaze"></div>
+      <div class="heroText"><div class="badge"><i></i>${review?'优先复习':r?'进度已保存':packName(p)}</div>
+      <h1 class="${title.length>12?'long':''}">${title}</h1>
+      ${btn('go:list',icon('swap',17)+'换词包','glass')}</div><i class="flare"></i></section>
+    <section class="panel launch">
+    <div class="row"><h2>${wordTitle}</h2>${count?`<span class="muted">${icon('time',16)} 约 ${count} 分钟</span>`:''}</div>
+    ${!noTask?`<div class="numbers"><span>复习 <b>${r?count-r.fresh.length:pl.old.length}</b> 词</span><span>新学 <b>${r?r.fresh.length:pl.fresh.length}</b> 词</span></div>`:''}
+    <div class="guide">${guide}</div>
+    ${call}${r?btn('discard','放弃这局','link'):''}</section>
+    <section class="panel choose">
+      <div class="row"><h2>${r?'本局图案':'选一张拼豆图'}</h2>${btn('go:album','图鉴 '+Object.keys(db.won).length+'/4 '+icon('next',15),'link')}</div>
+      <div class="targets">${PATTERNS.map(x=>btn('choose:'+x.id,mini(x.id)+`<span>${x.name}</span>`+(pic===x.id?`<i>${icon('check',15)}</i>`:''),pic===x.id?'picked':'',`aria-pressed="${pic===x.id}"`)).join('')}</div>
+      <div class="hint">完成一局，就能拿到「${pattern(pic).name}」的实体拼豆图纸。</div>
+    </section>
+  </div>`;
+}
+function go(name,stay=false){
+  if(window.speechSynthesis&&window.speechSynthesis.speaking)window.speechSynthesis.cancel();
+  screenName=name;
+  const game=['play','result','reader','drill'].includes(name);
+  const body=({home,dictation,subject,drill,marks,editSheet,notebook,list,detail,custom,books,album,pic,history:records,backup,play:round,result,reading:readingHall,reader:readSession,report:readReport,reread:readReview})[name]();
+  app.innerHTML=(game?'':chrome())+`<main class="${name==='reader'?'readPage':name==='drill'?'normal drillPage':game?'game':['home','dictation'].includes(name)?'wide':'normal'}">${!canSave?'<div class="warning">当前窗口无法保存进度，请在离开前备份。</div>':''}${body}</main>`;
+  document.querySelectorAll('[data-pixel]').forEach(c=>pixel(c,pattern(c.dataset.pixel).rows));
+  if($('#sky'))nightScene($('#sky'));
+  document.querySelectorAll('.beadBoard').forEach(c=>drawBoard(c,pattern(c.dataset.id),+c.dataset.frac,c.dataset.grid==='1'));
+  if(!stay)window.scrollTo(0,0);
+}
+function start(keys,extra=false){
+  if(db.run){notify('有一局还没完成，先回任务页继续吧');return}
+  if(!keys.length){go('home');return}
+  begin(keys,extra);go('play');
+}
+function advance(){save();go(db.run?'play':'result')}
+app.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-a]');if(!b||b.disabled)return;
+  const [a,value]=b.dataset.a.split(':');
+  if(a==='sound')return say(value);
+  if(a==='go')return go(value);
+  if(a.startsWith('rd'))return readAct(a,value,b);
+  if(a.startsWith('nb'))return notebookAction(a,value,b);
+  if(a.startsWith('tr'))return trainAct(a,value);
+  if(a.startsWith('mk'))return markAct(a,value);
+  if(a==='choose'){
+    if(db.run)return notify('这局的图案已选好，完成后可以换');
+    db.design=value;save();return go('dictation',true);
+  }
+  if(a==='start')return start(plan().keys);
+  if(a==='resume')return go('play');
+  if(a==='discard'){
+    if(confirm('放弃本局的练习进度？以前的记录和图纸都会保留。')){db.run=null;save();go('dictation')}
+    return;
+  }
+  if(screenName==='play')return playAction(a,value);
+  extraAction(a,value);
+});
+window.addEventListener('pageshow',()=>{if(['home','dictation'].includes(screenName))go(screenName,true)});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&['home','dictation'].includes(screenName))go(screenName,true)});
+
+let offlineReady = false;
+if ('serviceWorker' in navigator && window.isSecureContext) {
+  const scope = new URL('./', location.href).href;
+  async function checkCache() {
+    const registration = await navigator.serviceWorker.ready;
+    if (registration.scope !== scope || !registration.active) return;
+    const cacheName = 'neko-beads:' + scope + ':f11b6dd3d43995fc';
+    const ready = !!(await caches.match(scope, {cacheName}));
+    offlineReady = ready;
+    const line = document.getElementById('offlineReady');
+    if (line) line.hidden = !ready;
+    const indicator = document.getElementById('cacheState');
+    if (indicator) indicator.textContent = ready ? '八年级 · 可离线玩' : '八年级 · 全科';
+  }
+  const refreshCache = () => checkCache().catch(() => {});
+  navigator.serviceWorker.addEventListener('controllerchange', refreshCache);
+  window.addEventListener('pageshow', refreshCache);
+  navigator.serviceWorker.register('./sw.js', {scope:'./', updateViaCache:'none'})
+    .then(refreshCache).catch(() => {});
+}
+go(location.hash==='#read'?'reading':'home');
+
+</script>
+</body></html>
