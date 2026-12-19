@@ -1,0 +1,1924 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#fff6de"><meta name="referrer" content="no-referrer">
+<title>忍猫行动 · 理化机关城</title>
+<style>
+*{box-sizing:border-box}body{--ink:#162d3b;--line:#203746;--paper:#fffdf7;--dark:#172f40;--green:#0c695c;--mint:#80ebc6;--gold:#ffca51;--hot:#bf462f;--muted:#526572;margin:0;color:var(--ink);background:radial-gradient(#e7dccc 1px,transparent 1px) 0 0/16px 16px,#fff7e5;font:15px/1.56 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,p,ol{margin:0}button,input,select{font:inherit}button,select{cursor:pointer;color:inherit;touch-action:manipulation}button{border:0;background:none;font-weight:720;padding:0}button:active:not(:disabled){transform:translateY(2px);box-shadow:none}button:disabled{cursor:default}button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #dc7622;outline-offset:3px}a{color:var(--green);text-underline-offset:4px}b,strong,h1,h2,h3{font-weight:820}h1{font-size:28px;letter-spacing:.02em;line-height:1.25}h2{font-size:20px;line-height:1.4}h3{font-size:16px}small,.soft{color:var(--muted);font-size:13px;line-height:1.58}.soft{margin:6px 0}button small{display:block;font-weight:480}main,.mast{width:min(100%,988px);margin:auto;padding-inline:18px}.mast{display:flex;align-items:center;justify-content:space-between;padding-block:16px 12px}.brand,.line,.flex{display:flex;align-items:center;gap:10px}.line{justify-content:space-between}.grow{flex:1;min-width:0}.brand{font-size:17px;gap:8px}.brand svg{width:37px;height:37px}.mast .line{gap:6px}.pill,.back{padding:7px 12px;font-size:14px;background:var(--paper);border:1.8px solid var(--line);border-radius:22px;min-height:39px}main{padding-bottom:65px}.side,.column{display:flex;flex-direction:column;gap:15px;min-width:0}.board{display:grid;grid-template-columns:minmax(310px,0.9fr) minmax(0,1.12fr);align-items:start;gap:20px}.single{width:min(100%,664px);margin:auto}.box,.hero,.stage{border:2px solid var(--line);border-radius:18px;background:var(--paper);box-shadow:0 3px 0 var(--line);min-width:0}.box{padding:16px}.hero{position:relative;overflow:hidden;background:#173043;color:#fff9e5;min-height:192px;padding:20px 16px;isolation:isolate}.hero>svg{position:absolute;inset:auto 0 0 auto;height:100%;z-index:-1}.hero h1{font-size:29px;color:#fffcf0;text-shadow:0 3px #152433;margin:10px 0 5px}.hero p{font-size:13px;color:#cbf6ea}.eyebrow,.stamp{display:inline-block;border-radius:6px;font-weight:750;font-size:12px;padding:3px 8px;background:#ccf4e5;color:#0b5c50}.hero .eyebrow{background:#87ebc9;color:#0a3939}.hero .stars{color:var(--gold);font-size:16px;margin-top:16px}.purse{background:#ffefda;padding:12px 14px}.purse .line>span{font-size:12px;color:#9c3826}.prizes{display:flex;gap:5px;margin:7px 0}.prizes>div{text-align:center;flex:1;border-radius:9px;border:1px solid #eeac87;min-width:0;background:var(--paper);font-size:12px;font-weight:650;padding:3px 0}.prizes b{display:block;font-size:17px;line-height:1.4;color:#af3229}.prizes>div:last-child,.prizes>div:last-child b{background:#b8352a;color:#fff4c6}.purse small{font-size:12px;display:block}.tabs{padding:4px;display:flex;border-radius:15px;border:2px solid var(--line);background:#f1e8d5;gap:4px}.tabs button{width:50%;border-radius:10px;color:#415766;min-height:45px;font-size:16px}.tabs button.active{background:var(--dark);color:white;box-shadow:0 2px #0c202c}.tabs small{display:inline;margin-left:5px;color:inherit;font-weight:510}.section{padding:0 3px}.section .soft{margin-bottom:0}.main,.flat,.gate,.outline{display:flex;justify-content:center;align-items:center;gap:9px;width:100%;padding:12px;border-radius:13px;min-height:49px;font-weight:800}.main,.outline{border:2px solid var(--line);box-shadow:0 3px var(--line);background:var(--gold);font-size:16px}.outline{background:white}.main:disabled,.outline:disabled,.gate:disabled{background:#eceae4;color:#65707a;border-color:#b6b8b6;box-shadow:none}.flat{color:var(--green);font-size:14px;min-height:40px;padding:8px}.shorts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.shorts button{padding:10px;border:2px solid var(--line);box-shadow:0 3px var(--line);border-radius:13px;min-height:76px;background:#bdf2df;text-align:left;font-size:15px}.shorts button:last-child{background:#ffe09b}.shorts small{font-size:12px;color:#375253;font-weight:650}.shorts .ico{float:right;margin-top:2px;width:30px}.stage{overflow:hidden}.openStage{width:100%;display:flex;align-items:center;gap:11px;text-align:left;padding:14px}.stage .num,.medal{display:grid;place-items:center;width:45px;height:45px;border-radius:13px;color:var(--ink);background:#ffdf91;font:bold 18px ui-monospace,monospace;border:1.5px solid var(--ink);flex-shrink:0}.stage.chem .num{background:#a4ecda}.stage h2{font-size:18px}.openStage em{font-style:normal;font-weight:850;font-size:17px}.openStage span{text-align:right;font-size:13px}.openStage small{font-size:12px}.ins{padding:0 13px 13px}.lesson{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:12px 0;border-top:1px dashed #d8cfbb}.lesson .code{font:800 13px ui-monospace,monospace;letter-spacing:0;color:#0b625b}.lesson small{margin-top:2px;font-size:12.5px}.gate{border:1.5px solid #2b3846;background:#c7bcff;justify-content:space-between;font-size:14px}.gate span:last-child{font-size:12px}.spark{white-space:nowrap;letter-spacing:1px;color:#a69f8b;font-size:18px;font-weight:900}.spark b{color:#f4a400;-webkit-text-stroke:.6px #8b5600}.intro{display:flex;align-items:center;gap:12px}.intro h1{font-size:22px}.intro .back{border-radius:12px;font-size:19px;min-width:44px}.intro small{margin:0;font-weight:650}.crumb{font-weight:670;color:#45606d;display:block;font-size:12px}.bar{display:flex;gap:6px;margin-bottom:16px}.bar div{background:#f1ede3;color:#607079;border-radius:9px;padding:9px 1px;font-weight:750;flex:1;font-size:13px;text-align:center}.bar .now{background:#173244;color:#fff}.bar .past{background:#c1f5da;color:#115346}.instructions{font-weight:720;font-size:17px;line-height:1.65}.bench{border-radius:15px;color:white;background:#183446;padding:14px 16px;margin:14px 0}.bench svg{display:block;margin:0 auto;max-height:180px}.reading{display:flex;gap:12px;justify-content:space-between;align-items:center;margin:5px 0}.reading small{color:#c6e0e1}.reading b{font-variant-numeric:tabular-nums;color:#ffdf93;font-size:18px}.meter,.energy{border-radius:6px;height:10px;background:#3c5666;overflow:hidden;margin:4px 0 12px}.meter i,.energy span{height:100%;background:var(--mint);display:block;transition:width .16s}.sun i{background:var(--gold)}.energy{display:flex;height:24px;background:#ffcb62}.energy i{width:50%;background:#ec816b}.dial{padding:8px 0 6px}.dial output{font-weight:800;color:var(--green)}.dialRow{display:flex;align-items:center;gap:10px;margin-top:5px}.dialRow input{min-width:0;flex:1;accent-color:#116f5a;height:42px;cursor:pointer}.dialRow button{background:#f3f2e9;border:1.5px solid var(--line);width:43px;height:43px;border-radius:11px;font-size:20px}.dialRow button:disabled{opacity:.5}.response:empty{display:none}.response,.correct,.caution,.paperline{background:#ffedd7;color:#853611;padding:12px 14px;border-radius:10px;margin-top:12px;font-size:14px}.correct{background:#dcf5e8;color:#095345}.paperline{background:#f5f0e6;color:#465768}.check{margin:13px 0 5px}.radar{position:relative;height:94px;margin:0 8px 12px;overflow:hidden;background:repeating-linear-gradient(90deg,#8cb5c044 0 1px,transparent 1px 6.25%);border-bottom:2px solid #8cb5c0}.radar i{position:absolute;inset:0;background:linear-gradient(90deg,transparent,#6bfbdd70);animation:scan 2s ease-in-out infinite alternate}.radar b{position:absolute;top:34%;width:15px;height:15px;margin-left:-9px;background:#ffda6b;box-shadow:0 0 16px #ffcd59;transform:rotate(45deg)}@keyframes scan{from{transform:translateX(-100%)}to{transform:translateX(0)}}
+.bean{display:block;height:16px;width:16px;border:5px solid #f7f9fd;border-radius:50%;box-shadow:0 2px #0c1e29}.bean.gold{border-color:#ffcb62}.bean.mint{border-color:#64e0ba}.bean.coral{border-color:#ff795c}.beadGroup,.mols,.mols>span{display:flex;gap:4px;flex-wrap:wrap;padding:3px 0}.mols>span{padding:5px;border:1px solid #547386;border-radius:8px}.air{display:grid;gap:3px;grid-template-columns:repeat(20,1fr)}.air i{aspect-ratio:1;border-radius:2px;background:#a5b4ca}.air .nit{background:#8fe4c2}.air .oxy{background:#ffca58}.evidence{border-radius:14px;background:var(--dark);padding:12px 8px;margin:12px 0;color:white}.evidence header,.sample{display:grid;align-items:center;width:100%;grid-template-columns:28px 1fr 1.28fr 1fr;gap:3px;text-align:center;padding:10px 4px;font-size:13px}.sample{color:white;font-weight:550;min-height:52px;border:1px solid #517184;margin-top:5px;border-radius:10px}.sample i{font-style:normal;font-weight:750}.sample[aria-pressed=true]{background:#95f1cb;color:#123845}.sortrow{padding:12px 0;border-bottom:1px dashed #dfd9c9}.sortrow div{display:flex;gap:5px;margin-top:6px}.sortrow button{flex:1;border:1px solid #91a8a5;border-radius:8px;min-height:42px;font-size:13px}.sortrow button[aria-pressed=true],.opt.sel{color:#164338;background:#b5f0d8;border-color:#13463e}.opt{font-weight:560;display:flex;align-items:center;gap:10px;text-align:left;border:1.6px solid #b3bcb8;border-radius:12px;width:100%;padding:12px;min-height:57px;background:#fffcf6;margin-top:10px}.opt i{font:bold 14px ui-monospace,monospace;font-style:normal;border-radius:8px;border:1px solid #abc4ba;display:grid;place-items:center;width:31px;height:31px;flex-shrink:0}.opt.sel i{background:#166957;color:white}.opt.fail{border-color:#d06540;background:#ffe2d7}.opt:disabled{opacity:1}.verdict{padding:18px 0 11px;line-height:1.7}.verdict h2{font-size:22px;margin-bottom:8px}.medal{width:57px;height:57px;background:var(--gold);font-size:30px;transform:rotate(-7deg);margin:6px 0 13px}.examGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:16px 0}.examGrid button{border:1px solid #bcc5be;background:#f4f2eb;border-radius:10px;padding:8px 0;min-height:48px;font-size:14px}.examGrid .picked{background:#c1f4df}.examGrid .on{border:2px solid #153748}.cash{font-size:24px;color:#a13221}.result{background:#fff0b8}.rowgrade{display:flex;padding:11px 0;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px dashed #c4b9a6;width:100%;text-align:left}.review{padding:12px 0;border-bottom:1px solid #e8dfcf}.review p{margin:8px 0;font-size:14px}.review summary{font-weight:750}.warn{color:#a73723}.success{color:#056854}summary{cursor:pointer}.sheet{display:block;border-radius:10px;background:repeating-linear-gradient(0deg,#fdfdf8 0 28px,#b1c7cd 28px 29px);border:1px solid #a4babc;width:100%;height:144px;touch-action:none;cursor:crosshair;margin:8px 0}.scribble{margin-top:17px;font-size:14px}.scribble summary{font-weight:750;color:#176956}.gridInfo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.outlineHead{margin:18px 0 12px}.mapItem p{margin:7px 0;font-size:14px}.mapItem{break-inside:avoid}.mapItem ul{padding:0 0 0 19px;margin:8px 0}.mapItem li{font-size:13px}.mapItem .main{min-height:41px;font-size:14px;padding:8px}.buttons{display:flex;gap:10px;margin-top:14px}.buttons>*{flex:1}.divider{height:1px;background:#d4dad5;margin:15px 0}.nocache{position:sticky;top:0;z-index:3;background:#ffd8ae;padding:6px 14px;font-size:13px;text-align:center}.note{margin:12px 0;font-size:13px;color:var(--muted)}
+@media(max-width:760px){main,.mast{padding-inline:14px}.board,.gridInfo{grid-template-columns:minmax(0,1fr)}.mast{padding-block:12px}.board{gap:16px}.hero{min-height:162px;padding:15px}.hero h1{font-size:26px}.hero .stars{margin-top:12px}.side,.column{gap:13px}.box{padding:13px}.openStage{padding:12px}.hero>svg{right:0}.brand{font-size:15px;gap:5px}.brand svg{width:31px;height:31px}.mast .pill{font-size:13px;padding-inline:10px}.board .side{gap:12px}.intro h1{font-size:20px}.lesson .spark{font-size:16px}.intro{gap:8px}.purse{padding:10px 12px}.hero p{font-size:12px}.hero>svg{height:96%}}
+@media(max-width:360px){main,.mast{padding-inline:10px}.box{padding:10px}.brand svg{width:26px}.hero>svg{right:-17px;height:92%}.openStage{gap:8px}.stage h2{font-size:16px}.pill{padding-inline:9px}.stage .num{width:37px;height:39px}.intro .spark{font-size:15px}.lesson .spark{letter-spacing:0}.mast .pill{font-size:12px}.lesson{gap:6px}.shorts .ico{width:22px}.shorts button{padding:9px;font-size:14px}.prizes b{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{body{background:white;font-size:12px}main{padding:0}.mast,button,.noPrint,.mapItem .main{display:none!important}.box,.stage{box-shadow:none;border:1px solid #777}.gridInfo{display:block}.mapItem{margin-top:9px;padding:9px}.mapItem p,.mapItem li{font-size:11px}.mapItem h2{font-size:15px}.outlineHead{break-after:avoid}.mapItem ul{margin:3px 0}.mapItem li{display:inline}.mapItem li:after{content:'　'}}
+.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.shelf button,.trophy{border:2px solid var(--line);background:var(--paper);padding:12px 8px;box-shadow:0 3px 0 var(--line);border-radius:13px}
+.shelf button.lit,.trophy{background:#dcfaee}
+.shelf button svg{display:block;margin:0 auto 9px;width:72%;max-width:105px}
+.shelf b,.shelf small{display:block}.shelf b{font-size:14px}
+.trophy{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:12px 0 5px;justify-content:center}
+.trophy svg{width:54px}
+.pegboard{padding:10px;background:#f6f0dc;border:1px solid #d2c997;border-radius:12px;width:min(100%,415px);margin:14px auto}
+.pegs{display:grid;align-items:center;grid-template-columns:1fr repeat(13,1.2fr);gap:1px}
+.pegs small{font-size:11px;align-self:center;text-align:center}
+.pegs>span{width:100%;aspect-ratio:1;position:relative;display:block}
+.pegs>span:after{position:absolute;content:"";inset:39%;border-radius:50%;background:#d6cebd}
+[data-pigment]{background:var(--pigment);border-radius:50%;box-shadow:inset 0 0 0 1px #1b141727,inset -1px -2px 0 #1010101f,inset 1px 2px 0 #ffffff45}
+.pegs>span[data-pigment]:after{inset:36%;background:#f6f0dc;box-shadow:0 1px 2px #0002}
+.pegs .dimmed{opacity:.13}
+.palette{display:flex;flex-wrap:wrap;gap:5px}
+.palette button{border:1px solid #b1beb8;display:flex;align-items:center;gap:5px;padding:8px 9px;border-radius:9px;min-height:42px;font-size:14px}
+.palette [data-pigment]{width:18px;height:18px}
+.palette [aria-pressed=true]{color:white;background:#173044}
+@media(max-width:360px){.mast .line{gap:4px}.mast .pill{padding:6px 7px}.shelf{gap:7px}.shelf button{padding:10px 1px}.shelf b{font-size:13px}.pegs small{line-height:1}.pegboard{padding:7px}}
+
+.eqn{display:flex;justify-content:center;align-items:center;font-size:clamp(17px,5vw,22px);font-weight:750;gap:10px;padding:19px 4px 4px}
+.eqn span{font-size:12px;border-bottom:4px double var(--ink);padding:0 7px 2px;transform:translateY(-40%)}
+/* Each stage keeps one continuous image from its first star to the first paper. */
+.parcel{display:flex;gap:14px;align-items:center;text-align:left;position:relative;isolation:isolate;padding:13px;border:1px solid #e5be83;border-radius:15px;background:linear-gradient(115deg,#ffe3ac,#fff4da 60%,#fff9e9);color:#492a23;line-height:1.45}
+.parcel::after{content:"";position:absolute;width:40px;height:30px;top:0;right:0;z-index:-1;background:radial-gradient(#c96c3b50 1px,transparent 1.5px) 0 0/7px 7px;mask-image:linear-gradient(210deg,black,transparent)}
+.parcel.hasMoney,.parcel.ready{border-color:#e49665;background:linear-gradient(120deg,#ffdda0,#ffeacb 45%,#ffefde)}
+.hongbao{width:72px;aspect-ratio:.8;position:relative;display:block;isolation:isolate;flex:none;background:linear-gradient(145deg,#ff7252,#de3934 65%,#bf2928);box-shadow:0 2px 0 #932626,0 4px 0 #87351126;border:1.5px solid #9b3624;overflow:hidden;border-radius:10px}
+.hongbao:before{content:"";position:absolute;inset:4px;border:1px solid #ffcc7aab;border-radius:6px;z-index:-2}
+.flap{position:absolute;top:-22%;left:-10%;width:120%;height:46%;border-radius:0 0 47% 47%;background:#bd3028;border-bottom:2px solid #ffd889;z-index:-1}
+.flap:after{position:absolute;content:"";background:#ffeeab;border-radius:50%;width:10%;aspect-ratio:1;bottom:-9%;left:45%;box-shadow:0 0 0 2px #d48939}
+.sealArt{position:absolute;left:10%;top:30%;width:80%;aspect-ratio:1;box-shadow:0 2px 0 #942d11,0 0 0 1px #f0b559;border-radius:14%;padding:4%;background:#fff6db;display:block}
+.sealArt svg,.shelf button .sealArt svg{display:block;width:100%;height:100%;margin:0;max-width:none}
+.hongbao.working{background:linear-gradient(125deg,#ec876d,#d54538)}
+.hongbao.ready,.hongbao.sealed{box-shadow:0 0 0 2px #fcbb4d,0 4px 0 #92452a}
+.wrapInfo{min-width:0;flex:1}
+.wrapInfo h3{line-height:1.4;font-size:17px}
+.wrapInfo p{font-size:13px;margin:4px 0 0;color:#804129;font-weight:600}
+.wrapProgress{margin-top:5px;display:flex;align-items:center;gap:9px}
+.wrapProgress strong{color:#a42d20;white-space:nowrap;font-size:14px}
+.pieces{max-width:144px;flex:1;display:flex;gap:4px}
+.pieces span{flex:1;display:flex;gap:1px}
+.pieces i{background:#d9be98;border-radius:2px;flex:1;height:10px}
+.pieces .got{background:#ce422d;box-shadow:inset 0 -2px #b03525}
+.wrapPrice{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap}
+.wrapPrice small{font-weight:700;color:#78472f}
+.map.parcel{margin:0 0 12px;padding:10px}
+.map .hongbao{width:58px}
+.parcel.receipt{display:flex;flex-direction:column;text-align:center;gap:16px;padding:22px 10px 17px;margin:10px 0 17px}
+.receipt .hongbao{width:128px;border-radius:15px}
+.receipt .wrapInfo h3{font-size:21px}
+.receipt .wrapPrice{justify-content:center;align-items:center}
+.receipt .cash{font-size:32px}
+.evidenceAward{text-align:center}
+.evidenceAward p.soft{margin:7px 0 14px}
+.checkNote{padding:14px 9px;border:1px dashed #bc7c47;border-radius:12px;background:#fff5cf}
+.wrapOrigin{font-size:14px;font-weight:700}
+.parcel.resultCover{margin:12px 0 0}
+.shelf button .hongbao{width:70%;max-width:90px;margin:0 auto 10px}
+.shelf button{border-color:#dbc6a0;box-shadow:0 2px 0 #cfb885}
+.shelf button.lit{border-color:#dc8c53;background:#fff1d9;box-shadow:0 2px 0 #ca7340}
+.shelf button .shelfHint{display:block;margin:5px auto 0;font-weight:740;font-size:12px;color:#38534d;line-height:1.6}
+.shelf .lit .shelfHint{background:#af3029;color:#fff7dd;border-radius:7px;padding:2px 0}
+.shelf button small{font-size:12px}
+.wonStep .verdict{padding:10px 0}
+.wonStep .verdict h2{margin:3px 0 6px}
+.wonStep .parcel{margin-bottom:13px}
+.wonStep .medal{display:inline;color:#b75a07;border:0;font-size:22px;background:none}
+.parcel+button.main,.resultCover+.buttons{margin-top:14px}
+.result.finalCard{background:var(--paper)}
+.wrapProgress,.wrapPrice{font-variant-numeric:tabular-nums}
+.stepCash{font-weight:700;color:#b93b2f}
+@media(max-width:360px){.parcel{gap:10px;padding:10px}.parcel .hongbao{width:58px}.parcel.receipt .hongbao{width:113px}.wrapInfo h3{font-size:15px}.wrapInfo p{font-size:12px}.wrapProgress{gap:6px}.pieces{gap:2px}.mast .pill{padding-inline:6px}.shelf button .hongbao{width:65%}.shelf button small,.shelf button .shelfHint{font-size:11px}}
+@media(prefers-reduced-motion:no-preference){
+@keyframes latch{0%{transform:rotate(-7deg)}65%{transform:rotate(4deg)}100%{transform:none}}
+@keyframes beadUp{0%{opacity:.15;transform:translateY(-9px)}75%{opacity:1;transform:translateY(1px)}100%{transform:none}}
+.beadUp{animation:beadUp .34s var(--delay) both ease-out}
+.newPart .hongbao,.receipt .hongbao{animation:latch .55s ease-out}
+}
+
+</style><meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
+<!-- neko-shell:f6851860c1194af5 -->
+<style>.mast a.brand{color:var(--ink);text-decoration:none;font-weight:800;min-height:40px;white-space:nowrap}</style></head><body>
+<div id="notice"></div><header class="mast" id="mast"></header><main id="root"></main>
+<script>
+'use strict';
+const CHAPTERS={"p13":{"name":"第十三章 内能","items":["热量、比热容","分子动理论的初步知识","内能"],"book":"物理 · 九年级全一册"},"p14":{"name":"第十四章 内能的利用","items":["能量的转化与守恒","热机","热机的效率","制作简易热机模型"],"book":"物理 · 九年级全一册"},"p15":{"name":"第十五章 电流和电路","items":["两种电荷","电流和电路","串联电路和并联电路","电流的测量","串、并联电路中电流的规律"],"book":"物理 · 九年级全一册"},"p16":{"name":"第十六章 电压 电阻","items":["电压","串、并联电路中电压的规律","电阻","变阻器","制作简易调光台灯"],"book":"物理 · 九年级全一册"},"p17":{"name":"第十七章 欧姆定律","items":["电流与电压、电阻的关系","欧姆定律","电阻的测量","欧姆定律在串、并联电路中的应用"],"book":"物理 · 九年级全一册"},"p18":{"name":"第十八章 电功率","items":["电能、电功","电功率","为家庭节约用电提建议","焦耳定律"],"book":"物理 · 九年级全一册"},"p19":{"name":"第十九章 生活用电","items":["安全用电","家庭电路的基本组成","为家庭电路做设计"],"book":"物理 · 九年级全一册"},"p20":{"name":"第二十章 电与磁","items":["磁现象、磁场","电生磁","电磁铁、电磁继电器","电动机","制作简易直流电动机","磁生电"],"book":"物理 · 九年级全一册"},"p21":{"name":"第二十一章 电磁波及其应用","items":["电磁波的海洋","广播、电视和移动通信","卫星通信和光纤通信"],"book":"物理 · 九年级全一册"},"p22":{"name":"第二十二章 能源与可持续发展","items":["能源利用的现状和面临的挑战","新能源的发展","为节约能源设计方案"],"book":"物理 · 九年级全一册"},"c1":{"name":"第一单元 走进化学世界","items":["物质的变化和性质","化学实验与科学探究"],"book":"化学 · 九年级上册"},"c2":{"name":"第二单元 空气和氧气","items":["我们周围的空气","氧气","制取氧气","氧气的实验室制取与性质","微型空气质量检测站的组装与使用"],"book":"化学 · 九年级上册"},"c3":{"name":"第三单元 物质构成的奥秘","items":["分子和原子","原子结构","元素","制作模型并展示科学家探索物质组成与结构的历程"],"book":"化学 · 九年级上册"},"c4":{"name":"第四单元 自然界的水","items":["水资源及其利用","水的组成","物质组成的表示","水的组成及变化的探究","水质检测及自制净水器"],"book":"化学 · 九年级上册"},"c5":{"name":"第五单元 化学反应的定量关系","items":["质量守恒定律","化学方程式","基于特定需求设计和制作简易供氧器"],"book":"化学 · 九年级上册"},"c6":{"name":"第六单元 碳和碳的氧化物","items":["碳单质的多样性","碳的氧化物","二氧化碳的实验室制取","二氧化碳的实验室制取与性质","基于碳中和理念设计低碳行动方案"],"book":"化学 · 九年级上册"},"c7":{"name":"第七单元 能源的合理利用与开发","items":["燃料的燃烧","化石能源的合理利用","燃烧条件的探究","调查家用燃料的变迁与合理使用"],"book":"化学 · 九年级上册"},"c8":{"name":"第八单元 金属和金属材料","items":["金属材料","金属的化学性质","金属资源的利用和保护","常见金属的物理性质和化学性质","垃圾的分类与回收利用"],"book":"化学 · 九年级下册"},"c9":{"name":"第九单元 溶液","items":["溶液及其应用","溶解度","溶质的质量分数","一定溶质质量分数的氯化钠溶液的配制","粗盐中难溶性杂质的去除","海洋资源的综合利用与制盐"],"book":"化学 · 九年级下册"},"c10":{"name":"第十单元 常见的酸、碱、盐","items":["溶液的酸碱性","常见的酸和碱","常见的盐","常见酸、碱的化学性质","探究土壤酸碱性对植物生长的影响"],"book":"化学 · 九年级下册"},"c11":{"name":"第十一单元 化学与社会","items":["化学与人体健康","化学与可持续发展","调查我国航天科技领域中新型材料、新型能源的应用"],"book":"化学 · 九年级下册"}};
+const SOURCES=[{"title":"人教版 · 物理 · 九年级全一册","url":"https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=ed5f6a59-0cc5-47e9-adc3-0033711700ea&catalogType=tchMaterial&subCatalog=tchMaterial","localPages":49,"totalPages":218},{"title":"人教版 · 化学 · 九年级上册","url":"https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=8c419b19-b3a9-4dbf-a8b4-546b7d337528&catalogType=tchMaterial&subCatalog=tchMaterial","localPages":49,"totalPages":199},{"title":"人教版 · 化学 · 九年级下册","url":"https://basic.smartedu.cn/tchMaterial/detail?contentType=assets_document&contentId=1998204c-f017-4f49-9000-0ba0b93d2a4d&catalogType=tchMaterial&subCatalog=tchMaterial","localPages":49,"totalPages":127}];
+const CATPIX=[".KK.........KK.",".KSK.......KSK.",".KPPK.....KPPK.",".KPPKKKKKKKPPK.",".KKKKSSSSSKKKK.","KTTTTKWWWKTTTTK","KTTTTKWYWKTTTTK","KKKKKKWWWKKKKKK","KSKKKKKKKKKKKSK","KKKWWYKKKYWWKKK","KKKYYKKPKKYYKKK","KSKKKKSKSKKKKSK",".KKKKKKKKKKKKK.","..KRRRRRRRRRK..","...KKKKKKKKK..."];
+const ARCS=[
+ ['P1','熔雪驿站','读懂能量的去向','p13 p14','用热量与效率数据，解释哪台热机更省燃料。'],
+ ['P2','雾城来电','让整条街重新亮灯','p15 p16 p17','从电路描述找到测量对象，判断串并联，再用数据验证结论。'],
+ ['P3','千灯夜市','守住夜市的用电预算','p18 p19','读铭牌、算电量、判故障，把额定值与实际值分开。'],
+ ['P4','天际信标','向远方发出第一封电报','p20 p21 p22','识别能量转化、信号路径和往返时间，做能源决策。'],
+ ['C1','雾隐档案','从现象追到看不见的粒子','c1 c2 c3','分开记录现象和推断，用粒子模型解释物质变化。'],
+ ['C2','星砂工坊','让每一颗拼豆都有去处','c4 c5','看懂化学式、配平方程式，核对各元素原子数和反应前后总质量。'],
+ ['C3','炭火遗迹','找出同一种元素的不同面貌','c6 c7','依据性质分辨含碳物质，从有对照的数据下结论。'],
+ ['C4','锈港交易所','替工坊选材料、配溶液','c8 c9','解释锈蚀条件，分清称取、溶解和最终溶液质量。'],
+ ['C5','青岚新城','用证据作最后的决定','c10 c11','看懂酸碱性数据，把材料和环境判断放回具体条件。']
+].map(([id,name,story,ids,goal])=>({id,name,story,ids:ids.split(' '),goal}));
+const META={
+ p13:['雪灯保温站','同量吸热，哪杯升温更多','给等质量的水和模拟液分配热量，比较升温幅度。','末温和温度变化量要分开。','Q = cmΔt。画两列，分别写初温和末温。','八上 · 温度和物态变化','2024 广州物理 · 热量计算'],
+ p14:['蒸汽邮差','能量去向与转化效率','拨动能量分配阀，算出牵引、散热和其他损失各占多少。','分母用总输入，分子只算有用输出。','画能量流向图，标输入、有用和损失。','八下 · 功与机械效率','2026 广州物理 · 能量转化效率'],
+ p15:['双巷灯语','串并联与电流分配','切换两条并联支路，让灯亮起来，再看干路电流的变化。','先看表在干路还是支路，再读数。','画出电流分流与汇合的位置，写出干路电流。','先修 · 小数相加与单位','2024 广州物理 · 电荷与电流'],
+ p16:['断桥分压器','电压分配与电阻','在串联模型里更换一只电阻，观察两段电压与总电压。','盯准题目问的是哪一段的电压。','画出甲、乙串联，标出各段电压，写出它们的和。','前关 · 串并联识图','2024 广州物理 · 滑动变阻器'],
+ p17:['雾城调光台','欧姆定律与控制变量','保持电阻不变，调节电压，让电流表指针停在目标区。','研究电流与电压的关系时，电阻要保持不变。','列表记录两对 U、I，计算两次 U/I 并写单位。','前关 · 电压和电流的测量','2026 广州物理 · 伏安法、控制变量'],
+ p18:['夜市电账本','电功率、电能与用电时间','根据灯组的功率调节点亮时长，恰好用完分配的电量。','瓦和千瓦、分钟和小时不能混用。','用 W = Pt 列一行计算，检查 kW·h 的单位。','前关 · 欧姆定律','2026 广州物理 · 电功率'],
+ p19:['停电调查局','家庭电路的组成与安全用电','只读虚拟故障日志，找出哪些灯会继续工作。','一条支路断路与总开关断开，影响范围不同。','画两条并联支路，圈出断点后仍闭合的路径。','前关 · 支路独立性','2024 广州物理 · 家庭电路故障'],
+ p20:['磁轨吊车','电磁铁的强弱与变量','在三份模拟实验记录中找出可以公平比较的两份。','一次只改变一个条件，先排除混在一起的变量。','写出改变的量、保持不变的量和观察指标。','前关 · 电流','2025 广州物理 · 电磁铁'],
+ p21:['回声星塔','电磁波传播与测距','根据雷达往返读数，将标记移到目标距离。','仪器给出往返时间，目标距离只走一程。','画出发射和返回两段，先换单位再计算。','八上 · 速度与路程','2026 广州物理 · 电磁波测距'],
+ p22:['风光小岛','能源分类与节能方案','用给定的每日发电量搭配光伏和风机，满足小岛用电。','区分装机功率、当日供电量和所需电量。','列一张供需表，写出模型中忽略的条件。','前关 · 电能','2024 广州物理 · 能源分类'],
+ c1:['雾中目击者','性质、变化与实验证据','把观察记录放入物理变化、化学变化或证据不足的档案盒。','气泡或颜色变化本身不能单独证明有新物质。','用两行分开写“我观察到”和“据此能说明”。','绪论 · 化学研究什么','2026 广州化学 · 第 3 题'],
+ c2:['云瓶守卫','空气组成与氧气的性质','把 100 格干燥空气样本按体积分数分给三类气体。','空气组成常用体积分数，别直接当成质量分数。','画出 100 格分配，写明“按体积约占”。','先修 · 百分数与比例','2024 广州化学 · 第 5 题'],
+ c3:['微观身份牌','原子结构、元素与离子','给指定粒子配置质子与电子，观察电荷是否匹配。','判断元素看质子数，判断带电先比质子数和电子数。','用带符号的数写出粒子的净电荷。','前关 · 物质的分类','2024 广州化学 · 第 16（1）题'],
+ c4:['水镜解码','水的组成和化学式的含义','用氢豆和氧豆还原给定数量的水分子，检查总数。','分子数、原子数、元素种类是不同问题。','写出本轮水分子的表示式，解释式前系数与下标 2。','前关 · 分子和原子','2024 广州化学 · 第 6 题'],
+ c5:['星砂守恒阵','质量守恒与方程式配平','调整水、氢气和氧气的分子个数，让两边的氢原子、氧原子一一对应。','只能改变分子前的系数，改下标会改变物质。','写出水分解的方程式，标注通电和 ↑，核对原子数与最简整数比。','前关 · 化学式','2026 广州化学 · 第 12 题'],
+ c6:['双面碳影','碳单质、氧化物与组成','识别黑箱中二氧化碳和一氧化碳的分子卡片。','比较组成、结构和性质，不能只看元素种类。','并列写出 CO 和 CO₂，标记每个分子的原子数。','前关 · 化学式和分子','2024 广州化学 · 第 12 题'],
+ c7:['火种谜案','燃烧的条件与对照实验','读三组虚拟日志，挑出能检验氧气这一条件的两组。','相同材料还不够，温度也要控制。','为实验写一个可检验的问题，列两组相同条件。','前关 · 氧气与反应条件','2026 广州化学 · 第 7 题'],
+ c8:['旧港寻锈','金属性质、锈蚀与防护','比较三组铁片七天后的观察记录，判断水分对锈蚀的影响。','只凭不生锈的一组不能确定是哪一个因素起作用。','画三列表格，记录水、氧气和实验结果。','前关 · 对照实验','2026 广州化学 · 第 8 题 C 项'],
+ c9:['月盐账房','溶液组成、溶解度与质量分数','分配溶质和水，满足总质量和目标质量分数两个条件。','分母是溶液质量，未溶固体不计入。','写分式和单位，分别标出溶质、溶剂与溶液。','先修 · 百分数与质量守恒','2025 广州化学 · 第 11 题'],
+ c10:['七色密函','溶液酸碱性与酸、碱、盐','用三张虚拟检测卡还原酸性、中性和碱性的排列。','pH 能判断酸碱性，单凭它不能认定具体溶质。','画一条常温 pH 数轴，标出 7 和左右方向。','前关 · 溶液与离子','2026 广州化学 · 第 14 题 D 项'],
+ c11:['循环之城','材料、资源利用与证据评价','用足 80 份回收料，再补新料满足订单。','先统一比较对象、使用次数和统计范围。','按“结论、数字证据、适用范围”写一句话。','前关 · 材料与定量关系','2026 广州化学 · 第 1、5 题']
+};
+
+;
+// 调节电源，电阻保持不变。滑块和表盘共用整数刻度，避免浮点误差。
+function mountPhysics(root,done,seed){
+  const variant=Number.isSafeInteger(seed)?Math.abs(seed):0;
+  const resistance=[10,5][variant%2];
+  const target=[16,20,12,24,18,22,10,14][Math.floor(variant/2)%8];
+  const volts=t=>(t*resistance/50).toFixed(1);
+  const amps=t=>(t/50).toFixed(2);
+  const uid='fog'+Math.random().toString(36).slice(2);
+  const css=`
+    .phyLab{--night:#172f40;--lit:#64e0ba;--gold:#ffcb62;--cream:#fff8e7;--wire:#81bdbd;
+      min-width:0;max-width:630px;margin:0 auto;border-radius:19px;border:2px solid #132335;
+      background:var(--night);color:var(--cream);overflow:hidden;box-shadow:0 4px #132335;
+      font:500 15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+      font-variant-numeric:tabular-nums;text-align:left;-webkit-text-size-adjust:100%}
+    .phyLab *{box-sizing:border-box}
+    .phyLab .phTop{padding:11px 13px 9px;background:#193449}
+    .phyLab .phLine,.phyLab .phRow{display:flex;align-items:center;justify-content:space-between;gap:8px}
+    .phyLab .phTarget{font-size:16px;font-weight:800;color:var(--lit);display:flex;align-items:center;gap:7px}
+    .phyLab .phTarget:before{content:"";width:10px;height:10px;box-shadow:0 0 0 3px #66dfbb33;background:var(--lit);border-radius:3px}
+    .phyLab .phState{font-size:13px;font-weight:750;color:var(--gold);white-space:nowrap}
+    .phyLab.phOn .phState{color:var(--lit)}
+    .phyLab .phHint{font-size:13px;line-height:1.5;color:#dfebef;margin-top:4px}
+    .phyLab .phDeck{background:#102737;overflow:hidden}
+    .phyLab .phBench{display:block;width:100%;height:auto;max-width:495px;margin:0 auto;overflow:hidden}
+    .phyLab .phBench text{font-family:inherit;font-weight:700;text-anchor:middle;dominant-baseline:middle;letter-spacing:0}
+    .phyLab .phNeedle{transform-origin:171px 148px;transition:transform .19s cubic-bezier(.24,.7,.5,1.12)}
+    .phyLab .phFlow{stroke-dasharray:4 20;animation:phForward 1s linear infinite}
+    @keyframes phForward{to{stroke-dashoffset:-48}}
+    .phyLab .phBeacon,.phyLab .phTown{transition:opacity .22s}
+    .phyLab .phBeacon{opacity:0}
+    .phyLab.phOn .phBeacon{opacity:1}
+    .phyLab .phControls{padding:10px 12px 13px}
+    .phyLab .phRow{gap:9px}
+    .phyLab button{display:flex;justify-content:center;align-items:center;min-width:0;min-height:44px;
+      text-align:center;position:relative;appearance:none;-webkit-appearance:none;touch-action:manipulation;
+      font-family:inherit;font-size:15px;font-weight:800;line-height:1.3;
+      background:var(--gold);border:2px solid #102032;border-radius:12px;box-shadow:0 3px #0a1d2e;
+      padding:8px;color:#162e3f;cursor:pointer;margin:0;letter-spacing:0}
+    .phyLab button:active:not(:disabled){transform:translateY(2px);box-shadow:none}
+    .phyLab button:focus-visible,.phyLab input:focus-visible{outline:3px solid white;outline-offset:2px}
+    .phyLab button:disabled{opacity:.6;cursor:default}
+    .phyLab .phDial{width:44px;height:44px;flex:none;font:800 24px/1 system-ui;background:#e6f4f2;padding:0}
+    .phyLab .phSlide{flex:1;min-width:0;position:relative;height:46px}
+    .phyLab input.phRange{position:absolute;inset:0;width:100%;height:46px;margin:0;padding:0;cursor:pointer;
+      appearance:none;-webkit-appearance:none;border:0;box-shadow:none;background:transparent;touch-action:pan-y}
+    .phyLab .phRange::-webkit-slider-runnable-track{height:9px;border-radius:5px;
+      background:linear-gradient(90deg,#60dfbc var(--charge),#4a6778 var(--charge))}
+    .phyLab .phRange::-moz-range-track{height:9px;border-radius:5px;background:linear-gradient(90deg,#60dfbc var(--charge),#4a6778 var(--charge))}
+    .phyLab .phRange::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;height:28px;width:24px;
+      margin-top:-10px;background:linear-gradient(90deg,#ffcf68 0 40%,#c78039 40% 60%,#ffcf68 60%);
+      border-radius:8px;box-shadow:0 2px #101b2e;border:2px solid #101b2e}
+    .phyLab .phRange::-moz-range-thumb{height:25px;width:22px;background:var(--gold);border:2px solid #101b2e;border-radius:8px}
+    .phyLab .phSteps{display:flex;justify-content:space-between;gap:3px;color:#d4e8ee;font-size:12px;line-height:1.4;margin:5px 3px 9px}
+    .phyLab .phPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .phyLab .phEntry{display:grid;grid-template-columns:auto 1fr;align-items:center;background:#102838;border-radius:10px;
+      padding:7px 9px;border:1px dashed #537386;gap:0 7px;min-height:54px}
+    .phyLab .phEntry.phSaved{border:1px solid #62808f}
+    .phyLab .phEntry.phHit{border-color:var(--lit);background:#113f41}
+    .phyLab .phIndex{grid-row:span 2;color:#9ebec9;font-weight:750;font-size:13px}
+    .phyLab .phEntry.phHit .phIndex{color:var(--lit)}
+    .phyLab .phData{color:var(--cream);font-size:14px;line-height:1.45;white-space:nowrap;font-weight:700}
+    .phyLab .phData b{font-weight:500;color:#b5d8e1;margin-right:7px}
+    .phyLab .phEmpty{color:#b0c6d1;font-size:13px}
+    .phyLab .phResponse{font-size:13px;font-weight:600;color:#e1eef3;min-height:39px;margin:9px 0 7px;line-height:1.5}
+    .phyLab .phResponse.phError{color:#ffd38b}
+    .phyLab .phResponse.phGood{color:#83ebc9}
+    .phyLab .phCommit{background:#cad9df}
+    .phyLab.phReady .phCommit{background:var(--lit)}
+    .phyLab.phReady .phLog{background:#ecf6f5}
+    .phyLab .phNote{display:block;font-size:12px;color:#c4d9e1;line-height:1.55;margin-top:12px}
+    @media(prefers-reduced-motion:reduce){.phyLab .phNeedle,.phyLab .phBeacon,.phyLab .phTown{transition:none}.phyLab .phFlow{animation:none}}
+  `;
+  const vec=(t,r)=>[171+Math.sin((4*t-60)*Math.PI/180)*r,148-Math.cos((4*t-60)*Math.PI/180)*r].map(n=>n.toFixed(2)).join(' ');
+  const scalePath=(a,b,r)=>`M${vec(a,r)} A${r} ${r} 0 0 1 ${vec(b,r)}`;
+  const marks=Array.from({length:31},(_,t)=>{
+    const major=t%5===0;
+    const [x,y]=vec(t,105).split(' ');
+    return `<path d="M${vec(t,91)} L${vec(t,major?78:84)}" stroke="#273449" stroke-width="${major?2.3:1.25}"/>
+      ${major?`<text x="${x}" y="${y}" fill="#243343" font-size="11">${(t/50).toFixed(1)}</text>`:''}`;
+  }).join('');
+  const skyline=Array.from({length:26},(_,i)=>{
+    const x=14*i-6,y=79+(i*23)%39;
+    return `<path d="M${x} 150V${y}h3v-5h5v5h6V150Z" fill="#254160"/>
+      <path d="M${x+3} ${y+6}h3m2 0h3m-8 6h3m2 0h3m-8 6h3m2 0h3" stroke="${i%3?'#ffc479':'#86eeec'}" stroke-width="3"/>`;
+  }).join('');
+  // 原创像素猫，像素按颜色合并，所有图形随容器等比缩放。
+  const cat=[
+    '.###.......###.','.#o##.....##o#.','.#op#######po#.','.#oooooooosss#.',
+    '###tttwwwttt###','#tttttwywttttt#','###tttwwwttt###','.#ossssssssss#.',
+    '.#sswwssswwss#.','.#ssyyspsyyss#.','.##sssssssss##.','..###########..',
+    '..##rrrrrrr###.','..#oooossss#rr#','..###s###s##.##','....###.###....'
+  ];
+  const palette={'#':'#0e1936',o:'#6477ab',s:'#243350',w:'#fffceb',y:'#ffcf5f',p:'#fe8f9b',t:'#4de6c4',r:'#fc6752'};
+  const sprite=Object.entries(palette).map(([col,fill])=>`<path fill="${fill}" d="${cat.map((line,y)=>[...line].map((c,x)=>c===col?'M'+x+' '+y+'h1v1h-1Z':'').join('')).join('')}"/>`).join('');
+  const circuit='M94 207H35V154H82 M260 154H307V207H251 M187 207H108';
+  const bench=`<svg class="phBench" viewBox="0 0 342 245" role="img" aria-label="闭合串联电路，直流电源的正极连接电流表正接线柱，电流表负接线柱经定值电阻回到负极。电流表量程零至零点六安。">
+    <defs>
+      <linearGradient id="${uid}sky" x2="0" y2="1">
+        <stop stop-color="#172543"/><stop offset=".5" stop-color="#48598a"/><stop offset="1" stop-color="#e59889"/>
+      </linearGradient>
+      <linearGradient id="${uid}metal" x2="0" y2="1">
+        <stop stop-color="#79a2b0"/><stop offset=".23" stop-color="#577888"/><stop offset="1" stop-color="#2c465b"/>
+      </linearGradient>
+      <radialGradient id="${uid}halo"><stop stop-color="#fff7a3"/><stop offset="1" stop-color="#ffb95e" stop-opacity="0"/></radialGradient>
+      <linearGradient id="${uid}light"><stop stop-color="#fff9af" stop-opacity=".12"/><stop offset="1" stop-color="#fff9ce"/></linearGradient>
+    </defs>
+    <path fill="url(#${uid}sky)" d="M0 0h342v150H0z"/>
+    <path d="M5 26h8m-4-4v8M44 17h6m-3-3v6M297 11h5m-2-3v6M326 32h8m-4-4v8M29 51h5m-2-3v6M269 10h3" stroke="#fff7db" stroke-width="1.8"/>
+    <path fill="#ffe39a" d="M34 13a13 13 0 1 0 8 22A15 15 0 0 1 34 13"/>
+    <path fill="#8c97bb" opacity=".52" d="M0 43h17v-5h13v5h7v4h14v4H0ZM284 33h11v-4h12v-4h16v5h7v5h12v4h-58z"/>
+    <path d="M0 98V73h12V61h9v10h7v15h15V68h11v-8h21v80H0ZM274 73h11v12h12V59h9v11h14v16h6V62h10v-7h6v86h-68z" fill="#3e527b"/>
+    <g class="phTown" shape-rendering="crispEdges">${skyline}</g>
+    <path d="M0 124h12v-6h11v-5h18v8h12v-4h8v22H0ZM275 134v-25h12v-5h19v6h8v11h16v-6h12v19z" fill="#acc6d4" opacity=".27"/>
+    <path d="M293 127l9-60h15l7 60z" fill="#e8e5d5" stroke="#1a2841" stroke-width="2.5"/>
+    <path d="M298 92l21-8 2 12-25 9zM296 109l25-8 2 10-28 9z" fill="#f16d63"/>
+    <path d="M296 67h27v7h-27zM301 52h17v15h-17zM295 52l15-13 14 13z" fill="#ffba69" stroke="#192a44" stroke-width="2.5"/>
+    <g class="phBeacon"><circle cx="310" cy="59" r="32" fill="url(#${uid}halo)"/><path d="M303 57L270 38v29l33-6z" fill="url(#${uid}light)"/><path d="M303 54h13v11h-13z" fill="#fffcd3"/></g>
+    <path d="M0 126h9v-5h45v5h236v-6h39v5h13v120H0Z" fill="#102737"/>
+    <g shape-rendering="crispEdges" transform="translate(10 72) scale(3.1)">${sprite}</g>
+    <path d="M0 125h56M288 125h54" stroke="#6989a1" stroke-width="3"/>
+    <rect x="58" y="17" width="226" height="157" rx="20" fill="#0e2031" stroke="#0e2031" stroke-width="4"/>
+    <rect x="58" y="13" width="226" height="156" rx="20" fill="url(#${uid}metal)" stroke="#11263d" stroke-width="3"/>
+    <rect x="65" y="21" width="212" height="121" rx="14" fill="#fff6de" stroke="#193448" stroke-width="3"/>
+    <path d="M69 67V36q0-11 12-11h184L69 85Z" fill="#fff" opacity=".35"/>
+    <path d="${scalePath(0,30,91)}" fill="none" stroke="#243448" stroke-width="1.5"/>
+    <path d="${scalePath(target-.5,target+.5,90)}" fill="none" stroke="#15ab80" stroke-width="19"/>
+    <path d="M${vec(target,77)}L${vec(target-1,69)}L${vec(target+1,69)}Z" fill="#007e66"/>
+    ${marks}
+    <text x="171" y="112" fill="#20364c" font-size="22">A</text>
+    <text x="92" y="37" fill="#526a73" font-size="10">每格</text>
+    <text x="92" y="50" fill="#526a73" font-size="11">0.02 A</text>
+    <path d="M238 37h22m-22 6h5m3 0h6m3 0h5" stroke="#526a73" stroke-width="2.5"/>
+    <g class="phNeedle" style="transform:rotate(-60deg)">
+      <path d="M170.5 54h1l1.4 90h-3.8Z" fill="#dc403b" stroke="#9d3434" stroke-width=".7"/>
+    </g>
+    <path d="M155 142a17 17 0 0 1 32 0Z" fill="#213a4b"/>
+    <rect x="119" y="140" width="104" height="38" rx="9" fill="#0b2233" stroke="#041a2c" stroke-width="2.6"/>
+    <text class="phAmps" x="171" y="161" font-size="21" fill="#8af5db">0.00 A</text>
+    <path d="${circuit}" fill="none" stroke="#060f1d" stroke-width="8" stroke-linejoin="round"/>
+    <path d="${circuit}" fill="none" stroke="#82acb8" stroke-width="4" stroke-linejoin="round"/>
+    <path class="phFlow" d="${circuit}" fill="none" stroke="#81ffcd" stroke-width="4" stroke-linejoin="round" opacity="0"/>
+    <circle cx="82" cy="154" r="8" fill="#f46850" stroke="#172031" stroke-width="2.8"/>
+    <circle cx="260" cy="154" r="8" fill="#142238" stroke="#8dabbd" stroke-width="2.8"/>
+    <path d="M78 154h8m-4-4v8M256 154h8" stroke="white" stroke-width="2"/>
+    <path d="M94 192v30M108 199v16" stroke="#fff1c4" stroke-width="3.5"/>
+    <text x="81" y="192" font-size="16" fill="#ff9678">+</text><text x="121" y="192" font-size="16" fill="#a9d1ec">−</text>
+    <rect x="187" y="197" width="64" height="20" fill="#102737" stroke="#ffdd93" stroke-width="3"/>
+    <text class="phVolts" x="101" y="232" fill="#ffdb88" font-size="14">U = 0.0 V</text>
+    <text x="219" y="232" fill="#ffe2a4" font-size="14">R = ${resistance} Ω</text>
+  </svg>`;
+  root.innerHTML=`<section class="phyLab">
+    <style>${css}</style>
+    <div class="phTop">
+      <div class="phLine"><span class="phTarget">目标 ${amps(target)} A</span><span class="phState"></span></div>
+      <div class="phHint">电阻固定为 ${resistance} Ω。调电压，记录两组不同的非零读数，其中一组要在绿区。</div>
+    </div>
+    <div class="phDeck">${bench}</div>
+    <div class="phControls">
+      <div class="phRow">
+        <button type="button" class="phDial phLess" aria-label="降低 ${volts(1)} 伏">−</button>
+        <div class="phSlide"><input type="range" class="phRange" aria-label="调节电源电压，单位伏" min="0" max="${volts(30)}" step="${volts(1)}" value="0"></div>
+        <button type="button" class="phDial phMore" aria-label="升高 ${volts(1)} 伏">＋</button>
+      </div>
+      <div class="phSteps"><span>0 V</span><span>调电压 · 每档 ${volts(1)} V</span><span>${volts(30)} V</span></div>
+      <div class="phPair" aria-label="实验数据"><div class="phEntry"></div><div class="phEntry"></div></div>
+      <div class="phResponse" role="status" aria-live="polite"></div>
+      <div class="phPair"><button class="phLog" type="button">记录读数</button><button class="phCommit" type="button">点亮雾城</button></div>
+      <small class="phNote">模拟实验 · 理想直流电源和电流表，忽略导线电阻与温度变化。灯塔只表示命中状态，不接入电路。</small>
+    </div>
+  </section>`;
+  const lab=root.querySelector('.phyLab');
+  const el=s=>lab.querySelector('.ph'+s);
+  const dial=el('Range'),entries=[...lab.querySelectorAll('.phEntry')];
+  const records=[];
+  let tick=0,finished=false;
+  function tell(text,tone=''){
+    el('Response').textContent=text;
+    el('Response').className='phResponse '+tone;
+  }
+  function ready(){
+    return records.length===2&&records.includes(target)&&tick===target;
+  }
+  function draw(){
+    dial.value=volts(tick);
+    dial.style.setProperty('--charge',tick/30*100+'%');
+    dial.setAttribute('aria-valuetext',volts(tick)+' 伏，电流 '+amps(tick)+' 安');
+    el('Less').disabled=!tick;
+    el('More').disabled=tick===30;
+    el('Amps').textContent=amps(tick)+' A';
+    el('Volts').textContent='U = '+volts(tick)+' V';
+    el('Needle').style.transform='rotate('+(4*tick-60)+'deg)';
+    el('Flow').style.opacity=tick?'1':'0';
+    el('Flow').style.animationDuration=(1.5-tick*.035)+'s';
+    el('Town').style.opacity=String(.25+tick/40);
+    el('State').textContent=tick===target?'命中绿区':tick>target?'电流偏大 ↓':tick===0?'等待调光':'电流偏小 ↑';
+    lab.classList.toggle('phOn',tick===target);
+    lab.classList.toggle('phReady',ready());
+    entries.forEach((box,i)=>{
+      const t=records[i];
+      box.className='phEntry'+(t?' phSaved':'')+(t===target?' phHit':'');
+      box.innerHTML=`<span class="phIndex">${t===target?'✓ ':''}0${i+1}</span>`+(t?
+        `<span class="phData"><b>U</b>${volts(t)} V</span><span class="phData"><b>I</b>${amps(t)} A</span>`:
+        '<span class="phEmpty">待记录</span>');
+    });
+    if(ready())tell('两组数据的 U ÷ I 都是 '+resistance+' Ω。电压增大，电流也按相同比例增大。可以点亮雾城了！','phGood');
+    else if(records.length===2&&records.includes(target))tell('两组读数齐了。对照记录，把电压调回绿区再点亮雾城。');
+    else if(tick===target&&records.includes(target))tell('绿区读数已保存。换一个非零电压，再记录一组。','phGood');
+    else if(tick===target)tell('灯塔亮了！记下这组电压和电流。','phGood');
+    else if(!tick)tell('拖动滑块或点 ＋ 调高电压。观察指针，先记下一组非零读数。');
+    else if(records.includes(target))tell('记下另一组读数，对比两次电压和电流的变化。');
+    else if(records.length)tell('保持电阻不变，'+(tick<target?'调高':'调低')+'电压，让指针进入绿区，再记一次。');
+    else tell('电压读数用伏（V），电流读数用安（A）。现在可以记录第一组。');
+  }
+  function setTick(t){
+    if(finished)return;
+    tick=Math.min(30,Math.max(0,Math.round(t)));
+    draw();
+  }
+  dial.addEventListener('input',()=>setTick(Number(dial.value)*50/resistance));
+  el('Less').addEventListener('click',()=>setTick(tick-1));
+  el('More').addEventListener('click',()=>setTick(tick+1));
+  el('Log').addEventListener('click',()=>{
+    if(finished)return;
+    if(!tick)return tell('零电流不能用来计算 U ÷ I。先提高电压。','phError');
+    if(records.includes(tick))return tell(ready()?'这组已经记录，可以点亮雾城了。':'这组已记录。换一个非零电压再试。','phError');
+    if(records.length<2)records.push(tick);
+    else records[records[1]===target?0:1]=tick;
+    draw();
+    if(!records.includes(target))tell('已记下 '+volts(tick)+' V 和 '+amps(tick)+' A。'+(records.length===2?'下一次记录会替换第 2 组。':'试着让指针进入绿区。'),'phGood');
+  });
+  el('Commit').addEventListener('click',()=>{
+    if(finished)return;
+    if(records.length<2)return tell('还差 '+(2-records.length)+' 组。选两个不同的非零电压，分别点「记录读数」。','phError');
+    if(tick!==target)return tell('电流还'+(tick<target?'偏小，调高':'偏大，调低')+'电压试试。两组数据都保留了。','phError');
+    if(!records.includes(target))return tell('指针已在绿区。点「记录读数」，将这组换进记录。','phError');
+    finished=true;
+    lab.querySelectorAll('input,button').forEach(control=>control.disabled=true);
+    el('Commit').textContent='雾城已点亮';
+    tell('信号接通！两组数据都满足 I = U ÷ R，电流的单位是安（A）。','phGood');
+    done();
+  });
+  draw();
+}
+
+;
+function mountChemistry(root, done, seed) {
+  // 每次改变的是分子个数。粒子图和原子统计共用同一份组成数据。
+  const kinds = [
+    { name: '水', formula: 'H₂O', atoms: [['O',0,-5], ['H',-10,5], ['H',10,5]] },
+    { name: '氢气', formula: 'H₂↑', atoms: [['H',-7,0], ['H',7,0]] },
+    { name: '氧气', formula: 'O₂↑', atoms: [['O',-8,0], ['O',8,0]] }
+  ];
+  const presets = [[1,1,1], [2,1,1], [1,2,1], [3,2,1], [4,4,2], [2,2,2]];
+  const initial = presets[Math.abs(Math.trunc(Number(seed) || 0)) % presets.length];
+  const count = initial.slice();
+  const limit = 6;
+  let won = false;
+
+  const bead = (type,x=0,y=0) => {
+    const [edge,face,light,shade] = type === 'H'
+      ? ['#238e89','#64e0ba','#b1ffe2','#1a625d']
+      : ['#c24937','#ff795c','#ffc1a2','#8e362b'];
+    return '<g data-bead="'+type+'" transform="translate('+x+' '+y+') scale('+(type==='H'?0.86:1)+')">' +
+      '<circle cy="1.8" r="8.4" fill="#0b1e2f"/>' +
+      '<circle cy="1.1" r="8" fill="'+edge+'"/>' +
+      '<circle cy="-.6" r="7.85" fill="'+face+'"/>' +
+      '<path d="M-6-2A6.4 6.4 0 0 1 0-7" fill="none" stroke="'+light+'" stroke-width="1.3" stroke-linecap="round"/>' +
+      '<ellipse cy=".15" rx="3.15" ry="3.25" fill="'+light+'"/>' +
+      '<circle cy="-.45" r="3.1" fill="'+shade+'"/><circle r="2.2" fill="#102537"/></g>';
+  };
+  const oneBead = type => '<svg aria-hidden="true" viewBox="-10 -10 20 21" width="20" height="21">'+bead(type)+'</svg>';
+  const cat = [
+    '...k.......k...',
+    '...kk.....kk...',
+    '...kykkkkkyk...',
+    '...kkkkkkkkk...',
+    'rr.rrrrrrrrr...',
+    '..rrrwwwwrrr...',
+    '.rrkkwwywwkk...',
+    'r..kwwkkkwwk...',
+    '...kwkkwkkwk...',
+    '...kwwwwwwwk...',
+    '....kkkkkkk....',
+    '....krrrykk..k.',
+    '...kkkrkkkk.kk.',
+    '...kkkkkkkkkk..',
+    '....ww...ww....'
+  ];
+  const colors = {k:'#0a1b2d',y:'#ffcb62',r:'#ff795c',w:'#fff0c9'};
+  const mascot = '<svg aria-hidden="true" width="45" height="45" viewBox="0 0 15 15" shape-rendering="crispEdges">' +
+    cat.map((row,y)=>[...row].map((p,x)=>colors[p]?'<rect x="'+x+'" y="'+y+'" width="1" height="1" fill="'+colors[p]+'"/>':'').join('')).join('') + '</svg>';
+
+  root.innerHTML = '<style>' + String.raw`
+.chemLab {
+  --mint:#64e0ba; --gold:#ffcb62; --red:#ff795c; --deep:#172f40;
+  --dim:#c1d9df; --ice:#f5faff;
+  position:relative; isolation:isolate; overflow:hidden; width:100%; max-width:630px; margin:0 auto;
+  border:2px solid #102538; border-radius:19px; padding:10px 8px 9px;
+  box-shadow:inset 0 2px #416075,0 3px #0c2031;
+  background:radial-gradient(ellipse at top left,#275468 0,transparent 42%),var(--deep);
+  color:var(--ice); text-align:left; font:14px/1.4 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;
+  font-variant-numeric:tabular-nums; -webkit-text-size-adjust:100%;
+}
+.chemLab,.chemLab * {box-sizing:border-box}
+.chemLab button {
+  font:inherit; margin:0; padding:0; color:inherit; background:none; cursor:pointer; border:0;
+  border-radius:11px; box-shadow:none; display:flex; justify-content:center; align-items:center;
+  touch-action:manipulation; min-width:0; min-height:44px; -webkit-appearance:none;
+  -webkit-tap-highlight-color:transparent; transition:transform .15s,filter .15s;
+}
+.chemLab button:active:not(:disabled) {transform:translateY(2px);filter:brightness(1.12)}
+.chemLab button:disabled {cursor:default}
+.chemLab button:focus-visible {outline:3px solid #ffe888;outline-offset:2px}
+.chemLab svg {display:block;flex:none;pointer-events:none}
+.chemLab .chTask {display:flex;gap:6px;align-items:center}
+.chemLab .chTaskText {flex:1;min-width:0;font-size:12px;line-height:1.45;color:var(--dim)}
+.chemLab .chTaskText strong {display:block;font-size:15px;color:var(--ice);line-height:1.5}
+.chemLab .chReset {flex:none; gap:3px;font-size:13px;font-weight:700;color:var(--dim);padding:0 3px}
+.chemLab .chReset[disabled] {opacity:.4}
+.chemLab .chFormula {
+  display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;margin:5px 0 8px;
+  border-radius:11px;background:#0e2434;box-shadow:inset 0 2px #0a1e2f,0 1px #426478;
+  color:var(--ice);font:700 21px/1.15 system-ui,sans-serif;
+}
+.chemLab .chFormula b {color:var(--gold);margin-right:1px}
+.chemLab .chArrow {color:var(--gold);font-size:12px;line-height:1;text-align:center}
+.chemLab .chArrow svg {margin:1px auto 0}
+.chemLab .chPlus {font-weight:500;color:#a8c4d4}
+.chemLab .chGrid {display:grid;position:relative;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.chemLab .chTray {position:relative;min-width:0;overflow:hidden;border-radius:12px;background:#203f53;
+  box-shadow:inset 0 0 0 1px #477088;transition:box-shadow .2s}
+.chemLab .chTray:first-child {background:#234952;box-shadow:inset 0 0 0 1px #4d8583}
+.chemLab .chLabel {display:flex;align-items:center;justify-content:center;gap:5px;min-height:30px;font-size:14px;font-weight:700}
+.chemLab .chLabel span {color:var(--gold);font-size:16px}
+.chemLab .chLabel i {font:inherit}
+.chemLab .chDots {
+  margin:0 3px 4px;border-radius:8px;position:relative;
+  background:radial-gradient(circle,#325365 1px,transparent 1.5px) center center/10px 10px,#112c3d;
+}
+.chemLab .chDots svg {width:100%;height:100px;overflow:visible}
+.chemLab .chMol {transform-origin:0 0;transition:transform .33s cubic-bezier(.21,.81,.32,1.17),opacity .2s}
+.chemLab .chControls {display:flex;gap:3px;padding:0 1px 4px}
+.chemLab .chControls button {
+  flex:1;height:44px;line-height:1;font-weight:800;color:#163446;background:var(--mint);
+  box-shadow:inset 0 2px #b3f9e0,0 3px #238d80;
+}
+.chemLab .chControls button:first-child {color:#effaff;background:#375c72;box-shadow:inset 0 2px #547990,0 3px #102d42}
+.chemLab .chControls button:disabled {opacity:.38}
+.chemLab .chTally {display:grid;grid-template-columns:54px 1fr 22px 1fr;gap:4px 3px;align-items:center;
+  margin:11px 2px 4px;color:var(--dim);text-align:center;font-size:12px;font-weight:600}
+.chemLab .chElement {display:flex;gap:3px;align-items:center;color:var(--ice);font-size:14px}
+.chemLab .chCompare {font-size:19px;line-height:1;font-weight:900;color:#ffa28b}
+.chemLab .chCompare.chEqual {color:var(--mint)}
+.chemLab .chSide {display:flex;align-items:center;gap:6px}
+.chemLab .chSide b {min-width:21px;font-size:17px;line-height:1.25;color:var(--ice)}
+.chemLab .chSide:first-child {text-align:left}
+.chemLab .chSide:last-child {text-align:right}
+.chemLab .chPips {display:flex;gap:2px;align-items:center;flex:1;min-width:0;max-width:160px}
+.chemLab .chPips i {flex:1;min-width:0;border-radius:2px;background:#081e2d;height:10px;transition:background .2s}
+.chemLab .chPips i.chOn {background:var(--bead);box-shadow:inset 0 -2px #14284044}
+.chemLab .chSide.chBefore {justify-content:flex-end}
+.chemLab .chBefore .chPips {flex-direction:row-reverse}
+.chemLab .chReport {display:flex;align-items:center;gap:6px;min-height:50px;font-size:13px;padding:4px 3px;color:var(--dim)}
+.chemLab .chReport::before {content:"";flex:0 0 8px;height:8px;transform:rotate(45deg);background:currentColor}
+.chemLab .chReport[data-tone="gold"] {color:#ffdb8c}
+.chemLab .chReport[data-tone="fail"] {color:#ffac97}
+.chemLab .chReport[data-tone="ok"] {color:#8ef0ce}
+.chemLab .chSubmit {
+  width:100%;font-size:16px;font-weight:900;gap:8px;min-height:46px;letter-spacing:.5px;
+  color:#182e3c;background:var(--gold);box-shadow:inset 0 2px #ffeaac,0 3px #c48835;
+}
+.chemLab .chSubmit:disabled {background:var(--mint);box-shadow:inset 0 2px #b3f9e0,0 3px #238d80}
+.chemLab .chTip {display:block;text-align:center;font-size:11px;line-height:1.4;margin-top:10px;color:#a8c4d4}
+.chemLab .chFlight {position:absolute;z-index:2;pointer-events:none;opacity:0;transform-origin:center;animation:chemLabFlight .78s ease-in-out var(--delay) both}
+.chemLab .chFlight svg {width:100%;height:100%}
+@keyframes chemLabFlight {
+  0% {opacity:0;transform:translate(0,0) scale(.9)}
+  15% {opacity:1}
+  50% {opacity:1;transform:translate(var(--dx2),var(--arc)) scale(1.3)}
+  85% {opacity:1}
+  100% {opacity:0;transform:translate(var(--dx),var(--dy)) scale(1)}
+}
+@media (prefers-reduced-motion: reduce) {
+  .chemLab .chFlight {display:none;animation:none}
+  .chemLab .chMol,.chemLab button,.chemLab .chPips i {transition:none}
+}
+` + '</style>';
+
+  const adjust = (i,delta) => '<button type="button" data-index="'+i+'" data-step="'+delta+'" aria-label="'+
+    (delta>0?'增加一个':'减少一个')+kinds[i].name+'分子"><svg aria-hidden="true" width="21" height="21" viewBox="0 0 20 20">' +
+    '<path d="M3 10h14'+(delta>0?'M10 3v14':'')+'" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/></svg></button>';
+  const tray = (kind,i) => {
+    const mol = kind.atoms.map(a=>bead(...a)).join('');
+    return '<div class="chTray"><div class="chLabel">'+kind.name+'<span>×<i></i></span></div>' +
+      '<div class="chDots"><svg aria-hidden="true" viewBox="0 0 94 100">'+
+      Array.from({length:limit},()=>'<g class="chMol">'+mol+'</g>').join('')+'</svg></div>'+
+      '<div class="chControls">'+adjust(i,-1)+adjust(i,1)+'</div></div>';
+  };
+  const pips = '<div class="chPips" aria-hidden="true">'+'<i></i>'.repeat(limit*2)+'</div>';
+  const tally = (type,label,color) =>
+    '<div class="chElement">'+oneBead(type)+label+'</div>'+
+    '<div class="chSide chBefore" style="--bead:'+color+'">'+pips+'<b></b></div>'+
+    '<div class="chCompare"></div>'+
+    '<div class="chSide" style="--bead:'+color+'"><b></b>'+pips+'</div>';
+  root.insertAdjacentHTML('beforeend',
+    '<section class="chemLab" aria-label="水通电分解的分子模型">'+
+      '<div class="chTask">'+mascot+'<div class="chTaskText"><strong>用 ＋ − 调整分子个数</strong>两边原子数相等，系数比最简。</div>'+
+        '<button type="button" class="chReset" aria-label="重置分子个数">'+
+          '<svg width="16" height="16" aria-hidden="true" viewBox="0 0 20 20"><path d="M2 3v5h5M3 7a7 7 0 1 1 0 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>重置</button></div>'+
+      '<div class="chFormula"></div><div class="chGrid">'+kinds.map(tray).join('')+'</div>'+
+      '<div class="chTally"><div>原子</div><div>反应前</div><div></div><div>反应后</div>'+
+          tally('H','氢 H','var(--mint)')+tally('O','氧 O','var(--red)')+'</div>'+
+      '<div class="chReport" role="status" aria-live="polite"></div>'+
+      '<button class="chSubmit" type="button">检验配平</button>'+
+      '<small class="chTip">一颗豆代表一个原子 · 系数 1 省略 · ↑ 表示气体生成</small>'+
+    '</section>');
+  const lab=root.querySelector('.chemLab');
+  const get=sel=>lab.querySelector(sel);
+  const trays=[...lab.querySelectorAll('.chTray')];
+  const submit=get('.chSubmit'), report=get('.chReport'), formula=get('.chFormula');
+  const arrow='<div class="chArrow">通电<svg aria-hidden="true" viewBox="0 0 36 10" width="36" height="10">'+
+    '<path d="M1 5h33l-6-4m6 4-6 4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>';
+  const sides=[...lab.querySelectorAll('.chSide')];
+  const compare=[...lab.querySelectorAll('.chCompare')];
+  const gcd=(a,b)=>b?gcd(b,a%b):a;
+
+  function updateTray(tray,i) {
+    const n=count[i];
+    tray.querySelector('.chLabel i').textContent=n;
+    tray.querySelector('[data-step="-1"]').disabled=won||n===1;
+    tray.querySelector('[data-step="1"]').disabled=won||n===limit;
+    const rows=Math.ceil(n/2);
+    tray.querySelectorAll('.chMol').forEach((m,j)=>{
+      const col=j%2, row=Math.floor(j/2);
+      const x=(j===n-1&&n%2===1)?47:(col?68:26);
+      const y=50+(row-(rows-1)/2)*32;
+      m.style.opacity=j<n?'1':'0';
+      m.style.transform='translate('+x+'px,'+y+'px) scale('+(j<n?(n===1?1.5:1):0)+')';
+      m.setAttribute('data-active',j<n?'1':'0');
+    });
+  }
+  function updateSide(el,n) {
+    el.querySelector('b').textContent=n;
+    el.querySelectorAll('i').forEach((pip,i)=>pip.classList.toggle('chOn',i<n));
+  }
+  // 两侧数量直接来自粒子组成。乘同一倍数虽能守恒，仍要约分。
+  function balance() {
+    const pairs=['H','O'].map((type,k)=>{
+      const values=kinds.map((kind,i)=>count[i]*kind.atoms.filter(a=>a[0]===type).length);
+      const left=values[0], right=values[1]+values[2];
+      updateSide(sides[2*k],left);
+      updateSide(sides[2*k+1],right);
+      compare[k].classList.toggle('chEqual',left===right);
+      compare[k].textContent=left===right?'=':'≠';
+      return left-right;
+    });
+    return {hydrogen:pairs[0],oxygen:pairs[1],divisor:count.reduce(gcd)};
+  }
+  function message(text,tone) {
+    report.dataset.tone=tone;
+    report.textContent=text;
+  }
+  // 提交通过后，用六颗同色豆子的位移表示原子重新组合。
+  function regroup() {
+    const grid=get('.chGrid'), box=grid.getBoundingClientRect();
+    ['H','O'].forEach((element,i)=>{
+      const selector='.chMol[data-active="1"] [data-bead="'+element+'"]';
+      const from=trays[0].querySelectorAll(selector);
+      const to=trays[i+1].querySelectorAll(selector);
+      from.forEach((atom,j)=>{
+        const a=atom.getBoundingClientRect(), b=to[j].getBoundingClientRect();
+        const x=a.left+a.width/2, y=a.top+a.height/2;
+        const dx=b.left+b.width/2-x, dy=b.top+b.height/2-y;
+        const size=a.width*1.24;
+        const style='left:'+(x-box.left-size/2)+'px;top:'+(y-box.top-size/2)+'px;width:'+size+'px;height:'+size+
+          'px;--dx:'+dx+'px;--dx2:'+dx/2+'px;--dy:'+dy+'px;--arc:'+(dy/2+(j%2?15:-15))+'px;--delay:'+(j*45+i*75)+'ms';
+        grid.insertAdjacentHTML('beforeend','<span class="chFlight" aria-hidden="true" style="'+style+'">'+oneBead(element)+'</span>');
+      });
+    });
+  }
+  function draw(check) {
+    const {hydrogen,oxygen,divisor}=balance();
+    won=check&&!hydrogen&&!oxygen&&divisor===1;
+    const parts=kinds.map((kind,i)=>'<span>'+(count[i]===1?'':'<b>'+count[i]+'</b>')+kind.formula+'</span>');
+    formula.innerHTML=parts[0]+arrow+parts[1]+'<span class="chPlus">+</span>'+parts[2];
+    formula.setAttribute('aria-label',count[0]+' 个水分子通电分解，右边摆了 '+count[1]+' 个氢分子和 '+count[2]+' 个氧分子');
+    trays.forEach(updateTray);
+    submit.disabled=won;
+    get('.chReset').disabled=won;
+    submit.textContent=won?'✓  配平成功':check?'再检验一次':'检验配平';
+    if(won) {
+      message('4 个氢原子、2 个氧原子重新组队。系数 2∶2∶1 已经最简！','ok');
+      regroup();
+      done();
+      return;
+    }
+    if(!oxygen&&!hydrogen) {
+      if(divisor>1) {
+        message('两边相等了！三个系数还能同时除以 '+divisor+'，再约成最简比。',check?'fail':'gold');
+      } else {
+        message('氢、氧都对齐了，点「检验配平」确认系数。','ok');
+      }
+      return;
+    }
+    const diff=oxygen||hydrogen, type=oxygen?'氧':'氢';
+    const gap='左边'+(diff<0?'少':'多')+Math.abs(diff)+' 个'+type+'原子。';
+    let hint;
+    if(oxygen) {
+      hint=check?'先让水分子数等于氧分子数的两倍。':'每个水分子有 1 个氧，每个氧分子有 2 个氧。';
+    } else {
+      hint=check?'氧已对齐，试着让氢气和水的分子数相同。':'氧已对齐。只调氢气试试，每次变 2 个氢。';
+    }
+    message(gap+hint,check?'fail':'gold');
+  }
+  lab.addEventListener('click',e=>{
+    const button=e.target.closest('button');
+    if(!button||button.disabled||won)return;
+    if(button===submit){draw(true);return;}
+    if(button===get('.chReset'))initial.forEach((n,i)=>{count[i]=n;});
+    else {
+      const i=Number(button.dataset.index);
+      count[i]=Math.min(limit,Math.max(1,count[i]+Number(button.dataset.step)));
+    }
+    draw(false);
+  });
+  draw(false);
+}
+
+;
+// 理想模型只处理给定的边界条件。每个台架都要求主动操作和验证。
+const bead=(type,n)=>`<span class="beadGroup">${Array.from({length:n},()=>'<i class="bean '+type+'"></i>').join('')}</span>`;
+const readout=(name,text)=>`<div class="reading"><small>${name}</small><b>${text}</b></div>`;
+const meter=(n,max,kind='')=>`<div class="meter ${kind}"><i style="width:${Math.min(100,Math.max(0,n/max*100))}%"></i></div>`;
+function bulbs(a,b){
+ return `<svg viewBox="0 0 300 122" role="img" aria-label="两条并联的虚拟灯支路">
+ <path d="M28 16H105V106H28V67M28 55V16M105 16H240V106H105M20 55H36M23 67H33" fill="none" stroke="#84aab8" stroke-width="3"/>
+ <text x="8" y="48" fill="#ffda7c">+</text>
+ ${[a,b].map((on,i)=>`<g transform="translate(${105+i*135} 0)" stroke="${on?'#ffcb62':'#84aab8'}" stroke-width="2.5">
+ <path fill="#172f40" stroke="none" d="M-5 35H5V69H-5z"/><circle cy="52" r="17" fill="${on?'#ffd879':'#173547'}"/>
+ <path d="M-12 40L12 64M-12 64L12 40" stroke="${on?'#583521':'#84aab8'}"/><rect x="-4" y="77" width="8" height="21" fill="#172f40" stroke="none"/>
+ <path d="${on?'M0 95V79':'M0 95L-14 79'}"/><circle cy="79" r="1.5"/><circle cy="95" r="1.5"/>
+ <text x="26" y="56" stroke="none" font-size="15" fill="white">${i?'乙':'甲'}</text></g>`).join('')}</svg>`
+}
+function numericSpec(id,seed){
+ const v=seed%2;
+ const dial=(name,min,max,step,init,unit)=>({name,min,max,step,init,unit});
+ switch(id){
+ case 'p13':{
+ let target=v?24:26;
+ return ['两杯各 100 g，初温 20 ℃，等量吸热且无热损。调节热量，使水恰好升至 '+target+' ℃。','水和模拟液的比热容分别为 4.2 和 2.1 J/(g·℃)。',
+ [dial('每杯吸热',0,4200,420,0,'J')],([q])=>readout('水 · 末温',20+q/420+' ℃（升高 '+q/420+' ℃）')+meter(q/420,20)+readout('模拟液 · 末温',20+q/210+' ℃（升高 '+q/210+' ℃）')+meter(q/210,20,'sun'),([q])=>q===(target-20)*420,'先用目标温度减初温，每升高 1 ℃，这杯水要吸热 420 J。','热量相同、质量相同，比热容较小的模拟液升温更多。']}
+ case 'p14':{
+ const goal=v?30:35;
+ return ['热机输入 200 kJ，其中散热 100 kJ。调整分配模型，让效率恰好达到 '+goal+'%。','这是能量账本。其余损失和有用输出合计 100 kJ。',[dial('有用输出',0,100,10,10,'kJ')],
+ ([q])=>`<div class="energy"><span style="width:${q/2}%"></span><i></i></div>`+readout('有用输出',q+' kJ')+readout('散热','100 kJ')+readout('其他损失',100-q+' kJ'),([q])=>q===2*goal,'先算出 200 kJ 的目标百分比。','效率等于有用输出除以总输入。其他损失也要算进能量账本。']}
+ case 'p15':case 'p19':{
+ const log=id==='p19';
+ return [log?'上游总开关已闭合（图中省略），甲支路断路，乙支路完好且开关闭合。复原故障后的状态。':'甲、乙两灯独立并联。甲亮时 0.2 A，乙亮时 0.3 A。让干路电流达到 0.5 A。',log?'仅做等效电路判断，按钮表示支路是否连通。':'电源电压恒定，两支路电流在干路汇合。',
+ [dial('甲支路',0,1,1,log?1:0,'通断'),dial('乙支路',0,1,1,0,'通断')],
+ ([a,b])=>bulbs(a,b)+(log?readout('正常发光',(a+b)+' 盏'):readout('干路电流',((2*a+3*b)/10).toFixed(1)+' A')),([a,b])=>a===(log?0:1)&&b===1,log?'看看断点是在支路还是干路。':'干路电流等于两个支路电流之和。','并联的支路互不影响。干路断开则所有支路都停止工作。']}
+ case 'p16':{
+ const goal=v?6:4;
+ return ['两元件串联，总电压 12 V。调节乙元件，让甲元件两端的电压为 '+goal+' V。','甲为 10 Ω 理想定值电阻。更换乙电阻时，留意两段电压的和。',[dial('乙电阻',5,30,5,5,'Ω')],
+ ([r])=>{let u=120/(10+r);return `<div class="energy"><span style="width:${u/12*100}%"></span></div>`+readout('甲 · 10 Ω',+u.toFixed(1)+' V')+readout('乙 · '+r+' Ω',+(12-u).toFixed(1)+' V')},([r])=>120/(10+r)===goal,'甲电压偏高时，试着增大乙电阻。','两段电压之和恒为 12 V。此模型中电阻越大，分到的电压越大。']}
+ case 'p18':{
+ const w=v?300:400;
+ return ['灯组的实际功率为 '+w+' W。让灯组恰好用完 '+(w/1000*1.5).toFixed(2)+' kW·h 的电量。','假设功率恒定，电量表单位是千瓦时。',[dial('点亮时长',0,180,15,30,'min')],([t])=>readout('时长',t/60+' h')+meter(t,180)+readout('累计电量',+(w*t/60000).toFixed(3)+' kW·h'),([t])=>t===90,'分钟换小时要除以 60，瓦换千瓦要除以 1000。','先把 W 换成 kW，再乘以时间。灯组工作了 1.5 h。']}
+ case 'p21':{
+ const t=v?10:8;
+ return ['真空中雷达测距，信号往返 '+t+' μs，每微秒走 300 m。移动接收标记到目标距离。','横轴表示单程距离。波纹仅作示意，未按真实速度播放。',[dial('目标距离',150,2400,150,450,'m')],([d])=>`<div class="radar"><i></i><b style="left:${d/24}%"></b></div>`+readout('模拟往返时间',d/150+' μs'),([d])=>d===150*t,'发射到返回走了两倍距离。','单程距离 = 传播速度 × 往返时间 ÷ 2。']}
+ case 'p22':{
+ return ['小岛当日需电 17 kW·h。光伏每组发 3 kW·h，风机每台发 4 kW·h。让总量刚好够用。','只核算当日总电量，忽略损耗和发电时段差异。',[dial('光伏',0,5,1,1,'组'),dial('风机',0,4,1,1,'台')],([a,b])=>readout('光伏',3*a+' kW·h')+meter(3*a,17,'sun')+readout('风电',4*b+' kW·h')+meter(4*b,17)+readout('供应合计',3*a+4*b+' kW·h'),([a,b])=>3*a+4*b===17,'先从 17 中减去风机的供电量，余数应能被 3 整除。','3 组光伏与 2 台风机合计 17 kW·h。实际用电还要考虑储能和供电时段。']}
+ case 'c2':{
+ return ['把 100 格干燥空气模型分好。氮气约占 78%，氧气约占 21%，剩余留给其他气体。','这张图按体积近似分配，每格表示 1%。',[dial('氮气',70,82,1,74,'格'),dial('氧气',15,25,1,18,'格')],([a,b])=>`<div class="air">${Array.from({length:100},(_,i)=>'<i class="'+(i<a?'nit':i<a+b?'oxy':'')+'"></i>').join('')}</div>`+readout('薄荷色氮气 · 金色氧气',a+b>100?'超出 '+(a+b-100)+' 格':'其他 '+(100-a-b)+' 格'),([a,b])=>a===78&&b===21,'先把氮气调到 78 格，再分配氧气。','这是体积分数。100 格中还剩约 1 格其他气体。']}
+ case 'c3':{
+ const p=v?12:11,r=v?2:1;
+ return ['模拟粒子含 '+p+' 个质子，带 '+r+' 个单位正电荷。配齐它的质子和电子。','下方只统计粒子个数，不表示电子排布。',[dial('质子数',8,14,1,8,'个'),dial('电子数',8,14,1,8,'个')],([a,b])=>readout('质子 · 每个 +1',a)+bead('gold',a)+readout('电子 · 每个 −1',b)+bead('mint',b)+readout('净电荷数',(a>b?'+':'')+(a-b)),([a,b])=>a===p&&b===10,'质子数减去电子数，得到带符号的净电荷数。','质子数决定元素种类。该粒子的正电荷数大于负电荷数。']}
+ case 'c4':{
+ const t=v?4:3;
+ return ['为 '+t+' 个水分子准备恰好够用的氢豆和氧豆。','每个 H₂O 模型里，氢用薄荷豆，氧用珊瑚豆。',[dial('氢原子',1,10,1,2,'颗'),dial('氧原子',1,6,1,1,'颗')],([a,b])=>readout('H 氢',a)+bead('mint',a)+readout('O 氧',b)+bead('coral',b)+readout('可拼出的完整水分子',Math.min(Math.floor(a/2),b)+' 个'),([a,b])=>a===2*t&&b===t,'每个水分子里有 2 个氢原子和 1 个氧原子。留意有没有多余的豆子。','化学式前的系数会同时乘到每一种原子的数量上。']}
+ case 'c6':{
+ return ['黑箱有 4 个分子，全部来自 CO 和 CO₂。共有 7 个氧原子。还原分子组合。','白色豆代表碳，珊瑚豆代表氧。只做模型推演。',[dial('CO',0,4,1,2,'个'),dial('CO₂',0,4,1,2,'个')],([a,b])=>`<div class="mols">${[...Array(a).fill(1),...Array(b).fill(2)].map(n=>'<span>'+bead('white',1)+bead('coral',n)+'</span>').join('')}</div>`+readout('分子总数',a+b)+readout('氧原子总数',a+2*b),([a,b])=>a+b===4&&a+2*b===7,'每用一个 CO₂ 替换一个 CO，分子总数不变，氧原子会多 1 个。','1 个 CO 和 3 个 CO₂ 含 4 个碳原子、7 个氧原子。含有相同元素的物质，性质仍可能不同。']}
+ case 'c9':{
+ let w=v?80:100;
+ return ['调出 '+w+' g 溶质质量分数为 10% 的模拟食盐水。','假设所加食盐能完全溶解，没有洒出或蒸发。',[dial('食盐',2,16,2,4,'g'),dial('水',60,100,2,70,'g')],([a,b])=>readout('溶液质量',a+b+' g')+meter(a+b,116)+readout('溶质质量分数',(a/(a+b)*100).toFixed(1)+'%')+meter(a/(a+b),0.25,'sun'),([a,b])=>a+b===w&&10*a===w,'先把目标溶液质量乘 10%，剩余的质量才是水。','质量分数的分母是整份溶液的质量，水和食盐都要算进去。']}
+ case 'c11':{
+ return ['订单需要 100 个盒子，每个耗材 20 g。每份回收料可提供 15 g 可用原料。用足 80 份回收料，再补足新料。','只比较原料质量，不据此判断完整碳排放。',[dial('回收料',0,80,10,30,'份'),dial('新料',0,2000,100,500,'g')],([a,b])=>readout('回收材料',a*15+' g')+meter(a*15,2000)+readout('合计',a*15+b+' / 2000 g')+meter(a*15+b,2000,'sun'),([a,b])=>a===80&&b===800,'先求可用回收材料质量，再从 2 000 g 中扣除。','回收材料贡献 1 200 g，需补 800 g 新料。若要比较碳排放，还需要加工和运输等数据。']}
+ }
+}
+function mountBench(root,id,done,seed){
+ const spec=numericSpec(id,seed);
+ if(!spec)return mountEvidence(root,id,done,seed);
+ const [task,note,dials,display,test,hint,reason]=spec;
+ let state=dials.map(d=>d.init),complete=false;
+ root.innerHTML=`<div class="instructions">${task}</div><p class="soft">${note}</p><div class="bench"><div class="live"></div></div>
+ ${dials.map((d,i)=>`<div class="dial"><div class="line"><b>${d.name}</b><output></output></div><div class="dialRow"><button data-by="-1" data-i="${i}" aria-label="减少${d.name}">−</button><input aria-label="${d.name}" type="range" min="${d.min}" max="${d.max}" step="${d.step}" value="${d.init}" data-i="${i}"><button data-by="1" data-i="${i}" aria-label="增加${d.name}">＋</button></div></div>`).join('')}
+ <div class="response" role="status"></div><button class="main check">检验结果</button>`;
+ const update=()=>{
+ root.querySelector('.live').innerHTML=display(state);
+ root.querySelectorAll('.dial').forEach((d,i)=>{
+  let k=dials[i];d.querySelector('output').textContent=k.unit==='通断'?(state[i]?'连通':'断开'):state[i]+' '+k.unit;
+  d.querySelector('input').value=state[i];d.querySelector('[data-by="-1"]').disabled=state[i]<=k.min;d.querySelector('[data-by="1"]').disabled=state[i]>=k.max
+ });
+ root.querySelector('.response').textContent='';
+ };
+ root.oninput=e=>{if(complete||e.target.tagName!=='INPUT')return;state[+e.target.dataset.i]=+e.target.value;update()};
+ root.onclick=e=>{if(complete)return;const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.by){const i=+b.dataset.i,k=dials[i];state[i]=Math.max(k.min,Math.min(k.max,state[i]+k.step*(+b.dataset.by)));update()}
+ if(b.classList.contains('check')){if(test(state)){complete=true;done(reason)}else root.querySelector('.response').textContent=hint}
+ };
+ update()
+}
+const evidence={
+ p20:['磁轨吊车','检验线圈匝数是否影响电磁铁吸起的铁钉数。铁芯与铁钉规格相同，选出可直接比较的两组。',['线圈匝数','电流','吸起数量'],[['50 匝','0.2 A','4 枚'],['100 匝','0.2 A','7 枚'],['50 匝','0.4 A','8 枚']],'要改变匝数，同时保持电流相等。','电流同为 0.2 A，增加匝数后吸起更多铁钉。仅从这组数据不能推出严格倍数关系。'],
+ c7:['火种谜案','比较氧气对燃烧的影响。样品相同，只看模拟记录，选择一对可作证据的记录。',['环境','温度条件','结果'],[['有氧','达到着火点','燃烧'],['无氧','达到着火点','未燃烧'],['有氧','低于着火点','未燃烧']],'需要保持温度条件一致，让有无氧气成为唯一差异。','所选两组的样品、温度条件相同，仅供氧情况不同，支持该可燃物燃烧需要氧气。'],
+ c8:['旧港寻锈','读七天后的记录，寻找水分影响铁生锈的证据。铁片与温度等条件相同，选出可作对照的两组。',['水分','氧气','七天后'],[['有水','有氧','见锈'],['干燥','有氧','未见锈'],['有水','无氧','未见锈']],'水分要不同，氧气条件要相同。','两组都有氧气，只有接触水的铁片出现锈迹。结论限于该实验的条件和观察时间。']
+};
+function mountEvidence(root,id,done,seed){
+ const pair=evidence[id];let picks=[],check,solution;
+ let order=[[2,0,1],[0,2,1],[1,0,2]][seed%3];
+ if(pair){
+ const [,task,head,items,hint,why]=pair;
+ root.innerHTML=`<div class="instructions">${task}</div><p class="soft">模拟数据 · 点选两行，可再点取消。</p><div class="evidence"><header><span></span>${head.map(h=>'<b>'+h+'</b>').join('')}</header>${order.map((ix,i)=>`<button class="sample" data-s="${ix}" aria-pressed="false"><i>${'甲乙丙'[i]}</i>${items[ix].map(t=>'<span>'+t+'</span>').join('')}</button>`).join('')}</div>`;
+ root.querySelectorAll('.sample').forEach(el=>el.onclick=()=>{const ix=+el.dataset.s;if(picks.includes(ix))picks=picks.filter(x=>x!==ix);else{if(picks.length>=2)picks.shift();picks.push(ix)}root.querySelectorAll('.sample').forEach(e=>e.setAttribute('aria-pressed',String(picks.includes(+e.dataset.s))));root.querySelector('.response').textContent=''});
+ check=()=>picks.length===2?(picks.includes(2)?hint:''):'需要两组证据。';solution=why;
+ }else{
+ const acid=id==='c10';const labels=acid?['酸性','中性','碱性']:['物理变化','化学变化','证据不足'];
+ const items=acid?['样品甲 · pH = 4','样品乙 · pH = 7','样品丙 · pH = 10']:['冰块化成液态水','铁片表面生成铁锈','只知道液体中冒出了气泡'];
+ root.innerHTML=`<div class="instructions">${acid?'根据常温下的检测结果，给每个水溶液样品贴上标签。':'逐条判断档案的证据能否确定变化类型。'}</div>${order.map(i=>`<div class="sortrow"><b>${items[i]}</b><div>${labels.map((label,j)=>`<button data-s="${i}" data-v="${j}" aria-pressed="false">${label}</button>`).join('')}</div></div>`).join('')}`;
+ root.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{picks[+b.dataset.s]=+b.dataset.v;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));root.querySelector('.response').textContent=''});
+ check=()=>{const miss=order.filter(i=>picks[i]!==i);if(!miss.length)return '';return '再看「'+items[miss[0]]+'」。'+(acid?'以 7 为界，比较大小。':'关注是否有足够的证据证明生成了新物质。')};
+ solution=acid?'常温下 pH 小于 7 显酸性，等于 7 显中性，大于 7 显碱性。酸碱性不能唯一确定溶质。':'冰融化没有生成新物质，铁生锈生成新物质。只观察到气泡，还可能是原来溶解的气体逸出。'
+ }
+ root.insertAdjacentHTML('beforeend','<div role="status" class="response"></div><button class="main check">提交证据</button>');
+ root.querySelector('.check').onclick=()=>{let msg=check();if(msg)root.querySelector('.response').textContent=msg;else done(solution)}
+}
+
+;
+// 人教版九年级物理全一册（9phc）原创练习。每组先辨认条件，后两题供独立挑战轮换。
+const PHY_QUIZ = {
+  // 第十三章 内能
+  p13: [
+    {
+      stem: '同质量的甲、乙两种液体吸收相同热量，均未发生物态变化。要判断谁的比热容大，还需比较哪一项？',
+      opts: ['两杯液体的末温', '两杯液体各自升高的温度', '两杯液体的初温'], key: 1,
+      why: '由 Q＝cmΔt，热量和质量相同时，升温越少，比热容越大。初温可能不同，只看末温无法判断。'
+    },
+    {
+      stem: '保温站里，0.5 kg 的水从 18℃ 升至 28℃。已知水的比热容是 4.2×10³ J/(kg·℃)，水吸收了多少热量？',
+      opts: ['5.88×10⁴ J', '4.2×10⁴ J', '2.1×10⁴ J'], key: 2,
+      why: '温度变化量是 28－18＝10℃。用比热容乘质量和升温值，4200×0.5×10＝21000 J。'
+    },
+    {
+      stem: '等质量的两杯液体吸收相同热量，均未发生物态变化。甲从 5℃ 升到 25℃，乙从 20℃ 升到 30℃，甲的比热容是乙的几倍？',
+      opts: ['0.5 倍', '2 倍', '1.5 倍'], key: 0,
+      why: '甲升高 20℃，乙升高 10℃。同质量、同吸热量，比热容与升温值成反比，所以甲与乙的比为 10∶20。'
+    }
+  ],
+
+  // 第十四章 内能的利用
+  p14: [
+    {
+      stem: '热机的能量账本列出燃料完全燃烧放出的热量、对外做的有用功和各项能量损失。求热机效率时，哪一项应放在分母？',
+      opts: ['各项能量损失之和', '热机做的有用功', '燃料完全燃烧放出的热量'], key: 2,
+      why: '效率比较有用输出占总输入的比例。热机效率的分子是有用功，分母是燃料完全燃烧放出的热量。'
+    },
+    {
+      stem: '邮车热机的燃料完全燃烧放出 800 kJ 热量，其中排气带走 280 kJ，其他损失共 200 kJ。其余都用于做有用功，效率是多少？',
+      opts: ['40%', '60%', '35%'], key: 0,
+      why: '有用功为 800－280－200＝320 kJ。320÷800＝40%。60% 对应全部损失，35% 只对应排气损失。'
+    },
+    {
+      stem: '两台热机使用相同燃料且燃料完全燃烧，做的有用功相等。甲效率为 30%，乙效率为 40%，甲消耗 8 kg 燃料，乙消耗多少？',
+      opts: ['8 kg', '6 kg', '约 10.7 kg'], key: 1,
+      why: '同种燃料热值相同。两台热机做的有用功相同，燃料质量乘效率也相同，乙消耗 8×30%÷40%＝6 kg。'
+    }
+  ],
+
+  // 第十五章 电流和电路
+  p15: [
+    {
+      stem: '灯笼模型只有两条并联支路。要测两条支路电流之和，应看哪个位置的电流表？',
+      opts: ['分流点之前的干路', '只经过甲灯的支路', '只经过乙灯的支路'], key: 0,
+      why: '干路电流等于各支路电流之和。分流前的表测总电流，分流后的支路表只测所在支路。'
+    },
+    {
+      stem: '两盏不同规格的灯串联且都在发光。电流表测得第一盏灯的电流为 0.35 A，流出第二盏灯的电流是多少？',
+      opts: ['0.175 A', '0.70 A', '0.35 A'], key: 2,
+      why: '串联电路只有一条电流路径，电流处处相等。两灯规格不同也不会把电流分走一半。'
+    },
+    {
+      stem: '两条小巷的灯组并联，电路没有其他支路。干路电流为 0.8 A，甲巷电流为 250 mA，乙巷电流为多少？',
+      opts: ['1.05 A', '0.55 A', '0.25 A'], key: 1,
+      why: '250 mA＝0.25 A。乙巷电流等于干路电流减去甲巷电流，0.8－0.25＝0.55 A。'
+    }
+  ],
+
+  // 第十六章 电压 电阻
+  p16: [
+    {
+      stem: '电路简图为 A—电阻甲—B—电阻乙—C。要确定电阻甲两端的电压，应读取哪两点间的电压？',
+      opts: ['A、C 两点', 'A、B 两点', 'B、C 两点'], key: 1,
+      why: '第一只电阻接在 A 和 B 之间。A 到 C 跨过两只电阻，B 到 C 只跨过第二只。'
+    },
+    {
+      stem: '两只定值电阻串联在 6 V 电源两端，第一只两端的电压为 1.8 V。忽略导线和开关的电阻，第二只两端的电压是多少？',
+      opts: ['4.2 V', '3 V', '7.8 V'], key: 0,
+      why: '串联总电压等于各部分电压之和。第二只分得 6－1.8＝4.2 V，题目没有给出两只电阻相等的条件。'
+    },
+    {
+      stem: '一只 10 Ω 电阻和一只 20 Ω 电阻并联在 3 V 电源两端。电路正常，忽略导线电阻，20 Ω 电阻两端的电压是多少？',
+      opts: ['2 V', '1.5 V', '3 V'], key: 2,
+      why: '两条并联支路接在相同的两点之间，电压都等于电源电压。阻值不同不会使两条支路分摊电压。'
+    }
+  ],
+
+  // 第十七章 欧姆定律
+  p17: [
+    {
+      stem: '要研究通过定值电阻的电流与它两端电压的关系，哪组模拟条件适合比较两次电流读数？每项依次给出阻值和电压。',
+      opts: ['10 Ω、2 V 和 20 Ω、2 V', '10 Ω、2 V 和 20 Ω、4 V', '10 Ω、2 V 和 10 Ω、4 V'], key: 2,
+      why: '让电压变化时，电阻必须保持不变。第一组固定了电压，第二组把两个量同时改了。'
+    },
+    {
+      stem: '调光台模型中的定值电阻两端电压是 3 V，流过它的电流为 150 mA。阻值是多少？',
+      opts: ['0.02 Ω', '20 Ω', '450 Ω'], key: 1,
+      why: '先换算 150 mA＝0.15 A，再用 R＝U/I。3÷0.15＝20 Ω，直接用毫安数相除会差一千倍。'
+    },
+    {
+      stem: '一只温度不变的定值电阻在 2 V 电压下电流为 0.10 A。要让电流达到 0.25 A，两端电压应为多少？',
+      opts: ['5 V', '0.8 V', '2.5 V'], key: 0,
+      why: '阻值不变，电流是原来的 0.25÷0.10＝2.5 倍，电压也应变为原来的 2.5 倍，即 2×2.5＝5 V。'
+    }
+  ],
+
+  // 第十八章 电功率
+  p18: [
+    {
+      stem: '同一盏灯的铭牌标着 12 W，夜市模型显示它在当前挡位的实际功率恒为 8 W。求它在这一挡工作半小时消耗的电能，应采用哪组数据？',
+      opts: ['8 W 和 0.5 h', '12 W 和 0.5 h', '8 W 和 30 h'], key: 0,
+      why: '当前耗电量取决于实际功率和实际时长。铭牌给出额定值，半小时要写成 0.5 h。'
+    },
+    {
+      stem: '夜市有 5 盏灯，每盏实际功率为 20 W，一起亮了 90 分钟。共消耗多少电能？',
+      opts: ['0.03 kW·h', '0.15 kW·h', '9 kW·h'], key: 1,
+      why: '总功率为 5×20＝100 W＝0.1 kW。90 分钟等于 1.5 小时，电能为 0.1×1.5＝0.15 kW·h。'
+    },
+    {
+      stem: '储能箱能向灯组提供 0.72 kW·h 的电能。灯组总功率恒为 240 W，没有其他用电设备，最多可持续照明多久？',
+      opts: ['0.003 h', '30 h', '3 h'], key: 2,
+      why: '240 W＝0.24 kW。用可供电能除以总功率，0.72÷0.24＝3 h。'
+    }
+  ],
+
+  // 第十九章 生活用电。只分析图中状态，不涉及实际操作。
+  p19: [
+    {
+      stem: '家庭照明模型中，电流路径分成两条并联支路。甲路为“开关 S—甲灯”，乙路只有乙灯。原来两灯都亮，若只有 S 断开，两灯状态怎样？',
+      opts: ['两灯都熄灭', '甲灯熄灭，乙灯仍亮', '甲灯仍亮，乙灯熄灭'], key: 1,
+      why: '先看开关在分流点之前还是之后。S 只在甲支路中，断开它不影响乙支路的完整通路。'
+    },
+    {
+      stem: '模型中，两条照明支路分别装有甲灯和乙灯，分流前有一个总开关。原来两灯都亮，现仅总开关断开，两灯状态怎样？',
+      opts: ['只有甲灯仍亮', '只有乙灯仍亮', '两灯都熄灭'], key: 2,
+      why: '总开关在两条支路的公共路径上。此处断开，两条支路都无法与电源构成完整回路。'
+    },
+    {
+      stem: '照明模型中两条支路并联，一条只有甲灯，另一条由乙灯和丙灯串联。三灯原来都亮，现仅丙灯的灯丝断开，哪些灯还能亮？',
+      opts: ['只有甲灯', '甲灯和乙灯', '三灯都不亮'], key: 0,
+      why: '先把乙灯和丙灯看成一整条支路。丙灯断路使这条支路没有电流，甲灯所在的另一条支路仍闭合。'
+    }
+  ],
+
+  // 第二十章 电与磁
+  p20: [
+    {
+      stem: '要探究电流大小对电磁铁吸引大头针数量的影响，铁芯、绕线方式和大头针均相同。哪一组记录可以用来比较？',
+      opts: ['100 匝 0.2 A 与 100 匝 0.4 A', '100 匝 0.2 A 与 200 匝 0.2 A', '100 匝 0.2 A 与 200 匝 0.4 A'], key: 0,
+      why: '研究电流大小的作用，要固定线圈匝数再改变电流。改变匝数的实验不能单独说明电流的作用。'
+    },
+    {
+      stem: '吊车模型的电池给电机供电，磁场中的通电线圈受力转动，带动卷筒提升货物。这个过程中，电机主要完成哪种能量转化？',
+      opts: ['机械能转化为电能', '内能转化为电能', '电能转化为机械能'], key: 2,
+      why: '先看输入和输出。电池供给电能，电动机转轴对外做机械功，少量能量也会转化为内能。'
+    },
+    {
+      stem: '模型没有电池。手柄带动闭合线圈在磁场中转动，线圈的一部分切割磁感线，电流表指针偏转。这个现象是哪种装置的工作原理？',
+      opts: ['电磁起重机', '发电机', '电动机'], key: 1,
+      why: '先有外力带动线圈运动，再产生感应电流。发电机利用电磁感应，把机械能转化为电能。'
+    }
+  ],
+
+  // 第二十一章 电磁波及其应用
+  p21: [
+    {
+      stem: '雷达和接收器在同一处。屏幕记录从发出电磁波到收到静止目标反射波的时间 t。求雷达到目标的距离，公式中的单程时间应取多少？',
+      opts: ['2t', 't', 't/2'], key: 2,
+      why: '一次计时包含去程和回程。目标静止，电磁波沿原路返回且速度不变，单程只占总时间的一半。'
+    },
+    {
+      stem: '雷达发出的电磁波经静止目标反射，往返共用 40 微秒。已知每微秒传播 300 m，目标距雷达多远？',
+      opts: ['6 km', '12 km', '3 km'], key: 0,
+      why: '单程为 40÷2＝20 微秒，距离是 300×20＝6000 m，换算得 6 km。12 km 是往返总路程。'
+    },
+    {
+      stem: '卫星向接收站单向发送无线电信号，传播路程为 36 000 km。忽略设备处理时间，传播速度取 3×10⁵ km/s，信号多久到达？',
+      opts: ['0.24 s', '0.12 s', '0.06 s'], key: 1,
+      why: '题中给的是单向路程，直接用路程除以速度。36 000÷300 000＝0.12 s，无需再除以 2。'
+    }
+  ],
+
+  // 第二十二章 能源与可持续发展
+  p22: [
+    {
+      stem: '小岛只有光伏和风机两种电源。只按当日总电量比较，要判断这天发电是否够全岛使用。以下哪组资料最能直接支持判断？',
+      opts: ['光伏和风机的装机功率之和', '光伏、风机当天可供电量和全岛当日用电量', '燃煤、燃油机组的发电量和全岛用电量'], key: 1,
+      why: '光伏和风能符合来源要求。比较供需还要看同一天的实际电量，只看装机功率无法知道发了多少电。'
+    },
+    {
+      stem: '小岛每天需电 24 kW·h。今天光伏可供 15 kW·h，每台风机可供 4 kW·h。假定电能可无损储存且没有其他电源，至少需要几台风机？',
+      opts: ['2 台', '6 台', '3 台'], key: 2,
+      why: '还缺 24－15＝9 kW·h。两台只能提供 8 kW·h，三台能提供 12 kW·h，满足需求的最小整数是 3。'
+    },
+    {
+      stem: '小岛将 10 盏 30 W 路灯换成同样亮的 12 W 路灯。每盏每天亮 5 小时，均按标明功率工作。每天可节约多少电能？',
+      opts: ['0.9 kW·h', '0.6 kW·h', '1.5 kW·h'], key: 0,
+      why: '每盏节省 18 W，10 盏共节省 0.18 kW。每天节省 0.18×5＝0.9 kW·h。另两项分别是改造后和改造前的耗电量。'
+    }
+  ]
+};
+
+;
+// 九年级化学，人教版 2022 年版课标修订教材（9cha、9chb）。
+// 每组第一题用于第二星，后两题为第三星的独立变式。
+const CHEM_QUIZ = {
+  // 第一单元 走进化学世界
+  c1: [
+    {
+      stem: '记录中写着“液体里冒出了气泡”。要判断是否发生了化学变化，最关键的是查明什么？',
+      opts: ['气泡有多少', '有没有新物质生成', '气泡上升得有多快'], key: 1,
+      why: '水沸腾也会冒泡，却没有生成新物质。气泡的数量或速度不能单独证明发生了化学变化。'
+    },
+    {
+      stem: '拼豆受热后变软，冷却后粘成一片。检测确认全过程没有新物质生成，这一过程属于哪种变化？',
+      opts: ['物理变化', '化学变化', '先物理变化，后化学变化'], key: 0,
+      why: '形状和软硬程度变了，但全程没有生成新物质，所以属于物理变化。'
+    },
+    {
+      stem: '小组把“发生了什么”和“物质具有的性质”分栏记录。哪一条应填在“化学性质”栏？',
+      opts: ['铁片昨天生了锈。', '铁能导电。', '铁在潮湿的空气中容易生锈。'], key: 2,
+      why: '“容易生锈”描述铁发生化学变化的能力。“生了锈”记录一次变化，导电性属于物理性质。'
+    }
+  ],
+
+  // 第二单元 空气和氧气
+  c2: [
+    {
+      stem: '资料卡上写着“干燥空气中氧气约占 21%”。这里的 21% 指哪两个量之比？',
+      opts: ['氧气体积与空气总体积', '氧气质量与空气总质量', '氧气体积与氮气体积'], key: 0,
+      why: '空气组成图按体积分数统计。分子是氧气体积，分母是整份空气的体积。'
+    },
+    {
+      stem: '一份干燥空气的体积为 500 mL，其中氧气的体积分数按 21% 计算。同温同压下，氧气的体积约是多少？',
+      opts: ['21 mL', '390 mL', '105 mL'], key: 2,
+      why: '500 × 21% ＝ 105 mL。390 mL 是按 78% 估算的氮气体积。'
+    },
+    {
+      stem: '动画中，同一根木条在氧气里比在空气中燃烧得更旺。哪项说法正确？',
+      opts: ['氧气本身是燃料。', '氧气能支持木条燃烧。', '空气中没有氧气。'], key: 1,
+      why: '木条是可燃物，氧气支持燃烧。空气里也含有氧气，只是氧气的体积分数较低。'
+    }
+  ],
+
+  // 第三单元 物质构成的奥秘
+  c3: [
+    {
+      stem: '对原子或单原子离子，哪一项直接决定它所属的元素？',
+      opts: ['中子数与电子数之差', '粒子带多少电荷', '原子核内的质子数'], key: 2,
+      why: '质子数决定元素种类。同种元素的原子可以有不同的中子数，形成离子时电子数也会变化。'
+    },
+    {
+      stem: '某个不带电的原子有 12 个质子、13 个中子。它的核外电子数是多少？',
+      opts: ['13', '12', '25'], key: 1,
+      why: '原子不带电，电子数等于质子数。中子不带电，不需要把 13 加进去。'
+    },
+    {
+      stem: '一个氯原子有 17 个质子。它得到 1 个电子形成氯离子后，质子数和电子数依次是多少？',
+      opts: ['17、18', '18、18', '17、16'], key: 0,
+      why: '得到电子时原子核没有变，质子仍有 17 个。电子由 17 个增加到 18 个。'
+    }
+  ],
+
+  // 第四单元 自然界的水
+  c4: [
+    {
+      stem: '题目问“水由哪些元素组成”。下列哪句既正确，又直接回答了这个问题？',
+      opts: ['水由氢元素和氧元素组成。', '每个水分子中有 3 个原子。', '水由氢气和氧气混合而成。'], key: 0,
+      why: '问组成元素，要回答元素名称。原子总数描述的是分子结构，氢气和氧气混合也不等于水。'
+    },
+    {
+      stem: '图例用 H₂O 表示一个水分子。3H₂O 一共表示多少个氢原子和氧原子？',
+      opts: ['2 个氢原子、3 个氧原子', '6 个氢原子、3 个氧原子', '3 个氢原子、6 个氧原子'], key: 1,
+      why: '前面的 3 要乘整个化学式。每个水分子含 2 个氢原子和 1 个氧原子，共有 6 个氢原子、3 个氧原子。'
+    },
+    {
+      stem: '水的化学式为 H₂O，氢、氧的相对原子质量分别取 1 和 16。水中氢元素与氧元素的质量比是多少？',
+      opts: ['2∶1', '1∶8', '1∶16'], key: 1,
+      why: '按氢在前、氧在后的顺序计算，质量比为（2 × 1）∶16 ＝ 1∶8。2∶1 是原子个数比。'
+    }
+  ],
+
+  // 第五单元 化学反应的定量关系
+  c5: [
+    {
+      stem: '配平时，有同学想把产物 H₂O 改写为 H₂O₂，让氧原子数对上。为什么不能这样做？',
+      opts: ['配平时只能改变反应物的系数。', '配平要求两边的分子总数相等。', '改下标会把水改成另一种物质。'], key: 2,
+      why: 'H₂O 是水，H₂O₂ 是过氧化氢。配平只能调整化学式前的系数，使各元素的原子数分别相等。'
+    },
+    {
+      stem: '模型中，2 个 A₂ 分子与 1 个 B₂ 分子恰好反应，只生成 2 个相同的分子。每个生成物分子由哪些原子构成？',
+      opts: ['2 个 A 和 1 个 B', '1 个 A 和 2 个 B', '4 个 A 和 2 个 B'], key: 0,
+      why: '反应前共有 4 个 A 原子、2 个 B 原子。反应后原子数不变，平均分到 2 个相同的分子里，每个含 2 个 A、1 个 B。'
+    },
+    {
+      stem: '铝与氧气反应生成氧化铝。按 Al、O₂、Al₂O₃ 的顺序，哪组最简整数系数能使两边的原子数分别相等？',
+      opts: ['2、3、1', '2、1、1', '4、3、2'], key: 2,
+      why: '氧原子数先凑成 6，需 3 个 O₂ 和 2 个 Al₂O₃。右边有 4 个铝原子，所以 Al 前填 4。'
+    }
+  ],
+
+  // 第六单元 碳和碳的氧化物
+  c6: [
+    {
+      stem: '档案中有 CO 和 CO₂ 两种气体。哪条信息能直接区分这两种气体？',
+      opts: ['都含有碳元素', '每个分子所含的氧原子数', '通常状况下都没有颜色'], key: 1,
+      why: '每个 CO 分子含 1 个氧原子，每个 CO₂ 分子含 2 个。两者都含碳，通常状况下也都无色。'
+    },
+    {
+      stem: '金刚石很硬，石墨却很软。两者都只由碳元素组成，物理性质差异很大的主要原因是什么？',
+      opts: ['碳原子的质子数不同。', '石墨中含有氧元素。', '碳原子的排列方式不同。'], key: 2,
+      why: '两者的碳原子排列方式不同。金刚石有坚固的空间网状结构，石墨的层与层之间容易滑动。'
+    },
+    {
+      stem: '一张动画卡显示，干冰直接变成了二氧化碳气体。变化前后哪一项保持不变？',
+      opts: ['每个分子的原子构成', '物质的状态', '分子间的平均距离'], key: 0,
+      why: '干冰是固态二氧化碳。升华后分子之间的平均距离增大，每个分子仍由 1 个碳原子和 2 个氧原子构成。'
+    }
+  ],
+
+  // 第七单元 能源的合理利用与开发
+  c7: [
+    {
+      stem: '在燃烧模拟器中，想单独研究“是否接触氧气”的影响。除其他条件相同外，该选哪组对照？',
+      opts: ['相同可燃物都达到着火点，只有一个接触氧气。', '同种可燃物都接触氧气，只有一个达到着火点。', '两种不同的可燃物，一个接触氧气，一个不接触。'], key: 0,
+      why: '只让接触氧气的情况不同，才能单独判断它的影响。第二组改变温度，第三组还改变了可燃物种类。'
+    },
+    {
+      stem: '模拟器里，同种可燃物甲、乙两份都有充足的氧气，其他条件相同。甲的温度低于着火点，乙的温度达到着火点，只有乙燃烧。这组对照说明了什么？',
+      opts: ['燃烧可以不需要氧气。', '燃烧需要温度达到可燃物的着火点。', '甲和乙的着火点不同。'], key: 1,
+      why: '两份材料相同，氧气也都充足。改变的是温度是否达到着火点，不能据此判断没有氧气时会怎样。'
+    },
+    {
+      stem: '动画中的可燃物着火点为 240 ℃，氧气供应始终充足。它原本正在燃烧，温度降到 200 ℃ 后火焰熄灭，原因是什么？',
+      opts: ['氧气全部耗尽了。', '可燃物的着火点降低了。', '可燃物的温度低于着火点了。'], key: 2,
+      why: '降温改变的是可燃物的实际温度。动画中仍有充足的氧气，也没有证据表明着火点本身发生了变化。'
+    }
+  ],
+
+  // 第八单元 金属和金属材料
+  c8: [
+    {
+      stem: '三枚相同的铁片分别处在甲（潮湿、有氧）、乙（干燥、有氧）、丙（潮湿、无氧）三种环境中，其余条件相同。要单独考查氧气对锈蚀的影响，应比较哪两枚？',
+      opts: ['甲和乙', '乙和丙', '甲和丙'], key: 2,
+      why: '甲和丙都处于潮湿环境，差别只有是否含氧。乙和丙的水分条件与氧气条件都不同。'
+    },
+    {
+      stem: '铁制校牌的正面有完整的防水漆层，边缘有一处漆层脱落，露出铁。雨季过后，为什么露铁处更容易生锈？',
+      opts: ['铁能直接接触水和氧气。', '漆层会把铁变成不锈钢。', '漆层脱落后，铁不需要水也能生锈。'], key: 0,
+      why: '完整漆层能阻隔水和氧气。漆层脱落后，铁失去了这层保护，在潮湿空气中更容易生锈。'
+    },
+    {
+      stem: '同一仓库里放着两批相同的铁零件，一批保存在干燥空气中，另一批保存在潮湿空气中，其他条件相同。前者较少生锈，主要减少了哪种物质与铁的接触？',
+      opts: ['水', '氧气', '氮气'], key: 0,
+      why: '干燥和潮湿的主要差别是空气中的水分。干燥空气仍含有氧气，减少水分也能减缓铁的锈蚀。'
+    }
+  ],
+
+  // 第九单元 溶液
+  c9: [
+    {
+      stem: '记录显示，20 g 食盐加入 80 g 水后，观察时还有 2 g 食盐没来得及溶解，水没有损失。计算此时溶液中溶质的质量分数，应以哪个质量作分母？',
+      opts: ['80 g', '98 g', '100 g'], key: 1,
+      why: '溶液只含水和已经溶解的食盐。未溶的 2 g 不计入，溶液质量为 80 ＋ 18 ＝ 98 g。'
+    },
+    {
+      stem: '100 g 溶质质量分数为 12% 的蔗糖溶液中，又加入 50 g 水，混合均匀且没有损失。现在蔗糖的质量分数是多少？',
+      opts: ['6%', '12%', '8%'], key: 2,
+      why: '加水前后蔗糖都是 12 g，溶液总质量变为 150 g。12 ÷ 150 × 100% ＝ 8%。'
+    },
+    {
+      stem: '某温度下，100 g 水最多能溶解 36 g 固体 X。保持该温度，50 g 水与 20 g X 充分混合，直至不再溶解，水没有损失。结果怎样？',
+      opts: ['全部溶解，溶液不饱和。', '剩余 2 g 固体，溶液饱和。', '剩余 2 g 固体，溶液不饱和。'], key: 1,
+      why: '水量减半，最多溶解的 X 也减半，变为 18 g。已达溶解限度，剩余 20 － 18 ＝ 2 g 固体。'
+    }
+  ],
+
+  // 第十单元 常见的酸、碱、盐
+  c10: [
+    {
+      stem: '25 ℃ 时，某无色水溶液的 pH 为 3。只凭这一条记录，能确定什么？',
+      opts: ['溶液一定是盐酸。', '溶液一定是硫酸。', '溶液呈酸性。'], key: 2,
+      why: '25 ℃ 时，pH 小于 7 的水溶液呈酸性。不同溶液可能有相同的 pH，不能据此确定具体物质。'
+    },
+    {
+      stem: '25 ℃ 时，甲、乙、丙三份水溶液的 pH 依次为 6、2、9。哪一份溶液的酸性最强？',
+      opts: ['甲', '乙', '丙'], key: 1,
+      why: '甲、乙的 pH 都小于 7，其中乙的 pH 更小，酸性更强。丙的 pH 大于 7，呈碱性。'
+    },
+    {
+      stem: '碳酸钠由钠离子和碳酸根离子构成，它的水溶液呈碱性。按物质组成分类，碳酸钠属于哪一类？',
+      opts: ['盐', '碱', '酸'], key: 0,
+      why: '钠离子属于金属离子，碳酸根离子属于酸根离子，二者构成的碳酸钠是盐。盐的水溶液也可以呈碱性。'
+    }
+  ],
+
+  // 第十一单元 化学与社会
+  c11: [
+    {
+      stem: '宣传页说“新款收纳盒每个只用 60 g 塑料，比旧款更省塑料”。两款容量和使用寿命相同，要核实这句话，最需要补哪项数据？',
+      opts: ['新款收纳盒的颜色数量', '旧款每个收纳盒使用的塑料质量', '新款每个收纳盒的售价'], key: 1,
+      why: '判断是否节省塑料，需要比较同等用途下每个产品的塑料用量。只有新款的数据，无法知道节省了多少或是否节省。'
+    },
+    {
+      stem: '设计小组回收了 100 kg 废塑料，其中 75 kg 已制成再生塑料颗粒，其余部分尚未利用。哪项结论有数据支持？',
+      opts: ['已有 75% 的回收塑料按质量转化为再生颗粒。', '这次回收让生产能耗降低了 75%。', '全部废塑料都已实现再利用。'], key: 0,
+      why: '75 ÷ 100 × 100% ＝ 75%。记录给出了材料质量，未给出能源消耗，另有 25 kg 尚未利用。'
+    },
+    {
+      stem: '制作同样数量、规格相同的铝制零件，甲方案用新铝 80 kg，乙方案用新铝 50 kg 和再生铝 30 kg。只看这组记录，能得出什么结论？',
+      opts: ['乙方案少用了 30 kg 铝材料。', '乙方案的全过程碳排放一定更低。', '乙方案用再生铝替代了 30 kg 新铝。'], key: 2,
+      why: '两种方案都用了 80 kg 铝，乙方案的新铝用量减少了 30 kg。比较全过程碳排放还需要生产、运输等环节的数据。'
+    }
+  ]
+};
+
+;
+// 依据人教版九年级全一册（修订版）第十三至二十二章编写的原创测评。
+// 每份第 1–3 题为基础，第 4–6 题读条件，第 7–10 题实验或数据推理。
+const PHY_TESTS = {
+  P1:[
+    {"stem":"一滴墨水在静置的清水中逐渐散开。这个现象能说明什么？","opts":["水分子都向同一方向运动","分子在不停地做无规则运动","墨水分子静止时才会扩散"],"key":1,"why":"墨水和水相互扩散。即使肉眼看不到水流，分子仍在不停地做无规则运动。","id":"p13"},
+    {"stem":"冬天把两只手反复搓热，主要是通过哪种方式增加手的内能？","opts":["克服摩擦做功","从冷空气中吸热","从阳光中吸热"],"key":0,"why":"两手相互摩擦时，机械能转化为内能。抓住动作“搓”，就能与晒太阳等热传递过程区分开。","id":"p13"},
+    {"stem":"四冲程汽油机中，哪个冲程主要把燃气的内能转化为机械能？","opts":["吸气冲程","压缩冲程","做功冲程"],"key":2,"why":"高温高压燃气膨胀，推动活塞做功。压缩冲程中主要的能量转化方向相反。","id":"p14"},
+    {"stem":"质量相同的水和食用油吸收了相等的热量，均未发生物态变化。已知水的比热容更大，下列哪项一定成立？","opts":["水的末温较低","水升高的温度较小","水升高的温度较大"],"key":1,"why":"根据 Δt＝Q/(cm)，同质量、同吸热量时，水的温升较小。题目没有给出初温，不能比较末温。","id":"p13"},
+    {"stem":"同种均匀燃料分成质量为 1 kg 和 3 kg 的两份，在相同条件下都完全燃烧。两份燃料的热值之比是多少？","opts":["1∶1","1∶3","3∶1"],"key":0,"why":"热值是单位质量燃料完全燃烧所放出的热量。质量改变会影响总放热量，同种燃料的热值不变。","id":"p14"},
+    {"stem":"某热机消耗的燃料完全燃烧放出 1000 J 热量，其中 450 J 随废气排出，250 J 用于克服摩擦等其他损耗。热机效率是多少？","opts":["45%","70%","30%"],"key":2,"why":"先扣除两项损耗，得到有用功 1000−450−250＝300 J。效率为 300/1000＝30%。","id":"p14"},
+    {"stem":"实验中，200 g 水由 20 ℃ 升高到 25 ℃。取水的比热容为 4.2×10³ J/(kg·℃)，水吸收了多少热量？","opts":["4200 J","21000 J","4200000 J"],"key":0,"why":"先将 200 g 换成 0.2 kg，温升为 5 ℃。Q＝cmΔt＝4200×0.2×5＝4200 J。","id":"p13"},
+    {"stem":"甲、乙两杯不同液体质量相等，在相同时间内吸收相同热量，均未发生物态变化。甲从 18 ℃ 升至 26 ℃，乙从 22 ℃ 升至 26 ℃，甲、乙的比热容之比是多少？","opts":["2∶1","1∶1","1∶2"],"key":2,"why":"两者温升分别为 8 ℃ 和 4 ℃。由 c＝Q/(mΔt)，比热容之比为 4∶8＝1∶2。","id":"p13"},
+    {"stem":"某加热装置的实验记录显示，完全燃烧 20 g 燃料使水吸热 3.0×10⁵ J。若燃料热值为 3.0×10⁷ J/kg，水吸收的热量占燃料放热的百分之几？","opts":["5%","50%","60%"],"key":1,"why":"20 g＝0.020 kg，完全燃烧放热 0.020×3.0×10⁷＝6.0×10⁵ J。水吸收的热量正好是一半。","id":"p14"},
+    {"stem":"同一热机模型两次试验的燃料放热量和有用功，依次为甲组 800 J、240 J，乙组 1000 J、280 J。哪组效率更高，且高多少个百分点？","opts":["乙，高 5 个百分点","甲，高 2 个百分点","乙，高 2 个百分点"],"key":1,"why":"甲组效率为 240/800＝30%，乙组为 280/1000＝28%。比较效率要看比例，单看有用功容易选错。","id":"p14"}
+  ],
+  P2:[
+    {"stem":"两个轻小物体都已带电，靠近时相互排斥。只考虑电荷间的作用力，能确定什么？","opts":["两者都带正电","两者带异种电荷","两者带同种电荷"],"key":2,"why":"同种电荷相互排斥，异种电荷相互吸引。只有排斥现象，无法确定两者都带正电还是都带负电。","id":"p15"},
+    {"stem":"模拟电路中，两盏灯分别位于两条并联支路，原来都正常发光。现一条支路断开，电源正常且电压不变，另一支路的灯会怎样？","opts":["同时熄灭","仍能正常发光","两盏灯都更亮"],"key":1,"why":"并联电路的各支路可以独立工作。另一条支路仍有完整电流路径，两端电压也不变。","id":"p15"},
+    {"stem":"在滑动变阻器的模型中，电阻丝材料、粗细和温度均不变。连入电路的电阻丝越长，电阻怎样变化？","opts":["变大","变小","不变"],"key":0,"why":"材料、横截面积和温度一定时，导体越长，电阻越大。滑动变阻器正是通过改变接入长度来调节电阻。","id":"p16"},
+    {"stem":"一只定值电阻的温度保持不变。它两端的电压由 4 V 降至 2 V，哪组变化正确？","opts":["电阻减半，电流不变","电阻不变，电流减半","电阻加倍，电流减半"],"key":1,"why":"电阻本身不随这次电压改变。由 I＝U/R，电压减半时电流也减半。","id":"p17"},
+    {"stem":"模拟器中两个定值电阻串联，电源电压为 6 V。电压表显示其中一个电阻两端为 2.4 V，另一个电阻两端是多少？","opts":["6.0 V","8.4 V","3.6 V"],"key":2,"why":"题眼是串联。各段电压之和为总电压，因此另一段为 6−2.4＝3.6 V。","id":"p16"},
+    {"stem":"并联电路的干路电流为 0.65 A，只有两条支路，其中一条的电流为 250 mA。另一条支路的电流是多少？","opts":["0.40 A","0.90 A","0.625 A"],"key":0,"why":"250 mA＝0.25 A。干路电流等于各支路电流之和，另一条为 0.65−0.25＝0.40 A。","id":"p15"},
+    {"stem":"要探究电流与电阻的关系。已有一组数据为 5 Ω、2 V、0.40 A，下面哪组适合与它对比？","opts":["5 Ω、3 V、0.60 A","10 Ω、4 V、0.40 A","10 Ω、2 V、0.20 A"],"key":2,"why":"只改变电阻，保持电压为 2 V，再比较电流。第一组只改变了电压，第二组同时改变了电压和电阻。","id":"p17"},
+    {"stem":"研究同一个定值电阻，记录到 1.2 V 对应 0.10 A、2.4 V 对应 0.20 A。温度不变时，如果电压是 3.6 V，电流应为多少？","opts":["0.30 A","0.40 A","0.60 A"],"key":0,"why":"两组读数都给出 R＝U/I＝12 Ω。代入 3.6 V 后得到 I＝3.6/12＝0.30 A。","id":"p17"},
+    {"stem":"模拟电路中，一个 10 Ω 定值电阻与未知电阻串联，电源电压为 6 V。电流表读数为 0.20 A，未知电阻有多大？","opts":["30 Ω","20 Ω","40 Ω"],"key":1,"why":"总电阻为 6/0.20＝30 Ω。题目问未知电阻，要从串联总电阻中扣除已知的 10 Ω。","id":"p17"},
+    {"stem":"两只电阻并联在同一电源上。10 Ω 支路电流为 0.30 A，干路电流为 0.50 A，另一支路的电阻为多少？","opts":["6 Ω","25 Ω","15 Ω"],"key":2,"why":"两支路电压同为 0.30×10＝3.0 V。另一支路电流 0.50−0.30＝0.20 A，因此其电阻为 3.0/0.20＝15 Ω。","id":"p17"}
+  ],
+  P3:[
+    {"stem":"两盏灯的铭牌分别标有 6 W 和 10 W。这里的瓦特（W）是哪一个物理量的单位？","opts":["电功率","电能","电流"],"key":0,"why":"瓦特是功率的单位，1 W＝1 J/s。电功率表示消耗电能的快慢。","id":"p18"},
+    {"stem":"家庭电路的示意图中，用来累计记录家庭消耗电能的是哪个元件？","opts":["电压表","断路器","电能表"],"key":2,"why":"电能表累计记录用电量。电压表反映电压，断路器用于电路保护。","id":"p19"},
+    {"stem":"家里的灯和电视能够独立工作，且正常工作时它们两端电压相同。简化电路图中，这些用电器通常怎样连接？","opts":["首尾串联","分别并联","只要总功率相同就可任意连接"],"key":1,"why":"各用电器并联时，两端电压相等，各支路能独立工作。","id":"p19"},
+    {"stem":"甲灯实际功率 10 W，工作 2 h。乙灯实际功率 20 W，工作 1 h。哪盏灯消耗的电能多？","opts":["甲灯","两灯相同","乙灯"],"key":1,"why":"比较电能要同时读功率和时间。甲、乙两灯都消耗 20 W·h，即 0.020 kW·h。","id":"p18"},
+    {"stem":"某家庭电路模型中，每条支路均无短路。多台用电器同时工作使干路电流超过允许值，这种情况属于什么？","opts":["电源断路","支路短路","总功率过大造成过载"],"key":2,"why":"电压一定时，总功率越大，干路电流越大。题目明确排除了短路，所以这里是过载。","id":"p19"},
+    {"stem":"一个按纯电阻处理的发热元件标有“12 V  24 W”，假设电阻不变。若模型给它的实际电压为 6 V，实际功率多大？","opts":["6 W","12 W","24 W"],"key":0,"why":"相同电阻下 P＝U²/R，电压变为额定值的一半，功率变为四分之一，即 6 W。","id":"p18"},
+    {"stem":"某家庭本月初电能表读数为 168.2 kW·h，月末为 202.7 kW·h。若下月计划比本月节电 20%，下月目标用电量是多少？","opts":["6.9 kW·h","27.6 kW·h","34.5 kW·h"],"key":1,"why":"本月电量为 202.7−168.2＝34.5 kW·h。目标用量为 34.5×80%＝27.6 kW·h，6.9 是节约量。","id":"p18"},
+    {"stem":"虚拟实验中，5 Ω 和 10 Ω 两根电阻丝串联，通电时间相同。它们产生的热量之比是多少？","opts":["1∶2","2∶1","1∶4"],"key":0,"why":"串联时电流相等，通电时间也相同。由 Q＝I²Rt，热量之比等于电阻之比，为 5∶10＝1∶2。","id":"p18"},
+    {"stem":"模型电动机两端电压为 6 V，电流为 0.50 A，线圈电阻为 2 Ω。转动 1 min，线圈产生的焦耳热是多少？","opts":["180 J","150 J","30 J"],"key":2,"why":"1 min＝60 s，Q＝0.50²×2×60＝30 J。电动机工作时还有机械能输出，UIt 算出的是总电能。","id":"p18"},
+    {"stem":"简化家庭电路模型总电压 220 V，干路允许电流上限 10 A。将所有负载按纯电阻处理，三组总功率中，哪一组刚好达到电流上限？","opts":["2200 W","2000 W","2400 W"],"key":0,"why":"按题中简化条件，达到上限时 P＝UI＝220×10＝2200 W。题目问刚好达到，上限以内的 2000 W 不符合。","id":"p19"}
+  ],
+  P4:[
+    {"stem":"磁场中某点的小磁针静止后，哪一方向规定为该点的磁场方向？","opts":["小磁针 S 极所指方向","小磁针 N 极所指方向","垂直于小磁针的方向"],"key":1,"why":"小磁针静止时北极即 N 极指向的方向，规定为该点的磁场方向。","id":"p20"},
+    {"stem":"探测器向地球传回图像，信号需要穿过太空中的真空区域。能承担这段传输的是哪一类波？","opts":["普通声波","超声波","电磁波"],"key":2,"why":"电磁波可以在真空中传播。普通声波和超声波都需要介质。","id":"p21"},
+    {"stem":"海边小镇在比较三种能源。哪一种属于可再生能源？","opts":["风能","天然气","煤炭"],"key":0,"why":"风能能在自然过程中不断得到补充。煤炭和天然气属于化石能源，短期内难以重新形成。","id":"p22"},
+    {"stem":"用电磁继电器制作自动控制模型。控制线圈通电后吸引衔铁，这个过程主要利用了什么现象？","opts":["电流的热效应","电磁感应","电流的磁效应"],"key":2,"why":"电流使带铁芯线圈产生磁性，吸引衔铁。这里是由电产生磁，电磁感应讨论的是由磁产生电。","id":"p20"},
+    {"stem":"在电动机模型中，只改变线圈中的电流方向，保持磁场方向和线圈位置不变。同一段原本受力的导线，受力方向怎样改变？","opts":["变为相反方向","保持原方向","一定变为零，导线不再受力"],"key":0,"why":"通电导线在磁场中的受力方向与电流方向和磁场方向都有关。只反转电流，受力方向随之反转。","id":"p20"},
+    {"stem":"一条消息先通过光纤到达基站，再由基站无线发送到手机。按先后顺序，两段传输分别使用什么？","opts":["声波、无线电波","光信号、无线电波","无线电波、声波"],"key":1,"why":"光纤中传递光信号，基站和手机间主要传递无线电波。光和无线电波都属于电磁波。","id":"p21"},
+    {"stem":"模拟发电机中，一段导体在磁场中静止时指针不动，向左切割磁感线时指针向右偏。闭合电路和磁场不变，导体反向切割时会怎样？","opts":["指针仍向右偏","指针向左偏","指针不动"],"key":1,"why":"闭合电路的一部分导体切割磁感线会产生感应电流。磁场方向不变，切割方向反转，感应电流反向。","id":"p20"},
+    {"stem":"卫星通信中，信号从地面站传到卫星，再传到另一地面站，每段路程均为 3.6×10⁷ m。取波速 3.0×10⁸ m/s，忽略处理时间，单次传递需多少秒？","opts":["0.12 s","0.48 s","0.24 s"],"key":2,"why":"单次传递也要经过上行和下行两段。总路程 7.2×10⁷ m，除以波速得到 0.24 s，不需要再算回复。","id":"p21"},
+    {"stem":"两种照明方案亮度相同，旧灯总功率 120 W，新灯总功率 80 W。每天使用 5 h，连续 30 天，换成新灯能节约多少电能？","opts":["6 kW·h","12 kW·h","18 kW·h"],"key":0,"why":"节约的功率为 40 W＝0.040 kW。节电量为 0.040×5×30＝6 kW·h。另两项分别是新旧方案的总用电量。","id":"p22"},
+    {"stem":"某地一天的用电需求为 50 kW·h，风力发电白天和夜间分别提供 10、15 kW·h，光伏发电白天提供 20 kW·h、夜间为零。只按全天总量比较，风光两项能满足需求的多少？","opts":["50%","90%","100%"],"key":1,"why":"先合计两种可再生能源全天的发电量 10＋15＋20＝45 kW·h，占 45/50＝90%。全天总量不能说明每个时刻都能满足需求。","id":"p22"}
+  ]
+};
+
+;
+// 人教版九年级化学，原创阶段练习。每卷 10 题，可单独计分。
+// C1 至 C5 依次覆盖第 1～3、4～5、6～7、8～9、10～11 单元。
+// 模拟数据只用于题内比较，各题互不依赖。id 对应复习关卡。
+const CHEM_TESTS = {
+  C1: [
+    {
+      id: 'c1', stem: '为铜丝制作材料卡，哪一项属于铜的物理性质？',
+      opts: ['能与氧气反应', '能在潮湿空气中逐渐生成铜绿', '有良好的导电性'], key: 2,
+      why: '导电性可以在铜没有变成其他物质时表现出来。生成铜绿、与氧气反应都涉及化学变化。'
+    },
+    {
+      id: 'c2', stem: '班级展台有三张气体标签。哪张标签对应的物质属于混合物？',
+      opts: ['纯氧气', '洁净的干燥空气', '纯氮气'], key: 1,
+      why: '洁净、干燥只表示减少了杂质和水分。空气依然含有氮气、氧气等多种物质。'
+    },
+    {
+      id: 'c3', stem: '元素周期表中，铜元素的符号写在哪张卡上？',
+      opts: ['Cu', 'Ca', 'C'], key: 0,
+      why: '铜的元素符号是 Cu，钙是 Ca，碳是 C。双字母元素符号的第二个字母小写。'
+    },
+    {
+      id: 'c1', stem: '纸艺社先把白纸撕成碎片，再把已经发霉的废纸挑出。只看“撕碎”和“发霉”，哪项判断正确？',
+      opts: ['两者都是物理变化。', '两者都是化学变化。', '撕碎是物理变化，发霉涉及化学变化。'], key: 2,
+      why: '撕碎只改变纸张的大小和形状。发霉过程中有新物质生成，涉及化学变化。'
+    },
+    {
+      id: 'c2', stem: '同温同压下，200 mL 干燥空气中氮气、氧气分别约占总体积的 78% 和 21%。氮气比氧气多多少毫升？',
+      opts: ['114 mL', '156 mL', '42 mL'], key: 0,
+      why: '问的是两种气体的体积差。氮气约 156 mL，氧气约 42 mL，二者相差 114 mL。'
+    },
+    {
+      id: 'c3', stem: '一张粒子卡写着“有 13 个质子、10 个电子”。不考虑中子的数量，这个粒子带什么电荷？',
+      opts: ['3 个单位负电荷', '3 个单位正电荷', '不带电'], key: 1,
+      why: '一个质子带一个单位正电荷，一个电子带一个单位负电荷。正电荷比负电荷多 3 个单位。'
+    },
+    {
+      id: 'c1', stem: '两片同样大小的滤纸吸水速度不同，但测试时甲片接触热水，乙片接触冷水。要比较滤纸本身的吸水速度，哪项改动最有用？',
+      opts: ['只给甲片换一种颜色的标签。', '让两片接触等量、同温的水，其他条件保持一致。', '把两片分别剪成不同的大小。'], key: 1,
+      why: '水温不同会干扰比较。只保留滤纸种类的差异，才能判断结果是否与滤纸本身有关。'
+    },
+    {
+      id: 'c2', stem: '某气体样品只含氮气、氧气和稀有气体，体积依次为 150 mL、48 mL、2 mL，数据均在同温同压下测得。氧气的体积分数是多少？',
+      opts: ['32%', '48%', '24%'], key: 2,
+      why: '三种气体共 200 mL。氧气所占比例为 48 ÷ 200 × 100% ＝ 24%，不能只用氮气体积作分母。'
+    },
+    {
+      id: 'c3', stem: '动画中，6 个相同的水分子从紧挨着变为彼此远离，分子本身没有改变。哪项能解释水蒸发后体积变大的现象？',
+      opts: ['分子之间的间隔变大。', '每个分子的体积明显膨胀。', '每个分子都拆成了原子。'], key: 0,
+      why: '分子个数、构成都没有变。水蒸发时，分子间的间隔显著增大。'
+    },
+    {
+      id: 'c3', stem: '甲、乙、丙各为一个原子或单原子离子。甲有 8 个质子、10 个电子，乙有 10 个质子、10 个电子，丙有 8 个质子、8 个电子。哪两个粒子属于同一种元素，但带电情况不同？',
+      opts: ['粒子甲与粒子乙', '粒子乙与粒子丙', '粒子甲与粒子丙'], key: 2,
+      why: '甲和丙都有 8 个质子，属于同种元素。甲多出 2 个电子而带负电，丙的质子数与电子数相同，呈电中性。'
+    }
+  ],
+
+  C2: [
+    {
+      id: 'c4', stem: '水样中含有不溶的细沙和已溶解的食盐。只用普通滤纸过滤，滤纸主要截留什么？',
+      opts: ['细沙', '溶解的食盐', '细沙和溶解的食盐'], key: 0,
+      why: '普通过滤能把不溶的细沙与液体分开。已经溶解的食盐会随水通过滤纸。'
+    },
+    {
+      id: 'c5', stem: '化学反应前后，下列哪一项一定保持不变？',
+      opts: ['分子的种类', '物质的种类', '原子的种类和数目'], key: 2,
+      why: '化学变化中，原子重新组合形成新物质，原子的种类和数目保持不变。'
+    },
+    {
+      id: 'c4', stem: '某化合物中，镁元素的化合价为 ＋2，氯元素的化合价为 −1，且只含这两种元素。它的化学式是哪一个？',
+      opts: ['MgCl', 'MgCl₂', 'Mg₂Cl'], key: 1,
+      why: '化合物中各元素正负化合价的代数和为零。一个 ＋2 与两个 −1 恰好抵消。'
+    },
+    {
+      id: 'c5', stem: '6 g 甲与足量乙反应，生成 10 g 丙，无其他产物。6 g 甲全部反应，实际参加反应的乙是多少克？',
+      opts: ['4 g', '10 g', '16 g'], key: 0,
+      why: '实际参加反应的甲、乙质量之和等于生成的丙的质量。乙参加反应的质量为 10 － 6 ＝ 4 g。'
+    },
+    {
+      id: 'c4', stem: '标签写着硫酸钠的化学式为 Na₂SO₄。题目只问“含几种元素”，应填哪个数？',
+      opts: ['3 种', '7 种', '4 种'], key: 0,
+      why: '按不同元素符号数，有 Na、S、O 三种。下标表示组成中原子的个数关系，不是元素种数。'
+    },
+    {
+      id: 'c5', stem: '密闭容器内只有甲、乙、丙三种物质。反应后，甲从 12 g 减到 5 g，乙从 8 g 减到 4 g，未出现其他物质。若丙原来已有 3 g，反应后共有多少克丙？',
+      opts: ['11 g', '20 g', '14 g'], key: 2,
+      why: '甲、乙分别减少 7 g 和 4 g，丙增加 11 g。问反应后的总量，要加上原有的 3 g。'
+    },
+    {
+      id: 'c4', stem: '两份水样静置后都很清澈。检测发现甲含有溶解的钙盐，乙只检测了外观。哪项结论最严谨？',
+      opts: ['两份水样都清澈，说明都是纯水。', '甲含水和钙盐，乙是否为纯水仍不能确定。', '甲含有钙盐，说明其中一定有肉眼可见的沉淀。'], key: 1,
+      why: '溶解在水中的物质不一定能被看见。甲至少含两种物质，乙只有外观记录，不能证明纯度。'
+    },
+    {
+      id: 'c5', stem: '一项反应生成了气体，气体全部逸出，反应前后容器和剩余物的总质量由 126.8 g 变为 124.6 g。没有其他物质进出，生成气体的质量是多少？',
+      opts: ['1.2 g', '2.2 g', '无法判断，质量守恒失效了。'], key: 1,
+      why: '称量时漏掉了逸出的气体。两次读数相差 126.8 － 124.6 ＝ 2.2 g，这部分质量随气体离开。'
+    },
+    {
+      id: 'c4', stem: '化合物 X₂O₃ 的相对分子质量为 160，氧的相对原子质量取 16。元素 X 的相对原子质量是多少？',
+      opts: ['112', '72', '56'], key: 2,
+      why: '3 个氧原子贡献 48，两个 X 原子合计贡献 160 － 48 ＝ 112。每个 X 对应 112 ÷ 2 ＝ 56。'
+    },
+    {
+      id: 'c5', stem: '模型反应为 2A ＋ B → 2C，字母代表三种分子。现有 8 个 A 分子和 3 个 B 分子，按该比例充分反应后，哪种分子有剩余？',
+      opts: ['A 剩 2 个。', 'B 剩 1 个。', 'A、B 都恰好用完。'], key: 0,
+      why: '每消耗 1 个 B 就消耗 2 个 A。3 个 B 最多消耗 6 个 A，8 个 A 中还剩 2 个。'
+    }
+  ],
+
+  C3: [
+    {
+      id: 'c6', stem: '旧收纳柜用活性炭减少异味。主要利用活性炭的哪种性质？',
+      opts: ['导电性', '吸附性', '可燃性'], key: 1,
+      why: '活性炭具有疏松多孔的结构，能吸附一些产生异味的物质。'
+    },
+    {
+      id: 'c7', stem: '能源展上有煤、石油、天然气、太阳能四张卡。前三种共有、太阳能不具备的特点是什么？',
+      opts: ['属于化石能源', '属于可再生能源', '使用时都不涉及能量转化'], key: 0,
+      why: '煤、石油和天然气都是化石能源，在人类利用的时间尺度内难以再生。'
+    },
+    {
+      id: 'c6', stem: '模型卡描述一种碳单质，每个分子都像一个小足球，由 60 个碳原子构成。卡片上应标哪个化学式？',
+      opts: ['CO₂', '60C', 'C₆₀'], key: 2,
+      why: 'C₆₀ 表示一个分子含 60 个碳原子。60C 只表示 60 个碳原子，没有表示它们构成一个分子。'
+    },
+    {
+      id: 'c7', stem: '某模型只考虑碳与氧气反应。碳完全燃烧和不完全燃烧，可能产生的气体分别是什么？',
+      opts: ['氧气、一氧化碳', '二氧化碳、一氧化碳', '二氧化碳、氢气'], key: 1,
+      why: '碳完全燃烧生成二氧化碳，不完全燃烧可能生成一氧化碳。模型中没有氢元素。'
+    },
+    {
+      id: 'c6', stem: '一张展板写着“二氧化碳能溶于水”，另一张写着“二氧化碳能与水反应生成碳酸”。哪一张直接描述了化学性质？',
+      opts: ['只看第一张', '两张都描述化学性质', '只看第二张'], key: 2,
+      why: '能溶于水描述的是溶解性。能反应生成碳酸涉及新物质，属于化学性质。'
+    },
+    {
+      id: 'c7', stem: '模拟器中两种材料的着火点分别为甲 180 ℃、乙 260 ℃。两者都是可燃物且氧气充足，温度均为 220 ℃，哪种达到燃烧条件？',
+      opts: ['只有甲', '只有乙', '甲和乙都达到'], key: 0,
+      why: '220 ℃ 高于甲的着火点，却低于乙的着火点。相同温度下，材料不同，结果也可能不同。'
+    },
+    {
+      id: 'c6', stem: '模型显示 4 个 CO 分子与 2 个 O₂ 分子恰好反应。若只生成 CO₂，且所有碳原子都进入产物，最多能形成多少个 CO₂ 分子？',
+      opts: ['4 个', '6 个', '2 个'], key: 0,
+      why: '每个 CO 和每个 CO₂ 都含 1 个碳原子。4 个 CO 共含 4 个碳原子，只能对应 4 个 CO₂。'
+    },
+    {
+      id: 'c7', stem: '档案中，燃料甲完全燃烧 2 kg 放出 60 MJ 热量，乙完全燃烧 3 kg 放出 75 MJ。按每千克燃料比较，哪个结论正确？',
+      opts: ['乙多放出 15 MJ。', '甲多放出 5 MJ。', '乙多放出 5 MJ。'], key: 1,
+      why: '甲每千克放热 60 ÷ 2 ＝ 30 MJ，乙每千克放热 75 ÷ 3 ＝ 25 MJ。不能直接比较两批的总热量。'
+    },
+    {
+      id: 'c6', stem: '动画里，一部分二氧化碳先与水反应生成碳酸，后来碳酸又分解成水和二氧化碳。全过程没有物质进出，哪项判断有依据？',
+      opts: ['碳酸分解后，碳元素消失了。', '碳酸形成时，产生了新的碳原子。', '碳原子始终存在，所在的物质可以改变。'], key: 2,
+      why: '反应改变了原子的组合方式。碳原子在二氧化碳和碳酸之间转移，总数不变。'
+    },
+    {
+      id: 'c7', stem: '两套供热方案提供的有效热量相同。甲消耗燃料 5 kg，每千克排放二氧化碳 2 kg。乙消耗燃料 4 kg，每千克排放 2.2 kg。只比较这次供热的直接排放，结果如何？',
+      opts: ['甲少排放 0.2 kg。', '乙少排放 1.2 kg。', '乙多排放 0.2 kg。'], key: 1,
+      why: '甲共排放 5 × 2 ＝ 10 kg，乙共排放 4 × 2.2 ＝ 8.8 kg。乙少排放 1.2 kg。'
+    }
+  ],
+
+  C4: [
+    {
+      id: 'c8', stem: '学校做“金属材料”展板，哪一组样品都适合放进去？',
+      opts: ['铜丝和玻璃片', '不锈钢和塑料', '纯铝和黄铜'], key: 2,
+      why: '金属材料包括纯金属和合金。纯铝是金属，黄铜是以铜、锌为主要成分的合金。'
+    },
+    {
+      id: 'c9', stem: '少量蔗糖完全溶于水，形成均一的糖水。其中的溶质是什么？',
+      opts: ['蔗糖', '水', '糖水'], key: 0,
+      why: '蔗糖是被溶解的物质，水是溶剂，两者共同形成蔗糖溶液。'
+    },
+    {
+      id: 'c8', stem: '设计社想通过改变金属材料本身的组成来提高耐腐蚀性。哪种方案符合这一要求？',
+      opts: ['给铁件表面涂漆', '选用含铬的不锈钢制件', '给铁件外面套防水袋'], key: 1,
+      why: '不锈钢是含铬等元素的铁合金，耐腐蚀性较好。涂漆和加防水袋只改变表面的防护条件。'
+    },
+    {
+      id: 'c9', stem: '20 ℃ 时，某固体在水中的溶解度为 25 g。这里的 25 g 是指在此温度下达到饱和状态时，多少水中溶解的固体质量？',
+      opts: ['75 g 水', '100 g 水', '125 g 水'], key: 1,
+      why: '固体溶解度以 100 g 溶剂为基准。这里溶剂是水，125 g 是所得饱和溶液的质量。'
+    },
+    {
+      id: 'c8', stem: '记录中，甲铁片和乙铁片的材质、大小相同。甲在干燥环境放了 1 天，乙在潮湿环境放了 7 天。仅凭乙锈迹更多，能断定差异只由湿度造成吗？',
+      opts: ['不能，放置时间也不同。', '能，材质相同就足够。', '能，锈迹多就证实了唯一原因。'], key: 0,
+      why: '湿度和时间都发生了变化。要单独评价湿度的影响，两片的放置时间也应相同。'
+    },
+    {
+      id: 'c9', stem: '从一瓶均匀的 10% 食盐溶液中取出 30 g 溶液，瓶中还剩 70 g，过程没有蒸发。剩余溶液中含多少克食盐？',
+      opts: ['3 g', '10 g', '7 g'], key: 2,
+      why: '均匀溶液取走一部分，剩余部分的质量分数还是 10%。70 × 10% ＝ 7 g。'
+    },
+    {
+      id: 'c8', stem: '相同环境下，20 件有防护层的铁件中有 2 件生锈，50 件无防护层的铁件中有 5 件生锈。只比较这批样品的生锈比例，哪项正确？',
+      opts: ['有防护层的一组比例更低。', '两组的比例都为 10%。', '无防护层的一组比例更低。'], key: 1,
+      why: '2 ÷ 20 和 5 ÷ 50 都是 10%。两组样品总数不同，不能只比较出现锈迹的件数。'
+    },
+    {
+      id: 'c9', stem: '某固体在 60 ℃ 和 20 ℃ 时的溶解度分别为 50 g 和 20 g。150 g 该物质的 60 ℃ 饱和水溶液冷却到 20 ℃，无水分损失，析出晶体不含水。达到平衡后析出多少克晶体？',
+      opts: ['30 g', '45 g', '20 g'], key: 0,
+      why: '原溶液由 100 g 水和 50 g 溶质组成。降温后，100 g 水只能溶解 20 g，析出 50 － 20 ＝ 30 g。'
+    },
+    {
+      id: 'c8', stem: '一片纯铁锈蚀后，铁片连同全部锈迹的质量由 10.0 g 变为 10.6 g。没有附着其他杂质或游离水，固体也没有脱落。增加的质量来自哪里？',
+      opts: ['铁原子的质量自行增加。', '空气中的氮气全部变成了铁。', '铁与环境中的氧气、水等结合。'], key: 2,
+      why: '铁锈中含有来自环境的元素。只称量铁片和锈迹时，会把原本在环境中的一部分物质也称进去。'
+    },
+    {
+      id: 'c9', stem: '把 40 g 质量分数为 5% 的糖水和 60 g 质量分数为 15% 的糖水混合，糖的种类相同，混合后无损失、无析出。所得糖水中糖的质量分数是多少？',
+      opts: ['11%', '10%', '20%'], key: 0,
+      why: '两份糖水分别含糖 2 g 和 9 g。混合后共 100 g，含糖 11 g，质量分数为 11%。'
+    }
+  ],
+  C5: [
+    {
+      id: 'c10', stem: '指示剂颜色表显示，紫色石蕊溶液遇酸性溶液变红，遇碱性溶液变蓝。档案中某份样液使它变蓝，这份样液呈什么性？',
+      opts: ['酸性', '碱性', '中性'], key: 1,
+      why: '对照颜色表，蓝色对应碱性。判读前要先认清这张表用的是石蕊。'
+    },
+    {
+      id: 'c11', stem: '服装展台上有纯棉布、真丝和涤纶布。哪一种的主要原料属于合成纤维？',
+      opts: ['棉花', '蚕丝', '涤纶'], key: 2,
+      why: '棉花和蚕丝是天然纤维，涤纶是合成纤维。'
+    },
+    {
+      id: 'c10', stem: '盐酸与氢氧化钠溶液恰好完全反应。除了水，还生成哪种物质？',
+      opts: ['氯化钠', '碳酸钠', '氯化钙'], key: 0,
+      why: '盐酸与氢氧化钠发生中和反应，生成氯化钠和水。反应物中没有碳元素或钙元素。'
+    },
+    {
+      id: 'c11', stem: '模型船外壳用玻璃纤维增强塑料制成，俗称“玻璃钢”。按材料类别，它应放在哪个展区？',
+      opts: ['复合材料', '钢铁材料', '纯玻璃制品'], key: 0,
+      why: '玻璃钢把玻璃纤维与塑料复合在一起，能综合不同材料的优点。名称里的“钢”容易让人误判。'
+    },
+    {
+      id: 'c10', stem: '25 ℃ 时，三份水样的 pH 分别为甲 6.5、乙 7.5、丙 7.0。筛选条件为“pH 不低于 7.0 且小于 7.5”，应选哪份？',
+      opts: ['甲，pH 为 6.5', '乙，pH 为 7.5', '丙，pH 为 7.0'], key: 2,
+      why: '下限 7.0 可以取，上限 7.5 不能取。丙恰好在允许的下限。'
+    },
+    {
+      id: 'c11', stem: '设计比赛规定，包装材料必须同时满足“每件不超过 50 g”和“总使用次数至少 8 次（含首次）”。三个候选方案中，哪个达标？',
+      opts: ['甲，45 g，可用 7 次。', '乙，50 g，可用 8 次。', '丙，55 g，可用 12 次。'], key: 1,
+      why: '两个条件都包含边界值。乙正好满足两项要求，甲使用次数不足，丙超过质量上限。'
+    },
+    {
+      id: 'c10', stem: '模拟记录中，25 ℃ 时一份盐酸逐渐被氢氧化钠溶液中和，三个时刻的 pH 依次为 2、7、10。哪个时刻氢氧化钠已过量？',
+      opts: ['第一个', '第二个', '第三个'], key: 2,
+      why: '这两种物质恰好完全反应时溶液呈中性。第三个时刻 pH 为 10，溶液呈碱性，说明氢氧化钠过量。'
+    },
+    {
+      id: 'c11', stem: '旧方案每次运输用一只 15 g 的一次性包装，新方案每只包装重 90 g，能用 10 次。完成 20 次运输，只比较新投入的包装材料质量，新方案节省多少？',
+      opts: ['210 g', '120 g', '180 g'], key: 1,
+      why: '旧方案共用 20 × 15 ＝ 300 g，新方案需要两只，共 180 g。节省量为 300 － 180 ＝ 120 g。'
+    },
+    {
+      id: 'c10', stem: '样品来自甲（盐酸）、乙（氯化钠溶液）、丙（氢氧化钠溶液）中的一份。记录显示丙能使无色酚酞溶液变红，样品却不能。样品可能是哪一份？',
+      opts: ['甲或乙', '只有乙', '乙或丙'], key: 0,
+      why: '酚酞在酸性和中性溶液中都可以保持无色。能排除丙，但无法再区分甲、乙。'
+    },
+    {
+      id: 'c11', stem: '甲厂全年总用水 1000 吨，其中回用水 600 吨。乙厂全年总用水 800 吨，其中回用水 520 吨。按“回用水量 ÷ 总用水量”比较，哪项正确？',
+      opts: ['甲的回用比例更高，因为回用水量更多。', '两家回用比例相同。', '乙的回用比例高出 5 个百分点。'], key: 2,
+      why: '甲的回用比例为 600 ÷ 1000 ＝ 60%，乙为 520 ÷ 800 ＝ 65%。比较比例要同时看回用量和总量。'
+    }
+  ]
+};
+
+;
+// Every non-empty cell stands for one bead. Shade borders are added inside the 13×13 frames.
+const COLORS={K:['墨蓝','#182e44'],W:['奶白','#fff6d9'],Y:['柠黄','#ffce49'],R:['朱红','#ef6544'],T:['薄荷','#57dcaf'],B:['湖蓝','#4ba6e0'],P:['樱粉','#ff98ac'],D:['松绿','#188579']};
+const PRIMES={
+ P1:['炉火','等量热传给等质量的两种物质，谁升温更多？',[
+ '.....R.....','.....RR....','....RYR....','..R.RYYR...','..RRRYYR.R.','.RRYRYYRRR.','.RYYYWWRYR.','.RYYWWWYYR.','.RRYYWYYRR.','..RRYYYRR..','...RRRRR...']],
+ P2:['夜行闪电','电阻不变，电压变成两倍，电流怎么变？',[
+ '....YYYYY..','....YWYY...','...YWYY....','..YWYY.....','.YYYYYYYYYY','YYYYYYYYYY.','....YYYYY..','...YYYY....','...YYY.....','..YY.......','..Y........']],
+ P3:['流光灯笼','用瓦和分钟计算电能，换成千瓦时要先做什么？',[
+ '...YYYYY...','..RRRRRRR..','.RYYRRRRRR.','RYYRRYYRRRR','RYRRYWWYRRR','RRRRRYYRRRR','.RRRRRRRRR.','..RRRRRRR..','...YYYYY...','.....Y.....','....RRR....']],
+ P4:['星际信使','已知一束信号的往返时间，求单程距离要注意什么？',[
+ '.......BBB.','......BWWBB','......BWWBB','..YYY.BBBB.','..YWWYKK...','..YYYWWYY..','...KKYWWY..','.BBBB.YYY..','BBWWB......','BBWWB......','.BBB.......']],
+ C1:['云瓶','只看到冒气泡，能证明生成了新物质吗？',[
+ '...BBBBB...','....WWW....','....WBW....','....WWW....','...WWWBW...','...WTTTW...','..WTTWWTW..','.WTTTTTDTW.','WTTWTTTDDTW','WTTTTDDDDDW','.WWWWWWWWW.']],
+ C2:['水滴搭档','化学式里的下标和前面的系数，各自管什么？',[
+ '....RRR....','...RWWRR...','..RRWRRRR..','..RRRRRRR..','..RRRRRRR..','...RRRRR...','.TTTRRRTTT.','TWWTT.TWWTT','TWTTT.TWTTT','TTTTT.TTTTT','.TTT...TTT.']],
+ C3:['炭火团子','比较氧气对燃烧的影响，什么条件要相同？',[
+ '....RRR....','...RYYR....','..RRYYRR...','..RYYYYRR..','.RRYYWYYR..','..RYYYYRR..','...RRRRR...','.KKKKKKKKK.','KKKKKKKKKKK','KKWPKKKPWKK','.KKKKKKKKK.']],
+ C4:['盐晶簇','配 100 g、质量分数为 10% 的食盐水，要用多少水？',[
+ '.....T.....','....TWT....','...TTWTT...','...TWTTD...','.B.TWTTD.B.','BWBTTTDDBWB','BWBBTTDBBWB','.BWBTTDBWB.','.BBBTTDBBB.','..BBTTDBB..','...BDDDD...']],
+ C5:['新芽','比较两个回收方案，为什么不能只看回收量？',[
+ '.......TTTT','.....TTTWWT','....TTWWTTT','...TTTTTTTD','..TTTTDDTTD','.TTTTDDTTDD','.TTTDDTTTDD','.TTDDTTTDD.','.TDDTTDDD..','.DDDDDD....','DD.........']]
+};
+function chart(id){
+ const [name,ask,raw]=PRIMES[id],shade={};
+ const grid=Array.from({length:13},(_,y)=>Array.from({length:13},(_,x)=>{
+  const px=(i,j)=>raw[j-1]?.[i-1]||'.';
+  const c=px(x,y);
+  if(c!=='.')return c;
+  return [px(x,y-1),px(x+1,y),px(x-1,y),px(x,y+1)].some(t=>t!=='.')?'K':'.'
+ }));
+ for(let r of grid)for(let ch of r)if(ch!=='.')shade[ch]=(shade[ch]||0)+1;
+ return {name,ask,grid,shade}
+}
+function diagram(id){
+ const a=part(id);if(!a||!full(a))return shelf();
+ const {name,ask,grid,shade}=chart(id);
+ const circle=(ch)=>ch==='.'?'<span></span>':`<span data-pigment="${ch}" style="--pigment:${COLORS[ch][1]}"></span>`;
+ frame(intro(a.name+' · 拼豆红包',name,btn('shelf','红包册','pill'))+wrapCard(a,'detail')+wrapAction(a)+
+ `<section class="box"><div class="line"><h3>封面图纸 · 13 × 13</h3><b>${Object.values(shade).reduce((a,b)=>a+b,0)} 颗</b></div>
+ <div class="pegboard" aria-label="${name} 拼豆图案">${grid.map((r,i)=>`<div class="pegs"><small>${i+1}</small>${r.map(circle).join('')}</div>`).join('')}</div>
+ <p class="soft">点下方颜色，单独查看该色的位置。再点一次恢复。</p>
+ <div class="palette">${Object.entries(shade).map(([c,n])=>`<button data-shade="${c}" aria-pressed="false">${circle(c)}${COLORS[c][0]}　${n}</button>`).join('')}</div></section>
+ <div class="box"><h3>拼的时候，考考自己</h3><p class="note">${ask}</p><p class="soft">照着图纸拼一份实物是选做，领红包只看本阶段首卷。</p>${state.first[id]?btn('score:'+id+':first','回看首卷','flat'):''}</div>`);
+ root.querySelectorAll('[data-shade]').forEach(b=>b.onclick=()=>{
+   const pick=b.getAttribute('aria-pressed')==='true'?'':b.dataset.shade;
+   root.querySelectorAll('[data-shade]').forEach(k=>k.setAttribute('aria-pressed',k.dataset.shade===pick));
+   root.querySelectorAll('.pegs [data-pigment]').forEach(p=>p.classList.toggle('dimmed',!!pick&&pick!==p.dataset.pigment))
+ })
+}
+
+;
+// The image, unlock and cash value are three views of one stage's best stars and first paper.
+// Do not maintain another balance or grant items in a click handler.
+function envelope(a){
+ const {name,grid,shade}=chart(a.id),total=a.ids.length*3,earned=sum(a);
+ const size=Object.values(shade).reduce((n,v)=>n+v,0);
+ const lit=Math.floor(size*earned/total);
+ const status=earned<total?'working':state.first[a.id]?'closed':'ready';
+ const mark=status==='closed'?score(a.id,state.first[a.id]):null,amount=mark===null?null:money(mark);
+ const noted=amount>0&&state.receipts?.[a.id]===true;
+ return {id:a.id,earned,total,lit,size,amount,mark,status,noted,name,grid}
+}
+function sealPicture(r,fresh=false){
+ const {grid,lit,name,earned,total,size}=r,prior=fresh?Math.floor(size*(earned-1)/total):lit;
+ let paths='',index=0;
+ for(let y=12;y>=0;y--)for(let k=0;k<13;k++){
+  const x=y%2?12-k:k,code=grid[y][x];
+  if(code==='.')continue;
+  const color=index<lit?COLORS[code][1]:'#ded4c4',isNew=index>=prior&&index<lit;
+  paths+=`<g${isNew?' class="beadUp" style="--delay:'+Math.round(320*(index-prior)/(lit-prior))+'ms"':''}><rect x="${10*x+.2}" y="${10*y+.2}" width="9.6" height="9.6" rx="2" fill="${color}"/><circle cx="${10*x+5}" cy="${10*y+5}" r="1.45" fill="${index<lit?'#fff5d4':'#bba991'}"/></g>`;index++;
+ }
+ return `<svg viewBox="0 0 130 130" role="img" aria-label="${name}，已点亮 ${lit} 颗，共 ${size} 颗">${paths}</svg>`
+}
+function redCover(r,fresh=false){
+ return `<span class="hongbao ${r.status} ${r.amount>0?'sealed':''}"><span class="flap"></span><span class="sealArt">${sealPicture(r,fresh)}</span></span>`
+}
+function ribbon(r){
+ const group=Array.from({length:r.total/3},(_,i)=>'<span>'+[1,2,3].map(k=>'<i class="'+(i*3+k<=r.earned?'got':'')+'"></i>').join('')+'</span>').join('');
+ return `<div class="pieces" aria-label="封面进度 ${r.earned} / ${r.total} 星">${group}</div>`
+}
+function wrapCard(a,mode='map',fresh=false){
+ const r=envelope(a),{name,total,earned,amount,mark,noted}=r,open=r.status==='ready',closed=r.status==='closed',left=total-earned;
+ const before=earned?Math.floor(r.size*(earned-1)/total):0;
+ let caption=left?'再拿 '+left+' 星开启终局':open?(state.draft[a.id]?'试卷已保存，继续答卷':'封面已拼好，终局定金额'):amount?(noted?'已记录家长兑现':'请向家长出示这张红包'):'未满 60 分，保留纪念封面';
+ if(fresh)caption='新点亮 '+(r.lit-before)+' 颗豆 · '+(left?'还差 '+left+' 星':'封面拼好啦');
+ const prompt=mode==='receipt'&&amount?(noted?'已记录兑现 · 请勿重复领取':'家长核对后手动兑现'):caption;
+ const value=closed?`<span class="wrapPrice"><b class="cash">${amount} 元</b><small>首卷 ${mark} 分</small></span>`:`<div class="wrapProgress"><strong>★ ${earned} / ${total}</strong>${ribbon(r)}</div>`;
+ const view=`<div data-wrap="${a.id}" class="parcel ${mode} ${r.status} ${amount?'hasMoney':''} ${fresh?'newPart':''}">
+ ${redCover(r,fresh)}<div class="wrapInfo"><h3>${name}红包</h3>${value}<p>${prompt}</p></div></div>`;
+ return view
+}
+function wrapAction(a){
+ const r=envelope(a);
+ if(r.status==='working')return '';
+ const action=r.amount>0?'receipt:'+a.id:r.status==='closed'?'score:'+a.id+':first':'test:'+a.id;
+ return btn(action,r.amount>0?(r.noted?'查看兑现记录':'出示红包给家长'):r.status==='closed'?'查看首卷战报':state.draft[a.id]?'继续答卷':'进入终局 · '+a.name,'main')
+}
+function receipt(id,confirming=false){
+ const a=part(id);if(!a)return shelf();
+ const r=envelope(a);if(!r.amount)return shelf();
+ const line=r.noted?'家长已兑现 '+r.amount+' 元':'这张红包可向家长领取 '+r.amount+' 元';
+ frame(`${intro(subj(id)+' · '+a.name,'拼豆红包',btn('shelf','红包册','pill'))}
+ <div class="box evidenceAward">
+ <div class="wrapOrigin">${a.name}　·　${r.earned} 星集齐</div>
+ ${wrapCard(a,'receipt')}
+ <h2>${line}</h2><p class="soft">首卷定档，每阶段领一次。这里只做本机记录，不会转账。</p>
+ ${confirming?`<section class="checkNote"><b>${r.noted?'确认撤销这条本机记录？':'家长已实际给了 '+r.amount+' 元吗？'}</b>
+ <p class="soft">${r.noted?'撤销只纠正误记，不能再次领取。':'请家长在实际兑现后再确认。'}</p><div class="buttons">${btn('receipt:'+id,'取消','outline')+btn('record:'+id+':'+(r.noted?'no':'yes'),r.noted?'撤销记录':'确认已给')}</div></section>`:btn('confirmReceipt:'+id,r.noted?'误记了，撤销本机记录':'家长登记已兑现',r.noted?'flat':'main')}
+ </div><div class="buttons">${btn('chart:'+id,'查看拼豆图','outline')+btn('score:'+id+':first','查看首卷','outline')}</div>`)
+}
+function noteReceipt(id,yes){
+ const a=part(id);
+ if(!a||!envelope(a).amount)return;
+ if(yes)state.receipts[id]=true;else delete state.receipts[id];
+ save();receipt(id)
+}
+function shelf(){
+ const cards=ARCS.map(a=>{
+  const r=envelope(a),locked=r.status==='working';
+  const hint=locked?r.earned+' / '+r.total+' ★':r.status==='ready'?(state.draft[a.id]?'续答定金额':'去闯终局'):r.amount?r.amount+' 元 · '+(r.noted?'已兑现':'出示'):'纪念封面';
+  return btn(locked?'district:'+a.id:'chart:'+a.id,`${redCover(r)}<b>${r.name}</b><small>${a.name}</small><span class="shelfHint">${hint}</span>`,locked?'':'lit')
+ }).join('');
+ frame(intro('我的拼豆红包 · 已拼好','红包册',ARCS.filter(full).length+' / 9')+
+ `<p class="soft">拿星拼封面，拼齐闯终局。首卷满 60 分，凭这张图向家长领一次红包。无需制作实物。</p><div class="shelf">${cards}</div>${btn('home','返回地图','outline')}`)
+}
+
+;
+const QUIZ={...CHEM_QUIZ,...PHY_QUIZ},TEST={...CHEM_TESTS,...PHY_TESTS};
+const KEY='nekoscience.g9.first.v1';
+const root=document.querySelector('#root'),mast=document.querySelector('#mast');
+const text=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const money=n=>n===100?50:n>=90?15:n>=80?10:n>=70?5:n>=60?3:0;
+const subj=id=>id.toUpperCase().startsWith('P')?'物理':'化学';
+const part=id=>ARCS.find(x=>x.ids.includes(id)||x.id===id);
+const dayNumber=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)};
+const blank=()=>({receipts:{},recall:{},subject:'P',opened:{P:'P2',C:'C2'},stars:{},seeds:{},try3:{},first:{},draft:{},last:{},current:''});
+function read(){
+ try{
+ const data=JSON.parse(localStorage.getItem(KEY));
+ if(!data||!data.stars||!data.first||!data.draft)return blank();
+ const result=blank();result.subject=data.subject==='C'?'C':'P';
+ for(let k of ['P','C'])if(ARCS.some(a=>a.id===data.opened?.[k]&&a.id.startsWith(k)))result.opened[k]=data.opened[k];
+ for(let id of Object.keys(META))for(let f of ['stars','seeds','try3']){
+ let n=data[f]?.[id];if(Number.isInteger(n)&&n>=0&&(f!=='stars'||n<=3))result[f][id]=n}
+ if(Object.hasOwn(META,data.current))result.current=data.current;
+ for(const id of Object.keys(META)){
+  let r=data.recall?.[id];
+  if(result.stars[id]===3&&Number.isInteger(r?.due)&&[0,1,2,3].includes(r.n))result.recall[id]={due:r.due,n:r.n}
+ }
+ for(const {id,ids} of ARCS){
+ if(ids.some(k=>result.stars[k]!==3))continue;
+ for(const kind of ['first','draft','last']){
+ const obj=data[kind]?.[id];
+ if(!Array.isArray(obj?.picks)||obj.picks.length!==10||obj.picks.some(p=>![0,1,2].includes(p)&&!(kind==='draft'&&p===-1)))continue;
+ if(kind==='last'&&!result.first[id])continue;
+ result[kind][id]={picks:obj.picks.slice(),at:Number.isInteger(obj.at)&&obj.at>=0&&obj.at<10?obj.at:0};
+ }
+ if(result.first[id]&&data.receipts?.[id]===true)result.receipts[id]=true;
+ }
+ return result
+ }catch(_){return blank()}
+}
+const state=read();
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(_){document.querySelector('#notice').innerHTML='<div class="nocache">当前浏览器不能保存，关闭页面后本次进度会丢失。</div>'}}
+const count=id=>state.stars[id]||0;
+const sum=a=>a.ids.reduce((n,x)=>n+count(x),0);
+const full=a=>a.ids.every(x=>count(x)===3);
+const stars=n=>`<span class="spark" aria-label="${n} 颗星"><b>${'★'.repeat(n)}</b>${'☆'.repeat(3-n)}</span>`;
+const btn=(act,label,cls='main',disabled=false)=>`<button class="${cls}" data-act="${act}" ${disabled?'disabled':''}>${label}</button>`;
+const catArt=CATPIX.map((row,i)=>[...row].map((x,j)=>x==='.'?'':`<rect x="${j}" y="${i}" width="1" height="1" fill="${({K:'#0f2035',P:'#ef8797',W:'#fff8cb',T:'#41c9b0',Y:'#ffd454',S:'#364661',R:'#f36c4f'})[x]}"/>`).join('')).join('');
+const cat=`<svg viewBox="0 0 15 15" shape-rendering="crispEdges" aria-hidden="true">${catArt}</svg>`;
+const island=`<svg viewBox="0 0 204 178" aria-hidden="true"><defs><radialGradient id="halo"><stop stop-color="#72eac4" stop-opacity=".45"/><stop offset="1" stop-color="#58dfc3" stop-opacity="0"/></radialGradient></defs><circle cx="129" cy="79" r="89" fill="url(#halo)"/><circle cx="136" cy="65" r="47" fill="#ffe1a2"/><path d="M87 47H152M116 32H166M125 57H210" stroke="#ffefd0" stroke-width="4"/>
+ <g fill="#78d0c1"><path d="M42 73H62V68H91V74H103V78H42ZM163 77H172V70H194V66H210V82H163Z"/><path fill="#46667b" d="M23 124H39V99H55V123H64V91H78V104H100V133H154V88H173V103H183V75H206V159H15Z"/></g>
+ <path d="M46 102L42 115L50 115L47 126L61 109H54L60 102Z" fill="#ffc04f"/>
+ <path d="M145 122h21v-7h17v-7h19v11h-12v9h-20v9h-25Z" fill="#eb6747"/>
+ <g transform="translate(68 43) scale(5.8)" shape-rendering="crispEdges">${catArt}</g>
+ <path d="M30 144H204V178H13V164H30Z" fill="#102236"/><path d="M20 143H208" stroke="#74b7ac" stroke-width="5"/>
+ <g stroke="#cff9e8" stroke-width="3" stroke-linejoin="round"><path d="M161 105h18M165 105v13l-13 21v5h36v-5l-13-21v-13" fill="#214154"/><path d="M164 125l-8 16h28l-9-16Z" fill="#62e6bc" stroke="none"/></g>
+ <g fill="#ffcc58"><circle cx="169" cy="119" r="2"/><circle cx="181" cy="97" r="4"/><circle cx="170" cy="85" r="2"/><path d="M64 17h3v4h4v3h-4v4h-3v-4h-4v-3h4zM21 54h3v3h-3zM188 16h4v4h-4zM47 37h3v3h-3z"/></g>
+ <path d="M31 143v-15h40v15zm54 1v-11h16v11zm41 0v-11h16v11z" fill="#344660" stroke="#0f2035" stroke-width="3"/>
+ <path d="M53 152h46m15 0h16m34 0h32" stroke="#215069" stroke-width="4"/></svg>`;
+function frame(body,compact=true){
+ mast.innerHTML=`<button class="brand" data-act="home">${cat}忍猫行动</button><div class="line">${btn('shelf','红包册','pill')}${btn('plan','编排表','pill')}${btn('reports','战报','pill')}</div>`;
+ root.innerHTML=compact?`<section class="single column">${body}</section>`:body;
+ if(root.querySelector(".board"))mast.querySelector(".brand").outerHTML=`<a class="brand" href="./">${cat}‹ 全科首页</a>`;
+ window.scrollTo(0,0)
+}
+const intro=(a,b,s='')=>`<div class="intro">${btn('home','‹','back')}<div class="grow"><small>${a}</small><h1>${b}</h1></div>${s}</div>`;
+const rewards=()=>`<section class="box purse"><div class="line"><h3>拼豆红包</h3><span>集星拼封面 · 首卷定金额</span></div><div class="prizes">${[60,70,80,90,100].map(n=>`<div>${n} 分<b>${money(n)}元</b></div>`).join('')}</div><small>每阶段拼一张，满星开卷。首卷按最高达标档领一次，未满 60 分留作纪念。家长手动兑现。</small></section>`;
+function revise(id,missed=false){
+ const now=dayNumber(),rec=state.recall[id];
+ if(rec&&rec.due>now&&!missed)return;
+ const n=missed||!rec?0:Math.min(3,rec.n+1);
+ state.recall[id]={n,due:now+[1,3,7,14][n]}
+}
+function recallLink(){
+ const due=Object.keys(state.recall).filter(k=>count(k)===3&&state.recall[k].due<=dayNumber()).sort((a,b)=>state.recall[a].due-state.recall[b].due);
+ const k=due[0];
+ return k?btn('vary:'+k,'今日回想 · '+META[k][0]+'　'+due.length+' 关待练','outline'):''
+}
+const currentFirst=()=>state.current&&count(state.current)<3?state.current:'';
+function home(){
+ let sub=state.subject;
+ const n=Object.keys(META).reduce((s,k)=>s+count(k),0);
+ const draft=Object.keys(state.draft)[0],cont=currentFirst();
+ const quick=`<div class="shorts">${btn('level:p17','<small>物理 · 调电压　↗</small>雾城调光台','')+btn('level:c5','<small>化学 · 拼分子　↗</small>星砂守恒阵','')}</div>`;
+ const map=ARCS.filter(a=>a.id[0]===sub).map(a=>{
+  let show=state.opened[sub]===a.id;const n=sum(a),total=a.ids.length*3;
+  const label=state.draft[a.id]?'继续答卷':state.first[a.id]?'战报 · '+score(a.id,state.first[a.id])+' 分':full(a)?'开启试炼':'还差 '+(total-n)+' 星';
+  const first=a.ids[0],last=a.ids.at(-1);
+  return `<section class="stage ${sub==='C'?'chem':''}" id="s${a.id}"><button class="openStage" data-act="fold:${a.id}" aria-expanded="${show}"><span class="num">0${a.id.slice(1)}</span><div class="grow"><h2>${a.name}</h2><small>${sub==='P'?'第 '+first.slice(1)+'–'+last.slice(1)+' 章':'第 '+first.slice(1)+'–'+last.slice(1)+' 单元'} · ${a.story}</small></div><span>${n}/${total} ★<br><em>${show?'−':'＋'}</em></span></button>
+  ${show?`<div class="ins">${wrapCard(a)}${a.ids.map(k=>btn('level:'+k,`<span class="code">${k.slice(1).padStart(2,'0')}</span><div class="grow">${META[k][0]}<small>${META[k][1]}</small></div>${stars(count(k))}<b>›</b>`,'lesson')).join('')}
+  ${btn('test:'+a.id,`<span>终局 · ${a.name}</span><span>${label}</span>`,'gate',!full(a))}${full(a)?btn('chart:'+a.id,envelope(a).amount>0?(envelope(a).noted?'查看已兑现的红包':'查看我的红包'):'查看封面图纸','flat'):''}</div>`:''}</section>`
+ }).join('');
+ frame(`<div class="board"><div class="side"><section class="hero">${island}<span class="eyebrow" id="cacheState" data-lab="1">${offlineReady?"九年级 · 可离线玩":"九年级 · 人教版"}</span><h1>理化机关城</h1><p>21 座机关　9 场试炼</p><div class="stars"><b>★　${n} / 63</b></div></section>
+ ${rewards()}
+ ${draft?btn('test:'+draft,'续答 · '+part(draft).name):cont?btn('level:'+cont,'继续 · '+META[cont][0]):''}
+ ${recallLink()}${quick}</div><div class="column"><div class="tabs" id="tabs">${['P','C'].map(k=>btn('sub:'+k,subj(k)+' <small>'+(k==='P'?'10 关':'11 关')+'</small>',k===sub?'active':'')).join('')}</div>
+ <div class="section"><h2>${sub==='P'?'物理 · 机关卷':'化学 · 星砂卷'}</h2><p class="soft">按学校进度任选一章。先动手，再辨条件，最后独立换题。每颗新星点亮一块红包封面。</p></div>${map}
+ <p class="soft">所有活动均为屏幕模拟。真实实验请按学校安排，在老师指导下进行。进度保存在本机当前浏览器。</p></div></div>`,false);
+}
+let active=null;
+function openLevel(id,step,repeat=false){
+ if(!META[id])return;
+ let best=count(id);const m=META[id],a=part(id);
+ state.current=id;state.subject=a.id[0];state.opened[a.id[0]]=a.id;save();
+ if(step===undefined&&best===3){completeLevel(id);return}
+ if(step===undefined)step=best;
+ if(step>best||step>2)return;
+ const turn={id,step,repeat};active=turn;
+ const route=`<div class="bar">${['实验台','找条件','独立挑战'].map((name,i)=>`<div class="${step===i?'now':i<step?'past':''}">${i<step?'★':i+1} · ${name}</div>`).join('')}</div>`;
+ const topic=CHAPTERS[id].name;
+ frame(`${intro(subj(id)+' · '+a.name,m[0],stars(best))}<div class="box">${route}<div id="task"></div><div id="scratch"></div></div><div class="section"><b class="crumb">${topic}　/　${m[1]}</b><p class="soft">卡住先回看　${m[5]}</p></div>`);
+ const node=root.querySelector('#task');pad(root.querySelector('#scratch'),step===0?m[4]:'写一行依据，再做判断。');
+ if(step===0){
+  const done=msg=>{
+   if(active!==turn||!node.isConnected)return;
+   const why=typeof msg==='string'?msg:id==='p17'?'电阻不变时，电压增大，电流按相同比例增大。两次 U/I 应相同。':'两边都有 4 个氢原子和 2 个氧原子。2∶2∶1 是最简正整数比。';
+   rewardStep(turn,why)
+  };
+  (id==='p17'?mountPhysics:id==='c5'?mountChemistry:(r,cb,s)=>mountBench(r,id,cb,s))(node,done,state.seeds[id]||0)
+ }else{
+  const q=QUIZ[id][step===1?0:1+((state.try3[id]||0)%2)];
+  node.innerHTML=`<p class="instructions">${text(q.stem)}</p><div class="options">${options(q,-1,'answer')}</div><div id="feed" aria-live="polite"></div>${btn('grade','确认判断','main check',true)}`;
+  turn.q=q;turn.pick=-1;
+ }
+}
+function options(q,pick,act){return q.opts.map((o,i)=>`<button class="opt ${pick===i?'sel':''}" data-act="${act}:${i}" aria-pressed="${pick===i}"><i>${'ABC'[i]}</i><span>${text(o)}</span></button>`).join('')}
+function grade(){
+ const t=active;if(!t?.q||t.pick<0||t.marked)return;t.marked=true;
+ if(t.pick===t.q.key){rewardStep(t,t.q.why);return}
+ if(t.step===2){state.try3[t.id]=(state.try3[t.id]||0)+1;if(count(t.id)===3)revise(t.id,true)}
+ save();
+ root.querySelectorAll('.opt').forEach((b,i)=>{b.disabled=true;b.classList.toggle('fail',i===t.pick)});
+ root.querySelector('#feed').innerHTML=`<p class="caution"><b>这一次漏了什么？</b><br>${text(t.q.why)}</p>`;
+ root.querySelector('[data-act="grade"]').outerHTML=btn('repeat',t.step===2?'换一道再试':'重看条件再试','main check')
+}
+function rewardStep(t,why){
+ active=null;let id=t.id;const fresh=t.step+1>count(id);
+ state.stars[id]=Math.max(count(id),t.step+1);if(t.step===2)revise(id);save();
+ const extra=t.step===0&&id==='c5'?'<div class="eqn">2H₂O <span>通电</span> 2H₂↑ + O₂↑</div>':t.step===2?'<p class="soft">下次回想在 '+(state.recall[id].due-dayNumber())+' 天后，届时首页会有一题。</p>':'';
+ frame(`${intro(part(id).name,META[id][0],stars(count(id)))}<section class="box wonStep"><div class="verdict"><h2><span class="medal">★</span> ${fresh?['机关已启动','条件已锁定','第三颗星到手'][t.step]:'复练完成'}</h2><p class="correct">${text(why)}</p>${extra}<div id="scratch"></div></div>${wrapCard(part(id),'progress',fresh)}
+ ${btn(t.step===2?'complete:'+id:'next:'+id+':'+(t.step+1),['下一步 · 找条件','下一步 · 独立挑战','查看通关进度'][t.step])}
+ ${btn('home','返回地图','flat')}</section>`);
+ pad(root.querySelector('#scratch'),t.step===0?META[id][4]:'写下本题的关键条件和判断依据。')
+}
+function completeLevel(id){
+ let a=part(id),next=a.ids.find(k=>count(k)<3),m=META[id];
+ frame(`${intro(subj(id)+' · '+a.name,m[0],stars(count(id)))}<section class="box"><h2>${next?'这座机关已点亮':state.first[a.id]?'本阶段已完成':'封面拼好 · 终局已开启'}</h2><div class="correct">${m[3]}</div><div class="paperline">纸笔回想　${m[4]}</div>${wrapCard(a,'levelEnd')}
+ ${next?btn('level:'+next,'下一关 · '+META[next][0]):wrapAction(a)}
+ ${next?'':btn('chart:'+a.id,'查看封面图纸','flat')}<div class="buttons">${btn('replay:'+id,'重练实验','outline')+btn('vary:'+id,'换题练习','outline')}</div>${btn('home','返回地图','flat')}</section>`)
+}
+function pad(el,hint){
+ el.innerHTML=`<details class="scribble"><summary>✎　随手写一行　·　选做</summary><p class="soft">${hint}</p><canvas class="sheet" width="1200" height="432" aria-label="草稿区"></canvas><div class="line"><small>临时草稿，离开即清除，不计分。</small><button type="button">擦除</button></div></details>`;
+ const cv=el.querySelector('canvas'),c=cv.getContext('2d');c.lineCap='round';c.lineJoin='round';c.strokeStyle='#12324c';let writing=false;
+ function pt(e){let r=cv.getBoundingClientRect();return [(e.clientX-r.left)*cv.width/r.width,(e.clientY-r.top)*cv.height/r.height]}
+ cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);writing=true;c.lineWidth=2*cv.width/cv.clientWidth;c.beginPath();c.moveTo(...pt(e))};
+ cv.onpointermove=e=>{if(writing){c.lineTo(...pt(e));c.stroke()}};
+ cv.onpointerup=cv.onpointercancel=cv.onlostpointercapture=()=>writing=false;
+ el.querySelector('button').onclick=()=>c.clearRect(0,0,cv.width,cv.height)
+}
+function score(id,sheet){return TEST[id].reduce((n,q,i)=>n+10*(q.key===sheet.picks[i]),0)}
+function openTest(id){
+ let a=part(id);
+ if(!a||!full(a))return;
+ state.subject=id[0];state.opened[id[0]]=id;
+ if(state.draft[id])return exam(id);
+ if(state.first[id])return report(id);
+ frame(`${intro(subj(id)+' · 全三星',a.name+'试炼')+wrapCard(a,'beforeExam')+rewards()}<div class="box"><h2>这次要完成的任务</h2><p class="note">${a.goal}</p>
+ <p class="paperline">原创阶段卷 · 10 道单选题，每题 10 分。交卷前可修改、可暂停，交卷后显示讲解。首次交卷决定这张拼豆红包的金额。</p><div class="buttons">${btn('start:'+id,'启封试卷')}</div></div>`)
+}
+function exam(id,check=false){
+ const d=state.draft[id],a=part(id);
+ if(!d||!full(a))return;
+ let n=d.picks.filter(k=>k!==-1).length,q=TEST[id][d.at],retry=!!state.first[id];
+ active={exam:id,check,at:d.at};
+ const grid=`<div class="examGrid">${d.picks.map((v,i)=>btn('jump:'+i,(i+1)+'　'+('ABC'[v]||'·'),(v!==-1?'picked ':'')+(!check&&i===d.at?'on':''))).join('')}</div>`;
+ const body=check?`<h2>${n===10?'最后核对一次':'还有 '+(10-n)+' 题未答'}</h2><p class="soft">点击题号回改。${retry?'本次为重练，红包档位不变。':'交卷后按本次成绩确定「'+PRIMES[id][0]+'」红包的金额。'}</p>${grid}
+ ${n<10?btn('jump:'+d.picks.indexOf(-1),'回到未答题'):btn('finish',retry?'提交重练':'确认交卷 · 揭晓红包')+btn('jump:'+d.at,'返回检查','flat')}`:
+ `<div class="line"><b>第 ${d.at+1} 题 / 10</b><button data-act="review">核对答题卡 ›</button></div><p class="instructions" style="margin-top:12px">${text(q.stem)}</p>${options(q,d.picks[d.at],'choose')}
+ <div class="buttons">${btn('jump:'+(d.at-1),'上一题','outline',d.at===0)+btn(d.at===9?'review':'jump:'+(d.at+1),d.at===9?'检查答卷':'下一题')}</div><div id="scratch"></div>${grid}`;
+ frame(`${intro('原创阶段卷 · '+(retry?'重练不计奖':'首次挑战'),a.name,'已答 '+n+' / 10')}<div class="box">${body}</div>${btn('home','保存进度，稍后再做','flat')}`);
+ if(!check)pad(root.querySelector('#scratch'),'把条件、单位或推理依据写下来。')
+}
+function report(id,recent=false){
+ const a=part(id),first=state.first[id];if(!first)return home();
+ const s=recent&&state.last[id]||first;const n=score(id,s),firstMark=score(id,first);
+ const items=TEST[id].map((q,i)=>({q,i,right:q.key===s.picks[i]})).sort((a,b)=>Number(a.right)-Number(b.right));
+ const missed=[...new Set(items.filter(x=>!x.right).map(x=>x.q.id))];
+ const details=items.map(({q,i,right})=>`<details class="review" ${right?'':'open'}><summary class="${right?'success':'warn'}">${right?'✓':'×'}　第 ${i+1} 题 · ${META[q.id][0]}</summary><p>${text(q.stem)}</p><p>你的答案　${text(q.opts[s.picks[i]])}</p>${right?'':'<p><b>参考答案　'+text(q.opts[q.key])+'</b></p>'}<p class="correct">${text(q.why)}</p></details>`).join('');
+ frame(`${intro(subj(id)+' · 阶段战报',a.name)}<div class="box result finalCard"><div class="line"><h1>${n} 分</h1><b class="stepCash">${recent?'重练 · 金额不变':'终局首卷'}</b></div>
+ ${wrapCard(a,'resultCover')}
+ ${money(firstMark)?btn('receipt:'+id,envelope(a).noted?'查看兑现记录':'出示拼豆红包','main'):''}
+ ${btn('chart:'+id,'查看「'+PRIMES[id][0]+'」封面图纸','flat')}
+ ${state.last[id]?btn('score:'+id+':'+(recent?'first':'last'),recent?'查看首次答卷':'查看最近重练','flat'):''}</div>
+ <div class="box"><h2>${missed.length?'回到丢分的机关':'全对 · 已点亮这片街区'}</h2>${missed.map(k=>btn('replay:'+k,META[k][0]+' · '+META[k][1]+' ›','rowgrade')).join('')}
+ <div class="divider"></div>${details}<div class="buttons">${btn('retry:'+id,'重练这张卷 · 不计奖','outline')}</div></div>`)
+}
+function reports(){
+ frame(`${intro('九年级 · 本机记录','试炼战报')+rewards()}<div class="box"><p class="soft">每张红包只看首卷。重练保留最近一次成绩。兑现标记仅在当前浏览器有效。</p>
+ ${ARCS.map(a=>{const r=envelope(a);return btn(r.status==='working'?'district:'+a.id:state.first[a.id]?'score:'+a.id+':first':'test:'+a.id,`<span>${subj(a.id)} · ${a.name}<small>${r.name}红包</small></span><span>${state.first[a.id]?r.mark+' 分 · '+(r.amount?r.amount+' 元'+(r.noted?'（已兑现）':''):'纪念封面'):state.draft[a.id]?'待续答':full(a)?'已解锁':r.earned+' / '+r.total+' ★'}</span>`,'rowgrade')}).join('')}</div>`)
+}
+function plan(){
+ const block=(a)=>`<div class="outlineHead"><span class="eyebrow">${subj(a.id)} · 阶段 ${a.id.slice(1)}</span>　<b>${a.name}</b><p class="soft">终局目标　${a.goal}</p></div><div class="gridInfo">${a.ids.map(id=>{
+ let m=META[id],b=CHAPTERS[id];
+ return `<article class="box mapItem"><div class="line"><span class="stamp">${b.book}</span>${stars(count(id))}</div><h2 style="margin:7px 0">${m[0]} · ${m[1]}</h2><b>${b.name}</b><ul>${b.items.map(t=>'<li>'+t+'</li>').join('')}</ul>
+ <p><b>操作　</b>${m[2]}</p><p><b>审题　</b>${m[3]}</p><p><b>纸笔　</b>${m[4]}</p><div class="soft">回补　${m[5]}<br>可对照　${m[6]}</div>
+ <div class="buttons noPrint">${btn('level:'+id,'进入本关','main')}</div></article>`
+ }).join('')}</div>`;
+ frame(`<div class="box"><div class="line"><h1>九年级理化 · 编排表</h1>${btn('home','回到地图','pill')}</div>
+ <p class="note">可从任意章节起步。每关先做一个模型任务，再读条件、做变式。答错可重练。每阶段全三星后开启 10 题原创卷，适合检查当前所练内容，不能据此推算中考分数。</p>
+ <p class="note">建议每次只开一关。先猜结果，再动手，最后手写一行依据。拿到三星后，首页会在到期时提醒回想。每次答对后，间隔依次为 1、3、7、14 天，答错后次日再练。每颗新星点亮一块拼豆红包封面。拼完整后开启终局，首卷按最高达标档向家长领一次。无需拼实物。化学绪论并入第一关，先区分观察与解释。</p>
+ <details><summary>教材范围和来源</summary><p class="note">按国家平台人教版 2022 年版课标修订教材的目录编排。括号内的数字为本地试读张数与平台标注总页数。列出的课题供查漏，每关只选取其中一项重点做模型。广州卷仅作关联提示，部分来自题面预览，并未照搬原题。</p>
+ ${SOURCES.map(b=>`<p><a href="${b.url}" target="_blank" rel="noreferrer noopener">${b.title}（${b.localPages}/${b.totalPages}）↗</a></p>`).join('')}</details>
+ <div class="buttons noPrint">${btn('scroll:pp','物理','outline')+btn('scroll:cc','化学','outline')+btn('print','打印','outline')}</div></div>
+ <h2 class="outlineHead" id="pp">物理 · 全一册</h2>${ARCS.slice(0,4).map(block).join('')}<h2 class="outlineHead" id="cc">化学 · 上下册</h2>${ARCS.slice(4).map(block).join('')}`,false)
+}
+document.addEventListener('click',e=>{
+ let el=e.target.closest('button[data-act]');if(!el||el.disabled||!el.isConnected)return;
+ const [act,k,z]=el.dataset.act.split(':');let t=active;
+ if(act==='home'){active=null;home();return}
+ if(act==='receipt'||act==='confirmReceipt'){active=null;receipt(k,act==='confirmReceipt');return}
+ if(act==='record'){active=null;noteReceipt(k,z==='yes');return}
+ if(act==='shelf'){active=null;shelf();return}
+ if(act==='chart'){active=null;diagram(k);return}
+ if(act==='district'){
+  active=null;state.subject=k[0];state.opened[k[0]]=k;save();home();
+  document.querySelector('#s'+k).scrollIntoView({block:'nearest'});return
+ }
+ if(act==='plan'){active=null;plan();return}
+ if(act==='reports'){active=null;reports();return}
+ if(act==='print')return window.print();
+ if(act==='scroll')return document.getElementById(k).scrollIntoView();
+ if(act==='sub'||act==='fold'){
+ const y=window.scrollY;state.subject=k[0];
+ if(act==='fold')state.opened[k[0]]=state.opened[k[0]]===k?'':k;
+ save();home();
+ if(act==='fold'&&state.opened[k[0]])document.querySelector('#s'+k).scrollIntoView({block:'nearest'});
+ else window.scrollTo(0,y);return
+ }
+ if(act==='level')return openLevel(k);
+ if(act==='next')return openLevel(k,+z);
+ if(act==='replay'){state.seeds[k]=(state.seeds[k]||0)+1;return openLevel(k,0,true)}
+ if(act==='vary'){state.try3[k]=(state.try3[k]||0)+1;return openLevel(k,2,true)}
+ if(act==='complete')return completeLevel(k);
+ if(act==='repeat'&&t?.marked)return openLevel(t.id,t.step);
+ if(act==='answer'&&t?.q&&!t.marked){
+  t.pick=+k;root.querySelectorAll('.opt').forEach((b,i)=>{b.setAttribute('aria-pressed',i===t.pick);b.classList.toggle('sel',i===t.pick)});root.querySelector('[data-act="grade"]').disabled=false;return
+ }
+ if(act==='grade')return grade();
+ if(act==='test')return openTest(k);
+ if(act==='score')return report(k,z==='last');
+ if(['start','retry'].includes(act)&&full(part(k))){
+  if(state.first[k]&&act==='start')return report(k);
+  state.draft[k]??={picks:Array(10).fill(-1),at:0};save();return exam(k)
+ }
+ if(!t?.exam||!state.draft[t.exam])return;
+ const id=t.exam,s=state.draft[id];
+ if(act==='review')return exam(id,true);
+ if(act==='jump'&&+k>=0&&+k<10){s.at=+k;save();return exam(id)}
+ if(act==='choose'&&!t.check&&s.at===t.at){
+  s.picks[s.at]=+k;save();
+  root.querySelectorAll('.opt').forEach((b,i)=>{b.setAttribute('aria-pressed',i===+k);b.classList.toggle('sel',i===+k)});
+  let b=root.querySelector('.examGrid .on');b.classList.add('picked');b.textContent=(s.at+1)+'　'+'ABC'[+k];
+  root.querySelector('.intro').lastChild.textContent='已答 '+s.picks.filter(v=>v!==-1).length+' / 10';return
+ }
+ if(act==='finish'&&t.check&&s.picks.every(v=>[0,1,2].includes(v))&&full(part(id))){
+  const again=!!state.first[id];state[again?'last':'first'][id]=s;TEST[id].forEach((q,i)=>{if(q.key!==s.picks[i])revise(q.id,true)});delete state.draft[id];active=null;save();return report(id,again)
+ }
+});
+save();
+
+let offlineReady = false;
+if ('serviceWorker' in navigator && window.isSecureContext) {
+  const scope = new URL('./', location.href).href;
+  async function checkCache() {
+    const registration = await navigator.serviceWorker.ready;
+    if (registration.scope !== scope || !registration.active) return;
+    const cacheName = 'neko-beads:' + scope + ':f6851860c1194af5';
+    const ready = !!(await caches.match(scope, {cacheName})) &&
+                  !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
+    offlineReady = ready;
+    const line = document.getElementById('offlineReady');
+    if (line) line.hidden = !ready;
+    const indicator = document.getElementById('cacheState');
+    if (indicator) indicator.textContent = ready ? (indicator.dataset.lab?'九年级 · 可离线玩':'八年级 · 可离线玩') : (indicator.dataset.lab?'九年级 · 人教版':'八年级 · 全科');
+  }
+  const refreshCache = () => checkCache().catch(() => {});
+  navigator.serviceWorker.addEventListener('controllerchange', refreshCache);
+  window.addEventListener('pageshow', refreshCache);
+  navigator.serviceWorker.register('./sw.js', {scope:'./', updateViaCache:'none'})
+    .then(refreshCache).catch(() => {});
+}
+const entry=location.hash.slice(1);
+if(entry==='plan')plan();else if(Object.hasOwn(META,entry))openLevel(entry);else home();
+
+</script></body></html>

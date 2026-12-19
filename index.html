@@ -722,8 +722,16 @@ nav button{padding:0 12px}
 
 </style>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:93f988e458b0284b -->
-</head>
+<!-- neko-shell:f6851860c1194af5 -->
+<style>
+.hub .labDoor{grid-column:1/-1;display:flex;align-items:center;gap:12px;min-height:72px;padding:10px 16px;background:linear-gradient(115deg,#d6faef,#b4f2dd);border:var(--edge);border-radius:16px;box-shadow:0 3px var(--ink);color:var(--ink);text-decoration:none}
+.labDoor strong,.labDoor small{display:block}.labDoor small{margin-top:2px;color:#255854;line-height:1.4;font-size:13px}
+.labDoor span{flex:1}.labDoor b{color:#fffef2;background:#163c47;padding:6px 12px;border-radius:10px;font-size:15px;white-space:nowrap}
+.labDoor:hover{background:#a4f1d6}.labDoor:active{transform:translateY(2px);box-shadow:none}
+@media(min-width:801px){.hub .labDoor{grid-row:2}}
+@media(max-width:800px){.hub .labDoor{padding:9px 10px;min-height:64px;gap:8px}.labDoor strong{font-size:16px}.labDoor small{font-size:12px}.labDoor b{padding:6px 9px;font-size:13px}}
+@media(max-width:365px){.labDoor svg{display:none}}
+</style></head>
 <body>
 <div id="app"></div>
 <div id="toast" role="status"></div>
@@ -2260,6 +2268,15 @@ function home(){
       <div class="heroText"><div class="badge"><i></i><span id="cacheState" aria-live="polite">${offlineReady?"八年级 · 可离线玩":"八年级 · 全科"}</span></div>
       <h1>忍猫行动</h1>${btn('go:marks',icon('stats',16)+'目标 95 · 看卷面','glass')}</div><i class="flare"></i></section>
     ${payoutBanner()}
+    <a class="labDoor" href="./science.html">
+  <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true">
+    <rect x="1" y="1" width="40" height="40" rx="11" fill="#173043"/>
+    <path d="M14 8h14m-11 0v9L9 30v3h24v-3l-8-13V8" stroke="#fffde7" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+    <path d="M16 23h10l4 8H12z" fill="#79edc7"/>
+    <g fill="#ffca4c"><circle cx="22" cy="19" r="1.9"/><path d="M32 11h3v3h3v2h-3v3h-3v-3h-3v-2h3Z"/></g>
+  </svg>
+  <span><strong>九年级 · 理化机关城</strong><small>物理 10 关　化学 11 关　集星拼红包</small></span>
+  <b>进入 ›</b></a>
     <section class="panel launch mission"><div class="row"><h2>${title}</h2><span class="muted">${icon('star',16)}${total} / 48 星</span></div>
       <div class="trName"><small>${ex>=0?'两关已满星':all?'首卷已结算':'第 '+(next%2+1)+' 关 · '+lesson.subject+' '+stageStars(c)+' / 6 星'}</small><strong>${label}</strong></div>
       <div class="guide">${guide}</div>
@@ -3636,13 +3653,14 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':93f988e458b0284b';
-    const ready = !!(await caches.match(scope, {cacheName}));
+    const cacheName = 'neko-beads:' + scope + ':f6851860c1194af5';
+    const ready = !!(await caches.match(scope, {cacheName})) &&
+                  !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
     const line = document.getElementById('offlineReady');
     if (line) line.hidden = !ready;
     const indicator = document.getElementById('cacheState');
-    if (indicator) indicator.textContent = ready ? '八年级 · 可离线玩' : '八年级 · 全科';
+    if (indicator) indicator.textContent = ready ? (indicator.dataset.lab?'九年级 · 可离线玩':'八年级 · 可离线玩') : (indicator.dataset.lab?'九年级 · 人教版':'八年级 · 全科');
   }
   const refreshCache = () => checkCache().catch(() => {});
   navigator.serviceWorker.addEventListener('controllerchange', refreshCache);
