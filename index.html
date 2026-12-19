@@ -416,6 +416,65 @@ article:not(.card) .actions{padding:16px 0 0}
   .question .evidence p,.question .option>span{font-size:17px}
 }
 
+/* 阅读线路和整篇模拟 */
+.readerIntro.rdLaunch{width:100%;text-align:left;justify-content:flex-start}
+.rdLaunch .grow{flex:1;min-width:0}
+.rdLaunch strong{overflow-wrap:anywhere}
+.rdBand{margin:27px 0}
+.rdBand h2{font-size:19px;display:flex;align-items:center;gap:10px}
+.rdBand h2 i{display:inline-block;letter-spacing:0;background:var(--gold);border:2px solid var(--ink);border-radius:9px;padding:3px 7px;font:bold 14px/1.3 monospace}
+.rdBand:nth-of-type(2) h2 i{background:#a6ebdc}
+.rdBand:nth-of-type(3) h2 i{background:#cfc4ff}
+.rdBand>.row>b{font-size:14px;white-space:nowrap}
+.rdBand>small{margin:6px 0 0;font-size:14px;color:#564e65}
+.rdBand .stories{margin:13px 0 0;gap:13px}
+.rdBand .story{min-width:0}
+.rdBand .story b{white-space:nowrap}
+.rdBand .story small{font-weight:500}
+.rdBand .story .rdSkill{color:#574283;font-weight:750}
+.rdBand .story .grow{min-width:0;overflow-wrap:anywhere}
+.rdBand .story strong{line-height:1.3}
+.rdBand .story small+.rdSkill{margin-top:1px}
+.rdPassage[lang]{font:19px/1.78 'Segoe UI',Arial,sans-serif;overflow-wrap:anywhere}
+.rdPassage p{margin:12px 0 17px}
+.rdPara{font-weight:800;color:#58418c;font-size:14px;border-bottom:1px solid #ddd1ff;padding:10px 0 7px}
+.rdPassage p>b{display:inline-block;min-width:24px;text-align:center;color:#574091;background:#eee9ff;border-radius:7px;font:700 14px/24px Arial,sans-serif;margin-right:3px;vertical-align:2px}
+.question .rdChoice{width:100%;text-align:left;font-weight:500}
+.rdChoice b.pick{display:grid;place-items:center}
+.question .option.marked{background:#fff3c9;border-color:#332e46}
+.question .marked .pick{background:#ffda73}
+.rdTools{display:flex;align-items:center;gap:12px}
+.rdTools .link{min-height:44px;padding:0 5px;font-size:14px;color:#544188}
+.rdTools .link:first-child:before{content:"/ /";font-weight:900;margin-right:4px;letter-spacing:-.06em;color:#7053ae}
+.prose .line{scroll-margin-top:calc(142px + env(safe-area-inset-top))}
+.rdChunk{box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:5px;padding-block:.12em}
+.rdChunk.c0{background:#ebe5ff}
+.rdChunk.c1{background:#d9f5ef}
+.rdChunk.c2{background:#ffefc4}
+.rdSlash{font-weight:800;font-style:normal;color:#6f5a91}
+.rdMap{background:#f4f1ff;padding:12px 14px;margin:2px 0 9px;border-radius:13px;font-size:15px;line-height:1.6}
+.rdMap details{margin-top:6px;border-top:1px dashed #c9bfeb}
+.rdMap summary{font-size:14px;color:#513a91;min-height:44px;padding:8px 0;cursor:pointer}
+.rdMap b[lang]{display:block;overflow-wrap:anywhere;font:650 18px/1.55 'Segoe UI',Arial,sans-serif;padding:0 0 7px}
+#lex>.big{margin-top:16px}
+#lex>.link{width:100%;min-height:44px;margin-top:8px}
+.rdCompare{margin-bottom:22px;padding-block:8px}
+.rdCompare>summary{min-height:48px;font-size:16px}
+.rdContinue{margin:0 0 20px}
+.question>p.rdMiss{padding:6px 12px;border-left:3px solid #edb153;overflow-wrap:anywhere}
+@media(max-width:365px){
+  .rdBand h2{font-size:17px;gap:7px}
+  .rdBand .story b{font-size:13px}
+  .rdBand .story strong{font-size:15px}
+  .rdBand .story .pixel{width:35px}
+  .rdBand .story{padding:12px 7px}
+  .rdBand .story .rdSkill{font-size:12px}
+  .rdMap{padding:9px 10px}
+  .rdPassage[lang]{font-size:18px}
+  .rdCompare.panel{padding-inline:12px}
+  #lex strong[lang]{overflow-wrap:anywhere}
+}
+
 nav{grid-template-columns:repeat(5,1fr)}
 .cutDemo{display:block;width:100%;max-width:340px;margin:10px auto;background:#fff9ec;color:var(--ink);border-radius:12px}
 .patchCard .gainLine{font-weight:800;color:#145b4e}
@@ -935,7 +994,7 @@ main{padding:0!important;width:100%;margin:0}
 #root .shelf small{overflow-wrap:anywhere}
 </style><div id="notice"></div><header class="mast" id="mast" hidden></header><main id="root"></main></template>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:77e7a3a9ea2bfaa0 -->
+<!-- neko-shell:4ac71a0a071962f9 -->
 </head>
 <body>
 <div id="app"></div>
@@ -1602,24 +1661,856 @@ const R3 = {
   }
 };
 
-const STORIES=[R1,R2,R3];
-const ABC=['A','B','C'];
+// 原创篇章。竖线是意群边界，整句和拆句共用同一份英文。
+const LONG_READS = (() => {
+  const common = {
+    ...R1.gloss, ...R2.gloss, ...R3.gloss,
+    a:'一（个、只、张等）', an:'一（个、种等）', one:'一；代替前面出现过的事物', two:'二，两个',
+    at:'在（某时或某地）', to:'到，给；也可接动词原形，refer to 表示指代',
+    of:'……的；……之中', on:'在……上面；在某一天', for:'为，给；持续（多长时间）',
+    in:'在……里；用……方式', from:'从，来自', by:'在……旁边；由；通过', with:'和；带着；用',
+    or:'或者', not:'不，没有', when:'当……时；什么时候', who:'谁；也用来引出对人的说明',
+    that:'那，那个；也可引出从句', but:'但是', although:'虽然，尽管', if:'如果；是否',
+    which:'哪一个；也用来补充说明事物', why:'为什么', how:'怎样；how many 表示多少',
+    they:'他（她、它）们', them:'他（她、它）们（作宾语）', their:'他（她、它）们的',
+    we:'我们', us:'我们（作宾语）', you:'你，你们', your:'你的，你们的', me:'我（作宾语）',
+    it:'它；也可作形式主语', had:'有；也可与过去分词连用，表示过去某时之前已发生',
+    have:'有；也可与过去分词连用，表示已发生', did:'做了；也用于过去时疑问句',
+    was:'是，在（过去式）；也可与其他动词形式连用', were:'是，在（过去式）；也可与其他动词形式连用',
+    will:'将会', would:'会，将会；也可表示设想', could:'能够，可以（can 的过去式）',
+    morning:'早晨，上午', time:'时间；次', asked:'问；请，要求（ask 的过去式）', back:'回，回来',
+    as:'像……一样；当……时', than:'比', just:'就，恰好；仅仅', paper:'纸，纸制的',
+    put:'放；put on 表示戴上', green:'绿色的', other:'另一个，其他的', take:'拿，取；take a photo 表示拍照',
+    first:'第一，起初', second:'第二', new:'新的', next:'下一个的；next to 表示紧挨着',
+    more:'更多（的）', some:'一些，有些', no:'没有，无', each:'每个，各自', making:'制作（make 的现在分词）',
+    make:'做，制作；使得', show:'展示，显示', before:'在……之前', after:'在……之后'
+  };
+  function passage(id, title, skill, rows, qs, local) {
+    const scans = {};
+    const lines = rows.map(([en, zh, core, hint], i) => {
+      const parts = en.split('|');
+      if (core) scans[i+1] = {parts, core, hint};
+      return [parts.join(' '), zh];
+    });
+    // 只保留本篇可点查的词，便于校验旧存档和收藏。
+    const dict = {...common, ...local};
+    const text = [...lines.map(l => l[0]), ...qs.flatMap(q => [q.ask, ...q.opts])].join(' ');
+    const gloss = Object.fromEntries([...new Set(text.toLowerCase().match(/[a-z]+/g))].map(w => [w, dict[w]]));
+    return {id, title, skill, lines, qs, gloss, scans};
+  }
+  return [
+    passage('r4', '第二顶帽子', '转折与动作', [
+      ['At the school fair, I took photos of children beside a big paper dinosaur.', '校园游园会上，我给站在一只纸做的大恐龙旁的孩子们拍照。'],
+      ['I was also the artist who had made the dinosaur.', '那只恐龙也是我做的。'],
+      ['Just before lunch,|a boy whose photo I had taken that morning|came back|with two little green hats in his hands.',
+       '快到午饭时间了，一个已经拍过照的男孩又回来了，手里拿着两顶绿色的小帽子。',
+       'A boy came back.', '先找出男孩这次做了什么。whose photo 指男孩的照片，交代的是他之前的经历。'],
+      ['Although I asked him to stand beside the dinosaur|as he had done that morning,|he stood beside me instead.',
+       '虽然我请他像上午那样站在恐龙旁边，他却站在了我身旁。',
+       'He stood beside me instead.', 'Although 引出我的请求，逗号后才是男孩实际做的事。'],
+      ['He put one hat on the head of the dinosaur.', '他把一顶帽子戴在恐龙头上。'],
+      ['When I reached for the other hat,|he asked me|to put it on|and stand next to my big paper friend.',
+       '我伸手去拿另一顶帽子时，他请我戴上它，站到我的纸恐龙朋友身旁。',
+       'He asked me to put it on and stand next to my friend.', '先找到 asked me。后面的 put 和 stand 是同一个人要做的两件事。'],
+      ['“Who will take the photo?” I asked.', '“谁来拍照呢？”我问。'],
+      ['He smiled and held up his phone.', '他笑着举起了手机。'],
+      ['“Of all the photos you have taken today,|how many show the artist|who spent a whole month making this dinosaur?”',
+       '“你今天拍了这么多张照片，有几张拍到了花整整一个月做这只恐龙的那位艺术家呢？”',
+       'How many show the artist?', '先把开头的范围放一边。how many 省去了 photos，who 后面说明这位艺术家是谁。'],
+      ['For once, I had no answer.', '这回，我难得答不上来了。']
+    ], [
+      {kind:'细节', ask:'Where did the boy stand when he first came back before lunch?',
+       opts:['Beside the dinosaur.', 'Beside the artist.', 'Behind the children.'], key:1, lines:[2,3,4],
+       why:'要找的是他回来时实际站的位置。恐龙旁是我请他去的地方，instead 表示他却站在了我身边。第 2 句说明我就是制作者。'},
+      {kind:'指代', ask:'What does “it” in line 6 refer to?',
+       opts:['The hat the boy was still holding.', 'The hat on the head of the dinosaur.', 'The phone that the boy held up.'], key:0, lines:[3,5,6],
+       why:'他拿了两顶帽子，one 已经给了恐龙。将 the other hat 代入 put it on，戴上的是剩下的那一顶。'},
+      {kind:'推断', ask:'Why did the boy most likely bring two hats?',
+       opts:['To take another photo of himself in a new hat.', 'To let the next two children wear them together.', 'To photograph the artist and the dinosaur in matching hats.'], key:2, lines:[2,5,6,8,9],
+       why:'他给恐龙戴一顶，又请制作者戴另一顶，最后自己举起手机。把这些动作和他问的“有几张拍到了制作者”连起来，就能看出他想让制作者也入镜。'}
+    ], {
+      took:'拍了（take 的过去式，took photos 意为拍照）', photos:'照片（复数）', photo:'照片',
+      children:'孩子们', also:'也', artist:'艺术家，创作者', made:'做了，制作了（make 的过去分词）',
+      boy:'男孩', whose:'……的（whose photo 指该人的照片）', taken:'拍摄（take 的过去分词）',
+      came:'来了（come 的过去式，came back 表示回来）', hats:'帽子（复数）', hat:'帽子',
+      hands:'手（复数）', hand:'手', him:'他（作宾语）', stand:'站立', done:'做（do 的过去分词）',
+      stood:'站（stand 的过去式）', instead:'反而，却', reached:'伸手（reached for 表示伸手去拿）',
+      friend:'朋友', smiled:'笑了，微笑了', held:'拿着；held up 表示举起', up:'向上（held up 表示举起）',
+      today:'今天', spent:'花费了（时间）', month:'月，一个月', once:'一次；for once 表示难得一次',
+      answer:'回答，答案', behind:'在……后面', still:'仍然，还', bring:'带来', himself:'他自己',
+      let:'让', wear:'戴，穿', together:'一起', photograph:'给……拍照（动词）', holding:'拿着', matching:'相配的，同款的', another:'再一张，另一个'
+    }),
+    passage('r5', '给下一位读者', '条件与例外', [
+      ['Welcome to our first book exchange in the school library!', '欢迎来学校图书馆参加我们的第一场换书活动！'],
+      ['This Friday, you can go home with a book you have never seen before.', '这周五，你可以带一本以前从没见过的书回家。'],
+      ['If you want to join us,|bring a book that you no longer need|to the desk by the library door|before Thursday afternoon.',
+       '如果你想参加，请在周四下午之前把一本你不再需要的书送到图书馆门边的桌子上。',
+       'Bring a book to the desk.', '先找出要带什么、送到哪儿。that 说明书的要求，before 给出截止时间。'],
+      ['We can accept any storybook except one with missing pages.', '我们接收各种故事书，但缺页的除外。'],
+      ['Instead of writing the title of your book on the green card|that we give you,|write a message to the next reader.',
+       '我们会给你一张绿卡。请在上面给下一位读者写一段话，不要写书名。',
+       'Write a message to the next reader.', '读完 Instead of 后继续找命令句。比较 writing 和 write，看清哪件事才要做。'],
+      ['What did the story make you wonder about?', '这个故事让你对什么产生了好奇？'],
+      ['Slip the card under the string around the book|after we cover the book with brown paper,|so that everyone can read it.',
+       '等我们用牛皮纸包好书后，把卡片塞到捆书的绳子下面，好让大家都能读到卡片。',
+       'Slip the card under the string.', 'after 交代先后顺序，so that 说明这样放的目的。想想哪样东西露在外面。'],
+      ['On Friday, students who have brought a book|can choose one from the table|during lunch|or for half an hour after school.',
+       '周五，交过书的同学可以在午饭时间或放学后的半小时内，从桌上挑一本书。',
+       'Students can choose one.', 'who 限定哪些学生可以挑书。or 连接的是两个可选时段。'],
+      ['Please leave the paper on until you get home.', '请到家后再把包书纸拆开。'],
+      ['Would you pick a card that asks, “How can a little cat bring a whole town together?”', '你会选一张写着“小猫怎么能让全镇人团结起来？”的卡片吗？'],
+      ['If a message makes you want to know more, perhaps you have found your next book!', '如果一段留言让你想知道更多，你也许就找到了下一本想读的书！']
+    ], [
+      {kind:'细节', ask:'Lin brings a storybook with all its pages on Wednesday but has a club meeting during lunch on Friday. What can she do?',
+       opts:['Choose a book before lunch on Friday.', 'Choose a book after school on Thursday.', 'Choose a book ten minutes after school on Friday.'], key:2, lines:[3,4,8],
+       why:'周三交的书没有缺页，符合参加条件。午饭时有事，还可以选 or 后的时段。周五放学后十分钟在半小时之内。'},
+      {kind:'指代', ask:'What does “it” in line 7 refer to?',
+       opts:['The book under the paper.', 'The card with the message.', 'The paper around the book.'], key:1, lines:[5,7,9],
+       why:'把 after 这段暂时拿开，连读 Slip the card ... so that everyone can read it。书被包住且要回家才拆，能读到的留言写在外面的卡片上。'},
+      {kind:'推断', ask:'Why are students asked to keep the title out of the message and the paper on the book?',
+       opts:['So that the message can help them choose a story.', 'So that they can write a new title at home.', 'So that the library can give out new cards later.'], key:0, lines:[5,6,9,10,11],
+       why:'一边藏起书名，一边用问题引人好奇，最后还说留言可能帮你找到下一本书。这些安排是在鼓励大家根据留言挑故事。'}
+    ], {
+      welcome:'欢迎', exchange:'交换（book exchange 指换书活动）', book:'书', friday:'星期五',
+      go:'去；go home 意为回家', home:'家，回家', never:'从不，未曾', seen:'见过（see 的过去分词）',
+      want:'想要', join:'参加，加入', bring:'带来', longer:'更久；no longer 表示不再',
+      desk:'桌子，服务台', thursday:'星期四', afternoon:'下午', accept:'接收，接受', any:'任何',
+      storybook:'故事书', except:'除……之外', one:'一本（代替前面说的书）', missing:'缺失的', pages:'书页（复数）',
+      instead:'instead of 表示代替，而非', writing:'写，书写', title:'书名，标题', card:'卡片',
+      give:'交给，给', write:'写', message:'留言，消息', reader:'读者', story:'故事', wonder:'想知道，感到好奇',
+      slip:'轻轻塞入', string:'绳子，细绳', around:'围绕，绕着', cover:'包住，遮住', brown:'棕色的',
+      so:'所以；so that 表示为了，好让', everyone:'每个人，大家', read:'阅读，读', brought:'带来（bring 的过去分词）',
+      choose:'选择', during:'在……期间', half:'一半', hour:'小时', please:'请', leave:'让……保持某个状态',
+      until:'直到……为止', get:'到达（get home 表示到家）', makes:'使，让', know:'知道，了解',
+      perhaps:'也许', found:'找到（find 的过去分词）', lin:'小林（人名）', brings:'带来', its:'它的',
+      wednesday:'星期三', meeting:'会议，聚会', do:'做', minutes:'分钟（复数）', keep:'使……保持；keep ... out of 表示不让……出现在',
+      out:'out of 指在……之外；give out 表示分发', help:'帮助', later:'之后，后来', cards:'卡片（复数）',
+      has:'有，要参加', can:'能够，可以', pick:'挑选', asks:'问，提出问题', town:'小镇，镇上的人',
+      together:'一起（bring ... together 表示使……团结起来）'
+    }),
+    passage('r6', '恐龙记词实验', '比较与因果', [
+      ['Can a dinosaur help you remember a list of words?', '一只恐龙能帮你记住一串单词吗？'],
+      ['When our teacher gave us five words to learn,|I tried to repeat them|while my friend Mei drew a funny picture.',
+       '老师让我们记五个单词时，我试着反复念这些词，小梅却画了一幅有趣的画。',
+       'I tried to repeat them.', 'When 引出事情发生的时间，while 对比两个人同时用的不同方法。'],
+      ['In her picture,|a dinosaur on a wheel|was trying to open a box with a spoon|under a tree.',
+       '她画了一只踩着轮子的恐龙，正在树下试着用勺子打开一个盒子。', 'A dinosaur was trying to open a box.', '先找谁在做什么。on 说明恐龙在哪儿，with 表示用什么，under 交代场景。'],
+      ['The next morning, she remembered all five words and I remembered three.', '第二天早上，她记得全部五个词，我只记得三个。'],
+      ['But how could we tell|whether the picture had helped her|or she was just better at remembering words than I was?',
+       '可是，我们怎么知道是这幅画帮了她，还是她本来就比我更会记单词呢？',
+       'How could we tell?', 'whether 和 or 提出两种可能的解释。先分别说出这两种解释，再看后面的实验。'],
+      ['We asked twenty classmates to try both ways.', '我们请了二十名同学把两种方法都试一试。'],
+      ['Everyone got the same two new lists of ten words each.', '每人都拿到相同的两张新词表，每张十个词。'],
+      ['While ten students drew a picture for the first list|and repeated the words on the second,|the other ten did the opposite.',
+       '十名同学给第一张词表画图、重复念第二张上的词，另外十名同学的做法正好相反。',
+       'The other ten did the opposite.', '把前一组的两张词表和两种方法配成对。遇到 the opposite，把方法对调再读。'],
+      ['We gave everyone five minutes for each list.', '每张词表都给每个人五分钟时间。'],
+      ['Before the students went home,|we collected the pictures they had drawn|so that nobody could look at them again that night.',
+       '同学们回家前，我们收走了他们画的画，这样当晚就没人能再看那些画了。',
+       'We collected the pictures.', '先跳过 they had drawn 这段修饰语，再顺着 so that 看收走这些东西的目的。'],
+      ['The next morning we asked everyone to write down all the words they could remember.', '第二天早上，我们请大家写下所有还记得的词。'],
+      ['Fifteen students remembered more words from the list they had drawn a picture for.', '有十五名同学在画过图的那张词表上记住了更多单词。'],
+      ['Three did better with the other list, and two got the same score on both.', '三个人在另一张词表上表现更好，还有两人在两张词表上得分相同。'],
+      ['Mei still draws pictures, but now she always asks me to draw the dinosaur.', '小梅仍然画图，不过现在她总是请我来画那只恐龙。']
+    ], [
+      {kind:'细节', ask:'A student in the second group drew a picture for one list. What did this student do with the first list?',
+       opts:['Repeated the words for five minutes.', 'Drew a picture for five minutes.', 'Repeated the words for ten minutes.'], key:0, lines:[7,8,9],
+       why:'第一组给第一张画图，另一组做法相反，所以第二组反复念第一张表上的词。ten 说的是人数或词数，练每张表都只有五分钟。'},
+      {kind:'指代', ask:'What does “them” in line 10 refer to?',
+       opts:['The twenty students.', 'The two lists of words.', 'The pictures made by the students.'], key:2, lines:[8,10],
+       why:'先找 collected 的宾语 the pictures，they had drawn 只说明画是谁画的。晚上不能再看的正是这些被收走的画。'},
+      {kind:'推断', ask:'What can we learn from the results of the class test?',
+       opts:['The first list was easier for everyone.', 'Most students did better with pictures, but some did not.', 'All the students should stop repeating words.'], key:1, lines:[8,12,13],
+       why:'两组画图用的词表不同。二十人中十五人用画图法记得更多，三人用重复法更好，两人持平。结果只支持这次多数人画图时表现更好。'}
+    ], {
+      help:'帮助', remember:'记住，想起', list:'清单，词表', words:'单词（复数）', teacher:'老师',
+      gave:'给了（give 的过去式）', five:'五', learn:'学习，记住', tried:'尝试了', repeat:'重复，反复念',
+      while:'当……时；而（表示对比）', friend:'朋友', funny:'有趣的，好笑的', picture:'图画，图片',
+      wheel:'轮子', trying:'正在尝试', spoon:'勺子', remembered:'记得，记住了', whether:'是否；whether ... or 意为是……还是',
+      helped:'帮助了（help 的过去分词）', her:'她；她的', better:'更好；better at 表示更擅长',
+      remembering:'记住，记忆', twenty:'二十', classmates:'同班同学们', try:'尝试', ways:'方法（复数）',
+      everyone:'每个人', got:'得到，拿到', same:'相同的', lists:'词表（复数）', repeated:'重复念了',
+      opposite:'相反的事情；do the opposite 表示反过来做', minutes:'分钟（复数）', went:'去了，前往（went home 表示回家）',
+      home:'家，回家', collected:'收集，收走了', pictures:'图画（复数）', drawn:'画（draw 的过去分词）',
+      so:'所以；so that 意为为了，好让', nobody:'没有人', look:'看（look at 表示看……）', again:'再一次',
+      night:'夜晚', fifteen:'十五', score:'得分，分数', still:'仍然', draws:'画', now:'现在',
+      always:'总是', asks:'请求，请', draw:'画', student:'学生', group:'小组', do:'做',
+      results:'结果（复数）', test:'测试，测验', easier:'更容易的', stop:'停止', repeating:'重复，反复念',
+      class:'班级，全班同学', first:'第一（张、组）', second:'第二（张、组）', made:'制作的（make 的过去分词）',
+      write:'写（write down 表示写下）', down:'向下；write down 表示写下', most:'大多数的（most students 指大多数学生）'
+    })
+  ];
+})();
+
+// 每篇三组，依次练细节、指代和推断。每组换场景，同一错点保留两种问法。
+const LONG_RETESTS = {
+  r4: [
+    [
+      ['Although I told Dan to leave the box by the gate as he usually did, he carried it into the hall because it was raining.',
+       'Where did Dan actually take the box?', ['To the gate.', 'To the garden.', 'Into the hall.'], 2,
+       '门口是我要求放的位置，也是平时的位置。Although 之后找实际动作 carried，今天下雨，他把箱子拿进了大厅。'],
+      ['Just before the bus left, the girl who had been sitting next to the driver moved to the back to sit with her sister.',
+       'Where was the girl when the bus left?', ['At the back.', 'Next to the driver.', 'Outside the bus.'], 0,
+       'who 后面说的是原座位。发车前她已经 moved to the back，所以发车时坐在后排。']
+    ], [
+      ['After Nina gave one of her two paper boats to her brother, she put the other one on the water and watched it float away.',
+       'What does “it” refer to?', ['The boat her brother got.', 'The boat Nina put on the water.', 'The water in the river.'], 1,
+       '先送出一只，再把另一只放到水上。watched it float away 接着说的是漂走的那只船。'],
+      ['When Tom took a brush out of the box beside his bag, the artist asked him to wash it before using it to paint the sky.',
+       'What was Tom asked to wash?', ['The brush.', 'The bag.', 'The box.'], 0,
+       '把三个名词代进 using it to paint the sky。用来画天空的是画笔，wash it 和 using it 说的是同一件东西。']
+    ], [
+      ['Although Leo had already crossed the finish line, he ran back to the last runner, who was walking slowly, and stayed beside her until she finished.',
+       'Why did Leo most likely go back?', ['To start a second race.', 'To help the last runner finish.', 'To find out who won.'], 1,
+       'Leo 已经过线，却跑回去陪最后一名直到她跑完。注意 until 引出的终点，能看出他是去陪她完成比赛。'],
+      ['When the woman who had made our school lunches for thirty years came to work for the last time, every student brought her a card with a favourite meal on it.',
+       'What were the students most likely trying to do?', ['Order lunch for the next day.', 'Ask her to change the menu.', 'Thank her for the meals she had made.'], 2,
+       '先联系 thirty years 和 for the last time，再看每个人写的都是喜欢的饭菜。告别时这样送卡片是在表达感谢。']
+    ]
+  ],
+  r5: [
+    [
+      ['If you have already sent us a drawing, you may collect a free ticket at the desk before nine or between two and four on Saturday. Mei sent hers on Friday and arrives at ten on Saturday.',
+       'When can Mei still get a free ticket?', ['At ten on Saturday.', 'At three on Saturday.', 'At five on Saturday.'], 1,
+       '小梅已交画，有资格领票。她错过了九点前的时段，or 后还有下午两点到四点，三点可以领。'],
+      ['The club accepts all clean toys except those that need new parts, and only children who bring an accepted toy can join the game.',
+       'Who can join the game?', ['Lin with a clean car that has lost a wheel.', 'Sam with a dirty ball.', 'Amy with a clean bear that needs no repairs.'], 2,
+       '先看 clean，再排除 except 后需要换零件的。玩具车少了轮子，球没洗干净，只有干净完整的小熊符合条件。']
+    ], [
+      ['Before you put the seeds in the box, write the name of each plant on a small card and tie it to the bag of seeds.',
+       'What does “it” refer to?', ['The card.', 'The box.', 'The plant.'], 0,
+       '先在卡片上写名字，再把写好的东西系到种子袋上。write 和 tie 两个动作靠卡片连起来。'],
+      ['Instead of putting the maps in the locked desk after the tour, leave them on the shelf where the next group can find them.',
+       'What should the next group find?', ['The keys.', 'The maps.', 'The shelves.'], 1,
+       '跳过 Instead of 交代的旧做法。leave them 和 find them 指向同一批东西，即前面的复数 maps。']
+    ], [
+      ['Please put a number on your picture instead of your name so that the students who vote for the best picture will not know who drew it.',
+       'Why are numbers used?', ['To count the students who vote.', 'To show which artist finished first.', 'To help students judge the pictures without knowing the artists.'], 2,
+       'so that 给出目的。投票时看不到作者姓名，就更容易专心按作品来选。'],
+      ['If you finish the puzzle before the other teams, please put your answer in the box instead of reading it aloud while they are still working.',
+       'Why should the answer go in the box?', ['To give the other teams a chance to solve the puzzle.', 'To help everyone hear the answer.', 'To let the first team try again.'], 0,
+       'while 说明其他队还在做题。这时把答案放进箱子，能让其他队保留自己解题的机会。']
+    ]
+  ],
+  r6: [
+    [
+      ['While the first team tested the red car on grass and the blue one on sand, the second team did the opposite. Each test lasted two minutes.',
+       'How did the second team test the red car?', ['On sand for two minutes.', 'On grass for two minutes.', 'On sand for four minutes.'], 0,
+       '先配对红车和草地、蓝车和沙地。第二组对调场地，红车就在沙地上测。每次仍是两分钟。'],
+      ['Of the twelve students who read the story twice, eight answered more questions correctly the second time, while the other four got the same score both times.',
+       'How many students got a higher score the second time?', ['Four.', 'Eight.', 'Twelve.'], 1,
+       '十二是总人数，while 后四人分数没变。题目问分数提高的，符合 answered more questions correctly 的有八人。']
+    ], [
+      ['Before the children began to build their bridges, we took away the drawings they had made so that they could not copy them during the test.',
+       'What does “them” refer to?', ['The bridges.', 'The children.', 'The drawings.'], 2,
+       '拿走的是 the drawings，they had made 修饰图纸。这样做的目的是让孩子们不能照着图纸搭桥。'],
+      ['We kept the two toy cars that our classmates had built in the same room overnight before taking them outside for a race.',
+       'What did the group take outside?', ['The toy cars.', 'The rooms.', 'The classmates.'], 0,
+       '先把 that our classmates had built 放到一边。放在同一间屋子里、后来拿出去比赛的是两辆玩具车。']
+    ], [
+      ['When we timed the same ten runners on two paths, seven finished faster on the shorter path, two were faster on the longer path and one took the same time on both.',
+       'What do these results show?', ['All ten were faster on the shorter path.', 'Most, but not all, were faster on the shorter path.', 'The longer path was faster for everyone.'], 1,
+       '十人中有七人在短路线上更快，两人在长路线上更快，一人持平。七人超过一半，却不能说所有人都更快。'],
+      ['Although the plant beside the window grew taller than the one by the door, it also got more water, so we decided to repeat the test.',
+       'Why was another test needed?', ['Both plants had stopped growing.', 'The two plants were the same height.', 'Both the place and the amount of water were different.'], 2,
+       '窗边的植物长得更高，但位置和浇水量同时不同。只看这次结果，还不能判断哪个因素起了作用。']
+    ]
+  ]
+};
+
+// 原创整篇阅读。段首、拆句和证据均从第 1 句起计，选项索引从 0 起计。
+const EXAM_READS = [
+  {
+    id: 'r7', title: '龙的台词', skill: '时间与指代', paragraphs: [1,5,9,12,16,20],
+    lines: [
+      ["My only line in our school play was a sneeze.","在学校的话剧里，我唯一的台词就是打一个喷嚏。"],
+      ["When my friend Bo, who played a dragon with a terrible cold, opened his mouth, I had to make the sound from behind a screen.","我的朋友阿博演一条患了重感冒的龙。等他张开嘴，我就得在屏风后面发出喷嚏声。"],
+      ["I recorded twenty different sneezes on my phone.","我用手机录了二十种不同的喷嚏声。"],
+      ["Bo chose the last one.","阿博选了最后一种。"],
+      ["The trouble began when my little sister came to watch us practise in the hall where we would put on the show.","我们在要演出的礼堂排练，妹妹来看时，麻烦就来了。"],
+      ["Although I pressed play as soon as Bo opened his mouth, there was a short pause before the sound came out of the speaker that stood beside him on stage.","虽然阿博一张嘴我就按了播放键，但过了片刻，他身旁舞台上的音箱才响起来。"],
+      ["By then his mouth was closed, and the only thing moving was a door.","那时他已经闭上了嘴，唯一还在动的是一扇门。"],
+      ["“Why does the door sneeze?” my sister asked.","妹妹问，“门怎么会打喷嚏？”"],
+      ["I tried pressing the button earlier.","我试着提前按键。"],
+      ["That worked once.","这个办法成功了一次。"],
+      ["The next time, the dragon sneezed before he even appeared on stage.","下一次，龙还没登台就打起了喷嚏。"],
+      ["We were packing up when I noticed that, just before each sneeze, Bo always rubbed his long green nose twice.","我们正收拾东西，我忽然发现，每次打喷嚏前，阿博总会揉两下绿色的长鼻子。"],
+      ["Could he rub it three times instead?","能不能改成揉三下呢？"],
+      ["The next day, I pressed play on the first rub, which gave Bo time to rub his nose twice more before he opened his mouth.","第二天，我在他揉第一下时就按了播放键，这让他来得及再揉两下鼻子才张嘴。"],
+      ["Perfect!","完美！"],
+      ["On the night of the show, however, my phone went dead just as Bo began to rub his nose in front of three hundred people.","可是到了演出那晚，面对三百名观众，阿博刚开始揉鼻子，我的手机就没电了。"],
+      ["Bo kept rubbing.","阿博还在不停地揉。"],
+      ["I took a deep breath and gave the loudest sneeze of my life.","我深吸一口气，打出了我这辈子最响的喷嚏。"],
+      ["The hall shook with laughter.","整个礼堂都笑得震了起来。"],
+      ["“Which sneeze shall we use tomorrow?” Bo asked after the show.","演出后阿博问，“明天咱们用哪一个喷嚏？”"],
+      ["I put my phone away.","我把手机收了起来。"],
+      ["“Number twenty-one.”","“第二十一个。”"]
+    ],
+    qs: [
+      {
+        kind: "细节", ask: "When did the writer press play during the successful practice?",
+        opts: ["As soon as the dragon opened his mouth.","Just before the dragon walked on stage.","As Bo rubbed his nose for the first time.","After Bo finished rubbing his nose three times."],
+        key: 2, lines: [6,11,12,13,14],
+        why: "限定词 successful 把范围缩到排练成功的那回。on the first rub 是按键时机，twice more 是按键后又揉的两下，张嘴还在后面。"
+      },
+      {
+        kind: "指代", ask: "What does “That” in paragraph 3 refer to?",
+        opts: ["Starting the recording a little sooner.","Choosing the last of the twenty sounds.","Moving the speaker closer to the door.","Waiting for Bo to open his mouth."],
+        key: 0, lines: [6,9,10,11],
+        why: "把 That 换成上一句里的动作“提前按键”，再读下一句。它只成功了一回，后来声音甚至早于龙登台。"
+      },
+      {
+        kind: "推断", ask: "Why did the writer put the phone away before answering Bo?",
+        opts: ["The writer wanted Bo to make the sound.","The speaker had been taken off the stage.","The writer planned to record another sneeze.","The writer wanted to sneeze live again."],
+        key: 3, lines: [3,18,19,21,22],
+        why: "手机里只有二十个录音。“第二十一个”是临场打出的喷嚏。观众笑了，回答前又收起手机，两处细节都支持下次还想现场来。"
+      },
+      {
+        kind: "主旨", ask: "Which is the best title for this story?",
+        opts: ["The Little Sister Who Found a Mistake","How a Sneeze Saved the Show","A New Phone for the Dragon","How Bo Won the Part of a Dragon"],
+        key: 1, lines: [1,6,16,18,19,22],
+        why: "开头交代唯一的台词，中间解决声音与动作的配合，结尾临场救急。妹妹的提问只是一次插曲，全文都围绕这个喷嚏。"
+      }
+    ],
+    scans: {
+      2: {
+        parts: ["When my friend Bo,","who played a dragon with a terrible cold,","opened his mouth,","I had to make the sound","from behind a screen."],
+        core: "I had to make the sound.",
+        hint: "把两个逗号之间的角色介绍先拿掉。When 管到 mouth，看看谁张嘴，谁负责发声。"
+      },
+      5: {
+        parts: ["The trouble began","when my little sister came to watch us practise","in the hall","where we would put on the show."],
+        core: "The trouble began.",
+        hint: "when 说麻烦何时出现，where 接着说明是哪间礼堂。把两层信息各接回去。"
+      },
+      6: {
+        parts: ["Although I pressed play","as soon as Bo opened his mouth,","there was a short pause","before the sound came out of the speaker","that stood beside him on stage."],
+        core: "There was a short pause.",
+        hint: "Although 引出本以为会有的效果。按键、张嘴和出声是三个动作，留意 as soon as 和 before 各管哪两个。"
+      },
+      12: {
+        parts: ["We were packing up","when I noticed that,","just before each sneeze,","Bo always rubbed his long green nose twice."],
+        core: "We were packing up when I noticed that Bo always rubbed his nose twice.",
+        hint: "that 后面是“我”的发现。暂时跳过两个逗号之间的时间，先找出阿博反复做的动作。"
+      },
+      14: {
+        parts: ["The next day,","I pressed play on the first rub,","which gave Bo time","to rub his nose twice more","before he opened his mouth."],
+        core: "I pressed play on the first rub.",
+        hint: "which 回指前面的做法。先按顺序说一遍动作，再看 more 是在什么基础上增加次数。"
+      },
+      16: {
+        parts: ["On the night of the show,","however,","my phone went dead","just as Bo began to rub his nose","in front of three hundred people."],
+        core: "My phone went dead.",
+        hint: "把开头的时间和转折词放到一边。just as 把手机的状况和台上的动作放在了同一刻。"
+      }
+    },
+    gloss: {
+      my: "我的", only: "唯一的", line: "台词（一句要说的话）", in: "在……里",
+      our: "我们的", school: "学校", play: "话剧；press play 按播放键", was: "是（过去式）",
+      a: "一（个、场等）", sneeze: "喷嚏；打喷嚏", when: "当……时；什么时候", friend: "朋友",
+      bo: "阿博（人名）", who: "谁；引出对人的补充说明", played: "扮演（play 的过去式）", dragon: "龙",
+      with: "和；带着", terrible: "严重的", cold: "感冒", opened: "张开了",
+      his: "他的", mouth: "嘴", i: "我", had: "had to 表示当时必须；也可帮助表示过去已完成的事",
+      to: "到，向；也可放在动词原形前", make: "发出；做", the: "特指前面提到或双方知道的事物", sound: "声音",
+      from: "从", behind: "在……后面", screen: "屏风", recorded: "录下了",
+      twenty: "二十", different: "不同的", sneezes: "喷嚏（复数）", on: "在……上；on stage 在舞台上",
+      phone: "手机", chose: "选了", last: "最后的", one: "一个；代指上文的事物",
+      trouble: "麻烦", began: "开始了", little: "小的；a little 一点儿", sister: "姐妹；little sister 妹妹",
+      came: "来了", watch: "观看", us: "我们（作宾语）", practise: "排练，练习（英式拼法）",
+      hall: "礼堂", where: "哪里；引出地点说明", we: "我们", would: "将会（过去将来时）",
+      put: "放；put on a show 上演节目", show: "演出", although: "虽然，尽管", pressed: "按下了",
+      as: "当……时；as soon as 一……就……", soon: "很快；as soon as 一……就……", there: "there was 表示当时有", short: "短暂的",
+      pause: "停顿", before: "在……之前", out: "出来；out of 从……里出来", of: "……的",
+      speaker: "音箱，扬声器", that: "那个；引出对事物的说明，也可指前文的做法", stood: "立在，摆放在", beside: "在……旁边",
+      him: "他（作宾语）", stage: "舞台", by: "到……为止；by then 到那时", then: "那时",
+      closed: "闭着的", and: "并且，和", thing: "东西", moving: "移动，挪动",
+      door: "门", why: "为什么", does: "用于构成疑问句", asked: "问了",
+      tried: "尝试了", pressing: "按（press 的动名词）", button: "按钮，按键", earlier: "更早地",
+      worked: "起作用了，奏效了", once: "一次", next: "接下来的", time: "时间；the first time 第一次",
+      sneezed: "打了喷嚏", he: "他", even: "甚至", appeared: "出现了，登场了",
+      were: "是；和动词的 ing 形式搭配表示当时正在做", packing: "收拾；pack up 收拾东西", up: "pack up 收拾东西", noticed: "注意到，发现",
+      just: "就在……的时候", each: "每一个", always: "总是", rubbed: "揉了",
+      long: "长长的", green: "绿色的", nose: "鼻子", twice: "两次",
+      could: "能够；能否", rub: "揉；揉一下", it: "它；也可代指前面说的事", three: "三",
+      times: "次（复数）", instead: "改为，代替", day: "天，日子", first: "第一，首次",
+      which: "哪一个；也可补充说明前面整件事", gave: "给了", more: "更多；twice more 再两次", perfect: "完美的",
+      night: "夜晚", however: "然而，可是", went: "去了；went dead 停止运转了", dead: "无电的，停止工作的",
+      front: "前面；in front of 在……面前", hundred: "百", people: "人们", kept: "继续，不停地",
+      rubbing: "揉着", took: "拿了；took a deep breath 深吸了一口气", deep: "深的", breath: "一口气，呼吸",
+      loudest: "最响亮的", life: "一生", shook: "震动了", laughter: "笑声",
+      shall: "将要；shall we 用来商量或提议", use: "使用", tomorrow: "明天", after: "在……之后",
+      away: "离开；put away 收起来", number: "号码，编号", did: "用于构成过去时疑问句", writer: "作者",
+      press: "按下", during: "在……期间", successful: "成功的", practice: "练习，排练（名词）",
+      walked: "走了", finished: "完成了", what: "什么", paragraph: "段落",
+      refer: "refer to 指代", starting: "开始，启动", recording: "录音；录制", sooner: "更早一些",
+      choosing: "挑选", sounds: "声音（复数）", closer: "更近", waiting: "等待",
+      for: "为了；等候的对象由 for 引出", open: "张开，打开", answering: "回答", wanted: "想要",
+      been: "be 的过去分词，和 had 连用", taken: "拿走；taken off 被移走", off: "离开，从……下来", planned: "计划，打算",
+      record: "录制", another: "又一个，另一个", live: "现场地（读作 laɪv）", again: "再一次",
+      is: "是", best: "最好的，最合适的", title: "标题", this: "这个",
+      story: "故事", found: "找到了，发现了", mistake: "错误", how: "如何",
+      saved: "挽救了", new: "新的", won: "赢得了", part: "部分；此处指角色"
+    }
+  },
+  {
+    id: 'r8', title: '红线之谜', skill: '推断与结构', paragraphs: [1,4,8,11,16,20],
+    lines: [
+      ["Imagine that music class has just ended and the football match you want to see will start in seven minutes.","想象一下，音乐课刚结束，你想看的足球赛七分钟后就要开始。"],
+      ["Would you follow the thick red line on a school map if you knew that it showed the shortest way to the field?","如果你知道学校地图上的粗红线标出了到球场最短的路，你会沿着它走吗？"],
+      ["At River School, some students would first look at the clock.","在河畔学校，有些学生会先看看钟。"],
+      ["Last term, a group of students made a map for new pupils.","上学期，一群学生为新生画了一张地图。"],
+      ["Before they printed it, they measured the two paths that ran from the music room to the football field and marked the shorter one in red.","印地图前，他们量了从音乐教室通往足球场的两条路，把短的那条标成红色。"],
+      ["That path went past the dining hall.","那条路经过食堂。"],
+      ["The other went around a garden.","另一条路绕过一座花园。"],
+      ["A girl later reported that she had missed the first goal of a lunchtime match even though she had left the music room before her friend, who had seen it.","后来有个女孩说，尽管她比朋友更早离开音乐教室，却错过了午间比赛的第一个进球，朋友倒看到了。"],
+      ["Her friend had taken the longer path.","她的朋友走的是那条更远的路。"],
+      ["Was the map wrong?","难道地图画错了？"],
+      ["The group decided to check.","小组决定查一查。"],
+      ["Each day for a week, two students started together, one on each path, while a third waited at the field with a watch.","一连一周，每天有两位同学同时出发，各走一条路，另一位同学则拿着表在球场等候。"],
+      ["They did this before school and again at noon.","他们每天上课前做一次，中午再做一次。"],
+      ["The walkers changed paths each day.","两位走路的同学每天交换路线。"],
+      ["That way, the faster walker would not always follow the same path.","这样，走得快的那个人就不会总走同一条路。"],
+      ["Before school, the red path took about four minutes and the garden path took six.","上课前，走红线标出的路大约用四分钟，走花园那条路用六分钟。"],
+      ["At noon, the garden path still took six minutes.","到了中午，走花园那条路还是用六分钟。"],
+      ["But students who chose the red path now had to wait for a chance to get through the long line of people outside the dining hall.","但这时走红线那条路的同学得等到有空隙，才能从食堂外的长队中穿过去。"],
+      ["Their walk took nine minutes.","他们走了九分钟。"],
+      ["The red line was correct, yet it could be misleading.","红线标得没错，却可能让人产生误解。"],
+      ["When the students asked ten new pupils what the line meant, eight said it showed the fastest way to the field.","当同学们问十名新生这条线代表什么时，有八人说它标的是到球场最快的路。"],
+      ["On the new map, both paths are blue.","在新地图上，两条路都画成了蓝色。"],
+      ["Beside each path, a small clock shows how long the walk usually takes before school and at noon.","每条路旁都有一个小钟，标明上课前和中午走这条路通常各要花多久。"]
+    ],
+    qs: [
+      {
+        kind: "细节", ask: "According to the test, how much time could a pupil save by taking the garden path instead of the red one at noon?",
+        opts: ["Two minutes.","Three minutes.","Five minutes.","Six minutes."],
+        key: 1, lines: [16,17,18,19],
+        why: "题目同时限定“中午”和“节省”。中午两条路分别用九分钟、六分钟，相差三分钟。五分钟是红线那条路从早到午增加的时间。"
+      },
+      {
+        kind: "词义", ask: "What does “misleading” in the last paragraph probably mean?",
+        opts: ["Hard to see on paper.","Easy to forget after a walk.","Likely to give a wrong idea.","Useful for finding a short path."],
+        key: 2, lines: [5,20,21],
+        why: "地图标的是 shortest，八名新生却把它当成 fastest。yet 前面说标得没错，后面转到它可能带来的错误理解。"
+      },
+      {
+        kind: "推断", ask: "Why would it be a problem if the faster walker always took the red path?",
+        opts: ["The red path might seem quicker because of the walker.","The walkers might reach the field at the same time.","The student with the watch might take the wrong path.","The line at the dining hall might grow much longer."],
+        key: 0, lines: [12,14,15],
+        why: "题干假设取消轮换。若走得快的人固定走红线，用时较短可能源于人走得快，比较路线就不公平。"
+      },
+      {
+        kind: "结构", ask: "Why does the writer tell the story of the girl and her friend?",
+        opts: ["To describe a match that new pupils enjoyed.","To explain how the students measured the paths.","To show why the pupils needed a new field.","To introduce a puzzle that the group later studied."],
+        key: 3, lines: [8,9,10,11,18,19],
+        why: "女孩先走却错过进球，朋友绕远反而看到了。接着文章提出疑问、安排实测、解释原因。这个小故事引出了后面的调查。"
+      }
+    ],
+    scans: {
+      1: {
+        parts: ["Imagine that music class has just ended","and the football match","you want to see","will start in seven minutes."],
+        core: "Imagine that music class has just ended and the football match will start in seven minutes.",
+        hint: "you want to see 紧跟在 match 后，说明是哪场比赛。试着删掉这一小段，找到与 match 搭配的动词。"
+      },
+      2: {
+        parts: ["Would you follow the thick red line on a school map","if you knew","that it showed the shortest way to the field?"],
+        core: "Would you follow the thick red line?",
+        hint: "先看主句问你会怎么做。if 引出假设，that 后面是你知道的那件事。"
+      },
+      5: {
+        parts: ["Before they printed it,","they measured the two paths","that ran from the music room to the football field","and marked the shorter one in red."],
+        core: "They measured the two paths and marked the shorter one in red.",
+        hint: "that 到 field 描述两条路。把这段拿开，观察 and 连接的是哪两个由同一组人完成的动作。"
+      },
+      8: {
+        parts: ["A girl later reported","that she had missed the first goal of a lunchtime match","even though she had left the music room before her friend,","who had seen it."],
+        core: "A girl reported that she had missed the first goal.",
+        hint: "even though 提示结果与预期有出入。who 紧接着哪一个人？把她和朋友的出发、观赛情况分别列出来。"
+      },
+      12: {
+        parts: ["Each day for a week,","two students started together,","one on each path,","while a third waited at the field with a watch."],
+        core: "Two students started together while a third waited.",
+        hint: "while 把同时进行的事连在一起。a third 后面省去了 student，想一想谁走路，谁拿表。"
+      },
+      18: {
+        parts: ["But students","who chose the red path","now had to wait for a chance","to get through the long line of people","outside the dining hall."],
+        core: "Students had to wait for a chance.",
+        hint: "who 只圈出一部分学生。先看这部分人得做什么，再用 to 后面的动作补足他们在等什么机会。"
+      },
+      21: {
+        parts: ["When the students asked ten new pupils","what the line meant,","eight said","it showed the fastest way to the field."],
+        core: "Eight said it showed the fastest way to the field.",
+        hint: "在逗号处把提问和回答分开。eight 指的是哪群人？读出他们的说法后再回到画地图时的标准。"
+      }
+    },
+    gloss: {
+      imagine: "想象", that: "那个；也可引出想法、事实或修饰成分", music: "音乐", class: "课，班级",
+      has: "有；与过去分词连用表示已经", just: "刚刚", ended: "结束了", and: "和，并且",
+      the: "这个，那个（特指）", football: "足球", match: "比赛", you: "你",
+      want: "想要", to: "到，向；也可放在动词原形前", see: "看，看到", will: "将要",
+      start: "开始", in: "在……里；和时间段连用表示多久之后", seven: "七", minutes: "分钟（复数）",
+      would: "会，愿意", follow: "沿着走，跟随", thick: "粗的，厚的", red: "红色的",
+      line: "线条；排成一列的队伍", on: "在……上", a: "一个，一条", school: "学校",
+      map: "地图", if: "如果", knew: "知道（know 的过去式）", it: "它",
+      showed: "标明了，显示了", shortest: "最短的", way: "路，方式", field: "场地，球场",
+      at: "在；at noon 在中午", river: "河；River School 河畔学校", some: "一些", students: "学生（复数）",
+      first: "首先；第一", look: "看；look at 看……", clock: "钟", last: "上一个；最后的",
+      term: "学期", group: "小组，群体", of: "……的", made: "制作了，画了",
+      for: "为，给；持续（一段时间）", new: "新的", pupils: "学生（复数）", before: "在……之前",
+      they: "他们", printed: "印刷了", measured: "测量了", two: "二",
+      paths: "小路，路线（复数）", ran: "通往，延伸；跑（run 的过去式）", from: "从", room: "房间，教室",
+      marked: "标出了", shorter: "较短的", one: "一；代指前文提及的事物", path: "小路，路线",
+      went: "走，通往（go 的过去式）", past: "经过，越过", dining: "用餐的；dining hall 食堂", hall: "大厅；dining hall 食堂",
+      other: "另一个", around: "环绕，绕过", garden: "花园", girl: "女孩",
+      later: "后来", reported: "报告说，反映", she: "她", had: "had to 表示当时必须；也可帮助表示过去已完成的事",
+      missed: "错过了", goal: "进球", lunchtime: "午饭时间", even: "甚至；even though 尽管",
+      though: "虽然，尽管", left: "离开了（leave 的过去式）", her: "她的", friend: "朋友",
+      who: "谁；引出对人的说明", seen: "看见（see 的过去分词）", taken: "走，选择（take 的过去分词）", longer: "较长的",
+      was: "是（过去式）", wrong: "错误的", decided: "决定了", check: "查验，核对",
+      each: "每一，各", day: "天，日子", week: "周，星期", started: "出发了，开始了",
+      together: "一起，同时", while: "当……时，而", third: "第三个", waited: "等候了",
+      with: "和，带着", watch: "手表", did: "做了；也用于构成疑问句", this: "这，这件事",
+      again: "又，再次", noon: "中午", walkers: "步行者（复数）", changed: "交换了，改变了",
+      faster: "更快的", walker: "走路的人", not: "不", always: "总是",
+      same: "相同的", took: "花费了；走了（某条路）", about: "大约；关于", four: "四",
+      six: "六", still: "仍然", but: "但是", chose: "选择了",
+      now: "现在，这时", wait: "等候", chance: "机会，空隙", get: "得到；get through 穿过",
+      through: "穿过，通过", long: "长的", people: "人们", outside: "在……外面",
+      their: "他们的", walk: "步行，步行路程", nine: "九", correct: "正确的",
+      yet: "然而", could: "能，可能", be: "是，成为", misleading: "容易引起误解的",
+      when: "当……时", asked: "问了", ten: "十", what: "什么",
+      meant: "表示……意思（mean 的过去式）", eight: "八", said: "说了，说道", fastest: "最快的",
+      both: "两者都", are: "是（复数）", blue: "蓝色的", beside: "在……旁边",
+      small: "小的", shows: "显示，标明", how: "如何；how long 多久", usually: "通常",
+      takes: "需要，花费（时间）", according: "according to 根据", test: "测试，试验", much: "很多；how much 询问数量",
+      time: "时间", pupil: "学生", save: "节省", by: "通过，借助",
+      taking: "走，选择（某条路）", instead: "instead of 代替，而不……", three: "三", five: "五",
+      does: "用于构成疑问句", paragraph: "段落", probably: "很可能，大概", mean: "意思是",
+      hard: "困难的，难以……", paper: "纸，纸面", easy: "容易的", forget: "忘记",
+      after: "在……以后", likely: "可能的，很可能", give: "给，带来", idea: "想法，看法",
+      useful: "有用的", finding: "找到，寻找", short: "短的", why: "为什么",
+      problem: "问题，困难", might: "可能", seem: "显得，似乎", quicker: "更快的，更省时的",
+      because: "因为；because of 由于", reach: "到达", student: "学生", take: "走，选择（某条路）",
+      grow: "变得，增长", writer: "作者", tell: "讲述", story: "故事",
+      describe: "描述", enjoyed: "喜欢，享受", explain: "解释，说明", show: "表明，显示",
+      needed: "需要", introduce: "介绍，引出", puzzle: "谜题，疑问", studied: "研究了"
+    }
+  }
+];
+
+// 复验用独立短材料，按原题考点依次分组。
+const EXAM_RETESTS = {
+  r7: [
+    [
+      [
+        "Although the dancers usually stepped forward as soon as the music began, on Friday they waited until the boy with the red flag had turned around twice.",
+        "When did the dancers step forward on Friday?",
+        ["When the music began.","After the boy made two turns.","Before the flag came into view."], 1,
+        "on Friday 限定这次演出。Although 后讲平常的做法，waited until 后才是周五实际等到的时刻。"
+      ],
+      [
+        "The first two times we made the film, I opened the window before the bird arrived, but in the scene we kept, I waited until it landed.",
+        "When did the writer open the window in the final film?",
+        ["As the bird flew away.","Before the bird arrived.","After the bird landed."], 2,
+        "in the scene we kept 指最后保留的画面。but 前是没采用的做法，waited until 后才是要找的时间。"
+      ]
+    ],
+    [
+      [
+        "Since the sign was too low for people at the back to see, we hung it above the door. That helped until a tall bus stopped outside.",
+        "What does “That” refer to?",
+        ["Hanging the sign higher.","Stopping the bus outside.","Standing at the back."], 0,
+        "That 接的是大家对路牌做的调整。大巴停车是这个办法失效的时刻。"
+      ],
+      [
+        "When the line outside our shop reached the corner, we asked people to write down their orders before they came in. This made the line move faster.",
+        "What does “This” refer to?",
+        ["Opening a shop at the corner.","Getting orders written down outside.","Moving the line around the corner."], 1,
+        "This 指前句主句中的做法。When 从句只描述采取办法前的情况。"
+      ]
+    ],
+    [
+      [
+        "Although the paper flowers cost nothing to make, Jo kept the first one, whose leaves were bent, in the box where she kept letters from her grandmother. Her grandmother had taught her to make it.",
+        "Why did Jo probably keep that flower?",
+        ["It reminded her of a special person.","It was the most expensive one.","It had the straightest leaves."], 0,
+        "纸花不值钱，叶子也弯了。和信件放在一起，加上是奶奶教她做的，可以推测它承载了特别的记忆。"
+      ],
+      [
+        "The users who tested a new game kept playing after their time was up. When the teacher asked if they needed help finding the exit, they asked for one more round.",
+        "What can we tell about the users?",
+        ["They had lost track of the rules.","They were unable to find the exit.","They wanted to keep playing for fun."], 2,
+        "时间到了还在玩，面对老师的询问又要求多玩一局。找不到出口只是老师提出的可能。"
+      ]
+    ],
+    [
+      [
+        "On our first trip to the old market, we drew only the shops that had bright signs. When a visitor could not find the busiest shop, which had no sign, we went back. Our next map showed every shop, even the tiny ones.",
+        "Which is the best title?",
+        ["A Market Without Visitors","How We Made a Better Map","Why All Shops Need Bright Signs"], 1,
+        "起初漏画店铺，后来听取反馈重新画图。标题要能覆盖这次修改的前因后果。"
+      ],
+      [
+        "Tina was the only person in the band without an instrument after the bus drove off with her drum still on board. She picked up two empty boxes and played along. By the end of the song, everyone was tapping a box.",
+        "Which is the best title?",
+        ["A Bus Driver in a Band","Where to Buy a New Drum","Music from Empty Boxes"], 2,
+        "鼓落在车上是起因，后面写用箱子演奏和大家加入，贯穿故事的是意外找到的乐器。"
+      ]
+    ]
+  ],
+  r8: [
+    [
+      [
+        "Before the rain began, each boat took twelve people across the lake in ten minutes, but later the boats took just eight people on each trip, which now lasted fifteen minutes.",
+        "How many fewer people did each boat carry per trip in the rain?",
+        ["Four.","Five.","Eight."], 0,
+        "比较每船每趟载客人数，用十二减八。十和十五表示分钟，五是多用的时间。"
+      ],
+      [
+        "The bookshop that charged six yuan for a notebook on weekdays sold two notebooks for ten yuan on Sunday, when the pencil beside them still cost three yuan.",
+        "How much did buying two notebooks on Sunday save compared with a weekday?",
+        ["One yuan.","Three yuan.","Two yuan."], 2,
+        "比较同样两本的总价，平日十二元，周日十元。铅笔价格和这笔交易无关。"
+      ]
+    ],
+    [
+      [
+        "Although the two bags looked exactly alike from a distance, the small blue mark under one of the handles made it possible to distinguish them.",
+        "What does “distinguish” most likely mean?",
+        ["Make them look alike.","Tell which is which.","Carry them together."], 1,
+        "Although 后说远看完全一样，小蓝点使人能够分清两个包。"
+      ],
+      [
+        "The list of names was incomplete because the three students who joined the team after the spring break were still waiting to be added.",
+        "What does “incomplete” probably mean?",
+        ["Missing some parts.","In the wrong order.","Difficult to read."], 0,
+        "because 后说还有三人等着加入名单。从缺人这条线索推测，名单还不完整。"
+      ]
+    ],
+    [
+      [
+        "To find out which of two bags kept ice cold longer, the class put the same amount of ice in each bag and left both beside the same window.",
+        "Why might the result be unfair if one bag were put in a warm kitchen instead?",
+        ["The bags might be the same size.","The class might need two windows.","The heat might change how fast the ice melted."], 2,
+        "比较袋子的效果，需要周围温度相近。若一只放到温暖的厨房，冰融得快也可能是环境造成的。"
+      ],
+      [
+        "To find which of two signs was easier to read, visitors stood at the same spot while the guide held up one sign and then the other.",
+        "Why did the visitors stay in one spot?",
+        ["To keep both signs out of the sun.","To stop distance from affecting the result.","To help the guide remember their names."], 1,
+        "从相同地点看同一人举起的牌子，距离一样。若某块牌子更近，它看起来清楚可能只因为离得近。"
+      ]
+    ],
+    [
+      [
+        "A child who had never visited our town drew a picture of the sea after hearing just one minute of sound. How did she know where we lived? We asked her to play the sounds again and explain each guess.",
+        "Why does the writer begin with the picture?",
+        ["To raise a question about clues in sounds.","To teach children to paint by the sea.","To show where the writer bought a picture."], 0,
+        "开头出人意料的画引出了疑问。随后作者请她重放声音并解释，重点在如何凭声音判断地点。"
+      ],
+      [
+        "Our club wanted to know whether the pictures on the lunch menu helped younger children. A boy who had never eaten at our school pointed to the picture of rice and ordered lunch without reading a word. Several others did the same.",
+        "Why does the writer mention the boy?",
+        ["To explain how the club chose the food.","To show how the pictures helped in practice.","To introduce the person who drew the menu."], 1,
+        "首句已经提出研究问题，后面男孩看图点餐是给这个问题提供的具体事例。"
+      ]
+    ]
+  ]
+};
+
+// 原创整篇模拟。段落起句、证据句与拆句序号均以 1 起算。
+const TRANSFER_READS = [{
+  id: 'r9', title: '花市奇遇', skill: '视角与主旨',
+  paragraphs: [1, 5, 9, 12, 15, 19],
+  lines: [
+    ["On the first morning of a flower market in Guangzhou, a girl bought a paper rabbit from Lin.","广州一个花市开市的第一个早上，一个女孩从林师傅那里买了一只剪纸兔子。"],
+    ["She left the rabbit on the table.","她把兔子留在了桌上。"],
+    ["What she took away was the square of red paper from which Lin had carefully cut the animal.","她带走的是那张正方形的红纸，林师傅刚刚从这张纸上小心地剪出了那只兔子。"],
+    ["Lin almost called her back.","林师傅差点把她叫回来。"],
+    ["Then he saw what she was doing.","接着，他看清了她在做什么。"],
+    ["By holding the paper up in front of a basket of oranges, she gave the rabbit a bright orange coat.","她在一篮橙子前举起红纸，给兔子穿上了一件亮橙色的外套。"],
+    ["When she moved a few steps to the left, the coat turned pink.","她往左挪了几步，外套就变成了粉红色。"],
+    ["There was a wall of flowers behind the basket.","橙子篮后面有一面花墙。"],
+    ["For years, Lin had thrown away the pieces of paper that were left on his table after he cut out birds, fish and other animals.","多年来，林师傅剪完鸟、鱼和其他动物后，总会扔掉桌上剩下的那些纸。"],
+    ["That evening he put a few of them in a wooden box.","那天傍晚，他挑了几张放进一个木盒里。"],
+    ["On the lid he wrote, “Can you find a new coat for a rabbit?”","他在盒盖上写道：“你能为兔子找到一件新外套吗？”"],
+    ["By noon the next day, the box was empty.","到第二天中午，盒子已经空了。"],
+    ["Although Lin had hoped that people would bring the paper back so that others could use it, most visitors kept it.","林师傅原希望大家把纸拿回来，让别人也能用，但大部分游客都把它留下了。"],
+    ["He could easily cut more rabbits, but he wanted to know where people had taken the paper frames.","他很容易就能剪出更多兔子，但他想知道大家把那些纸框带去了哪里。"],
+    ["His daughter suggested letting anyone who returned a paper frame draw a small picture of their favourite view on a large map of the market, near the place where they had found it.","女儿建议，谁还了纸框，就可以在一张大花市地图上画下自己最喜欢的景色，画在发现这处景色的地点附近。"],
+    ["Lin decided to try her idea.","林师傅决定试试她的主意。"],
+    ["The first picture showed a bowl of soup.","第一幅画上是一碗汤。"],
+    ["Another showed a bridge at night.","另一幅画的是夜晚的一座桥。"],
+    ["By the last day, little pictures covered the map, including a drawing of a blue shirt that Lin knew very well.","到了最后一天，地图上布满了小画，其中有一幅画着林师傅再熟悉不过的一件蓝衬衫。"],
+    ["It was the same shirt he wore to work every morning.","那正是他每天早上穿着去干活的衬衫。"],
+    ["He looked down at his shirt and laughed.","他低头看了看自己的衬衫，笑了。"],
+    ["For three days he had watched people go out to look for a good view without ever thinking that someone might find one right behind his table.","三天来，他看着大家走出去寻找好风景，却从没想到有人会在他摊桌后面找到一处。"]
+  ],
+  qs: [
+    {kind:"顺序", ask:"Which of the following shows the correct order of events?",
+      opts:["The box was filled. The girl bought a rabbit. A visitor drew a bowl of soup.","The girl bought a rabbit. The box was empty. Lin wrote on the lid.","The girl bought a rabbit. Lin wrote on the lid. The box was empty.","A visitor drew a bowl of soup. Lin wrote on the lid. The box was filled."], key:2, lines:[1,10,11,12,15,17],
+      why:"先把时间词连起来。开市第一天早上女孩买兔子，当晚林师傅装好盒子并写字，第二天中午盒子才空。画汤碗得等到后来有了地图。"},
+    {kind:"指代", ask:"What does “them” in the third paragraph refer to?",
+      opts:["The pieces of paper left after cutting.","The paper animals ready for sale.","The flowers behind the basket.","The pictures drawn by visitors."], key:0, lines:[9,10],
+      why:"前一句里，鸟、鱼是剪出来的成品。林师傅多年扔掉的东西是剪完后剩下的纸，傍晚他从中取了几张。"},
+    {kind:"词义", ask:"What did Lin mean by “a new coat” on the lid?",
+      opts:["A piece of cloth to cover the rabbit.","A painting to put on the wooden box.","A new shape to cut out of the paper.","A different view through the paper frame."], key:3, lines:[3,6,7,8,11],
+      why:"红纸没换，女孩一挪位置，“外套”却从橙色变成粉色。变化的是兔形空洞背后的景物。"},
+    {kind:"推断", ask:"Why did Lin most likely laugh when he looked down at his shirt?",
+      opts:["He remembered that he had once sold a blue rabbit.","He found that he was part of a view someone liked.","He noticed that a picture had been drawn on his shirt.","He knew that his daughter had drawn the last picture."], key:1, lines:[15,19,20,21,22],
+      why:"地图记录的是游客喜欢的景色。蓝衬衫正穿在他身上，原来他也是别人眼中的风景。文中没有说画画的人是女儿。"},
+    {kind:"标题", ask:"Which is the best title for the passage?",
+      opts:["A Map to Help Shoppers Find Their Way","How Lin Learnt to Cut Paper Animals","A New Look at the Market Through Leftover Paper","How a Family Sold More Rabbits at the Market"], key:2, lines:[3,6,9,15,19,22],
+      why:"从女孩举起剩纸，到游客画下许多景色，贯穿全文的是剪纸边角料带来的新视角。地图用来分享发现，没有用于指路，文中也没有比较销量。"}
+  ],
+  scans: {
+    3: {parts:["What she took away","was the square of red paper","from which Lin had carefully cut the animal."],
+      core:"What she took away was the square of red paper.", hint:"先问“她拿走的是什么”。from which 里的 which 指那张纸，后半句补充它和动物的关系。"},
+    6: {parts:["By holding the paper up","in front of a basket of oranges,","she gave the rabbit","a bright orange coat."],
+      core:"She gave the rabbit a bright orange coat.", hint:"By 后面交代方法。找出 she 后的动词，再分清谁收到了什么。"},
+    9: {parts:["For years,","Lin had thrown away the pieces of paper","that were left on his table","after he cut out birds, fish and other animals."],
+      core:"Lin had thrown away the pieces of paper.", hint:"先找 Lin 做了什么。that 说明是哪几张纸，after 告诉你在什么动作之后才会剩下它们。"},
+    13: {parts:["Although Lin had hoped","that people would bring the paper back","so that others could use it,","most visitors kept it."],
+      core:"Most visitors kept it.", hint:"Although 引出林师傅的愿望，so that 说明目的。逗号后才说游客实际上怎么做。"},
+    15: {parts:["His daughter suggested","letting anyone who returned a paper frame","draw a small picture of their favourite view","on a large map of the market,","near the place where they had found it."],
+      core:"His daughter suggested letting people draw a picture.", hint:"把 who 和 where 引出的说明暂时遮住。先接上 let someone draw，再看谁能画、画在哪里。"},
+    19: {parts:["By the last day,","little pictures covered the map,","including a drawing of a blue shirt","that Lin knew very well."],
+      core:"Little pictures covered the map.", hint:"including 从许多画里挑出一个例子。想一想，林师傅熟悉的是地图、画，还是画里的东西？"},
+    22: {parts:["For three days","he had watched people go out","to look for a good view","without ever thinking","that someone might find one right behind his table."],
+      core:"He had watched people go out.", hint:"先找出林师傅看见的动作，再读 without 后他没想到的情况。one 代替前面出现过的哪个名词？"}
+  },
+  gloss: {
+    a: "一个，一张", after: "在……之后", almost: "差一点",
+    although: "虽然，尽管", and: "和，又", animal: "动物",
+    animals: "动物（复数）", another: "另一幅", anyone: "任何人",
+    at: "在（某地或时间）；look at 表示看", away: "离开，去；take away 表示带走", back: "回来；bring back 表示带回来",
+    basket: "篮子", been: "曾经是（be 的过去分词）", behind: "在……后面",
+    best: "最合适的，最好的", birds: "鸟（复数）", blue: "蓝色的",
+    bought: "买了（buy 的过去式）", bowl: "碗；a bowl of 表示一碗", box: "盒子",
+    bridge: "桥", bright: "鲜亮的，明亮的", bring: "带来",
+    but: "但是", by: "到……时；通过……方式；由", called: "叫，喊（call 的过去式）",
+    can: "能，可以", carefully: "小心地，仔细地", cloth: "布料",
+    coat: "外套", correct: "正确的", could: "能够，可以",
+    cover: "覆盖，盖住", covered: "盖满，布满（cover 的过去式）", cut: "剪，切；cut out 表示剪出",
+    cutting: "裁剪，剪纸", daughter: "女儿", day: "一天",
+    days: "天（复数）", decided: "决定了", did: "助动词，表示过去时",
+    different: "不同的", does: "一般现在时的助动词", doing: "正在做",
+    down: "向下", draw: "画", drawing: "一幅画，绘画",
+    drawn: "被画出（draw 的过去分词）", drew: "画了（draw 的过去式）", easily: "很容易地",
+    empty: "空的", evening: "傍晚，晚上", events: "事件（复数）",
+    ever: "曾经；与否定词连用加强语气", every: "每一", family: "家庭，一家人",
+    favourite: "最喜欢的", few: "少数；a few 表示几个", filled: "被装满的",
+    find: "找到，发现", first: "第一，最早的", fish: "鱼（单复数同形）",
+    flower: "花；flower market 表示花市", flowers: "花（复数）", following: "接下来的；the following 表示下列选项",
+    for: "为了，给；持续……时间", found: "找到了，发现了（find 的过去式或过去分词）", frame: "框，边框",
+    frames: "框，边框（复数）", from: "从，来自", front: "前面；in front of 表示在……前面",
+    gave: "给了（give 的过去式）", girl: "女孩", go: "去；go out 表示出去",
+    good: "好的", guangzhou: "广州", had: "有；与过去分词连用表示过去某时间之前已发生",
+    he: "他", help: "帮助", her: "她，她的",
+    his: "他的", holding: "拿着；holding up 表示举起", hoped: "曾希望（hope 的过去分词）",
+    how: "怎样，如何", idea: "想法，主意", in: "在……里面",
+    including: "包括", is: "是", it: "它",
+    kept: "留下，保留了（keep 的过去式）", knew: "熟悉，知道（know 的过去式）", know: "知道",
+    large: "大的", last: "最后的", laugh: "笑",
+    laughed: "笑了（laugh 的过去式）", learnt: "学会了（learn 的过去式）", left: "留下，剩下；to the left 表示向左",
+    leftover: "剩下的", letting: "让，允许（let 的动词形式）", lid: "盖子",
+    liked: "喜欢（like 的过去式）", likely: "可能；most likely 表示最有可能", lin: "林（人名）",
+    little: "小的", look: "看；look for 表示寻找；a new look 表示新的看法", looked: "看了（look 的过去式）",
+    map: "地图", market: "集市，市场", mean: "意思是，指的是",
+    might: "可能，也许", more: "更多的", morning: "早晨，上午",
+    most: "大多数的；最", moved: "移动了（move 的过去式）", near: "在……附近",
+    new: "新的", next: "下一个；the next day 表示第二天", night: "夜晚",
+    noon: "中午", noticed: "注意到，发现了", of: "……的",
+    on: "在……上面；在某天", once: "曾经", one: "一个；代替前面提到的同类事物",
+    orange: "橙色的；橙子", oranges: "橙子（复数）", order: "顺序，次序",
+    other: "其他的", others: "其他人", out: "向外；cut out 表示剪出",
+    painting: "一幅画", paper: "纸，纸做的", paragraph: "段落",
+    part: "部分；part of 表示……的一部分", passage: "短文，篇章", people: "人们",
+    picture: "图画", pictures: "图画（复数）", piece: "一张，一片，一块",
+    pieces: "张，片，块（复数）", pink: "粉红色的", place: "地方",
+    put: "放置", rabbit: "兔子", rabbits: "兔子（复数）",
+    ready: "准备好的", red: "红色的", refer: "refer to 表示指代",
+    remembered: "想起，记起", returned: "归还了", right: "正好，恰好",
+    sale: "销售；for sale 表示待售", same: "相同的，同一个的", saw: "看见了（see 的过去式）",
+    shape: "形状", she: "她", shirt: "衬衫",
+    shoppers: "购物的人们", showed: "画出了，展示了", shows: "展示，表明",
+    small: "小的", so: "因此；so that 表示以便", sold: "卖了（sell 的过去式或过去分词）",
+    someone: "某人，有人", soup: "汤", square: "正方形，方块",
+    steps: "脚步，步（复数）", suggested: "建议，提议", table: "桌子，摊桌",
+    taken: "带走了（take 的过去分词）", that: "那个；也可引出从句", the: "这，那（表示特指）",
+    their: "他们的；也可指代性别不明的某个人的", them: "他们，它们（宾语形式）", then: "接着，然后",
+    there: "那里；there was 表示曾有", they: "他们；也可指代性别不明的某个人", thinking: "想，思考",
+    third: "第三", three: "三", through: "穿过，透过",
+    thrown: "扔（throw 的过去分词）；thrown away 表示扔掉", title: "标题", to: "到，向；也可接动词原形",
+    took: "拿了（take 的过去式）；took away 表示带走了", try: "试一试", turned: "变成了",
+    up: "向上；hold up 表示举起", use: "使用", very: "很，非常",
+    view: "景色，看到的景象", visitor: "游客", visitors: "游客（复数）",
+    wall: "墙；a wall of flowers 表示一面花墙", wanted: "想要（want 的过去式）", was: "是，在（过去式）；也可构成进行时、被动语态",
+    watched: "看着，观察了", way: "路，方向", well: "好地；know very well 表示非常熟悉",
+    were: "是，在（过去式）；也可构成被动语态", what: "什么；也可表示……的事物", when: "何时，当……时",
+    where: "在哪里，……的地方", which: "哪个；也可引出定语从句", who: "谁；也可引出修饰人的从句",
+    why: "为什么", without: "没有，未曾", wooden: "木制的",
+    wore: "穿着（wear 的过去式）", work: "工作；to work 表示去工作", would: "会，将要",
+    wrote: "写了（write 的过去式）", years: "年（复数）", you: "你，你们"
+  }
+}];
+
+// 分别复验时间顺序、代词回指、语境词义、推断、标题。
+const TRANSFER_RETESTS = {r9: [
+  [
+    ["Although Mei had planned to put up the signs before the guests came, the rain did not stop until all the guests were inside. She put up the signs as soon as the rain stopped.","Which order is correct?",["The rain stopped. The signs went up. The guests came.","The guests came. The rain stopped. The signs went up.","The signs went up. The guests came. The rain stopped."],1,"had planned 说的是原定计划。等客人都进屋雨才停，雨一停梅才去挂标牌。"],
+    ["By the time I reached the river, the race had already started, but the first boat did not pass the bridge until I had found a seat.","Which event happened first?",["The start of the race.","My arrival at the river.","The first boat passing the bridge."],0,"had already started 表示在我到河边之前已经开赛。我到场、找到座位后，第一条船才过桥。"]
+  ],
+  [
+    ["The cook kept the small glass jars that were left in the kitchen after the last of the peaches had been eaten. She filled them with flowers.","What does “them” refer to?",["The flowers.","The peaches.","The glass jars."],2,"先抓住 kept 的宾语。桃子已经吃完，能用来装花的是留下来的玻璃罐。"],
+    ["Before the children sat on the grass to listen to the stories that Han told every summer, he gave each of them a little fan.","Who or what does “them” refer to?",["The children.","The stories.","The fans."],0,"把 each of them 换成“他们中的每一个”。会坐下来听故事、领扇子的是孩子们。"]
+  ],
+  [
+    ["As soon as the last shop turned off its lights, a “river of stars” appeared along the street where hundreds of people were holding little lamps.","What does “a river of stars” describe?",["The real stars above the shops.","The long line of lights in the street.","The water running past the houses."],1,"灯光沿街排开，远看像星星组成的河。where 后交代了光来自人们手中的灯。"],
+    ["The wall outside our home was a “newspaper” for neighbours who wanted to know which toys were lost or when the next street party would begin.","What does “newspaper” mean here?",["A place where people could buy a paper.","A story about the history of the street.","A place where people could get local news."],2,"后面的失物和聚会时间都是邻里消息。这里用报纸比喻供人获取消息的墙。"]
+  ],
+  [
+    ["Although Jian had sold every kite he brought to the fair, he did not smile until a boy who had tried five times finally got his kite into the air.","What most likely made Jian smile?",["Seeing the boy succeed at last.","Getting the money for his last kite.","Seeing the boy return the kite."],0,"卖完时还没笑，直到看见孩子把风筝放上天才笑。until 点明触发变化的时刻。"],
+    ["A baker who usually locked the door at six kept it open when she saw a runner in the rain. As soon as he arrived, she gave him the warm bread she had put aside.","What can we infer about the baker?",["She wanted to go for a run.","She had saved some bread for the runner.","She always sold bread after six."],1,"平时六点关门，这天等那人跑到后立刻递给他特意留好的面包。put aside 表示先放在一边。"]
+  ],
+  [
+    ["The old boat was too small to carry people across the river safely. Instead of breaking it up, the villagers filled it with soil and planted flowers that visitors could see from the bridge.","Which title fits the whole story best?",["How to Build a Bridge","A Safe Trip Across the River","A New Life for an Old Boat"],2,"前半说船不能再载人，后半说船被改成了花园。标题需要把旧用途和新用途串起来。"],
+    ["The first sound in the show came from a spoon. By the time the children who had brought pots and cups from home finished their last song, the whole hall was singing along.","Which title best describes the passage?",["Music from the Kitchen","An Evening Cooking Class","New Cups for the Hall"],0,"勺子、锅和杯子来自厨房，孩子们却把它们用在表演里。标题既要点出物品来源，也要概括演出。"]
+  ]
+]};
+
+const READ_BANDS=[
+  {name:'寻迹',goal:'短句热身',tip:'点词查意思，找出关键线索。',stories:[R1,R2,R3]},
+  {name:'拆招',goal:'长句进阶',tip:'先找谁做了什么，再补回条件和转折。',stories:LONG_READS},
+  {name:'破阵',goal:'整篇模拟',tip:'先独立做四选一，交卷后再查词、拆句。',stories:[...EXAM_READS,...TRANSFER_READS]}
+];
+const STORIES=READ_BANDS.flatMap(g=>g.stories);
+const ABC=['A','B','C','D'];
 let readingID='r1',readSection='text',lookupTerm='',lookupPart='',reviewIndex=0;
 const story=()=>STORIES.find(p=>p.id===readingID);
 const rs=()=>db.reads?.[readingID];
 const readCount=(p,arr)=>p.qs.filter((q,i)=>q.key===arr[i]).length;
-const readWords=(p)=>p.lines.map(l=>l[0]).join(' ').match(/[a-z]+/gi).length;
+const readWords=p=>p.lines.map(l=>l[0]).join(' ').match(/[a-z]+/gi).length;
 const readProgress=()=>STORIES.filter(p=>db.reads?.[p.id]?.phase==='done');
+const rdMock=p=>READ_BANDS[2].stories.includes(p);
+const rdPrize=p=>['fox','cat','rice','star','fox','rice','cat','star','fox'][STORIES.indexOf(p)];
+const rdOrder=(r,q,i)=>r.order?.[i]||q.opts.map((_,k)=>k);
+const rdLetter=(r,q,i,k)=>ABC[rdOrder(r,q,i).indexOf(k)]||'未答';
+const rdTotal=ps=>ps.reduce((n,p)=>n+p.qs.length,0);
 function validateReads(reads){
-  const answers=a=>Array.isArray(a)&&a.length===3&&a.every(k=>[-1,0,1,2].includes(k));
   if(!reads||typeof reads!=='object'||Array.isArray(reads))throw Error();
   for(const [id,r] of Object.entries(reads)){
     const p=STORIES.find(s=>s.id===id);
+    const answers=a=>Array.isArray(a)&&a.length===p.qs.length&&a.every((k,i)=>Number.isInteger(k)&&k>=-1&&k<p.qs[i].opts.length);
     if(!p||!['solo','words','clues','done'].includes(r.phase)||![r.picks,r.first,r.second].every(answers)||
       ![r.saved,r.body,r.quiz].every(a=>Array.isArray(a)&&a.every(w=>typeof w==='string'&&Object.hasOwn(p.gloss,w)))||r.saved.length>3||!Number.isInteger(r.day))throw Error();
+    if(r.order!==undefined&&(!Array.isArray(r.order)||r.order.length!==p.qs.length||r.order.some((row,i)=>
+      !Array.isArray(row)||row.length!==p.qs[i].opts.length||new Set(row).size!==row.length||
+      !row.every(k=>Number.isInteger(k)&&k>=0&&k<row.length))))throw Error();
+    if(r.scanned!==undefined&&(!Array.isArray(r.scanned)||!r.scanned.every(n=>Number.isInteger(n)&&p.scans?.[n])||
+      new Set(r.scanned).size!==r.scanned.length))throw Error();
     if(r.retest!==undefined){
       const targets=rdTargets(p,r);
-      if(!targets.length||!Array.isArray(r.retest)||r.retest.length!==3||r.retest.some((t,i)=>
+      if(!targets.length||!Array.isArray(r.retest)||r.retest.length!==p.qs.length||r.retest.some((t,i)=>
         !t||typeof t.ok!=='boolean'||!Number.isSafeInteger(t.tries)||t.tries<0||
         (t.ok&&!t.tries)||(t.tries&&!targets.includes(i))))throw Error();
     }
@@ -1627,12 +2518,12 @@ function validateReads(reads){
 }
 function readingDoor(){
   const n=readProgress().length;
-  return btn('go:reading',mini('fox')+`<div class="grow"><strong>英语阅读</strong><small>${n===3?'回原句复习生词':'点词读故事'}</small></div><b>${n}/3</b>`+icon('next'),'door panel')
+  return btn('go:reading',mini('fox')+`<div class="grow"><strong>英语阅读</strong><small>${n===STORIES.length?'回看长句与错题':'短句 · 长句 · 整篇模拟'}</small></div><b>${n}/${STORIES.length}</b>`+icon('next'),'door panel')
 }
 function readSummary(short=false){
   const ps=readProgress();
   if(!ps.length)return '';
-  let free=0,answered=0,blank=0,changed=0,later=0,help=0,post=0,untouched=0;
+  let free=0,answered=0,blank=0,changed=0,later=0,help=0,post=0,untouched=0,scans=0;
   for(const p of ps){
     const r=db.reads[p.id];
     p.qs.forEach(({key},i)=>{
@@ -1640,27 +2531,38 @@ function readSummary(short=false){
       if(r.first[i]!==-1)answered++;
       if(r.first[i]===-1&&r.second[i]===key)blank++;
       if(r.first[i]!==-1&&r.first[i]!==key&&r.second[i]===key){
-        if(r.body.length+r.quiz.length)changed++;else untouched++;
+        if(r.body.length||r.quiz.length||r.scanned?.length)changed++;else untouched++;
       }
       if(r.second[i]!==key&&r.picks[i]===key)later++;
       if(r.picks[i]!==key)post++;
     });
-    help+=r.body.length+r.quiz.length;
+    help+=r.body.length+r.quiz.length;scans+=r.scanned?.length||0;
   }
+  const tests=ps.filter(rdMock);
   return `<section class="panel readSum"><div class="row"><h2>英语阅读 · ${ps.length} 篇</h2>${short?btn('go:reading','看每一篇 '+icon('next',15),'link'):''}</div>
-    <p>独立答了 ${answered} 题，答对 ${free} 题，未答 ${ps.length*3-answered} 题。</p>
-    <p>查过词的篇目中，重读改对 ${changed} 题。${untouched?'没查词、只重读改对 '+untouched+' 题。':''}原先没答、重读答对 ${blank} 题。看原句线索后又答对 ${later} 题。</p>
-    <small>${post?'还有 '+post+' 题可以翻回解析，试着说出依据。':''}${help?'查词和多读一遍都可能有帮助，不能据此推算词汇量。':'还没有查词记录。'}</small></section>`;
+    ${tests.length?`<p><b>整篇模拟 · 独立答对 ${tests.reduce((n,p)=>n+readCount(p,db.reads[p.id].first),0)} / ${rdTotal(tests)} 题</b></p>`:''}
+    <p>独立答了 ${answered} 题，答对 ${free} 题，未答 ${rdTotal(ps)-answered} 题。</p>
+    <p>用过提示的篇目中，重读改对 ${changed} 题。${untouched?'只靠重读改对 '+untouched+' 题。':''}原先没答、重读答对 ${blank} 题。看原句线索后又答对 ${later} 题。</p>
+    <small>${post?'还有 '+post+' 题可以翻回解析，试着说出依据。':''}重读时查词 ${help} 次，拆读 ${scans} 句。模拟只统计首答，重读不改成绩。</small></section>`;
+}
+function rdBand(g,i){
+  const finished=g.stories.filter(p=>db.reads?.[p.id]?.phase==='done').length;
+  return `<section class="rdBand"><div class="row"><h2><i>0${i+1}</i>${g.name} · ${g.goal}</h2><b>${finished} / ${g.stories.length}</b></div>
+    <small>${g.tip}</small><div class="stories">${g.stories.map(p=>{
+      const r=db.reads?.[p.id],done=r?.phase==='done',left=done?rdPending(p,r).length:0;
+      const meta=done||r&&rdMock(p)&&r.phase!=='solo'?`独立 ${readCount(p,r.first)}/${p.qs.length} 题`:`${p.qs.length} 题`;
+      return btn('rdOpen:'+p.id,mini(rdPrize(p))+`<div class="grow"><strong>${p.title}</strong><small>${readWords(p)} 词 · ${meta}</small>${p.skill?`<small class="rdSkill">${p.skill}</small>`:''}</div><b>${left?'复验 '+left+' 题':r?done?'看解析':'接着读':'开始'}</b>`+icon('next',16),'panel story');
+    }).join('')}</div></section>`;
 }
 function readingHall(){
+  const continuing=STORIES.find(p=>db.reads?.[p.id]&&db.reads[p.id].phase!=='done');
+  const next=continuing||STORIES.find(p=>!db.reads?.[p.id])||STORIES.find(p=>rdPending(p,db.reads[p.id]).length);
   return `${heading('英语阅读','home',btn('go:dictation','单词默写 '+icon('next',15),'small'))}
-    <div class="readerIntro">${mini('cat')}<div><strong>先读懂一句，再读下一句。</strong><small>读不下去就点单词。可以随时查，不必先猜答案。</small></div></div>
-    <div class="stories">${STORIES.map((p,i)=>{
-      const r=db.reads?.[p.id],left=r?.phase==='done'?rdPending(p,r).length:0;
-      return btn('rdOpen:'+p.id,mini(['fox','cat','rice'][i])+`<div class="grow"><strong>${p.title}</strong><small>原创 · ${readWords(p)} 词 · 3 道题</small></div><b>${left?'复验 '+left+' 题':r?r.phase==='done'?'看解析':'接着读':'开始'}</b>`+icon('next',16),'panel story');
-    }).join('')}</div>
+    ${next?btn('rdNextStory:'+next.id,mini('cat')+`<div class="grow"><strong>${continuing?'接着读':db.reads?.[next.id]?'换题复验':'推荐下一篇'} · ${next.title}</strong><small>${next.skill||'先读懂一句，再读下一句。'}</small></div>`+icon('arrow'),'readerIntro rdLaunch'):
+      `<div class="readerIntro">${mini('cat')}<strong>${STORIES.length} 篇完成，错点都已复验。</strong></div>`}
+    ${READ_BANDS.map(rdBand).join('')}
     ${savedReview().length?btn('rdReview','回到原句复习 · '+savedReview().length+' 词 '+icon('arrow'),'big'):''}
-    ${readSummary()}<p class="hint left">首次作答、查词重读和看线索后的答案分别保留。每篇完成后可以反复读，第一次的记录不会被刷掉。</p>`;
+    ${readSummary()}<p class="hint left">原创阅读，可自由选篇。首次作答、重读和找线索的记录分别保留。模拟练习不计入红包。</p>`;
 }
 function rdWords(s,part='body'){
   const r=rs();
@@ -1669,26 +2571,79 @@ function rdWords(s,part='body'){
     return `<button type="button" class="tok ${lit}" data-a="rdLookup:${k}" data-source="${part}" lang="en">${raw}</button>`;
   });
 }
+// 题面按自然段连读。交卷后才切换成带句号索引的逐句精读。
+function rdPassage(p){
+  return `<article class="prose rdPassage" lang="en">${p.paragraphs.map((start,i)=>{
+    const text=p.lines.slice(start-1,(p.paragraphs[i+1]||p.lines.length+1)-1).map(row=>row[0]).join(' ');
+    return `<p><b aria-label="第 ${i+1} 段">${i+1}</b> ${esc(text)}</p>`;
+  }).join('')}</article>`;
+}
+function rdLine(p,n,withCn,open=false){
+  const [s,cn]=p.lines[n-1],scan=p.scans?.[n];
+  const text=open?scan.parts.map((t,i)=>`<span class="rdChunk c${i%3}">${rdWords(t)}</span>`).join(' <i class="rdSlash">/</i> '):rdWords(s);
+  return `<i>${n}</i><div><span lang="en">${text}</span>
+    ${scan?`<div class="rdTools">${btn('rdScan:'+n,open?'合起来读':'拆这句','link',`aria-expanded="${open}" aria-label="第 ${n} 句${open?'合起来读':'拆这句'}"`)}
+      ${open?btn('rdListen:'+n,icon('sound',16)+'听整句','link'):''}</div>`:''}
+    ${open?`<div class="rdMap"><p>${esc(scan.hint)}</p><details><summary>想好了吗？对照主干</summary><b lang="en">${esc(scan.core)}</b></details></div>`:''}
+    ${withCn?`<div class="translation">${esc(cn)}</div>`:''}</div>`;
+}
 function rdText(p,withCn=false){
-  return `<div class="prose">${p.lines.map(([s,cn],i)=>`<div class="line"><i>${i+1}</i><div><span lang="en">${rdWords(s)}</span>${withCn?`<div class="translation">${cn}</div>`:''}</div></div>`).join('')}</div>`;
+  if(rdMock(p)&&rs().phase==='solo')return rdPassage(p);
+  return `<div class="prose">${p.lines.map((_,i)=>{
+    const para=p.paragraphs?.indexOf(i+1)??-1;
+    return (para<0?'':`<div class="rdPara">第 ${para+1} 段</div>`)+`<div class="line" id="rdLine${i+1}">${rdLine(p,i+1,withCn,!withCn&&rdExpanded.has(i+1))}</div>`;
+  }).join('')}</div>`;
+}
+function rdScanLine(n,confirmed=false){
+  const p=story(),r=rs(),line=$('#rdLine'+n);
+  if(!p.scans?.[n]||!line||rdMock(p)&&r.phase==='solo')return;
+  if(r.phase==='solo'){
+    if(!confirmed){
+      const d=$('#lex');
+      d.innerHTML=`<h2>要拆开第 ${n} 句吗？</h2><p>拆句会进入精读，已经选的答案会保留为首答，没选的记为未答。</p>
+        ${btn('rdScanYes:'+n,'保留首答，拆这句','big')}${btn('rdClose','我再自己读读','link')}`;
+      d.showModal();return;
+    }
+    r.first=r.picks.slice();r.phase='words';save();go('reader',true);
+  }
+  const row=$('#rdLine'+n),open=!row.querySelector('.rdMap');
+  if(open)rdExpanded.add(n);else rdExpanded.delete(n);
+  if(open&&r.phase==='words'&&!r.scanned?.includes(n)){
+    (r.scanned??=[]).push(n);save();
+  }
+  row.innerHTML=rdLine(p,n,r.phase==='done',open);
+  if(open)row.scrollIntoView({block:'start'});
 }
 function rdOptions(q,i,proof){
-  let r=rs(),pick=r.picks[i];
-  return `<section class="panel question" id="question${i}"><small>第 ${i+1} 题 · ${q.kind}</small><h3 lang="en">${rdWords(q.ask,'quiz')}</h3>
+  const r=rs(),pick=r.picks[i],mock=rdMock(story())&&r.phase==='solo';
+  const render=t=>mock?esc(t):rdWords(t,'quiz');
+  return `<section class="panel question" id="question${i}"><small>第 ${i+1} 题${mock?'':' · '+q.kind}</small><h3 lang="en">${render(q.ask)}</h3>
     ${proof?`<div class="evidence"><b>看这几句，再选一次</b>${q.lines.map(n=>`<p>${n}　${rdWords(story().lines[n-1][0])}</p>`).join('')}</div>`:''}
-    ${q.opts.map((o,j)=>`<div class="option ${pick===j?'marked':''}">${btn('rdPick:'+i+'-'+j,ABC[j],'pick',`aria-label="第 ${i+1} 题选 ${ABC[j]}" aria-pressed="${pick===j}"`)}<span lang="en">${rdWords(o,'quiz')}</span></div>`).join('')}</section>`;
+    ${rdOrder(r,q,i).map((j,pos)=>{
+      const att=`aria-label="第 ${i+1} 题选 ${ABC[pos]}" aria-pressed="${pick===j}"`;
+      const cl='option'+(pick===j?' marked':'');
+      const text=`<span lang="en">${render(q.opts[j])}</span>`;
+      const id='rdPick:'+i+'-'+j;
+      return mock?btn(id,`<b class="pick">${ABC[pos]}</b>`+text,cl+' rdChoice',att):
+        `<div class="${cl}">${btn(id,ABC[pos],'pick',att)}${text}</div>`;
+    }).join('')}</section>`;
 }
 function readSession(){
-  const r=rs(),p=story(),solo=r.phase==='solo',clues=r.phase==='clues';
-  const count=r.picks.filter(k=>k>=0).length;
-  const tab=readSection==='text',info=solo?'独立读':clues?'找线索':'点词读';
+  const r=rs(),p=story(),solo=r.phase==='solo',clues=r.phase==='clues',mock=solo&&rdMock(p);
+  const count=r.picks.filter(k=>k>=0).length,total=p.qs.length;
+  const retry=rdMock(p)&&r.phase==='words',miss=total-readCount(p,r.first);
+  const tab=readSection==='text',info=mock?'独立模拟':solo?'独立读':clues?'找线索':'精读';
+  const hint=mock?'先按自然段通读。交卷后才能查词、拆句，首答单独记录。':
+    p.scans?`${rdMock(p)?'独立答对 '+readCount(p,r.first)+' / '+total+' 题。':''}点词查意思，点「拆这句」按意群读，再找句子主干。`:
+    solo?'先自己试试。哪里卡住了就点那个词，随时切换到点词读。':'点单词看意思。金色是查过的词，绿色是收藏的词。';
   return `<div class="readBar"><div class="row">${btn('go:reading',icon('back',18),'square','aria-label="暂离阅读"')}<h2>${p.title}</h2><b>${info}</b></div>
-  <div class="tabs">${btn('rdText','原文 '+p.lines.length+' 句',tab?'sel':'')}${btn('rdQuiz',clues?'回看线索':`答题 ${count}/3`,tab?'':'sel')}</div></div>
-  ${tab?`<p class="info">${solo?'先自己试试。哪里卡住了就点那个词，随时切换到点词读。':'点单词看意思，试着把一句话连起来。金色是查过的词，绿色是收藏的词。'}</p>
-    ${rdText(p)}${btn('rdQuiz',clues?'回到线索':'去答题 '+icon('arrow'),'big')}`:
-    `<p class="info">点左边的字母选答案，再点取消。点英文可以查词。${clues?'只列出需要再读的题。':'不会的可以先空着。'}</p>
-    ${p.qs.map((q,i)=>!clues||r.second[i]!==q.key?rdOptions(q,i,clues):'').join('')}
-    ${solo?btn('rdWords','保留首答，点词重读 '+icon('arrow'),'big')+`<div class="center row">${btn('rdCheck','不用查词，直接核对','link')}</div>`:btn('rdCheck',clues?'看解析和拼豆奖励':'答好了，核对答案 '+icon('check'),'big')}`}
+    <div class="tabs">${btn('rdText',mock?'原文 '+p.paragraphs.length+' 段':'原文 '+p.lines.length+' 句',tab?'sel':'')}${btn('rdQuiz',clues?'回看线索':retry?'再看 '+miss+' 题':`答题 ${count}/${total}`,tab?'':'sel')}</div></div>
+  ${tab?`<p class="info">${hint}</p>
+    ${rdText(p)}${btn('rdQuiz',clues?'回到线索':retry?'只重读这 '+miss+' 题':'去答题 '+icon('arrow'),'big')}`:
+    `<p class="info">${mock?'点选项作答。交卷后可精读，首答不会被改写。':retry?'只看首答没做对的题。原来的选择还在，点字母改选，点英文查词。':'点字母选答案，再点取消。点英文可以查词。'+(clues?'只列出需要再读的题。':'不会的可以先空着。')}</p>
+    ${p.qs.map((q,i)=>clues&&r.second[i]===q.key||retry&&r.first[i]===q.key?'':rdOptions(q,i,clues)).join('')}
+    ${mock?btn('rdCheck','提交独立答卷 '+icon('check'),'big'):
+      solo?btn('rdWords','保留首答，进入精读 '+icon('arrow'),'big')+`<div class="center row">${btn('rdCheck','直接核对','link')}</div>`:btn('rdCheck',clues?'看解析和拼豆奖励':'答好了，核对答案 '+icon('check'),'big')}`}
     <dialog id="lex"></dialog>`;
 }
 function wordPopup(){
@@ -1709,26 +2664,42 @@ function addLookup(){
   });
   wordPopup();
 }
-function checkReading(){
+function checkReading(confirmed=false){
   const r=rs(),p=story();
   if(r.phase==='done')return;
+  if(rdMock(p)&&r.phase==='solo'){
+    if(!confirmed){
+      const d=$('#lex'),left=r.picks.filter(k=>k===-1).length;
+      d.innerHTML=`<h2>${left?'还有 '+left+' 题没答':'交卷前核对'}</h2>
+        <p>${r.picks.map((k,i)=>(i+1)+' · '+rdLetter(r,p.qs[i],i,k)).join('　')}</p>
+        <small>首答将单独保留。${left?'留空的题也要换题复验。':''}交卷后可查词、拆句。</small>
+        ${btn('rdSubmit',left?'保留空题，交卷':'确认交卷','big')}${btn('rdClose','返回检查','link')}`;
+      d.showModal();return;
+    }
+    r.first=r.picks.slice();r.submitted=Date.now();
+    if(readCount(p,r.first)<p.qs.length){
+      r.phase='words';readSection='text';rdScroll={};save();go('reader');return;
+    }
+  }
   if(r.phase==='solo')r.first=r.picks.slice();
   if(r.phase!=='clues'){
     r.reRead=r.phase==='words';r.second=r.picks.slice();
-    if(readCount(p,r.second)<3){r.phase='clues';readSection='quiz';save();go('reader');return}
+    if(readCount(p,r.second)<p.qs.length){r.phase='clues';readSection='quiz';rdScroll={};save();go('reader');return}
   }
   r.phase='done';r.day=dateCode();r.submitted=Date.now();
-  const reward=['fox','cat','rice'][STORIES.indexOf(p)];
+  const reward=rdPrize(p);
   db.won[reward]=(db.won[reward]||0)+1;
   save();go('report');
 }
-// 每篇的三个位置依次练原题对应的细节、指代、推断。短文独立成篇，不沿用原答案。
+// 原三篇保留既有复验，进阶和模拟按篇、题型轮换独立材料。
 function rdRetestQuestion(id,i,turn){
   const k=turn%3, lap=Math.floor(turn/3);
   const item=(text,ask,opts,key,why)=>{
-    const offset=(i+turn+lap)%3;
-    return {text,ask,opts:opts.slice(offset).concat(opts.slice(0,offset)),key:(key+3-offset)%3,why};
+    const offset=(i+turn+lap)%opts.length;
+    return {text,ask,opts:opts.slice(offset).concat(opts.slice(0,offset)),key:(key+opts.length-offset)%opts.length,why};
   };
+  const variants=(LONG_RETESTS[id]||EXAM_RETESTS[id]||TRANSFER_RETESTS[id])?.[i];
+  if(variants)return item(...variants[turn%variants.length]);
   if(id==='r1'&&i===0){
     const [things,place,zh]=[['paper stars','box','颗纸星星'],['cards','bag','张卡片'],['apples','basket','个苹果']][k];
     const all=[11,15,13][k]+lap%3, left=[7,9,8][k], missing=all-left;
@@ -1789,12 +2760,12 @@ function rdRetestQuestion(id,i,turn){
   }[id][k];
   return item(text,ask,opts,key,why);
 }
-// 首答空着、重读即答对的题没有用过原句线索，不进复验。
+// 原三篇保留旧规则。进阶和模拟的独立阶段未答题，也要在新材料中独立验证。
 // 复验记录仅在提交新题时产生，旧存档的成绩、字词和图纸无需迁移。
 let rdTry=null;
 function rdTargets(p,r){
   return p.qs.flatMap(({key},i)=>r.phase==='done'&&(
-    (r.first[i]>=0&&r.first[i]!==key)||r.second[i]!==key||r.picks[i]!==key
+    ((p.scans||r.first[i]>=0)&&r.first[i]!==key)||r.second[i]!==key||r.picks[i]!==key
   )?[i]:[]);
 }
 function rdPending(p,r){
@@ -1806,7 +2777,7 @@ function rdRetestDoor(p,r){
   if(!total)return '';
   const todo=rdPending(p,r);
   return `<section class="panel readSum" id="rdRetest"><div class="row"><h2>换个故事再试</h2><b>已过 ${total-todo.length} / ${total}</b></div>
-    ${todo.length?`<p>只练答错或看过原句线索的题。答对就过，保留原成绩和拼豆奖励。</p>
+    ${todo.length?`<p>只练${p.scans?'首答空着、':''}答错或看过线索的题。独立答对就过，保留原成绩和拼豆奖励。</p>
       <small>还剩 ${todo.map(i=>`第 ${i+1} 题 · ${p.qs[i].kind}`).join('　')}</small>
       ${btn('rdRetest', (r.retest?'继续复验':'开始复验')+' '+icon('arrow'),'medium mint')}`:
       `<p>${icon('check',16)} 这篇的错点都在新故事里独立答对了。原答题记录保留在下方。</p>`}
@@ -1815,7 +2786,7 @@ function rdRetestDoor(p,r){
 function rdRetestPage(p,r){
   const {i,turn,pick,checked}=rdTry, q=rdRetestQuestion(p.id,i,turn);
   const todo=rdPending(p,r), total=rdTargets(p,r).length, ok=pick===q.key;
-  const tag=p.id+'-'+i+'-'+turn, reason=r.second[i]!==p.qs[i].key?'看过原句线索':'首答选错';
+  const tag=p.id+'-'+i+'-'+turn, reason=r.second[i]!==p.qs[i].key?'看过原句线索':r.first[i]===-1?'首答未选':'首答选错';
   return `<div class="row heading">${btn('rdReturn',icon('back'),'square','aria-label="返回原报告"')}<h1>阅读复验</h1><b>已过 ${total-todo.length} / ${total}</b></div>
     <section id="rdVariant" class="panel question">
     <small>${p.title} · 原第 ${i+1} 题 · ${p.qs[i].kind} · ${reason}</small>
@@ -1846,8 +2817,8 @@ function rdRetestAction(a,v,p,r){
   const {i,turn,pick}=rdTry, tag=[p.id,i,turn].join('-');
   if((r.retest?.[i].tries||0)!==turn||!rdPending(p,r).includes(i))return;
   if(a==='rdTryPick'){
-    const n=[0,1,2].find(n=>v===tag+'-'+n);
-    if(n===undefined)return;
+    const n=rdRetestQuestion(p.id,i,turn).opts.findIndex((_,n)=>v===tag+'-'+n);
+    if(n<0)return;
     rdTry.pick=n;return go('report',true);
   }
   if(a!=='rdTryCheck'||v!==tag||pick<0)return;
@@ -1857,23 +2828,31 @@ function rdRetestAction(a,v,p,r){
   save();go('report');
 }
 function readReport(){
-  const r=rs(),p=story(),reward=['fox','cat','rice'][STORIES.indexOf(p)];
+  const r=rs(),p=story(),reward=rdPrize(p),total=p.qs.length;
   if(rdTry?.id===p.id&&r.phase==='done')return rdRetestPage(p,r);
   const labels=['独立','重读','线索后'];
-  const used=[r.first.some(k=>k>=0),r.reRead,readCount(p,r.second)<3];
-  const options=[r.first,r.second,r.picks];
+  const used=[r.first.some(k=>k>=0)||rdMock(p),r.reRead,readCount(p,r.second)<total];
+  const options=[r.first,r.second,r.picks],miss=p.qs.filter((q,i)=>q.key!==r.first[i]).map(q=>q.kind);
+  const next=STORIES.slice(STORIES.indexOf(p)+1).find(s=>db.reads?.[s.id]?.phase!=='done');
+  const summary=rdMock(p)?`模拟 · 首答 ${readCount(p,r.first)}/${total}`:'读完一篇了！';
+  const review=`<details class="panel rdCompare"><summary>${p.scans?'拆句复盘 · 原文与译文':'重读全文 · 逐句对照'}</summary>${rdText(p,true)}</details>`;
   return `${heading(p.title,'reading')}
-    <section class="panel readSum"><div class="row"><h2>读完一篇了！</h2>${btn('pic:'+reward,mini(reward)+'领图纸','small prize')}</div>
+    <section class="panel readSum"><div class="row"><h2>${summary}</h2>${btn('pic:'+reward,mini(reward)+'领图纸','small prize')}</div>
     <div class="metrics">${options.map((a,j)=>`<div><b>${used[j]?readCount(p,a):'—'}</b><small>${labels[j]}答对</small></div>`).join('')}</div>
-    <small>共 3 题，独立阶段未答 ${r.first.filter(i=>i<0).length} 题。重读时查了 ${r.body.length} 个正文词、${r.quiz.length} 个题目或选项词。数字为该阶段结束时答对的总题数。横线表示未作答或跳过。</small>
+    <small>共 ${total} 题，独立阶段未答 ${r.first.filter(i=>i<0).length} 题。重读时查了 ${r.body.length} 个正文词、${r.quiz.length} 个题目或选项词。${p.scans?'拆读了 '+(r.scanned?.length||0)+' 句。':''}横线表示未作答或跳过。</small>
+    ${p.scans?`<p>${miss.length?'首答再练一下 · '+miss.join('、'):'这篇独立全对了。试着讲讲哪个选项最容易看走眼。'}</p>`:''}
     ${[['正文',r.body],['题目',r.quiz]].map(([tag,words])=>words.length?`<p>${tag}　${words.map(w=>rdWords(w)).join(' · ')}</p>`:'').join('')}
     ${r.saved.length?`<p>收藏　${r.saved.map(w=>rdWords(w)).join(' · ')}</p>${btn('rdReview','回到原句复习','medium mint')}`:'<small>点下方英文单词，可以收藏 3 个回到原句复习。</small>'}</section>
     ${rdRetestDoor(p,r)}
+    ${p.scans?review:''}
     ${p.qs.map((q,i)=>`<article class="panel question"><small>${i+1} · ${q.kind}</small><h3>${rdWords(q.ask)}</h3>
-      <div class="trail">${options.map((a,j)=>j===0||used[j]&&(j!==2||r.second[i]!==q.key)?`<span>${labels[j]} ${ABC[a[i]]||'未答'}</span>`:'').filter(Boolean).join(' → ')}</div>
-      <div class="rightAnswer">${ABC[q.key]}　${rdWords(q.opts[q.key])}</div><p>${q.why}</p>
+      <div class="trail">${options.map((a,j)=>j===0||used[j]&&(j!==2||r.second[i]!==q.key)?`<span>${labels[j]} ${rdLetter(r,q,i,a[i])}</span>`:'').filter(Boolean).join(' → ')}</div>
+      ${r.first[i]>=0&&r.first[i]!==q.key?`<p class="rdMiss">首选 ${rdLetter(r,q,i,r.first[i])}　${rdWords(q.opts[r.first[i]])}</p>`:''}
+      <div class="rightAnswer">${rdLetter(r,q,i,q.key)}　${rdWords(q.opts[q.key])}</div><p>${q.why}</p>
       <div class="evidence">${q.lines.map(n=>`<p>${n}　${rdWords(p.lines[n-1][0])}</p>`).join('')}</div></article>`).join('')}
-    <details class="panel"><summary>重读全文 · 逐句对照</summary>${rdText(p,true)}</details><dialog id="lex"></dialog>`;
+    ${p.scans?'':review}
+    ${next?btn('rdNextStory:'+next.id,'下一篇 · '+next.title+icon('arrow'),'medium mint rdContinue'):btn('go:reading','回到英语阅读','medium rdContinue')}
+    <dialog id="lex"></dialog>`;
 }
 function savedReview(){
   return readProgress().flatMap(p=>db.reads[p.id].saved.map(w=>[p,w]));
@@ -1888,11 +2867,18 @@ function readReview(){
     <details><summary>翻开对照</summary><p><b>${w}</b>　${p.gloss[w]}</p><p>${zh}</p>${btn('rdAdd','加入听写本 '+icon('plus',16),'small mint')}</details>
     ${reviewIndex+1<all.length?btn('rdNext','下一个词 '+icon('arrow'),'big'):btn('go:reading','今天读到这里','big')}</article>`;
 }
+let rdScroll={};
+const rdExpanded=new Set();
 function readAct(a,v,b){
-  if(a==='rdOpen'){
-    rdTry=null;
+  if(a==='rdOpen'||a==='rdNextStory'){
+    rdTry=null;rdScroll={};rdExpanded.clear();
     readingID=v;db.reads??={};
-    if(!rs())db.reads[v]={phase:'solo',picks:[-1,-1,-1],first:[-1,-1,-1],second:[-1,-1,-1],body:[],quiz:[],saved:[],day:dateCode()};
+    if(!rs()){
+      const p=story(),empty=()=>p.qs.map(()=>-1);
+      db.reads[v]={phase:'solo',picks:empty(),first:empty(),second:empty(),body:[],quiz:[],saved:[],day:dateCode()};
+      if(p.scans)rs().order=p.qs.map(q=>shuffle(q.opts.map((_,k)=>k)));
+    }
+    if(a==='rdNextStory'&&rs().phase==='done'&&rdPending(story(),rs()).length)return rdRetestAction('rdRetest',v,story(),rs());
     readSection=rs().phase==='clues'?'quiz':'text';save();return go(rs().phase==='done'?'report':'reader');
   }
   if(a==='rdReview'){reviewIndex=0;return go('reread')}
@@ -1905,11 +2891,15 @@ function readAct(a,v,b){
     db.added.unshift([w,'',p.gloss[w].split(/[（；]/)[0].slice(0,24),'','']);save();return notify('已加入「词本 → 自己加的」');
   }
   const r=rs();
+  if(a==='rdScan'||a==='rdScanYes')return rdScanLine(+v,a==='rdScanYes');
+  if(a==='rdListen')return say(null,story().lines[+v-1][0]);
+  if(a==='rdClose')return $('#lex').close();
+  if(a==='rdSubmit'&&rdMock(story())&&r.phase==='solo')return checkReading(true);
+  if(rdMock(story())&&r.phase==='solo'&&!['rdPick','rdText','rdQuiz','rdCheck'].includes(a))return;
   if(a==='rdLookup'){
     lookupTerm=v;lookupPart=b.dataset.source;
     return r.phase==='solo'?wordPopup():addLookup();
   }
-  if(a==='rdClose')return $('#lex').close();
   if(a==='rdSpeak')return say(null,lookupTerm);
   if(a==='rdKeep'){
     let i=r.saved.indexOf(lookupTerm);
@@ -1923,13 +2913,17 @@ function readAct(a,v,b){
   if(a==='rdUnlock'||a==='rdWords'){
     r.first=r.picks.slice();r.phase='words';save();
     if(a==='rdUnlock'){go('reader',true);return addLookup()}
-    readSection='text';return go('reader');
+    readSection='text';rdScroll={};return go('reader');
   }
   if(a==='rdPick'){
     const [i,k]=v.split('-').map(Number);r.picks[i]=r.picks[i]===k?-1:k;
     save();go('reader',true);return;
   }
-  if(a==='rdText'||a==='rdQuiz'){readSection=a==='rdText'?'text':'quiz';return go('reader')}
+  if(a==='rdText'||a==='rdQuiz'){
+    rdScroll[readSection]=window.scrollY;
+    const next=a==='rdText'?'text':'quiz',pos=next===readSection?0:rdScroll[next]||0;
+    readSection=next;go('reader',true);window.scrollTo(0,pos);return;
+  }
   if(a==='rdCheck')return checkReading();
 }
 
@@ -4547,6 +5541,7 @@ function examResult(c,x){
       ${coreParcel(c)}
       ${x.draft?btn('exOpen:'+c,'继续未交的重练卷','medium'):x.last?btn(practice?'exFirst':'exLast',practice?'回看首卷':'回看最近一次重练','link'):''}
     </section>
+    ${c===0?btn('go:reading',icon('read',18)+'英语阅读 · 长句进阶与整篇模拟 '+icon('next',15),'medium mint'):''}
     <section class="panel trainer exReview"><h2>${score===100?'全对！回看解法':'再看这 '+(10-score/10)+' 道错题'}</h2>
     <small>原创阶段卷 · 展开题目看解析</small>
     ${reviewOrder.map(i=>{const q=items[i];return `<details ${miss[i]?'open':''}>
@@ -5009,7 +6004,9 @@ function recentTasks(){
   });
   for(const r of camp.labLog())add(r,(r.id[0]==='p'?'物理':'化学')+' · '+r.title,r.stars+' / 3 星','lab:'+r.id);
   for(const p of STORIES){
-    const r=db.reads?.[p.id];if(r?.phase==='done')add(r,'阅读 · '+p.title,'已完成','rdOpen:'+p.id)
+    const r=db.reads?.[p.id];
+    if(r&&rdMock(p)&&r.phase!=='solo')add(r,'阅读 · '+p.title,'首答 '+readCount(p,r.first)+'/'+p.qs.length,'rdOpen:'+p.id);
+    else if(r?.phase==='done')add(r,'阅读 · '+p.title,'已完成','rdOpen:'+p.id)
   }
   for(const l of db.log.slice(0,4))add(l,'英语 · 纸上默写',l.keys.length+' 词','go:dictation');
   const stars=academyTotals();
@@ -8588,7 +9585,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':77e7a3a9ea2bfaa0';
+    const cacheName = 'neko-beads:' + scope + ':4ac71a0a071962f9';
     const ready = !!(await caches.match(scope, {cacheName})) &&
                   !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
