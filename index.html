@@ -143,6 +143,7 @@ details{border-top:1px dashed #d9cec4}
 .example{width:100%;margin-top:23px;background:#f7f3eb;padding:16px;border-radius:14px;line-height:1.55}
 .example [lang]{font-family:Arial,sans-serif;font-size:19px}
 .example div+div{color:#675e6b;font-size:14px;margin-top:5px}
+.wordContrast{margin-top:11px;color:#4c4165;font-size:15px;line-height:1.6}
 mark{background:linear-gradient(transparent 60%,#a4efd8 0);font-weight:bold;color:inherit}
 .gap{display:inline-block;border-bottom:2px solid;line-height:1.05}
 .actions{padding:12px 20px 20px;display:flex;flex-direction:column;align-items:center;gap:12px}
@@ -553,6 +554,8 @@ nav button{padding:0 12px}
 .trBar{margin-bottom:14px}
 .trBar b{flex:1;text-align:center;line-height:1.35}
 .trBar small{white-space:nowrap}
+.gate small.reviewTag,.trBar small.reviewTag,.exTopic small.reviewTag{display:block;width:fit-content;max-width:100%;padding:2px 6px;margin-top:4px;border-radius:6px;background:#e9e3ff;color:#4b377d;font-size:12px;line-height:1.5;font-weight:700;white-space:normal}
+.trBar small.reviewTag{margin-inline:auto}
 .drillPage{max-width:620px;padding-top:max(20px,env(safe-area-inset-top));padding-bottom:max(25px,env(safe-area-inset-bottom))}
 .trainer,.victory{margin-top:18px}
 .trainer p,.victory p,.sheetItem p,.editScore p{line-height:1.65;margin:12px 0;overflow-wrap:anywhere}
@@ -994,7 +997,7 @@ main{padding:0!important;width:100%;margin:0}
 #root .shelf small{overflow-wrap:anywhere}
 </style><div id="notice"></div><header class="mast" id="mast" hidden></header><main id="root"></main></template>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:4ac71a0a071962f9 -->
+<!-- neko-shell:afb351f8b28903b3 -->
 </head>
 <body>
 <div id="app"></div>
@@ -1273,7 +1276,7 @@ const HJ = [
       ['notebook', 'n.', '笔记本', 'I open my notebook.', '我翻开笔记本。'],
       ['dinosaur', 'n.', '恐龙', 'A green dinosaur jumps out!', '一只绿色的恐龙跳了出来！'],
       ['whole', 'adj.', '整个的', 'The whole class goes quiet.', '全班都安静了下来。'],
-      ['artist', 'n.', '画家', 'The artist is a ninja cat.', '画这幅画的是只忍者猫。'],
+      ['artist', 'n.', '艺术家；在具体语境中可指画家', 'The artist is a ninja cat.', '这位艺术家是一只忍者猫。'],
       ['perhaps', 'adv.', '也许', 'Perhaps I should close the book!', '也许我该把本子合上！']
     ],
     source: 'https://zy.21cnjy.com/23851412'
@@ -3082,7 +3085,7 @@ const STEM = [
 
 const LANGUAGE = [
   {
-    subject: '语文', name: '读懂否定句',
+    subject: '语文', name: '辨清否定范围',
     items: [
       {
         stem: '“今天的班会上，没有一个同学缺席。”哪句话与原句意思相同？',
@@ -3255,7 +3258,7 @@ const SOCIAL = [
       note:'看到“平均每平方千米住多少人”，就用人数除以面积。'
     }
   ]},
-  {subject:'地理',name:'气温年较差',items:[
+  {subject:'地理',name:'气温年较差',review:'七上基础 · 八年级复习',items:[
     {
       stem:'某地一年中最热月的平均气温是25℃，最冷月的平均气温是5℃。气温年较差是多少？',
       opts:['30℃','15℃','20℃'],key:2,
@@ -3570,10 +3573,11 @@ const SYMBOLS=['Aa','π','文','v','叶','北','史','法'];
 const phases=['基础快答','读准条件','换题独立做'];
 const GATES=[
   '雾港密信','落日前的钟楼','断桥三角阵','零点结界',
-  '反语回廊','藏书阁疑云','风行山道','镜湖双影',
+  '否定句回廊','藏书阁疑云','风行山道','镜湖双影',
   '林间追踪','跃上屋脊','千灯夜市','四季风塔',
   '旧城年轮','残卷寻因','真假飞鸽','守约之印'
 ];
+const reviewTag=t=>t.review?`<small class="reviewTag">${t.review}</small>`:'';
 let courseID=0,topicID=0,highlight=-1;
 function validateTraining(t){
   if(!t||typeof t!=='object'||Array.isArray(t))throw Error();
@@ -3648,7 +3652,7 @@ function home(){
   const rn=nbDueCount(),total=COURSE.reduce((sum,t,i)=>sum+bestStars(i),0);
   const title=ex>=0?'终局挑战':all?'卷轴集齐了':'今日挑战';
   const label=ex>=0?SUBJECTS[ex]+' · 星月试炼':all?'回看全科战报':lesson.subject+' · '+GATES[next];
-  const guide=ex>=0?(db.trials?.[ex]?.first?'原创阶段卷 · 重练不计奖':'原创阶段卷 · 10 题，首次交卷定红包'):all?'重温错题，练习卷可以反复挑战。':lesson.name+' · 两关都拿三星，解锁阶段卷';
+  const guide=ex>=0?(db.trials?.[ex]?.first?'原创阶段卷 · 重练不计奖':'原创阶段卷 · 10 题，首次交卷定红包'):all?'重温错题，练习卷可以反复挑战。':lesson.name+' · '+(lesson.review||'两关都拿三星，解锁阶段卷');
   const action=ex>=0?'exOpen:'+ex:all?'go:history':'trGo:'+next;
   const call=ready>=0?'继续答卷':unlock>=0?'进入终局':all?'查看记录':st==='继续'?'继续挑战':st==='待补星'?'换题补星':'进入关卡';
   return `<div class="homeGrid hub">
@@ -3672,7 +3676,7 @@ function subject(){
       <small>每步一星。第二步要找对条件、答对题。错了只补那一步，换道新题拿回星星。</small>
     </div>
     <section class="gateMap">${[c*2,c*2+1].map((i,j)=>btn('trGo:'+i,
-      mini(j?'star':'fox')+`<span class="grow"><strong>${GATES[i]}</strong><small>${COURSE[i].name}</small></span>
+      mini(j?'star':'fox')+`<span class="grow"><strong>${GATES[i]}</strong><small>${COURSE[i].name}</small>${reviewTag(COURSE[i])}</span>
       <span class="gateProgress">${starRow(settled(db.training?.[i])?earnedParts(i,db.training[i]):bestStars(i))}<small>${topicStatus(i)}</small></span>`+icon('next',16),'panel gate')).join('')}
       ${examDoor(c)}</section>
     ${p?`<p class="sub">最近一次学校卷面折合 ${toPoints(p.score*100/p.total)} 分。</p>`:''}
@@ -3683,7 +3687,7 @@ const replyTypes=['先在纸上写下答案，再选一项。','','这次不提�
 function drill(){
   const r=db.training[topicID],t=COURSE[topicID],items=gateItems(topicID,r),j=settled(r)?3:r.pos;
   const passed=flags(topicID,r);
-  const bar=`<div class="row trBar">${btn('go:subject',icon('back',18),'square','aria-label="返回选关"')}<b>${t.subject} · ${GATES[topicID]}</b><small>${j<3?(j+1)+' / 3':r.patch?.task?'新题':'战报'}</small></div>`;
+  const bar=`<div class="row trBar">${btn('go:subject',icon('back',18),'square','aria-label="返回选关"')}<b>${t.subject} · ${GATES[topicID]}${reviewTag(t)}</b><small>${j<3?(j+1)+' / 3':r.patch?.task?'新题':'战报'}</small></div>`;
   if(j===3){
     if(r.patch?.task)return patchScreen(topicID,r,bar);
     const good=earnedParts(topicID,r),won=starsFor(good),first=starsFor(r.first.length?r.first:passed),full=stageStars(courseID)===6;
@@ -5087,7 +5091,7 @@ const EXAM_BANK = [
     }
   ],
 
-  // 语文 · 读懂否定句 / 结论要有依据
+  // 语文 · 辨清否定范围 / 结论要有依据
   [
     {
       stem: '“这张旧照片，我一直没有忘记。”换一种说法，哪一句最贴近原意？',
@@ -5532,7 +5536,7 @@ function examResult(c,x){
     <section class="panel exWin">
       <div class="row">${mini('cat')}<div class="grow"><small>${practice?'最近重练':'首次交卷'} · ${dueNameExact(sheet.day)}</small><h1>${score} 分</h1></div><div><small>首卷红包</small><b>${payout(first)} 元</b></div></div>
       <p>首卷 ${first} 分。${payout(first)?'红包由家长手动兑现。':'未达到 60 分。'}重练不再计奖。</p>
-      ${[0,1].map(k=>`<div class="row exTopic"><span>${COURSE[c*2+k].name}</span><b>${items.filter((q,i)=>q.topic===k&&!miss[i]).length} / 5</b></div>`).join('')}
+      ${[0,1].map(k=>`<div class="row exTopic"><span>${COURSE[c*2+k].name}${reviewTag(COURSE[c*2+k])}</span><b>${items.filter((q,i)=>q.topic===k&&!miss[i]).length} / 5</b></div>`).join('')}
       ${[0,1].filter(k=>items.some((q,i)=>miss[i]&&q.topic===k)).map(k=>{
         const i=c*2+k;
         const index=items.findIndex((q,n)=>miss[n]&&q.topic===k),part=items[index].part??examPatchPart(c,index);
@@ -6112,7 +6116,7 @@ const PAPER_CONTEXTS={
   notebook:['Write the new word in your notebook.','My notebook has a red cover.'],
   dinosaur:['We saw a huge dinosaur in the museum.','The dinosaur left a big footprint.'],
   whole:['It took me a whole week to finish.','The whole team wore blue.'],
-  artist:['The artist painted a picture of the sea.','I want to be an artist and paint birds.'],
+  artist:['The artist painted a picture of the sea.','The artist made a little fox out of clay.'],
   perhaps:['Perhaps it will rain this afternoon.','Perhaps the cat is still asleep.'],
   prize:['I won first prize in the race.','The winner gets a special prize.'],
   wonder:['I wonder what is behind that door.','I wonder why the sky is blue.'],
@@ -6236,13 +6240,14 @@ function round(){
   const recall=(r.stage==='write'||r.stage==='show')&&(repeat||db.stats[k]?.level===0);
   const alt=recall?paperContext(w,repeat):null;
   const meanings=`<div class="meaning"><small>${w[1]}</small> ${esc(w[2])}</div>`;
+  const contrast=k==='u1-artist'?'<div class="wordContrast">画家可以叫 <b lang="en">painter</b>。画家和雕塑家都可以叫 <b lang="en">artist</b>。</div>':'';
   const name=learn?'先认一遍':recall&&r.stage==='write'?'错词复验':({write:'纸上默写',show:'核对拼写',spell:'字母拼豆'})[r.stage];
   const counters=learn?`${r.cursor+1} / ${r.fresh.length}`:`${r.done.length} / ${n} 词已收集`;
   let body,action,caption;
   const eng=`<div class="word" lang="en" style="--len:${w[0].length}">${w[0]}</div>`;
   if(learn){
     caption='读一遍，再用手遮住单词，试着拼出来。';
-    body=eng+meanings+audioBtn(k)+example(w);
+    body=eng+meanings+audioBtn(k)+example(w)+contrast;
     action=btn('nextLearn',`${r.cursor+1===r.fresh.length?'准备好了，开始默写':'下一个词'} ${icon('arrow')}`,'big')+(r.cursor?btn('prevLearn','上一个词','link'):'');
   }else if(r.stage==='write'){
     const lineNumber=r.order.indexOf(k)+1;
@@ -6251,7 +6256,7 @@ function round(){
     action=btn('reveal','写好了，核对 '+icon('check'),'big')+btn('skip','想不起来，先学一遍','link');
   }else if(r.stage==='show'){
     caption=r.skip?'看清字母顺序，在纸上写一遍。':'和纸上的答案逐个字母对一遍。';
-    body=eng+meanings+audioBtn(k)+example(alt||w);
+    body=eng+meanings+audioBtn(k)+example(alt||w)+contrast;
     action=r.skip?btn('bad',repeat?'留到明天再练':'盖住答案，拼字母豆','big'):
       `<div class="pair">${btn('bad',repeat?'还没记牢':'写错了，重拼','medium')}${btn('good',icon('check')+'完全写对','medium mint')}</div>`;
   }else{
@@ -9585,7 +9590,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':4ac71a0a071962f9';
+    const cacheName = 'neko-beads:' + scope + ':afb351f8b28903b3';
     const ready = !!(await caches.match(scope, {cacheName})) &&
                   !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
