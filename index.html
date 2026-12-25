@@ -971,6 +971,85 @@ nav button{padding:0 12px}
 @media(max-width:365px){.tower .twSource{padding:8px}.tower .twRow{gap:5px}.tower .twRow strong{font-size:14px}.tower .twRow small{font-size:12px}.tower .twMark{flex-wrap:wrap}.tower .twMark select{margin-left:auto}}
 
 </style>
+<template id="cnSkin"><style>:host{
+ --ink:#29233e;--sea:#16665d;--mint:#67e1c1;--yellow:#ffd051;--cream:#fff9eb;--peach:#ff8b6a;
+ display:block;min-height:100vh;min-height:100dvh;line-height:1.6;text-align:left;color:var(--ink);
+ font:16px/1.62 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+ background:radial-gradient(#e7dbc6 1px, transparent 1.25px) 0 0/16px 16px,var(--cream);
+ overflow-wrap:anywhere;letter-spacing:0;-webkit-text-size-adjust:100%
+}
+*{box-sizing:border-box}
+main{max-width:574px;margin:auto;padding:12px 17px calc(34px + env(safe-area-inset-bottom));padding-top:max(12px,env(safe-area-inset-top))}
+header,.step,.speaker,.summary,.beads,.verdict{display:flex;align-items:center;gap:10px}
+header,.step{justify-content:space-between}
+header{min-height:42px;margin-bottom:14px;font-size:14px;font-weight:800}
+header strong:before{content:"";display:inline-block;width:10px;height:10px;background:var(--mint);border:2px solid;border-radius:50%;margin-right:7px;vertical-align:-1px}
+button,a,textarea,summary{font:inherit;color:inherit;touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button,a,textarea{background:#fffefa;border:2px solid var(--ink);border-radius:13px;font-weight:700;padding:10px 14px;min-height:46px;line-height:1.52}
+button:active:not(:disabled),a:active{transform:translateY(2px);box-shadow:none}
+button:focus-visible,summary:focus-visible,a:focus-visible,textarea:focus{outline:3px solid #318778;outline-offset:2px}
+button:disabled{opacity:.58;cursor:default}
+.quiet{font-size:14px;padding:6px 12px;min-height:39px;text-decoration:none;display:inline-flex;align-items:center}
+.cover,.paper{background:#fffefa;border-radius:23px;border:2.5px solid var(--ink);box-shadow:0 4px 0 var(--ink);margin-bottom:19px}
+.cover{min-height:263px;position:relative;overflow:hidden;text-align:center;isolation:isolate;background:linear-gradient(150deg,#ffe288,#ffce50 60%);padding-top:22px}
+.cover:before,.cover:after{content:"";position:absolute;width:200px;height:90px;bottom:-44px;left:-52px;border-radius:45%;background:#53cdb9;border:3px solid var(--ink);transform:rotate(10deg);z-index:-1}
+.cover:after{right:-55px;left:auto;transform:rotate(-13deg)}
+.sun{position:absolute;height:180px;width:180px;border-radius:100%;left:50%;transform:translateX(-50%);bottom:-57px;background:#fff0af;z-index:-1}
+.dots{position:absolute;bottom:41px;left:11%;right:11%;font-size:30px;display:flex;justify-content:space-between;align-items:center}
+.dots b{font-size:24px;margin-left:56%;margin-bottom:31px}
+.tape{display:inline-block;background:var(--ink);color:#fff7df;padding:3px 13px;border-radius:30px;font-size:13px;font-weight:700;letter-spacing:1px}
+.cover h1{font-size:clamp(33px,10vw,44px);line-height:1.28;margin:6px 0 0;font-weight:1000;letter-spacing:3px}
+.cover strong{display:block;font-size:15px}
+.hero{position:absolute;bottom:0;width:160px;left:50%;transform:translateX(-50%);height:123px}
+.hero svg:first-child{width:107px}.hero .book{position:absolute;bottom:-2px;left:0;width:160px}
+.paper{padding:20px}
+.eyebrow,.step span,.speaker small,small,.caption,.hint{font-size:14px;color:#615b71}
+.eyebrow,.step span,.speaker small{font-weight:800;color:var(--sea)}
+.eyebrow{letter-spacing:.5px}
+h1,h2,p{margin:0}
+h2{font-size:20px;line-height:1.52;font-weight:850;outline:none}
+.intro h2,.priority h2{margin:7px 0}
+p{margin:8px 0 12px}
+.inset,.excerpt,.warning,.pending{border-radius:13px;padding:12px 14px;margin:12px 0 0;background:#ecf9f3;font-size:15px;white-space:pre-wrap}
+.warning,.pending{background:#fff0cc;color:#7d381d;margin-bottom:12px}
+.primary{background:var(--mint);box-shadow:0 3px 0 var(--ink);margin-top:18px;min-height:54px;width:100%;font-weight:850;font-size:17px}
+.primary:disabled{background:#e7e5e1;box-shadow:none;border-color:#8a8595}
+.caption,.link{text-align:center;font-size:13px}
+.caption{margin:0 0 8px}
+.link{display:block;border:0;background:none;text-decoration:underline;text-underline-offset:4px;margin:6px auto -10px;color:#61576c}
+.danger{background:#ffd6c4}
+.step{font-size:17px}
+.beads{gap:7px;margin:9px 0 17px}
+.beads i{background:#eee5d3;height:11px;flex:1;border:1.6px solid #777283;border-radius:6px}
+.beads .now,.beads .lit{border-color:var(--ink);background:var(--yellow)}
+.beads .lit{background:var(--mint)}
+.speaker{font-size:14px;font-weight:800;margin-bottom:12px}
+.speaker svg{width:35px;height:35px}
+.speaker small{margin-left:auto;background:#ecf9f3;padding:3px 10px;border-radius:25px;font-size:13px}
+.excerpt{line-height:1.85;background:repeating-linear-gradient(to bottom,#fff7e1 0,#fff7e1 29px,#f0e7cf 29px,#f0e7cf 29.6px);font-size:16px;border-left:4px solid var(--yellow);border-radius:4px 12px 12px 4px;margin:14px 0;white-space:pre-wrap;padding-top:5px;padding-bottom:8px}
+.answers{display:grid;gap:10px;margin-top:16px}
+.answers button{display:flex;gap:11px;align-items:center;text-align:left;font-size:16px;font-weight:550;padding:10px;min-height:52px;border-color:#c9c4cc}
+.answers b{background:#eeeaf1;min-width:27px;height:27px;border-radius:8px;font-size:14px;display:grid;place-items:center}
+.answers button[aria-pressed=true],.verdict button[aria-pressed=true]{background:#fff2bd;border-color:var(--ink);box-shadow:0 2px 0 var(--ink)}
+.answers button[aria-pressed=true] b{background:var(--yellow)}
+textarea{display:block;width:100%;resize:vertical;font-size:16px;cursor:text;background:#fffef9;font-weight:500;line-height:1.68;margin-top:16px}
+.summary{margin:20px 0;gap:14px}
+.summary svg{width:58px;display:block}
+.summary h1{font-size:clamp(20px,6vw,28px);line-height:1.4}
+.priority+.priority,.finding{margin-top:16px;padding-top:14px;border-top:1px dashed #cdc7b7}
+.finding p{margin:5px 0;white-space:pre-wrap}
+#copied{color:var(--sea);margin-top:9px;font-size:14px;font-weight:bold}
+details{margin-top:12px}
+summary{padding:11px;background:#fff1c4;font-weight:750;border-radius:11px;min-height:46px}
+details[open] summary{margin-bottom:12px}
+.verdict{margin:10px 0;gap:6px}
+.verdict button{flex:1;font-size:14px;padding:7px 2px}
+footer{text-align:center;margin-top:14px}
+@media(max-width:370px){
+ main{padding-left:11px;padding-right:11px}.paper{padding:15px}.question h2{font-size:18px}
+ .answers button{font-size:15px}.cover{min-height:252px}.hero{height:118px}.eyebrow{font-size:13px}
+}
+</style></template>
 <template id="campSkin"><style>
 *{box-sizing:border-box}:host{--ink:#162d3b;--line:#203746;--paper:#fffdf7;--dark:#172f40;--green:#0c695c;--mint:#80ebc6;--gold:#ffca51;--hot:#bf462f;--muted:#526572;margin:0;color:var(--ink);background:radial-gradient(#e7dccc 1px,transparent 1px) 0 0/16px 16px,#fff7e5;font:15px/1.56 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
 h1,h2,h3,p,ol{margin:0}button,input,select{font:inherit}button,select{cursor:pointer;color:inherit;touch-action:manipulation}button{border:0;background:none;font-weight:720;padding:0}button:active:not(:disabled){transform:translateY(2px);box-shadow:none}button:disabled{cursor:default}button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #dc7622;outline-offset:3px}a{color:var(--green);text-underline-offset:4px}b,strong,h1,h2,h3{font-weight:820}h1{font-size:28px;letter-spacing:.02em;line-height:1.25}h2{font-size:20px;line-height:1.4}h3{font-size:16px}small,.soft{color:var(--muted);font-size:13px;line-height:1.58}.soft{margin:6px 0}button small{display:block;font-weight:480}main,.mast{width:min(100%,988px);margin:auto;padding-inline:18px}.mast{display:flex;align-items:center;justify-content:space-between;padding-block:16px 12px}.brand,.line,.flex{display:flex;align-items:center;gap:10px}.line{justify-content:space-between}.grow{flex:1;min-width:0}.brand{font-size:17px;gap:8px}.brand svg{width:37px;height:37px}.mast .line{gap:6px}.pill,.back{padding:7px 12px;font-size:14px;background:var(--paper);border:1.8px solid var(--line);border-radius:22px;min-height:39px}main{padding-bottom:65px}.side,.column{display:flex;flex-direction:column;gap:15px;min-width:0}.board{display:grid;grid-template-columns:minmax(310px,0.9fr) minmax(0,1.12fr);align-items:start;gap:20px}.single{width:min(100%,664px);margin:auto}.box,.hero,.stage{border:2px solid var(--line);border-radius:18px;background:var(--paper);box-shadow:0 3px 0 var(--line);min-width:0}.box{padding:16px}.hero{position:relative;overflow:hidden;background:#173043;color:#fff9e5;min-height:192px;padding:20px 16px;isolation:isolate}.hero>svg{position:absolute;inset:auto 0 0 auto;height:100%;z-index:-1}.hero h1{font-size:29px;color:#fffcf0;text-shadow:0 3px #152433;margin:10px 0 5px}.hero p{font-size:13px;color:#cbf6ea}.eyebrow,.stamp{display:inline-block;border-radius:6px;font-weight:750;font-size:12px;padding:3px 8px;background:#ccf4e5;color:#0b5c50}.hero .eyebrow{background:#87ebc9;color:#0a3939}.hero .stars{color:var(--gold);font-size:16px;margin-top:16px}.purse{background:#ffefda;padding:12px 14px}.purse .line>span{font-size:12px;color:#9c3826}.prizes{display:flex;gap:5px;margin:7px 0}.prizes>div{text-align:center;flex:1;border-radius:9px;border:1px solid #eeac87;min-width:0;background:var(--paper);font-size:12px;font-weight:650;padding:3px 0}.prizes b{display:block;font-size:17px;line-height:1.4;color:#af3229}.prizes>div:last-child,.prizes>div:last-child b{background:#b8352a;color:#fff4c6}.purse small{font-size:12px;display:block}.tabs{padding:4px;display:flex;border-radius:15px;border:2px solid var(--line);background:#f1e8d5;gap:4px}.tabs button{width:50%;border-radius:10px;color:#415766;min-height:45px;font-size:16px}.tabs button.active{background:var(--dark);color:white;box-shadow:0 2px #0c202c}.tabs small{display:inline;margin-left:5px;color:inherit;font-weight:510}.section{padding:0 3px}.section .soft{margin-bottom:0}.main,.flat,.gate,.outline{display:flex;justify-content:center;align-items:center;gap:9px;width:100%;padding:12px;border-radius:13px;min-height:49px;font-weight:800}.main,.outline{border:2px solid var(--line);box-shadow:0 3px var(--line);background:var(--gold);font-size:16px}.outline{background:white}.main:disabled,.outline:disabled,.gate:disabled{background:#eceae4;color:#65707a;border-color:#b6b8b6;box-shadow:none}.flat{color:var(--green);font-size:14px;min-height:40px;padding:8px}.shorts{display:grid;grid-template-columns:1fr 1fr;gap:10px}.shorts button{padding:10px;border:2px solid var(--line);box-shadow:0 3px var(--line);border-radius:13px;min-height:76px;background:#bdf2df;text-align:left;font-size:15px}.shorts button:last-child{background:#ffe09b}.shorts small{font-size:12px;color:#375253;font-weight:650}.shorts .ico{float:right;margin-top:2px;width:30px}.stage{overflow:hidden}.openStage{width:100%;display:flex;align-items:center;gap:11px;text-align:left;padding:14px}.stage .num,.medal{display:grid;place-items:center;width:45px;height:45px;border-radius:13px;color:var(--ink);background:#ffdf91;font:bold 18px ui-monospace,monospace;border:1.5px solid var(--ink);flex-shrink:0}.stage.chem .num{background:#a4ecda}.stage h2{font-size:18px}.openStage em{font-style:normal;font-weight:850;font-size:17px}.openStage span{text-align:right;font-size:13px}.openStage small{font-size:12px}.ins{padding:0 13px 13px}.lesson{width:100%;display:flex;align-items:center;gap:10px;text-align:left;padding:12px 0;border-top:1px dashed #d8cfbb}.lesson .code{font:800 13px ui-monospace,monospace;letter-spacing:0;color:#0b625b}.lesson small{margin-top:2px;font-size:12.5px}.gate{border:1.5px solid #2b3846;background:#c7bcff;justify-content:space-between;font-size:14px}.gate span:last-child{font-size:12px}.spark{white-space:nowrap;letter-spacing:1px;color:#a69f8b;font-size:18px;font-weight:900}.spark b{color:#f4a400;-webkit-text-stroke:.6px #8b5600}.intro{display:flex;align-items:center;gap:12px}.intro h1{font-size:22px}.intro .back{border-radius:12px;font-size:19px;min-width:44px}.intro small{margin:0;font-weight:650}.crumb{font-weight:670;color:#45606d;display:block;font-size:12px}.bar{display:flex;gap:6px;margin-bottom:16px}.bar div{background:#f1ede3;color:#607079;border-radius:9px;padding:9px 1px;font-weight:750;flex:1;font-size:13px;text-align:center}.bar .now{background:#173244;color:#fff}.bar .past{background:#c1f5da;color:#115346}.instructions{font-weight:720;font-size:17px;line-height:1.65}.bench{border-radius:15px;color:white;background:#183446;padding:14px 16px;margin:14px 0}.bench svg{display:block;margin:0 auto;max-height:180px}.reading{display:flex;gap:12px;justify-content:space-between;align-items:center;margin:5px 0}.reading small{color:#c6e0e1}.reading b{font-variant-numeric:tabular-nums;color:#ffdf93;font-size:18px}.meter,.energy{border-radius:6px;height:10px;background:#3c5666;overflow:hidden;margin:4px 0 12px}.meter i,.energy span{height:100%;background:var(--mint);display:block;transition:width .16s}.sun i{background:var(--gold)}.energy{display:flex;height:24px;background:#ffcb62}.energy i{width:50%;background:#ec816b}.dial{padding:8px 0 6px}.dial output{font-weight:800;color:var(--green)}.dialRow{display:flex;align-items:center;gap:10px;margin-top:5px}.dialRow input{min-width:0;flex:1;accent-color:#116f5a;height:42px;cursor:pointer}.dialRow button{background:#f3f2e9;border:1.5px solid var(--line);width:43px;height:43px;border-radius:11px;font-size:20px}.dialRow button:disabled{opacity:.5}.response:empty{display:none}.response,.correct,.caution,.paperline{background:#ffedd7;color:#853611;padding:12px 14px;border-radius:10px;margin-top:12px;font-size:14px}.correct{background:#dcf5e8;color:#095345}.paperline{background:#f5f0e6;color:#465768}.check{margin:13px 0 5px}.radar{position:relative;height:94px;margin:0 8px 12px;overflow:hidden;background:repeating-linear-gradient(90deg,#8cb5c044 0 1px,transparent 1px 6.25%);border-bottom:2px solid #8cb5c0}.radar i{position:absolute;inset:0;background:linear-gradient(90deg,transparent,#6bfbdd70);animation:scan 2s ease-in-out infinite alternate}.radar b{position:absolute;top:34%;width:15px;height:15px;margin-left:-9px;background:#ffda6b;box-shadow:0 0 16px #ffcd59;transform:rotate(45deg)}@keyframes scan{from{transform:translateX(-100%)}to{transform:translateX(0)}}
@@ -1221,7 +1300,7 @@ main{padding:0!important;width:100%;margin:0}
 #root .shelf small{overflow-wrap:anywhere}
 </style><div id="notice"></div><header class="mast" id="mast" hidden></header><main id="root"></main></template>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:807338b59296bb60 -->
+<!-- neko-shell:f621e802f3fe188d -->
 </head>
 <body>
 <div id="app"></div>
@@ -5332,8 +5411,10 @@ function home(){
 }
 function subject(){
   const c=courseID,s=SUBJECTS[c],p=lastPaper(s),stars=stageStars(c);
+  const cnHint=c===2?({new:'一问一答，找到下一步练什么',active:'继续上次的问答',done:'查看语文观察单 · 核对原答'})[cnProbeStatus()]:'';
   return `${heading(s,'home',btn('mkNew:'+c,'记卷面','small'))}
     ${c===3?gradeSwitch():''}
+    ${c===2?btn('go:cnCheck',mini('cat')+'<div class="grow"><strong>语文寻迹</strong><small>'+cnHint+'</small></div>'+icon('next'),'panel door','style="width:100%;margin:0 0 12px"'):''}
     ${payoutBanner(c)}
     ${coreParcel(c)}
     <div class="gateIntro"><div class="row"><h2>第一幕 · 追月</h2><b>${stars} / 6 星</b></div>
@@ -5394,7 +5475,10 @@ function drill(){
 }
 function trainAct(a,v){
   const n=Number(v);
-  if(a==='trSubject'&&SUBJECTS[n]){courseID=n;return go('subject')}
+  if(a==='trSubject'&&SUBJECTS[n]){
+    courseID=n;
+    return go(n===2&&cnProbeStatus()!=='done'?'cnCheck':'subject');
+  }
   if(a==='trRecall')return patchBegin(a,n);
   if(a==='trExam'&&screenName==='trial'){
     const [i,k]=v.split('-').map(Number);
@@ -8189,6 +8273,7 @@ function combinedRecords(){
 }
 function bootAcademy(){
  const id=location.hash.slice(1);
+ if(id==='cn-check')return go('cnCheck');
  if(id==='plan'||camp.title(id)&&/^[pc]\d+$/.test(id)){
    academyAct(id==='plan'?'labPlan':'lab',id);
    try{window.history.replaceState(null,'',location.pathname+location.search)}catch{}
@@ -11982,6 +12067,314 @@ function stageMap(sub){
    current:()=>state.current};
 })();
 
+// 语文寻迹。首答、提示后表现和人工核对分开保存，独立于闯关数据。
+function startCnProbe(host,back){return cnProbeSession(host,back)}
+function cnProbeStatus(){return cnProbeSession(null,null)}
+function cnProbeSession(host,back){
+ const key='neko.cncheck.v1';
+ const safe=t=>String(t??'').replace(/[&<>"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x]));
+ const button=(cmd,text,css='quiet',extra='')=>`<button type="button" class="${css}" data-cmd="${cmd}" ${extra}>${text}</button>`;
+ const phases=['聊聊上次考试','字词侦查','读清任务','古诗文','读故事和材料','写一个瞬间'];
+ const topics=['字词和默写','读题和检查','古文翻译','现代文阅读','作文','时间分配','还不确定'];
+ const follow=[
+ ['你印象最深的那次默写，卡在哪里？','第一句就想不起来|上句会，下句接不上|会背，但落笔写错字|平时会，考试时突然忘了'],
+ ['哪种情况跟你最像？','没看见“不正确”等词|题目有两问，我只写了一问|看清题目，不知道从哪儿入手|改答案时把对的改错了'],
+ ['看到一段文言文，最先让你停下的是什么？','关键字不认识|字都眼熟，连不成一句话|不知道谁在做什么|能口头说，翻译时丢了词'],
+ ['读完一篇文章，最常卡在哪一步？','说不清文章讲了什么|能讲故事，找不到原文依据|找到句子，说不清为什么|心里明白，写完才发现漏了一点'],
+ ['从看到作文题到交卷，哪一步最吃力？','想不出一件具体的事|有故事，写着写着偏了题|知道讲什么，细节写不出来|开头磨得久，结尾太仓促'],
+ ['上次考试，哪一步挤掉了后面的时间？','前面反复犹豫、修改|阅读材料读了好几遍|一道题想了太久|作文想了很久才动笔'],
+ ['换个问法。批改后的卷子发下来，你通常最想问老师哪一句？','这个字怎么才能记牢？|这道题到底让我答什么？|我写了，为什么只给一半分？|作文哪里还可以写得更好？']
+ ];
+ const notice='拼豆展改在二楼举行。只有已报名的布展员可以在周四提前入场。普通观众请于周五到场。';
+ const poem='杜甫《春望》\n国破山河在，__________。';
+ const old='郦道元《三峡》\n自非亭午夜分，不见曦月。';
+ const story='① 我的漫画画的是一个女孩第一次一个人过中秋。最后一格里，女孩对着窗外说：“哥哥，我好想你。”我还把“想”字描粗了两遍。\n② 小池翻到末页，立刻合上本子，问我：“还有下一本吗？”\n③ 我有点不甘心。晚上，我擦掉那行字，把镜头移到桌面上。两只碗，一双筷子，女孩正把一块月饼掰成两半。\n④ 第二天，小池又翻到这一页。她的手停在纸角。过了一会儿，她指指那两只碗，轻轻地问：“另一双呢？”';
+ const record='【图书角周记】\n上周，图书角只在午休开放，共借出 36 本书。本周，我们在走廊贴出学生画的荐书海报，还把每天的开放时间延长到了放学后。本周共借出 58 本书。\n【校刊来稿】\n“多借出的 22 本书，功劳全在这批海报！”';
+ const readAsk='小池两次读到结尾时的反应有什么不同？这样的变化说明修改后的结尾好在哪里？';
+ const task='只用两三句话，写出一个人等消息时的紧张。不能出现“紧张”“着急”“忐忑”这三个词。';
+ const no='还不确定';
+ const initial=()=>({started:false,answers:{},draft:'',pick:null,review:{}});
+ let s=initial(),keep=true,confirming=false;
+ const questions=a=>{
+  const list=[];
+  function add(phase,id,title,choices,material='',hint='',answer=null,reason=''){
+   list.push({phase,id,title,opts:choices?choices.split('|'):null,material,hint,answer,reason});
+  }
+  const branch=follow[a.recall]||follow[6];
+  add(0,'recall','如果把上次语文考试的最后十分钟还给你，你最想拿来做什么？','再想想字词和默写|重新读题，检查有没有看漏|把文言翻译再理一遍|给阅读答案补几句|把作文再改好一点|先把来不及写的题填完|想不起来，先做几道看看','','没有标准答案。选最像你的那一个就好。');
+  add(0,'why',branch[0],branch[1]+'|没有遇到过，或记不清了');
+  add(0,'habit','拿到上一次改过的卷子，你后来做到了哪一步？','隔一两天，遮住答案又做了一次|当时自己重做，后来没再看|对照解析订正了一遍|看了分数或错号，就收起来了|没拿到卷子，或不记得','','选实际发生过的，方便我们一起想办法。');
+  add(1,'spell','社团要印一张鼓励卡。哪句可以直接印，字都写对了？','希望你们再接再励！|大家继续再接再利！|下一场比赛，再接再厉！|'+no,'','凭第一反应选，不用查字典。',2,'“再接再厉”中的“厉”不能写成“鼓励”的“励”。');
+  add(1,'spell2','这次换你给漫画填词。横线上放哪个字？','筹|愁|畴|'+no,'面对打乱的拼豆图纸，我一＿＿莫展。','',0,'一筹莫展，指一点办法也想不出。“筹”在这里指计策。');
+  add(2,'notice','哪一项不能从通知中得出？','展览地点有变化。|所有报了名的人周四都能提前入场。|普通观众应在周五到场。|'+no,notice,'',1,'要找“不能得出”的一句。报名是条件之一，还要是布展员。');
+  if(a.notice!==1){
+   add(2,'polarity','回想一下，刚才那道题要你找的是哪一种说法？','通知能支持的|通知不能支持的|记不得了','','先不翻回去看。',1,'原题问“不能从通知中得出”。这一问只检验刚才是否记住了要求。');
+   add(2,'scope','小禾报了名，但她只是普通观众。根据通知，她能周四提前进场吗？','能，已经报名了|不能，她不是布展员|'+no,notice,'',1,'“已报名的布展员”要求两个条件同时满足。');
+  }
+  add(2,'transfer','换一张公告。谁不符合借用条件？','八年级的阿竹，周三已登记。|九年级的小北，周一已登记。|八年级的小池，周四才登记。|'+no,'本周五，画室只向八、九年级且在本周三或之前完成登记的同学外借画板。','不回看上一题，独立判断。',2,'年级和登记时间都要符合。小池年级符合，时间晚了一天。');
+  add(3,'poem','杜甫的《春望》，你在课上学过吗？','学过，哪怕忘了也试一下|还没学过|记不清有没有学过','','没学过就跳过，不算错。');
+  if(a.poem===0)add(3,'writePoem','合上书，在纸上写出空缺的一句。先把纸反扣，稍后再对。','我在纸上写下了答案|想不全，没能写完|手边没纸，这次先跳过',poem,'不要用输入法或查书。想不起来也可以往下走。');
+  add(3,'classic','《三峡》这篇文言文，你学过了吗？','学过|还没学过|记不清有没有学过');
+  if(a.classic===0){
+   add(3,'translate','把这句话用现在的话说清楚。',null,old,'不用逐字硬翻。先写自己的理解，后面再聊。');
+   add(3,'word','这里的“自非”最接近哪个意思？','自从|如果不是|自然不是|'+no,old,'',1,'“自非”引出假设条件，可以译为“如果不是”或“除非”。');
+   add(3,'pair','这句话里的时间和景物应该怎样对应？','正午看月亮，半夜看太阳|正午和半夜都能同时看到日月|正午对应太阳，半夜对应月亮|'+no,old,'',2,'“亭午”是正午，“夜分”是半夜。“曦”指日光，这里指太阳。');
+  }
+  add(4,'read',readAsk,null,story,'像在卷子上那样写。答到哪儿算哪儿，不用凑字数。');
+  add(4,'proof','只看小池的反应，哪组细节最能体现前后的变化？','立刻合上本子 → 手停在纸角，追问另一双筷子|“想”字描粗两遍 → 擦掉那行字|一个人过中秋 → 把月饼掰成两半|'+no,story,'',0,'题目问读者小池。后两组写的是作者改画和画中人物。');
+  add(4,'effect','为什么改成“两只碗，一双筷子”更能让小池停下来？','交代了吃饭的准确时间。|说明女孩不喜欢用筷子。|让人从少的一双筷子想到缺席的家人，自己体会思念。|'+no,story,'',2,'读者由物品的反差想到缺席的人。只说“更生动”，还没讲出细节如何传情。');
+  if(a.read)add(4,'readSelf','回头看你刚才的原话，实际写出来了哪些？','反应的对比和细节怎样传情都写了|只写清了前后反应|只说清了细节怎样传情|两处都还没说清|我拿不准，想留给家长看','我的原答\n'+a.read,'心里想到、但没写出来的，先不算。');
+  add(4,'claim','你是校刊编辑。对照周记，来稿的最后一句应该怎么处理？','原样保留，借书量确实增加了。|删去“全”字，再补一句海报比延时开放更有效。|改成“借书量增加了，海报和开放时间的变化都可能有影响”。|'+no,record,'只按材料判断。',2,'借书量确实增加了，但两件事同时发生，材料不够说明哪件事起了多大作用。');
+  if(a.claim!==2)add(4,'clue','除了海报，周记还写出了哪一处可能影响借书量的变化？','学生人数增加了。|借书的时间变长了。|书架上多了一批新书。|'+no,record,'',1,'文中写了延长开放时间，没写学生和新书数量变化。');
+  add(5,'compose',task,null,'','可以写等一条回信、等比赛结果，或者你自己想到的场景。');
+  if(a.compose)add(5,'craft','把直接说心情的词遮住，读者还能从什么地方看出来？','有等消息的场景，也有能看出心情的具体细节|写了等消息，心情主要靠直接说出来|写了动作，没交代在等什么|这两件事都没写清|我拿不准，想留给家长看','我的原答\n'+a.compose,'只看自己写的两三句，先不修改。');
+  if(a.writePoem===0)add(5,'poemCheck','现在翻开纸，和原句逐字对照，最像哪种情况？','五个字都对，顺序也对|读音对，有字写错了|漏字、添字、顺序或词语有出入|纸不在了，没法核对','国破山河在，城春草木深。','这一项以纸上原稿为准。');
+  return list;
+ };
+ const rubric=[
+  ['translate','文言翻译','如果不是正午就看不见太阳，如果不是半夜就看不见月亮。','译出“如果不是……就看不见”的条件关系','正午与太阳、半夜与月亮一一对应'],
+  ['read','阅读短答','小池从立即合上本子，到停下来追问。两只碗却只有一双筷子，让人想到没回家的哥哥，不直说也能让读者体会思念。','用原文细节对比了两次反应','解释画面如何让人联想到缺席的人或思念'],
+  ['compose','片段写作','我盯着那条刚发出的消息。屏幕才暗下去，我的指尖又把它按亮了。','能读出是在等消息','有能让人感到紧张的具体动作、神态或环境细节']
+ ];
+ const rated=(id,bit)=>{
+  const manual=s.review[id+bit];
+  if(typeof manual==='boolean')return manual;
+  const own=s.answers[{read:'readSelf',compose:'craft'}[id]];
+  if(own==null||own===4)return null;
+  return own===0||own===bit;
+ };
+ function diagnosis(){
+  const a=s.answers, cards=[];
+  function add(rank,name,source,seen,action){cards.push({rank,name,source,seen,action})}
+  function judged(id){
+   const count=[1,2].filter(b=>typeof s.review[id+b]==='boolean').length;
+   return count===2?'已对照原答':count===1?'部分核对':'本人自评';
+  }
+  const x=a.notice===1,y=a.transfer===2;
+  const detail=x?'第一张通知判断正确。':(a.notice===3?'第一张通知没把握。':'第一张通知选错。')+
+    (a.polarity===1?'回想时记得要选“不能”。':a.polarity===0?'回想时把“不能”记成了“能”。':'没记住题目方向。')+
+    (a.scope===1?'拆开问时知道报名还不够。':'拆开问时仍没认准布展员的限制。');
+  const check=x&&y?'读清要求和限制条件':!x&&a.polarity===0&&a.scope===1?'先确认题目要选哪一边':!x&&a.scope!==1?'读全限制条件':'把每个选项带回材料';
+  add(x&&y?0:!x&&!y?5:2,check,'独立作答'+(!x?'＋追问':''),detail+(y?'换到新的借用公告，判断正确。':'换到借用公告，没选出超过截止日的人。'),
+    '找两道没做过的选择题。先说出“我要找符合还是不符合”，再把每个选项和条件逐项打钩。隔天换两题试试。');
+  const u=Number(a.spell===2)+Number(a.spell2===0);
+  const miss=[a.spell!==2?'再接再厉':'',a.spell2!==0?'一筹莫展':''].filter(Boolean);
+  add(u===2?0:u===1?2:4,'辨清形近、同音字','独立作答',u===2?'两处成语都选对了。认得对不等于下笔就不会错。':'这次没有选对或没把握的词是“'+miss.join('”“')+'”。',
+    '看清词义后遮住词，听写一遍。隔天放进新句子再写，比较两次是否错在同一个字。');
+  if(a.poem!==0||a.writePoem===2||a.poemCheck===3){
+   add(-1,'背诵与默写','未测',a.poem!==0?'《春望》未学或不确定学过。':'没有可核对的纸上原稿。','另选两句学过的诗，先背再写，分别记录。');
+  }else{
+   const p=a.poemCheck;
+   add(p===0?0:3,a.writePoem===1?'从上句接出下句':p===1?'会读也要写准字':'记准诗句和顺序','本人自报',a.writePoem===1?'这次没能完整写出下句，还要分清是想不起来还是字不会写。':p===0?'自查这五个字都写对了。仅测了一句。':p===1?'自查读音对，但有字写错。':'自查有漏字、次序或用词出入。','用课内另两句，先接背，再遮书默写。能背却写错的字单独圈出，次日只听上句再写下句。');
+  }
+  if(a.classic!==0)add(-1,'文言翻译','未测','《三峡》未学或不确定学过。','换一篇已经学过的短文，先独立翻译一句。');
+  else{
+   const m=a.word===1,n=a.pair===2;
+   const r=rated('translate',1),t=rated('translate',2);
+   const why=(m?'能选出“自非”的意思。':'没认准“自非”的意思。')+(n?'能配对时间和景物。':'时间和景物没能配对。');
+   const level=!m&&!n?5:!m||!n?3:0;
+   add(Math.max(level,r===false||t===false?4:0)||(!a.translate||r==null||t==null?-1:0),
+    !m?'文言关键词':!n?'把句子拆开配对':r===false||t===false?'把识别出的意思译完整':'文言翻译',
+    !a.translate?'仅做追问':r==null||t==null?'原答待核':'已对照原答',
+    (!a.translate?'未写首答。':r===false?'原译漏了条件关系。':t===false?'原译没交代清两组对应。':r&&t?'原译两点都有。':'原译还需核对。')+'追问时，'+why,
+    '拿一句学过的文言文，把条件和结果分别画线。独立翻译，再对照课下注释查有没有漏译。');
+  }
+  const b=a.proof===0,e=a.effect===2;
+  const rr=rated('read',1),re=rated('read',2);
+  const shortRead=!a.read?'没留下独立短答。':(rr==null||re==null)?'首答还需核对。':(rr?'写了反应对比。':'漏了反应对比。')+(re?'写了细节如何传情。':'还没说清画面怎样传情。');
+  const both=b&&e;
+  const cap=rr===false||re===false;
+  const label=!b?'先找对人物和原文依据':!e?'从细节读出言外之意':cap?'把想到的两点都写出来':'阅读短答';
+  const act=!b?'读一篇新短文，圈出题目问的是谁。只标出这个人的前后两个动作，再写一句对比。':!e?'从新短文中挑一个细节。先写“我看到了什么”，再接“这让我想到什么、感受到什么”。':'找一道新的双问题，先不看选项，分两行写。写完回看每个问号，确认都有答案和依据。';
+  add(!both?(!b&&!e?5:4):cap?(judged('read')==='已对照原答'?5:3):rr==null||re==null?-1:0,label,a.read?judged('read')+'＋追问':'仅做追问',shortRead+'分开问时，'+(b?'能选出动作对比，':'没选出动作对比，')+(e?'能认出画面传达的思念。':'还没认出画面传达的思念。'),act);
+  add(a.claim===2?0:a.clue===1?2:4,a.claim!==2&&a.clue!==1?'综合提取材料信息':'分清事实和推断',a.claim===2?'独立作答':'独立作答＋追问',
+   a.claim===2?'能区分“借书量增加了”和“全是海报的功劳”。':(a.claim===3?'第一次对校刊结论没把握。':'第一次接受了材料不能证明的结论。')+(a.clue===1?'追问时能找出开放时间也变了。':'追问时仍没找到开放时间也变了。'),
+   '选一条短新闻，分两栏写下“材料明确说了什么”和“我猜原因是什么”。检查“全是、一定、更有效”有没有直接依据。');
+  if(!a.compose)add(-1,'片段写作','未测','没留下写作片段。','补写一个不直接点明情绪的场景。');
+  else{
+   const banned=Array.from(new Set(a.compose.match(/紧张|着急|忐忑/g)||[])),h=rated('compose',1),d=rated('compose',2);
+   add(banned.length?4:h===false||d===false?judged('compose')==='已对照原答'?4:3:h==null||d==null?-1:0,banned.length?'写完再对照限制词':h===false?'把事情交代清楚':d===false?'用细节代替情绪标签':'片段写作',judged('compose')+'＋字面检查',
+   (banned.length?'原答出现了题目要求避开的“'+banned.join('”“')+'”。':'未出现三个禁用词。')+(h==null||d==null?'场景和细节还需核对。':(h?'有等消息的场景。':'没交代在等什么。')+(d?'有传达情绪的细节。':'情绪还缺具体细节。')),'把场景换成等比赛结果。先写一个动作，再加一处变化。让别人只看文字猜心情，最后逐条检查题目要求。');
+  }
+  const qs=questions(a),choice=id=>qs.find(q=>q.id===id).opts[a[id]];
+  const self=(a.recall===6?'暂时想不起上次考试的情况。':'最想补的是'+topics[a.recall]+'。')+(a.why===4?'具体原因不确定。':(a.recall===6?'最想问老师的是':'自己的感受是')+'“'+choice('why')+'”。')+'关于订正，选了“'+choice('habit')+'”。';
+  // Compare self-reported concern with the matching tasks, without counting it as a correct/incorrect answer.
+  const focus=[[1,2],[0],[3],[4,5],[6],[],[]][a.recall].map(i=>cards[i]);
+  const concern=focus.find(c=>c.rank>0);
+  const compare=a.recall===5?'你提到时间不够。这次没有限时，先别把来不及写归为基础问题。':
+    a.recall===6?'先从这次的作答看起。遇到没把握的地方，可以拿原卷再试一次。':
+    '你一开始最想补'+topics[a.recall]+'。'+(concern?'可以结合下面的“'+concern.name+'”，看看原卷里有没有类似的情况。':
+    focus.some(c=>c.rank===-1)?'这里还有没测到或没核对的部分，暂时不能判断。':'这次短任务里暂时没看到明显困难。可以找一道同类的校内错题，看看长一点或限时后会不会变化。');
+  const priority=cards.filter(c=>c.rank>0).sort((p,q)=>q.rank-p.rank);
+  const next=priority.slice(0,2);
+  const waiting=rubric.filter(([id])=>a[id]&&[1,2].some(bit=>typeof s.review[id+bit]!=='boolean')).map(x=>x[1]);
+  const tip=[a.recall===5?'对照原卷标出最后没写完的题，再记录一次各部分用时。':a.recall===4?'另看一次完整作文的扣分批注，核对选材、结构和扣题。':'拿最近一张校卷，找两道失分题，看是否卡在同一步。',a.habit>=1&&a.habit<=3?'两天后遮住答案，再试一道新题。':''].join('');
+  const brief=['语文寻迹 · 八年级观察单','自述｜'+self,'对照｜'+compare,...next.map((c,i)=>`建议核实 ${i+1} · ${c.name}（${c.source}）\n${c.seen}\n试一试｜${c.action}`),
+    !next.length?'目前没有足够证据确定优先短板。':'',...cards.filter(c=>!next.includes(c)).map(c=>`${c.name}（${c.source}）｜${c.seen}`),
+    waiting.length?'还需对照原答｜'+waiting.join('、'):'',tip,'这是一次短任务，不能换算成分数，也没测长篇作文、整卷速度或隔天保持。'].filter(Boolean).join('\n');
+  return {cards,next,waiting,self,compare,tip,brief};
+ } // diagnosis
+ const has=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
+ function current(){return questions(s.answers).find(q=>!has(s.answers,q.id))}
+ function restore(){
+  try{
+   const raw=localStorage.getItem(key);
+   if(!raw)return;
+   const stored=JSON.parse(raw);
+   if(!stored||stored.started!==true||!stored.answers)return;
+   s.started=true;
+   for(let q=current();q;q=current()){
+    if(!has(stored.answers,q.id))break;
+    const v=stored.answers[q.id];
+    if(q.opts?!(Number.isInteger(v)&&q.opts[v]):typeof v!=='string'||v.length>600)break;
+    s.answers[q.id]=v;
+   }
+   const q=current();
+   if(q){
+    if(q.opts&&Number.isInteger(stored.pick)&&q.opts[stored.pick])s.pick=stored.pick;
+    if(!q.opts&&typeof stored.draft==='string')s.draft=stored.draft.slice(0,600);
+   }else for(const [id] of rubric)for(const n of [1,2]){
+    const v=stored.review?.[id+n];if(typeof v==='boolean')s.review[id+n]=v;
+   }
+  }catch{keep=false}
+ }
+ function save(){
+  try{
+   if(s.started)localStorage.setItem(key,JSON.stringify(s));
+   else localStorage.removeItem(key);
+   keep=true;
+  }catch{keep=false}
+  const note=panel.querySelector('.warning');if(note)note.hidden=keep;
+ }
+ function cat(){
+  const pixels=['..kk..........kk..','..kpk........kpk..','..kppkkkkkkkkppk..','..kppkggggggkppk..','..kkkggggggggkkk..','.kkkkkkwwwwkkkkkk.','.kbbbbkwoowkbbbbk.','.kbbbbkwwwwkbbbbk.','.kkkkkkkkkkkkkkkk.','.kgkkkkkkkkkkkkgk.','.kkkwwwkkkkwwwkkk.','.kkkoookkkkoookkk.','.kgkkkkkppkkkkkgk.','..kkkkkgkkgkkkkk..','...kkkkkkkkkkkk...','....rrrrrrrrrr....','...kkkrrrrrrkkk...','..kgkkkrrrrkkkgk..'];
+  const col={k:'#252039',p:'#ff93ab',w:'#fff5d8',g:'#5c567c',b:'#3bceba',o:'#ffc23e',r:'#f55d4b'};
+  return `<svg aria-hidden="true" viewBox="0 0 18 18" shape-rendering="crispEdges">${pixels.map((row,y)=>Array.from(row,(v,x)=>col[v]?`<rect x="${x}" y="${y}" width="1" height="1" fill="${col[v]}"/>`:'').join('')).join('')}</svg>`;
+ }
+ // 入口与问卷使用同一套分支校验，不为完成状态另存一份标记。
+ restore();
+ if(!host)return !s.started?'new':current()?'active':'done';
+ const root=host.attachShadow({mode:'open'});
+ root.append(document.getElementById('cnSkin').content.cloneNode(true));
+ const panel=document.createElement('main');root.append(panel);
+ const mascot=cat();
+ function cover(){
+  return `<div class="cover"><div class="sun"></div><div class="dots">✦<b>✧</b>✦</div><div class="tape">特别篇　·　八年级</div>
+  <h1>语文寻迹</h1><strong>和忍猫聊聊你的解题思路</strong>
+  <div class="hero">${mascot}<svg class="book" viewBox="0 0 160 49" aria-hidden="true"><g stroke="#28203e" stroke-width="3" stroke-linejoin="round" fill="#ff735b"><path d="M12 4 L80 14 148 4 157 36 96 44 90 48H70L64 44 3 36Z"/><path fill="#fffdf2" d="M15 1 Q66 2 80 11 Q96 2 145 1L150 30Q102 32 80 42Q59 32 10 30Z"/><path d="M80 11V42"/><path stroke="#c9baa0" d="M27 11L64 17M25 19L55 23M96 17L131 11M96 25L120 20"/></g><path fill="#ff735b" d="M112 33L114 45L120 41L126 44L124 31Z"/></svg></div></div>
+  <section class="paper intro"><span class="eyebrow">大约 15–20 分钟　·　不限时</span>
+   <h2>想不起，也是一条线索。</h2><p>我会一次问一件事。先聊上次考试，再读通知、古诗文和漫画故事，最后写两三句话。</p>
+   <div class="inset">准备一张纸和一支笔。请自己作答，遇到没学过的就跳过。这里不计分，也不影响星星和奖励。</div>
+   ${button('start','从上次考试聊起　→','primary')}</section>
+   <p class="caption">回答只留在当前浏览器，可以中途退出再回来。<br>不用写姓名或学校，完成后由你决定是否分享。</p>`;
+ }
+ function ask(q){
+  const index=Object.keys(s.answers).length+1;
+  const instructions=q.hint?`<p class="hint">${safe(q.hint)}</p>`:'';
+  const excerpt=q.material?`<div class="excerpt">${safe(q.material)}</div>`:'';
+  return `<div class="step"><strong>第 ${q.phase+1} 站　${phases[q.phase]}</strong><span>${q.phase+1} / 6</span></div>
+  <div class="beads">${phases.map((_,i)=>`<i class="${q.phase>i?'lit':q.phase===i?'now':''}"></i>`).join('')}</div>
+  <section class="paper question"><div class="speaker">${mascot}忍猫 <small>第 ${index} 问</small></div>
+  <h2 tabindex="-1">${safe(q.title)}</h2>${instructions}${excerpt}
+  ${q.opts?`<div class="answers">${q.opts.map((o,i)=>`<button type="button" data-pick="${i}" aria-pressed="${s.pick===i}"><b>${String.fromCharCode(i+65)}</b><span>${safe(o)}</span></button>`).join('')}</div>`:
+  `<textarea id="ans" aria-label="我的回答" maxlength="600" rows="4" autocomplete="off" spellcheck="false" placeholder="写下自己的想法，不用猜标准答案。">${safe(s.draft)}</textarea>`}
+  ${button('next',q.id==='poemCheck'||(q.id==='craft'&&s.answers.writePoem!==0)?'看我的观察单　→':'下一问　→','primary',(q.opts?s.pick==null:!s.draft.trim())?'disabled':'')}
+  ${!q.opts?button('skip',s.draft.trim()?'放弃这段草稿，跳过':'这次没想好，先跳过','link'):''}</section>
+  <p class="caption">${keep?'保存在本机 · ':''}进入下一问后，保留这次的原答。</p>`;
+ }
+ function verify(){
+  const a=s.answers;
+  return rubric.filter(([id])=>a[id]).map(([id,name,ref,p1,p2])=>{
+    const q=questions(a).find(q=>q.id===id);
+    return `<details class="review" data-review="${id}"><summary>${name}　·　${[1,2].filter(b=>typeof s.review[id+b]==='boolean').length}/2 项已核</summary>
+    <p>${safe(q.title)}</p>${q.material?`<div class="excerpt">${safe(q.material)}</div>`:''}
+    <strong>第一次写下的原话</strong><div class="inset">${safe(a[id])}</div>
+    <p class="hint">参考说法（意思相近即可）</p><p>${ref}</p>
+    ${[p1,p2].map((txt,i)=>`<strong>${i+1}. ${txt}</strong><div class="verdict">${['写到了','没写到','待核'].map((text,j)=>`<button type="button" data-mark="${id}${i+1}" data-rating="${j}" aria-pressed="${s.review[id+(i+1)]===[true,false,undefined][j]}">${text}</button>`).join('')}</div>`).join('')}</details>`;
+   }).join('');
+ }
+ function report(){
+  const a=s.answers,{next,cards,waiting,self,compare,tip}=diagnosis(),checks=verify();
+  const qs=questions(a);
+  return `<div class="summary"><div>${mascot}</div><div><div class="eyebrow">六站走完了</div><h1>我的语文观察单</h1></div></div>
+  <section class="paper"><div class="eyebrow">回到最初的那一问</div><p>${compare}</p><div class="eyebrow">下次先试什么</div>
+  ${next.length?next.map((c,i)=>`<div class="priority"><h2>${i+1}　${c.name}</h2><small>${c.source}</small><p>${c.seen}</p><div class="inset">${c.action}</div></div>`).join(''):
+    `<h2>先用一张真卷找线索</h2><p>这次还没有足够证据确定优先短板。也可能是题量、篇幅或时间压力不同。</p>`}
+  <p class="hint">${tip}</p>
+  ${waiting.length?`<p class="pending">${waiting.join('、')}尚未全部核对。下方可以一起看原答。</p>`:''}
+  ${button('copy','复制观察单　·　不含原答','primary')}<div id="copied" role="status"></div>
+  <small>不会自动发送。复制后可自己发给家长。</small>
+  ${back?button('play','进入语文关卡　→','primary'):''}</section>
+  ${checks?`<section class="paper"><h2>和家长一起看原答</h2><p class="hint">按实际写出的意思核对。选“写到了”或“没写到”后，上面的建议会更新。选“待核”就保留原自评。</p>${checks}</section>`:''}
+  <section class="paper"><h2>六站留下的线索</h2>
+   <div class="finding"><small>本人回忆 · 不作判分依据</small><p>${safe(self)}</p></div>
+   ${cards.map(c=>`<div class="finding"><strong>${c.name}</strong> <small>${c.source}</small><p>${c.seen}</p>${!next.includes(c)&&c.rank!==0?`<div class="hint">${c.action}</div>`:''}</div>`).join('')}
+   <details><summary>逐题回看与解析</summary>${qs.map((q,i)=>`<div class="finding"><strong>${i+1}. ${safe(q.title)}</strong>${q.material&&!['readSelf','craft','effect','proof','pair','word','scope'].includes(q.id)?`<div class="excerpt">${safe(q.material)}</div>`:''}<p>我的回答　${safe(q.opts?q.opts[a[q.id]]:a[q.id]||'跳过')}</p>${q.reason?`<div class="hint">参考　${q.opts[q.answer]}<br>${q.reason}</div>`:''}</div>`).join('')}</details>
+   </section><p class="caption">一次短任务不能换算成考试分数。<br>长篇作文、整卷速度和隔天记忆还需要另外看。</p>`;
+ } // report
+ function render(scroll=true){
+  const q=current();
+  const step=!s.started?'intro':q?q.id:'report';
+  const exit=back?button('exit',step==='report'?'‹ 语文关卡':step==='intro'?'先去闯关 ›':'稍后继续，先去闯关 ›'):location.protocol==='https:'?'<a class="quiet" href="./">‹ 忍猫行动</a>':'<span>忍猫行动</span>';
+  panel.dataset.step=step;
+  panel.innerHTML=`<header>${exit}<strong>语文寻迹</strong></header><div class="warning" role="status" ${keep?'hidden':''}>当前浏览器无法保存，请在本页完成，离开前复制结果。</div>
+  ${step==='intro'?cover():q?ask(q):report()}
+  <footer>${s.started?confirming?`<div class="inset">清除后，本次问卷的原答和观察单都会删除。游戏存档不受影响。<div class="verdict">${button('cancel','保留')+button('erase','确认删除','danger')}</div></div>`:button('clear','清除本次问卷','link'):''}</footer>`;
+  if(scroll){
+   window.scrollTo(0,0);
+   panel.querySelector('h2[tabindex]')?.focus({preventScroll:true});
+  }
+ }
+ panel.addEventListener('input',ev=>{
+  if(ev.target.id!=='ans')return;
+  s.draft=ev.target.value;
+  panel.querySelector('[data-cmd=next]').disabled=!s.draft.trim();
+  panel.querySelector('[data-cmd=skip]').textContent=s.draft.trim()?'放弃这段草稿，跳过':'这次没想好，先跳过';
+  save();
+ });
+ panel.addEventListener('click',async ev=>{
+  const btn=ev.target.closest('button');if(!btn||btn.disabled)return;
+  const {cmd,pick,mark,rating}=btn.dataset;
+  if(cmd==='exit'||cmd==='play')return back();
+  if(cmd==='clear'||cmd==='cancel'){
+   const open=[...panel.querySelectorAll('.review[open]')].map(i=>i.dataset.review);
+   confirming=cmd==='clear';render(false);
+   for(const id of open)panel.querySelector('[data-review="'+id+'"]').open=true;
+   panel.querySelector('footer').scrollIntoView({block:'nearest'});return;
+  }
+  if(cmd==='copy'){
+   const node=panel.querySelector('#copied'),text=diagnosis().brief;
+   try{await navigator.clipboard.writeText(text);node.textContent='已复制，粘贴到聊天框就可以分享。'}
+   catch{node.innerHTML='<p>请长按下方文字，全选后复制。</p><textarea readonly aria-label="观察单文字" rows="6"></textarea>';const area=node.querySelector('textarea');area.value=text;area.focus();area.select()}
+   return;
+  }
+  if(mark){
+   const top=btn.getBoundingClientRect().top;
+   const open=[...panel.querySelectorAll('details')].map(i=>i.open);
+   s.review[mark]=[true,false,undefined][+rating];
+   save();render(false);
+   panel.querySelectorAll('details').forEach((el,i)=>el.open=open[i]);
+   const target=panel.querySelector(`[data-mark="${mark}"][data-rating="${rating}"]`);
+   target.focus({preventScroll:true});window.scrollBy(0,target.getBoundingClientRect().top-top);return;
+  }
+  if(pick!=null){
+   s.pick=+pick;
+   panel.querySelectorAll('[data-pick]').forEach(el=>el.setAttribute('aria-pressed',String(el===btn)));
+   panel.querySelector('[data-cmd=next]').disabled=false;
+   save();return;
+  }
+  if(cmd==='erase')s=initial();
+  else if(cmd==='start')s.started=true;
+  else if(cmd==='next'||cmd==='skip'){
+   const q=current();
+   if(!q||q.opts&&s.pick==null||!q.opts&&!s.draft.trim()&&cmd!=='skip')return;
+   s.answers[q.id]=q.opts?s.pick:cmd==='skip'?'':s.draft.trim();s.draft='';s.pick=null;
+  }else return;
+  confirming=false;save();render();
+ });
+ render();
+}
+
 const $=s=>document.querySelector(s),app=$('#app');
 const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const icons={
@@ -12077,6 +12470,14 @@ function dictation(){
 function go(name,stay=false){
   if(window.speechSynthesis&&window.speechSynthesis.speaking)window.speechSynthesis.cancel();
   screenName=name;
+  if(name==='cnCheck'){
+    app.innerHTML='<div id="cnBox"></div>';
+    startCnProbe(app.firstElementChild,()=>{
+      if(location.hash==='#cn-check')try{window.history.replaceState(null,'',location.pathname+location.search)}catch{}
+      courseID=2;go('subject');
+    });
+    return;
+  }
   if(name==='camp'){
     app.innerHTML=chrome()+'<main class="normal campSlot"></main>';
     app.querySelector('.campSlot').appendChild(camp.host);
@@ -12142,7 +12543,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':807338b59296bb60';
+    const cacheName = 'neko-beads:' + scope + ':f621e802f3fe188d';
     const ready = !!(await caches.match(scope, {cacheName})) &&
                   !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
