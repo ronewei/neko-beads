@@ -5,7 +5,7 @@ const index = new URL('./index.html', scope).href;
 const legacy = new URL('./science.html', scope).href;
 const manifest = new URL('./manifest.webmanifest', scope).href;
 const prefix = 'neko-beads:' + scope + ':';
-const version = 'f621e802f3fe188d';
+const version = '89cb95bc4bead082';
 const cacheName = prefix + version;
 
 // Both the game and the offline redirect must belong to this release.
