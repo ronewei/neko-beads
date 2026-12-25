@@ -970,6 +970,43 @@ nav button{padding:0 12px}
 .tower .twGrid .twDone{background:#d3f4ed;color:#174d50;border-color:#6caba1}
 @media(max-width:365px){.tower .twSource{padding:8px}.tower .twRow{gap:5px}.tower .twRow strong{font-size:14px}.tower .twRow small{font-size:12px}.tower .twMark{flex-wrap:wrap}.tower .twMark select{margin-left:auto}}
 
+.spRoot{width:min(100%,560px);padding:max(12px,env(safe-area-inset-top)) 15px calc(32px + env(safe-area-inset-bottom));margin:auto}.sp{color:var(--ink);font-size:16px;line-height:1.55;overflow-wrap:anywhere;--purple:#6652c7}
+.sp button,.spDoor{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.spDoor{border:var(--edge);background:#322958;color:#fffdf2;width:100%;padding:11px 14px;margin:0 0 15px;gap:12px;justify-content:flex-start;text-align:left;box-shadow:0 4px #181832;border-radius:18px}
+.spDoor .grow{flex:1}.spDoor strong,.spDoor small{display:block}.spDoor strong{font-size:18px}.spDoor small{color:#dcd6ff;font-size:13px;margin-top:3px}.spDoor b{color:#ffe376;font-size:14px}
+.spBolt{display:inline-grid;place-items:center;background:var(--gold);font:italic 900 30px/1 system-ui;color:var(--ink);border-radius:11px;width:38px;height:38px;transform:rotate(-6deg)}
+.spTop,.spLine,.spRank,.spMetrics,.spTwin,.spTimer,.spFilters{display:flex;align-items:center;justify-content:space-between;gap:8px}.spTop{font-size:17px;margin-bottom:11px;min-height:42px}
+.spBack,.spBtn,.spFilters button{border:var(--edge);border-radius:13px;background:var(--white);padding:9px;font-weight:850;min-height:44px}
+.spBack{min-width:43px}.spBtn{min-height:49px;box-shadow:0 3px var(--ink)}.spLink{color:#534392;min-height:44px;font-size:15px;padding:0 6px}
+.spTag{background:#fff0be;border-radius:9px;font-size:14px;font-weight:900;white-space:nowrap;padding:5px 10px}.spCard{border:var(--edge);border-radius:21px;background:var(--white);box-shadow:var(--hard);overflow:hidden;margin:0 0 17px}
+.spPad{padding:17px}.spTitle{padding:16px 19px 9px;color:#fffefa;background:#282057;position:relative;isolation:isolate}.spTitle span{color:#fcdd89;font-weight:800;font-size:14px;letter-spacing:2px}.spTitle h1{color:#fffdf1;margin:3px 0;font-size:30px;line-height:1.3;font-weight:950;letter-spacing:1px}.spTitle p{margin:4px 0;font-size:15px;color:#d9d9ff}.spTitle:after{content:'疾';position:absolute;right:18px;top:16px;font:900 44px/1 serif;transform:rotate(9deg);opacity:.78;color:#ffcb60;border:4px double;padding:4px 5px;border-radius:10px;z-index:-1}
+.spWorld{position:relative;overflow:hidden;background:#282057}.spTrail{display:block;width:100%;height:auto;image-rendering:pixelated;max-height:168px}
+.spPad h2{font-size:19px;margin:0}.spPad small,.spHelp{color:#645d73;font-weight:550;font-size:14px;line-height:1.6}.spHelp{margin:10px 0 0}.spHelp.middle{text-align:center;font-size:13px}
+.spTiers{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:13px 0 9px;text-align:center}.spTiers div{line-height:1.6;border-radius:9px;padding:4px 0;background:#fff0d3;color:#553d48;font-size:12px;font-weight:800}
+.spTiers b{display:block;font-size:15px;color:#962f2b}.spTiers .hit{background:#c2f6e3}.spTiers .hit b{color:#17534c}
+.spBtn.mainBtn{width:100%;background:#76e9c4;margin-top:13px}.spTwin{margin:0 0 16px}.spTwin>*{flex:1}
+.spRank{min-height:40px;font-size:14px;border-top:1px dashed #d6caba;margin-top:8px;padding-top:5px}.spRank small{font-size:13px}.spRank progress{max-width:38%;accent-color:#168570}
+.spDash{border:var(--edge);border-radius:18px;margin-bottom:12px;overflow:hidden;background:var(--ink);position:sticky;top:env(safe-area-inset-top);z-index:3}
+.spTimer{padding:0 11px 4px;min-height:30px;color:#fff;gap:6px}.spTimer strong{font:800 19px/1 system-ui;width:50px;text-align:right;font-variant-numeric:tabular-nums}
+.spTimer>div{background:#585174;height:11px;flex:1;overflow:hidden;border-radius:8px}.spTimer i{display:block;height:100%;background:#72edbe;transform-origin:left center}.spTimer.rush i{background:#ff7958}.spTimer.rush strong{color:#ffae79}
+.spMile,.spGems{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;padding:5px 10px 10px}.spMile i{height:5px;border-radius:4px;background:#514b69}.spMile i.current{background:#ffcf44}
+.sp .green{background:#6ce5bd}.sp .red{background:#ff9175}.sp .grey{background:#b4aec5}
+.spQ{white-space:pre-wrap;font-size:17px;font-weight:680;line-height:1.58;margin:12px 0 16px;word-break:normal}.spChoices{display:grid;gap:9px}.spChoices button{background:#fffdf6;border:2px solid #c5bfd2;min-height:52px;border-radius:13px;padding:10px;text-align:left;justify-content:flex-start;gap:11px;font-size:16px;font-weight:620;line-height:1.46;white-space:pre-wrap}
+.spChoices i{display:grid;place-items:center;border-radius:8px;width:29px;height:29px;flex:none;background:#ece8fa;color:#463887;font-weight:900;font-size:15px;font-style:normal}.spChoices button:disabled{color:inherit;opacity:1}.spChoices .yes{background:#c5f8e5;border-color:#14886c}.spChoices .no{background:#ffe0d6;border-color:#be563e}
+.spFeed{display:none}.spFeed.show{position:fixed;z-index:5;bottom:10%;left:50%;transform:translateX(-50%);border:var(--edge);box-shadow:var(--hard);border-radius:22px;padding:7px 16px;font-weight:950;white-space:nowrap;display:block;animation:spPop .18s ease-out}.spFeed.good{background:#6ce5bd}.spFeed.bad{background:#ffb794}.spFeed.combo5{background:#ffdc69}.spFeed.combo10{background:#f7b4ff}.spFeed.combo20{background:#423270;color:#ffef9c;font-size:20px;box-shadow:0 0 0 5px #ffc949}
+.spGate{position:absolute;top:14%;left:69%;width:20%;height:68%;border:7px solid #e44c32;border-bottom:none;animation:spGate .9s ease forwards}.spGate:before{content:'';position:absolute;left:-35%;width:170%;top:-13px;height:7px;border-radius:4px;background:#15132d;box-shadow:0 6px #ff7744,0 19px #b04928}
+.spFlash{position:absolute;left:18%;top:26%;background:#ffda60;color:var(--ink);border:var(--edge);padding:5px 10px;font-weight:950;border-radius:10px;animation:spPop .4s .45s backwards}
+.spGems{grid-template-columns:repeat(10,1fr);gap:5px;margin:15px 0;padding:0}.spGems i{font:900 14px/1 system-ui;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 -3px #31275533;animation:spPop .25s calc(.12s + var(--n)*.045s) backwards}
+.spMetrics{background:#f3eefc;padding:11px;border-radius:14px;margin:13px 0}.spMetrics span{flex:1;text-align:center;font-size:14px}.spMetrics b{display:block;font-size:21px}.spResult .spLink,.spPad>.spLink{width:100%;margin:7px 0 -8px}
+.spDetails{padding:5px 0;border-top:1px dashed #ded2bd;margin-top:12px}.spDetails summary{cursor:pointer;padding:10px 0;font-size:15px;font-weight:800;color:#453678;line-height:1.55}.spDetails p{font-size:15px}.spHint{margin:12px 0;padding:12px;background:#e1f8ef;border-radius:12px;white-space:pre-wrap}.spHint p{margin:4px 0}.spShort{line-height:1.6;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:10px 0 0}
+.spFilters{gap:5px;margin-top:13px}.spFilters button{flex:1;padding:5px 1px;font-size:14px;border:1px solid #d4cce0}.spFilters .active{background:#342951;color:#fff}
+.spBead{display:grid;grid-template-columns:repeat(11,1fr);max-width:310px;margin:6px auto;padding:9px;background:#fff8e7;border-radius:12px}.spBead i{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff9ec 0 19%,var(--dot) 22% 65%,#ddd5c2 67% 70%,transparent 71%)}.spChip{border-left:12px solid;padding:0 4px;font-size:14px}.spNotes .nb-line span{font-weight:500}
+@keyframes spPop{from{opacity:0;scale:.45}to{opacity:1;scale:1}}
+@keyframes spGate{0%{translate:110%}100%{translate:-85%}}
+@media(max-width:380px){.spRoot{padding-left:10px;padding-right:10px}.spPad{padding:12px}.spTop{font-size:15px}.spQ{font-size:16px}.spChoices button{padding:8px;min-height:47px}.spTitle h1{font-size:25px}.spTitle:after{font-size:29px}.spLine small{font-size:12px}.spTag{font-size:12px}}
+@media(max-height:580px){.spDash{position:relative}.spTrail{max-height:85px}}
+@media(prefers-reduced-motion:reduce){.sp *{animation:none!important;transition:none!important}}
+
 </style>
 <template id="cnSkin"><style>:host{
  --ink:#29233e;--sea:#16665d;--mint:#67e1c1;--yellow:#ffd051;--cream:#fff9eb;--peach:#ff8b6a;
@@ -1300,7 +1337,7 @@ main{padding:0!important;width:100%;margin:0}
 #root .shelf small{overflow-wrap:anywhere}
 </style><div id="notice"></div><header class="mast" id="mast" hidden></header><main id="root"></main></template>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:f621e802f3fe188d -->
+<!-- neko-shell:89cb95bc4bead082 -->
 </head>
 <body>
 <div id="app"></div>
@@ -5405,7 +5442,7 @@ function home(){
     ${payoutBanner()}
     ${subjectGrid()}
     ${missionCard({title,label,guide,action,call,ex})}${patchDoor()}
-    <section class="miniDoors">${readingDoor()}${btn('go:notebook',mini('star')+`<div class="grow"><strong>原卷错题</strong><small>${rn?'有 '+rn+' 道到期，先在纸上重做':'记一道真错题，遮住答案重做'}</small></div>`+icon('next'),'panel door')}</section>
+    <section class="miniDoors">${readingDoor()}${btn('go:notebook',mini('star')+`<div class="grow"><strong>错题本</strong><small>${rn?'有 '+rn+' 道到期，先在纸上重做':'快答自动收录 · 原卷手动记'}</small></div>`+icon('next'),'panel door')}</section>
     ${db.run||due().length?btn('go:dictation',icon('pen')+(db.run?'继续上次默写':'英语到期复习 '+due().length+' 词')+icon('next',16),'medium wordDue'):''}
   </div>`;
 }
@@ -5415,6 +5452,7 @@ function subject(){
   return `${heading(s,'home',btn('mkNew:'+c,'记卷面','small'))}
     ${c===3?gradeSwitch():''}
     ${c===2?btn('go:cnCheck',mini('cat')+'<div class="grow"><strong>语文寻迹</strong><small>'+cnHint+'</small></div>'+icon('next'),'panel door','style="width:100%;margin:0 0 12px"'):''}
+    ${Sprint.door(c)}
     ${payoutBanner(c)}
     ${coreParcel(c)}
     <div class="gateIntro"><div class="row"><h2>第一幕 · 追月</h2><b>${stars} / 6 星</b></div>
@@ -5515,7 +5553,12 @@ function trainAct(a,v){
   if(j===3)return;
   if(a==='trConfirm'&&picking&&highlight>=0){
     if(j===1&&r.focus<0)r.focus=highlight;
-    else r.answers[j]=highlight;
+    else {
+      const item=gateItems(topicID,r)[j];
+      if(j===1&&r.focus>=0&&r.focus!==item.hit)Sprint.gateError(topicID,j,item,r.focus,true);
+      if(highlight!==item.key)Sprint.gateError(topicID,j,item,highlight,false);
+      r.answers[j]=highlight;
+    }
   }else if(a==='trNext'&&!picking){
     r.pos++;r.fixed=false;
     if(r.pos===3){
@@ -6720,6 +6763,8 @@ function patchAct(a,r){
   if(star&&t.circled!==undefined&&t.circled===q.hit){
    p.good[1]=true;p.due[1]=dateCode()+1
   }
+  if(highlight!==key)Sprint.gateError(i,patchStep[k],q,highlight,k===1);
+  if(k===2&&t.circled!==undefined&&t.circled!==q.hit)Sprint.gateError(i,1,q,t.circled,true);
   t.pick=highlight;
   if(t.pick===key){
    if(star){
@@ -7462,7 +7507,8 @@ function notebook(){
       <strong>${esc(n.q)}</strong></span><span>${n.due<=now?'重做':'查看'} ›</span>`,'nb-line')).join('')||
       '<p class="sub">今天的错题已复习完。</p>'}</div>`;
   const later=sorted.filter(x=>x.n.due>now);
-  return `<section class="nb">${heading('我的原卷错题','marks',btn('nbedit:new','＋ 记一题','small mint'))}
+  return `<section class="nb">${heading('我的错题本','home',btn('nbedit:new','＋ 记一题','small mint'))}
+    ${Sprint.noteSummary()}<h2>原卷错题</h2>
     ${notes.length?`<p class="sub">先在纸上重做，再翻开订正。提前练习不会推迟复习。</p>
       ${group('待复习',sorted.filter(x=>x.n.due<=now))}${later.length?group('未到期',later):''}`:
       `<div class="panel"><h2>从最近丢分的一题开始</h2><p class="sub">写下卷名和题号，再记一句下次要注意什么。重做时先遮住订正。</p>
@@ -7766,6 +7812,7 @@ function recentTasks(){
     if(!Number.isInteger(day))return;
     list.push({day,ms,title,result,action})
   };
+  Sprint.snapshot().forEach((x,i)=>{if(x.last)add(x.last,ALL_SUBJECTS[i]+' · 百忍试炼',x.last.score+' 分','spReport:'+i)});
   for(const r of papers)add(r,r.title,(r.key==='first'?'首卷':'换卷')+' '+r.score+' 分',(r.key==='first'?'recordStage:':'recordLast:')+r.id);
   COURSE.forEach((t,i)=>{
     const r=db.training?.[i];if(settled(r))add(r,t.subject+' · '+GATES[i],bestStars(i)+' / 3 星','trGo:'+i)
@@ -7793,7 +7840,7 @@ function recentTasks(){
 function records(){
   const keys=Object.keys(db.stats),bad=mistakes(),t=dateCode(),tom=keys.filter(k=>db.stats[k].due===t+1);
   return `${heading('学习记录','',btn('go:backup','备份进度','small'))}
-  ${recentTasks()}<div id="offlineReady" class="hint left" ${offlineReady?"":"hidden"}>游戏已缓存，可离线练习。电子教材需联网。</div>
+  ${Sprint.ledgerDoor()}${recentTasks()}<div id="offlineReady" class="hint left" ${offlineReady?"":"hidden"}>游戏已缓存，可离线练习。电子教材需联网。</div>
   ${marksDoor()}${combinedRecords()}${trainingSummary()}${readSummary(true)}
   <div class="panel">
     <h2>英语默写</h2><div class="metrics">${[[keys.length,'练过的词'],[due().length,'今天待复习'],[tom.length,'明天到期']].map(([a,b])=>`<div><b>${a}</b><small>${b}</small></div>`).join('')}</div>
@@ -7809,21 +7856,22 @@ function records(){
 function dueNameExact(d){let date=new Date(d*86400000);return `${date.getUTCMonth()+1} 月 ${date.getUTCDate()} 日`}
 function backup(){
   return `${heading('备份进度','history')}<div class="panel">
-  <h2>存一份到自己的设备</h2><p class="sub">包含九科星星、答卷文字、批改进度、红包记录、原卷错题、阅读与默写进度和图纸。纸上原稿请单独保管。换设备或网址前先下载一份，请勿公开分享。</p>
+  <h2>存一份到自己的设备</h2><p class="sub">包含百忍试炼、错题复习和周奖励、九科星星、答卷文字、批改进度、红包记录、原卷错题、阅读与默写进度和图纸。纸上原稿请单独保管。换设备或网址前先下载一份，请勿公开分享。</p>
   ${btn('export','下载进度文件','big')}
   <hr><h2>恢复进度</h2><p class="sub">从之前保存的 JSON 文件恢复。确认前不会替换当前记录。</p>
   <input id="file" type="file" accept=".json,application/json" aria-label="选择备份文件">
   ${btn('import','从文件恢复','medium')}</div>`;
 }
 async function importFile(){
-  const f=$('#file').files[0];if(!f||f.size>1000000)return notify('请选择小于 1 MB 的备份文件');
+  const f=$('#file').files[0];if(!f||f.size>4000000)return notify('请选择小于 4 MB 的备份文件');
   try{
     const incoming=parseSave(JSON.parse(await f.text()));
+    const sprint=incoming.sprint;delete incoming.sprint;Sprint.checkBackup(sprint);
     const science=incoming.science;delete incoming.science;
     if(science!==undefined)camp.validate(science);
     if(confirm('这份备份有 '+Object.keys(incoming.stats).length+' 个练过的词。恢复后保留本机历史最高星和已结算的首卷，其他进度以备份为准。继续恢复吗？')){
       preserveAchievements(incoming,db);
-      db=incoming;canSave=true;save();const merged=camp.importState(science);go('history');notify(canSave&&merged?'已恢复进度':'进度暂时无法保存');
+      db=incoming;canSave=true;save();const merged=camp.importState(science)&&Sprint.recover(sprint);go('history');notify(canSave&&merged?'已恢复进度':'进度暂时无法保存');
     }
   }catch{notify('无法读取这份备份，请选择原始文件')}
 }
@@ -7841,7 +7889,7 @@ function extraAction(a,v){
   }
   if(a==='image')makeChart();
   if(a==='export'){
-    const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify({...db,science:camp.snapshot()})],{type:'application/json'}));
+    const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify({...db,science:camp.snapshot(),sprint:Sprint.snapshot()})],{type:'application/json'}));
     link.download='忍猫进度-'+new Date(dateCode()*86400000).toISOString().slice(0,10)+'.json';
     document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
   }
@@ -11516,7 +11564,7 @@ function shelf(){
   return btn(locked?'district:'+a.id:'chart:'+a.id,`${redCover(r)}<b>${r.name}</b><small>${a.core?a.name:subj(a.id)+' · '+a.name}</small><span class="shelfHint">${hint}</span>`,locked?'':'lit')
  }).join('');
  frame(intro('已拼好封面','拼豆红包册',allArcs.filter(full).length+' / '+allArcs.length)+
- `<p class="soft">拿星拼封面，拼齐闯终局。首卷满 60 分，凭这张图向家长领一次红包。无需制作实物。</p><div class="shelf">${cards}</div>${btn('home','返回地图','outline')}`)
+ `${linked?btn('spHub','百忍试炼 · 周奖励与图纸','outline'):''}<p class="soft">拿星拼封面，拼齐闯终局。首卷满 60 分，凭这张图向家长领一次红包。无需制作实物。</p><div class="shelf">${cards}</div>${btn('home','返回地图','outline')}`)
 }
 
 ;
@@ -11717,6 +11765,7 @@ function grade(){
  delete r.order;
  if(t.change)r.slot=(r.slot+1)%labChoices(t.id,1).length;
  if(t.pick===t.q.key){rewardStep(t,t.q.why);return}
+ if(linked)Sprint.labError(t.id,t.q,t.pick);
  if(t.step===1)r.focus=true;
  if(t.step===2){
   advanceChallenge(t.id);r.challenge||='practice';
@@ -11998,7 +12047,7 @@ function stageMap(sub){
    const toggle=phy?'<div class="tabs">'+btn('eight','八年级','grade8Switch')+btn('sub:P','九年级','active')+'</div>':'';
    frame(`<div class="labMap column">
     ${intro('九年级 · '+(phy?'10 关':'11 关'),subj(sub),btn('shelf','红包册','pill'))}
-    ${toggle}${rewards()}
+    ${toggle}${btn('sprint:'+(phy?3:8),'ϟ　百忍试炼　·　限时快答 100 题','main')}${rewards()}
     ${due?btn('vary:'+due,'回想 · '+META[due][0],'outline'):''}
     <p class="soft">按课堂进度选一章。先动手，再找条件，最后独立解题。</p>
     ${stageMap(sub)}
@@ -12012,6 +12061,8 @@ function stageMap(sub){
    if(act==='eight'||act==='district'&&k[0]==='A'){
      active=null;courseID=act==='eight'?3:+k.slice(1);go('subject');return true
    }
+   if(act==='sprint'){active=null;Sprint.open(+k,'lobby','camp');return true}
+   if(act==='spHub'){active=null;Sprint.open(0,'hub','home');return true}
    if(act==='marks'){markAct('mkNew',state.subject==='P'?'3':'8');return true}
    if(act==='home'){
      if(root.querySelector('.shelf,.labMap,.gridInfo')){active=null;go('home');return true}
@@ -12061,7 +12112,22 @@ function stageMap(sub){
    if(count(id)<3||hasRepair(id))return id;
    return part(id).ids.find(k=>count(k)<3)||''
  }
- return {host,open,stats,labLog,paperLog,validate,importState,due:dueIDs,nextLevel,
+ function sprintCases(i){
+  const set=[];
+  for(const id of Object.keys(META)){
+   if(id[0]!== (i===3?'p':'c'))continue;
+   const all=[...QUIZ[id],...labChoices(id,1),...labChoices(id,2)];
+   const seen=new Set();
+   for(const q of all){
+    if(!q?.stem||seen.has(q.stem)||!q.opts?.[q.key])continue;
+    const k='lab'+id+'_'+set.length;
+    seen.add(q.stem);
+    set.push({k,l:QUIZ[id].includes(q)?1:3,t:META[id][0],s:q.stem,a:[q.opts[q.key],...q.opts.filter((_,j)=>j!==q.key)],r:q.why||'',f:id,g:'lab'+id,legacy:true})
+   }
+  }
+  return set
+ }
+ return {host,open,stats,labLog,paperLog,validate,importState,due:dueIDs,nextLevel,sprintCases,
    snapshot:()=>JSON.parse(JSON.stringify(state)),title:id=>META[id]?.[0],
    picture:id=>sealPicture(envelope(part(id))),info:id=>envelope(part(id)),
    current:()=>state.current};
@@ -12375,6 +12441,2145 @@ function cnProbeSession(host,back){
  render();
 }
 
+// 百忍试炼 · 数理化。被抽题端按学科调用，首选为标准答案。
+// 不依赖系统时间、存档或题号。虚构实验数据只用于纸笔推理。
+function sprintStem(id,put){
+ const val=x=>String(+x.toFixed(6));
+ const dot=(x,y)=>`(${x}, ${y})`;
+ const q=(l,t,k,s,options,w)=>put(l,t,s,options.map(String),w,'s'+id+'-'+k);
+ // 在误用公式和近似干扰值中混合抽取，降低靠“最大/最小项”猜对的机会。
+ function n(l,t,k,s,a,d,w,u='',min=-Infinity){
+  let hash=0;
+  for(const ch of s)hash=(Math.imul(hash,31)+ch.charCodeAt(0))>>>0;
+  const base=10**(-(val(a).split('.')[1]||'').length);
+  const step=Math.max(base,Math.round(Math.abs(a)/(8+hash%11)/base)*base);
+  const floor=min!==-Infinity?min:id===1&&!u?-Infinity:base;
+  const candidates=[...d,a-step,a+step,a-2*step,a+2*step,a+3*step,a+4*step];
+  const seen=new Set([val(a)]);
+  const pool=candidates.filter(x=>{
+   if(!Number.isFinite(x)||x<floor||(u==='%'&&x>100)||seen.has(val(x)))return false;
+   seen.add(val(x));return true;
+  });
+  const lower=pool.filter(x=>x<a),higher=pool.filter(x=>x>a);
+  const count=Math.min(lower.length,Math.max(3-higher.length,hash%4));
+  const o=[a,...lower.slice(0,count),...higher.slice(0,3-count)];
+  q(l,t,k,s,o.map(x=>val(x)+u),w);
+ }
+ // 每道对照题换一组有意义的判断材料，正反方向各问一轮。
+ function sort(l,t,k,A,B,yes,no,reason){
+  for(const flip of [0,1]){
+   const pick=flip?no:yes, others=flip?yes:no;
+   pick.forEach((p,i)=>{
+    const wrong=[0,1,2].map(j=>others[(j+i)%others.length]);
+    const lead=pick[(i+1)%pick.length];
+    q(l,t,k,`以“${lead}”为例。${flip?B:A}`,[p,...wrong],`同类的是“${p}”。${reason}`);
+   });
+  }
+ }
+ 
+ const power=s=>String(s).replace(/\d/g,c=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[c]);
+ 
+ const triples=[[3,4,5],[5,12,13],[8,15,17],[7,24,25],[20,21,29],[12,35,37]];
+ const rows=(count,f)=>{for(let i=0;i<count;i++)f(i,i%6+2,Math.floor(i/6)+2)};
+ // 控制变量。固定基准条件，目标变量与其余条件组成四种候选对照。
+ function compare(l,t,k,aim,features,measure){
+  const labels=features.map(x=>x[0]);
+  for(let i=0;i<8;i++){
+   const vals=features.map((x,j)=>x[1+(i>>j&1)]);
+   const changed=features.map((x,j)=>x[2-(i>>j&1)]);
+   for(let j=0;j<3;j++){
+    const m=(j+1)%3,o=(j+2)%3;
+    const edits=[[j],[j,m],[o],[m,o]];
+    const describe=xs=>xs.join('、');
+    q(l,t,k,`${aim}。记录${measure}。按“${describe(labels)}”顺序，基准组为${describe(vals)}。只研究${labels[j]}的影响，另选哪组与它对照？其余条件相同。`,edits.map(list=>describe(vals.map((x,p)=>list.includes(p)?changed[p]:x))),`只把${labels[j]}由${vals[j]}改为${changed[j]}，其余两项应保持${vals[m]}和${vals[o]}。`);
+   }
+  }
+ }
+ function cards(l,t,k,items){
+  for(const row of items){
+   const [s,a,b,c,d,w]=row.split('|');
+   q(l,t,k,s,[a,b,c,d],w);
+  }
+ }
+ if(id===1){
+  const T='三角形边角',S='轴对称与全等',P='整式乘法',F='因式分解',D='分式',G='勾股与四边形',L='一次函数',H='数据分析',R='二次根式';
+  cards(3,S,'logic',[
+   '已知 AB＝DE、AC＝DF。补哪条能直接用 SAS 判定 △ABC≌△DEF？|∠A＝∠D|∠B＝∠E|∠C＝∠F|BC＝EF|SAS 的角必须是两条已知边的夹角。补 BC＝EF 对应 SSS。',
+   '两三角形已有一组对应边相等。再补哪项仍不能保证全等？|另两组对应边分别成相同比例，比例不限|另外两组对应边分别相等|这条边两端的对应角分别相等|这条边的一个邻角及其对角分别对应相等|另两边按同一比例变化，不保证比例为 1。例如边长 3、4、5 与 6、8、5。',
+   '只给下列哪组数据，可能画出两个不全等的三角形？|两个角分别为 35° 和 65°|三边长为 3、4、5|两边长为 3、5，夹角为 60°|直角三角形的斜边为 5，一条直角边为 3|只知三个角无法确定图形大小。其余三组可用 SSS、SAS 或 HL。',
+   '若 △ABC≌△FED，∠B 的对应角及 AC 的对应边是？|∠E，FD|∠D，EF|∠F，DE|∠E，DE|按书写次序，A 对 F，B 对 E，C 对 D。',
+   '△ABC 中 AB＝AC，D 为 BC 中点。以下哪项未必成立？|AD＝BD|AD⊥BC|∠BAD＝∠CAD|BD＝CD|等腰三角形底边中线也是高与顶角平分线，但高与底边一半未必相等。',
+   '要找一点到三角形三个顶点距离相等，应作哪两条线的交点？|两边的垂直平分线|两个内角的平分线|两边上的高|两条中线|线段垂直平分线上的点到两端点等距，角平分线对应到两边的距离。',
+   '一点在某角内部，到两边所在直线的距离相等。下列哪项一定成立？|点在该角的平分线上|点是顶点|该角为直角|该点到顶点的距离等于它到边的距离|用角平分线的判定，距离要按垂线段长度量。',
+   '轴对称变换后，连接一个非轴上点与其像点。下列哪项必然成立？|对称轴垂直平分该线段|该线段平行于对称轴|该线段始终等于 1|该线段不与对称轴相交|对应点连线被对称轴垂直平分。'
+  ]);
+  cards(4,G,'quadrangle',[
+   '只知道四边形的对角线互相平分，能保证它是什么？|平行四边形|矩形|菱形|正方形|互相平分可判定平行四边形，尚无直角或邻边相等的条件。',
+   '哪条性质普通矩形一定具备，而仅知菱形不一定具备？|两条对角线等长|两条对角线互相平分|四边相等|两组对边分别平行|对角线相等是矩形的性质，非正方形的菱形对角线不等。',
+   '若要由“矩形”进一步推出“正方形”，再给哪项即可？|两条对角线互相垂直|对角线互相平分|对角线相等|一组对边相等|其余三项都是矩形已有的性质。对角线垂直可再判为菱形。',
+   '平行四边形的一组邻边相等。哪项一定成立？|两条对角线垂直|两条对角线相等|四角均为直角|图形恰有四条对称轴|邻边相等的平行四边形是菱形，其对角线互相垂直。',
+   '下列哪条附加条件不能保证平行四边形是矩形？|两条对角线垂直|两条对角线相等|有一个直角|一组邻角相等|非正方形的菱形能反驳“两条对角线垂直就足够”的说法。平行四边形邻角互补，相等时各为直角。',
+   '凸四边形的一组对边同时平行且相等，另两边关系如何？|一定平行且相等|一定垂直|只平行但长度不同|相等但一定不平行|一组对边平行且相等可判定为平行四边形。'
+  ]);
+  rows(24,(i,a,b)=>{
+   const m=a*b, z=2*b+a;
+   n(3,T,'exterior',`三角形一个外角是 ${80+z}°，与它不相邻的一个内角是 ${30+a}°。另一个不相邻内角是？`,50+2*b,[100-z,110+z+a,80+z],`外角等于两个不相邻内角的和。${80+z}° 减去 ${30+a}°。`,'°');
+   n(4,D,'cancel',`约分 (x²－${z*z})/(x－${z}) 后代入 x＝−${a}。原式的值是？`,z-a,[z+a,-a-z,-a*z],`x 不等于 ${z}。分子用平方差分解，约分得 x＋${z}，再代入。`);
+   q(5,D,'extra',`方程 (x＋${m})/(x－${a})＝${m+b}/(x－${a}) 有什么解？`,[b===a?'无解':`x＝${b}`,`x＝${a}`,`x＝−${m}`,b===a?'x＝0':'无解'],`两边同分母，分子相等得候选值 x＝${b}。${b===a?'该值使分母为零，要舍去。':'代回检验分母不为零，该值是解。'} `);
+   const lower=2*b-1+i%3,bound=Math.max(lower,2*b);
+   n(5,T,'count',`两边长为 ${a}、${z} 的三角形，第三边是整数且必须大于 ${lower}。有多少个可取的长度？`,z+a-bound-1,[2*a,2*a+1,z+a-b-1],`第三边既要大于两边之差 ${2*b}，又要大于 ${lower}。在 ${bound} 和 ${z+a} 之间找整数，不含端点。`,' 个');
+  });
+  rows(36,(i,a,b)=>{
+   const c=a+b+1, x=10+3*a, y=20+4*b;
+   n(1,T,'sum',`三角形的两个内角是 ${x}°、${y}°。另一个内角是多少？`,180-x-y,[x+y,180-y,180-x],`内角和为 180°，减去已知的两个角，剩 ${180-x-y}°。`,'°');
+   q(1,S,'reflect',`把点 P${dot(-a,c)} 关于${i%2?'y':'x'} 轴作对称，像点是哪一个？`,[i%2?dot(a,c):dot(-a,-c),i%2?dot(-a,-c):dot(a,c),dot(a,-c),dot(c,-a)],`关于 ${i%2?'y 轴只改变横':'x 轴只改变纵'}坐标的符号。`);
+   if(a!==b)n(1,P,'pow',`化简 x${power(a)} · x${power(c)}，结果中 x 的指数是几？`,a+c,[a*c,c-a,c],`同底数幂相乘，底数不变，指数相加，得 ${a+c}。`);
+   n(1,D,'ban',`分式 (x＋${b})/(x－${c}) 中必须排除的 x 值是？`,c,[-c,-b,b],`分母不能为 0，所以 x ≠ ${c}。分子可以为 0。`);
+   n(1,L,'value',`y＝${a}x－${c}，当 x＝${b} 时，y 是多少？`,a*b-c,[a*b+c,a*b,-a*b-c],`把 x 换成 ${b}，得 ${a}×${b}－${c}＝${a*b-c}。`);
+   n(1,H,'middle',`测验得分依次为 ${Array.from({length:5},(_,j)=>[60+c,55+a,81+b,60+b,79+a][(j+i)%5]).join('、')}，中位数是多少？`,60+c,[81+b,60+b,79+a],`五个数从小到大排序，第三个是 ${60+c}。先排序再取中间值。`);
+   n(1,F,'gcf',`${a}x²＋${a*c}x 提出公因式 ${a}x 后，括号中是 x＋几？`,c,[a*c,a*c-a,c+1],`把两项分别除以 ${a}x，得到 x 和 ${c}。`);
+   const r=a+6*(b-2);
+   n(1,R,'absv',`√[(-${r})²] 的值是多少？`,r,[-r,r*r,-r*r],`算术平方根非负，√(x²)＝|x|，所以答案是 ${r}。`);
+   n(2,T,'max',`三角形两边长 ${a}、${c} 厘米，第三边取整厘米时最大是？`,a+c-1,[a+c,c-a+1,a+c+1],`第三边严格小于 ${a+c}，刚好等于时三点共线。最大整数为 ${a+c-1}。`,' cm');
+   n(2,S,'perp',`P 在 AB 的垂直平分线上，PA＝${c} cm，AB＝${a} cm。△PAB 周长为多少？`,2*c+a,[c+a,2*c,2*a+c],`到两个端点等距，PB＝PA＝${c} cm，三边和为 ${2*c+a} cm。`,' cm');
+   n(2,P,'square',`展开 (x－${a})²－${b}x，一次项的系数是？`,-2*a-b,[2*a-b,-a-b,-2*a],`平方中的一次项是 −${2*a}x，继续减去 ${b}x，系数为 −${2*a+b}。`);
+   n(2,F,'difference',`用平方差公式计算 ${10*b+a} × ${10*b-a}，结果是多少？`,100*b*b-a*a,[100*b*b+a*a,100*b*b-a,100*b*b],`两数为 ${10*b}±${a}，积是 ${10*b}²－${a}²＝${100*b*b-a*a}。`);
+   n(2,D,'frac',`x≠0，(${c} / x)－(${a} / x)＝m / x。求 m。`,c-a,[a+c,c*a,a-c],`同分母相减，分母不变，分子为 ${c}－${a}＝${c-a}。`);
+   n(2,G,'paral',`平行四边形 ABCD 中，AB＝${a}，周长为 ${2*(a+c)}。BC 长多少？`,c,[2*c,2*c+a,a+c],`对边相等，半周长是 AB＋BC，故 BC＝${a+c}－${a}＝${c}。`);
+   n(2,L,'slope',`直线过 (0, ${b}) 和 (2, ${2*a+b})，它的斜率是多少？`,a,[2*a,(2*a+b)/2,-a],`斜率是纵坐标之差除以横坐标之差，(${2*a+b}－${b})÷2＝${a}。`);
+   const t=1+i%6,[j,k,h]=triples[Math.floor(i/6)];
+   n(2,G,'hyp',`直角三角形的两条直角边长为 ${j*t} 和 ${k*t}，斜边长多少？`,h*t,[(j+k)*t,(k-j)*t,(h*t)**2],`勾股定理给出斜边的平方为 ${(h*t)**2}，开平方取正值 ${h*t}。`);
+   n(3,T,'ear',`一个等腰三角形有一个内角是 ${90+r}°。它的一个底角多大？`,(90-r)/2,[90-r,(90+r)/2,90+r],`两个底角相等，已知钝角只能是顶角。其余两角平分 ${90-r}°。`,'°');
+   n(3,S,'area',`△ABC 和 △DEF 全等，对应次序如题。若 AB＝${a+b}，D 到直线 EF 的距离为 ${b}，BC＝${c}，则 △ABC 面积为？`,c*b/2,[(a+b)*b/2,c*b,(a+b)*c/2],`EF 对应 BC，D 到 EF 所在直线的距离是这条底边上的高。面积为 ${c}×${b}÷2。`);
+   n(3,P,'negPow',`x ≠ 0，(x${power(a)})${power(b)} ÷ x${power(a*b+c)} 化成 x 的整数次幂，指数是多少？`,-c,[c,a+b-a*b-c,2*a*b+c],`幂的乘方先把指数相乘，再相除时指数相减，${a*b}－${a*b+c}＝−${c}。`);
+   n(3,F,'group',`若 x²－${a}x＝${b}，则 3x²－${3*a}x＋${c} 等于多少？`,3*b+c,[b+c,3*b,3*b+3*c],`提出 3，原式为 3(x²－${a}x)＋${c}＝${3*b+c}，不必求 x。`);
+   if(i%2)q(3,D,'zero',`什么时候 (x²－${c*c})/[(x＋${c})(x－${a})] 的值为零？`,[`仅 x＝${c}`,`仅 x＝−${c}`,`x＝±${c}`,`仅 x＝${a}`],`分子为 0 时 x＝±${c}，其中负根令原分母等于 0，要排除。`);
+   else q(3,D,'zero',`什么时候 (x²－${c*c})/[(x－${c})(x＋${a})] 的值为零？`,[`仅 x＝−${c}`,`仅 x＝${c}`,`x＝±${c}`,`仅 x＝−${a}`],`分子为 0 时 x＝±${c}，其中正根令原分母等于 0，要排除。`);
+   n(3,R,'surd',`化简 √${2*c*c}－${a}√2，结果是几倍的 √2？`,c-a,[c+a,c*c-a,c-a*a],`先提出平方因子，√${2*c*c}＝${c}√2，再合并同类二次根式。`);
+   n(3,L,'shift',`直线 y＝−${a}x＋${b} 向右平移 ${c} 个单位后，新直线与 y 轴交点的纵坐标为？`,b+a*c,[b-a*c,b+c,b-c],`向右平移要把 x 换成 (x－${c})，代 x＝0 得 ${b+a*c}。`);
+   n(3,H,'weight',`甲组 ${a} 人平均得 70 分，乙组 ${b} 人平均得 ${70+2*(a+b)} 分。合并后的平均分是多少？`,70+2*b,[70+a+b,70+2*a,70+2*(a+b)],`合并总分再除以总人数。以 70 为基准，多出的总分为 ${2*b*(a+b)}，人均多 ${2*b}。`,' 分');
+   const v=2*a+b;
+   n(4,T,'sticks',`三根木条长 ${a}、${c}、${a+c+b} cm。只剪短最长的一根，至少剪几整厘米才能围成三角形？`,b+1,[b,b+2,2*b],`新长度必须小于 ${a+c} cm；至少剪到 ${a+c-1} cm，且此时仍大于两边之差。`,' cm');
+   n(4,S,'height',`等腰三角形的腰长 ${t*h} cm，底边长 ${2*t*j} cm。从顶角到底边的高长多少？`,t*k,[t*j,t*(h-j),t*(h+j)],`高平分底边。高的平方为 ${t*h}²－${t*j}²，开方得 ${t*k} cm。`,' cm');
+   n(4,P,'product',`若 x＋y＝${a}，xy＝−${b}，则 x²＋y² 是多少？`,a*a+2*b,[a*a-2*b,a*a,a*a+b],`(x＋y)² 中含 2xy，应减去 2xy，注意负负得正。${a}²＋${2*b}＝${a*a+2*b}。`);
+   n(4,D,'eq',`解方程 ${a}/(x－${b})＝${a+1}/(x－${b-1})，求 x。`,a+b,[b-a,b,b-1],`令 u＝x－${b}。去分母得 ${a}(u＋1)＝${a+1}u，u＝${a}。x＝${a+b}，原分母均非零。`);
+   n(4,L,'cost',`两种打印方案。甲收 ${a*b} 元底费，每份另收 1 元；乙无底费，每份 ${a+1} 元。至少印几份，甲才严格更便宜？`,b+1,[b,b-1,b+2],`每份相差 ${a} 元，印 ${b} 份恰好持平，要再多 1 份。`,' 份');
+   n(4,G,'diamond',`菱形对角线分别为 ${2*j*t}、${2*k*t}，周长是多少？`,4*h*t,[2*h*t,8*h*t,2*(j+k)*t],`对角线垂直平分，边长为 √(${j*t}²＋${k*t}²)＝${h*t}，再乘 4。`);
+   const margin=1+(i%3);
+   n(4,H,'mean',`${c} 次成绩录入后均分 ${70+a} 分，其中一次实际得 60 分，却录成了 ${60+margin*c} 分。纠正后平均多少？`,70+a-margin,[70+a+margin,70+a-margin*c,70+a],`总分多录了 ${margin*c}，均分多了 ${margin*c}÷${c}＝${margin}。`,' 分');
+   n(4,R,'domain',`实数范围内，√(x－${a}) / √(${c}－x) 有意义时，整数 x 有几个？`,b+1,[b,b+2,b+3],`分子可取 0，分母不可。${a} ≤ x < ${c}，共 ${b+1} 个整数。`,' 个');
+   const base=3*c+1, A=base-a, B=base+2*a;
+   n(5,T,'isos',`等腰三角形周长为 ${3*base}，有一边长 ${A}。在所有可能的形状中，最长的边最大能有多长？`,B,[A,base+a/2,base],`若作底，腰为 ${base+a/2}；若作腰，底为 ${B}，且 ${2*A}＞${B}。比较两种取较大值。`);
+   n(5,S,'path',`点 A${dot(0,t)}, B${dot(j*t,k*t-t)} 在 x 轴上方。P 在 x 轴上移动，PA＋PB 最小为多少？`,h*t,[j*t,k*t,(j+k)*t],`将 A 关于 x 轴反射到 (0, −${t})，连接像点与 B。横纵差为 ${j*t}、${k*t}，直线距离 ${h*t}，且线段穿过 x 轴。`);
+   n(5,F,'telescope',`从 1 到 ${a}，对每个整数 k 计算 (k＋${b})²－(k＋${b-1})²，再将所得各项相加。结果是？`,(a+b)**2-b*b,[(a+b)**2,a*a,(a+b-1)**2-b*b],`相邻两项的中间平方抵消，只剩 ${a+b}²－${b}²＝${(a+b)**2-b*b}。`);
+   n(5,D,'race',`一段路，去时每小时走 ${a} km，回来每小时走 ${c} km。往返不停留，平均每小时走多少 km？（四舍五入保留两位小数）`,Math.round(200*a*c/(a+c))/100,[a,(a+c)/2,c],`等路程不能直接平均速度。总路程除以总时间，化简为 2×${a}×${c}÷${a+c}。`);
+   n(5,L,'pursue',`甲先从同一起点向东匀速出发，速度 ${a} m/s。${b} 秒后乙同向出发，速度 ${a+2} m/s。乙追上甲时，甲共跑了几秒？`,a*b/2+b,[a*b/2,b,a*b+2*b],`乙出发时相距 ${a*b} m，追及用时 ${a*b/2} s。问甲的时间，须加先跑的 ${b} s。`,' s');
+   n(5,G,'fold',`长方形纸片长 ${k*t}、宽 ${j*t}。把一个顶点与其对角顶点重合，对折后，折痕经过的矩形中心距该顶点多远？`,h*t/2,[h*t,k*t/2,j*t/2],`折痕是对角线的垂直平分线。矩形中心到顶点为半条对角线，勾股求出对角线为 ${h*t}。`);
+   n(5,P,'recover',`x ≠ 0，已知 x－${a}/x＝${b}，则 x²＋${a*a}/x²＋${c} 等于多少？`,b*b+2*a+c,[b*b+c,b*b-2*a+c,b*b+2*a],`把等式两边平方，交叉项为 −${2*a}，移项后别忘了最后的 ＋${c}。`);
+   n(5,H,'variance',`一组数据的方差为 ${b}，每个数先乘 −${a} 再加 ${v}。新数据的方差是多少？`,a*a*b,[b,a*b,a*a*b+v],`平移不改变偏差，乘 −${a} 后每个偏差也乘 −${a}，平方后的倍率是 ${a*a}。`);
+  });
+ }
+ if(id===3){
+  const U='电压与电流',O='欧姆定律',W='电功与电功率',J='焦耳定律',T='热量与比热容',E='能量和效率',I='探究电路',V='速度与光学',Z='电与磁';
+  compare(3,I,'wire','比较均匀金属丝的电阻',[['材料','铜','铁'],['长度','1 m','2 m'],['横截面积','1 mm²','2 mm²']],'电阻');
+  compare(4,T,'warm','理想恒功率加热，不计热损失且不发生相变',[['液体','水','食用油'],['质量','100 g','200 g'],['功率','10 W','20 W']],'升温 5 ℃ 所需时间');
+  compare(4,Z,'magnet','比较同规格铁芯上电磁铁的吸引效果',[['线圈匝数','100 匝','200 匝'],['电流','0.1 A','0.2 A'],['间距','2 mm','4 mm']],'对同一小铁片的吸引力');
+  cards(4,I,'fault',[
+   '两盏灯串联，电源正常，闭合开关两灯都不亮。电流表读数为零，完好的电压表接在甲两端读到电源电压。电路只有一处故障，最符合的是？|甲断路|乙断路|甲短路|乙短路|串联断路时电流为零，断点两端出现电源电压。',
+   '两只相同小灯串联，闭合后甲亮乙不亮，乙两端电压为零。只可能有一个灯断路或短路，判断故障。|乙短路|乙断路|甲断路|甲短路|甲亮排除串联断路。乙被短接时电流绕过它，乙两端无电压。',
+   '两灯并联在恒压电源上。甲突然熄灭，乙亮度不变，干路电流减小。只可能有一灯断路或短路，最符合的是？|甲断路|甲短路|乙断路|乙短路|甲断路使其支路电流消失，另一支路两端电压不变。',
+   '在电源电压不变的串联电路中，定值电阻与变阻器串联。电流表示数变小，定值电阻两端的电压如何变化？|变小|变大|不变|先增大后减小|定值电阻不变，U＝IR，电压与电流同向变化。',
+   '测小灯泡电阻，发现电压增大一倍，电流未增大一倍且增幅更小。最符合的是？|灯丝电阻变大|灯丝电阻不变|灯丝电阻变小|灯丝始终断路|电压变为两倍，电流变为不足两倍，U/I 增大。',
+   '用伏安法测同一定值电阻，多次测量后求电阻平均值，主要作用是？|减小随机误差影响|消除一切误差|改变电阻的材料|让表盘刻度更多|在温度等条件不变时，多次测量取平均值可减小随机误差的影响。'
+  ]);
+  cards(3,T,'thermal',[
+   '金属勺放入热汤里逐渐变热，勺和汤之间传递的是？|热量|温度|比热容|质量|由于存在温度差发生热传递，传递能量的多少用热量表示。',
+   '标准大气压下纯水沸腾时仍在吸热，下列哪项正确？|温度保持不变|沸点不断升高|水停止汽化|水不再需要能量|在压强不变的沸腾阶段，吸热用于汽化。',
+   '同温度的一杯水和一桶水接触，忽略外界影响，二者之间会怎样？|不发生净热传递|水多的一方放热|水少的一方放热|内能一定相同|发生净热传递的条件是温度差，并非物体内能有差异。',
+   '走进花园闻到花香，主要说明什么？|分子在不停运动|花粉一定能被肉眼看到|物体温度一定达到沸点|分子之间只有斥力|分子运动导致扩散，不必等到沸腾。',
+   '海边昼夜温差较小，与水的哪一性质直接相关？|比热容较大|没有内能|质量恒定为 1 kg|升温不吸热|相同质量、相同吸放热量下，比热容大的物体温度变化小。',
+   '气缸内燃气快速推动活塞向外做功，忽略热交换且不再燃烧，燃气内能如何变化？|减小|增大|不变|一定变成零|对外做功把一部分内能转移出去。'
+  ]);
+  rows(24,(i,a,b)=>{
+   const c=a+b;
+   n(4,Z,'coil',`同一电磁铁，固定铁芯和电流。线圈 ${a*10} 匝时吸起 ${a+b} 个相同小钉，增加到 ${a*20} 匝时吸起 ${2*a+b} 个。吸起的数量增加了几个？`,a,[a+b,2*a+b,b],`比较相同条件下的差值。数据能支持本次增绕后磁性变强，不能据此断言一定按比例增大。`,' 个');
+   n(5,I,'limit',`电源 ${c} V，${a*10} Ω 定值电阻和滑动变阻器串联。要使电流不超过 0.1 A，滑动变阻器至少接入多少欧？设可调范围足够。`,b*10,[c*10,a*10,c],`最小总电阻是 ${c}÷0.1＝${c*10} Ω，再扣除定值电阻。`,' Ω');
+   n(5,T,'graph',`两杯同质量液体从同一温度开始，用相同恒功率加热器加热同样久。甲升高 ${a} ℃，乙升高 ${c} ℃。忽略热损失，无相变。若乙的比热容是 ${a*100} J/(kg·℃)，甲的为多少？`,c*100,[a*100,b*100,(c+a)*100],`两杯吸热相同，c甲×${a}＝c乙×${c}，代入得 ${c*100} J/(kg·℃)。`,' J/(kg·℃)');
+  });
+  sort(1,T,'intEnergy','下列哪种也主要靠热传递改变物体内能？','下列哪种也主要靠做功改变物体内能？',['热水使金属勺升温','热汤放凉','手心捂暖冷水袋','阳光使石凳升温','冰饮料放入室温环境升温'],['双手摩擦发热','反复弯折金属丝发热','快速压缩气体使其升温','钻头摩擦发热','气体迅速膨胀对外做功而降温'],'由于温度差传能属于热传递，摩擦、压缩或膨胀做功可使内能改变。');
+  sort(2,E,'renew','哪项也属于可再生能源？','哪项也属于不可再生能源？',['太阳能','风能','水能','潮汐能','波浪能'],['石油','煤炭','天然气','铀核燃料','油页岩'],'按在自然界中能否在较短时间持续得到补充来区分。');
+  sort(2,Z,'induction','哪项同样利用电磁感应产生电流？','哪个装置同样利用通电导体在磁场中受力把电能转为机械能？',['手摇发电机','自行车轮带动的小发电机','风力发电机','水轮发电机','交流发电机'],['电动机驱动风扇','电动机带动搅拌叶','电动车的驱动电机','直流电机带动玩具车','电机带动洗衣机滚筒'],'发电机把机械能转为电能，电动机的能量转化方向相反。');
+  sort(3,U,'wiring','哪组负载的接法与此相同，都并联在电源两端？','哪组负载的接法与此相同，都在唯一的电流路径上？',['两盏独立接在同一电源两端的灯','各自接在电池两端的蜂鸣器和小灯','两端分别共接在相同两节点的电阻','两条并联支路中各串一个灯泡的两灯'],['同一单回路中的两灯','只有一条通路上首尾相连的两个电阻','串联的蜂鸣器和灯泡','单回路中依次接入的电动机和小灯'],'并联看共用两端点，串联看有无分流。');
+  rows(36,(i,a,b)=>{
+   const c=a+b+1,r=i+2,f=(b+1)/10, A=a*10;
+   n(1,U,'unit',`电流表读数为 ${val(r/100)} A，相当于多少毫安？`,r*10,[r,r*100,r/1000],`1 A＝1000 mA，读数应乘 1000。`,' mA');
+   n(1,U,'series',`两个电阻串联接在 ${c} V 电源上，一个两端为 ${a} V。另一电阻两端电压？`,c-a,[c,a+c,c/2],`串联各段电压之和等于总电压。${c}－${a}＝${c-a}。`,' V');
+   n(1,O,'Ohm',`定值电阻 ${A} Ω，两端加 ${a*b} V 电压，电流多大？`,b/10,[b,b/100,b*10],`I＝U/R＝${a*b}/${A}＝${val(b/10)} A。`,' A');
+   n(1,W,'rate',`用电器在 ${a} 秒内消耗 ${a*c} J 电能，平均功率？`,c,[a*c,c*a*a,b],`功率是单位时间内消耗的电能，P＝W/t。`,' W');
+   n(1,T,'rise',`温度计示数从 ${A} ℃ 变为 ${A+b} ℃。若升温过程中物质一直为液态，升高了几摄氏度？`,b,[A+b,2*A+b,A],`升高了多少要用末温减初温，末温本身不能作温差。`,' ℃');
+   n(1,V,'speed',`小车 ${a} 秒内行驶 ${a*c} 米，平均速度为多少？`,c,[a,c*a,a*a*c],`用路程除以所用时间，${a*c}÷${a}＝${c}。`,' m/s');
+   n(1,E,'engine',`单缸四冲程汽油机稳定运转，飞轮每秒转 ${2*r} 圈。每秒完成几个工作循环？`,r,[2*r,4*r,8*r],`一个循环有四个冲程，飞轮转两圈，故循环数为转数的一半。`,' 个');
+   n(2,U,'branch',`并联电路只有两条支路，干路电流 ${val(c/10)} A，甲支路 ${val(a/10)} A。乙支路电流为？`,(c-a)/10,[c/10,(a+c)/10,c/20],`干路电流等于两支路电流之和，作差即可。`,' A');
+   n(2,T,'heat',`${a} kg 水温度升高 ${b} ℃，吸热几 kJ？水的比热容为 4.2 kJ/(kg·℃)。`,4.2*a*b,[4.2*(a+b),a*b,4200*a*b],`Q＝cmΔt＝4.2×${a}×${b}＝${val(4.2*a*b)} kJ。`,' kJ');
+   n(2,W,'energy',`一台功率 ${A*10} W 的电器连续工作 ${b} h，消耗电能多少千瓦时？`,a*b/10,[a*b,a*b*100,(a+b)/10],`瓦先除以 1000 化成千瓦，再乘小时数。`,' kW·h');
+   n(2,O,'seriesI',`${a} Ω 与 ${c} Ω 串联在 ${val((a+c)*f)} V 的电源上。通过 ${c} Ω 电阻的电流是？`,f,[f*2,f/2,f*10],`总电阻 ${a+c} Ω。串联电流处处相同，都用总电压除以总电阻，得 ${val(f)} A。`,' A');
+   n(2,V,'mirror',`人原来距平面镜 ${c} m，沿垂直镜面方向走近 ${b} m。此刻人和像相距多少？`,2*(c-b),[c-b,2*c-b,2*c],`先求人距镜面 ${c-b} m，再把像到镜面的相等距离加上。`,' m');
+   n(2,E,'eff',`热机一次工作消耗燃料完全燃烧放热 ${A*10} kJ，对外做有用功 ${a*(b+8)*2} kJ。效率是多少？`,2*(b+8),[100-2*(b+8),b+8,4*(b+8)],`效率＝有用功÷总放热量，得 ${2*(b+8)}%。`,'%');
+   n(2,J,'joule',`电流 ${val(a/10)} A 通过 ${b*100} Ω 电热丝，持续 1 s 产生多少热量？`,a*a*b,[a*b*10,a*b,a*a*b*10],`Q＝I²Rt，需要把电流平方，结果为 ${a*a*b} J。`,' J');
+   n(3,W,'meter',`电能表规格为 ${a*500} imp/(kW·h)，只有台灯工作，指示灯闪烁 ${a*b*5} 次。消耗几度电？`,b/100,[b/10,b,b/1000],`规格表示每度电对应的闪烁数，实测次数除以规格数即为耗电度数。`,' 度');
+   n(3,O,'change',`同一个定值电阻在 ${a} V 时电流为 0.2 A。温度不变，加到 ${a*b} V 后电流多大？`,b/5,[0.2,b,b/10],`电阻不变时电流与电压成正比。电压为原来的 ${b} 倍，电流也乘 ${b}。`,' A');
+   n(3,I,'range',`电压表量程 0～${a*3} V，表盘被等分为 ${a*10} 小格。指针自零偏转 ${c} 小格，示数为？`,c*.3,[c*.1,c,c*.03],`每格 ${a*3}÷${a*10}＝0.3 V，读数为 ${val(.3*c)} V。`,' V');
+   n(3,T,'material',`同质量的甲乙液体吸收相同热量，甲升温 ${a} ℃，乙升温 ${c} ℃。甲、乙比热容之比？`,c,[a,a*c,c-a],`Q、m 一定时，比热容和温度变化量成反比。甲乙的比为 ${c}∶${a}。`,`∶${a}`);
+   n(3,J,'power',`电热器电阻恒定，电压改为原来的 1/${a}，通电时间改为原来的 ${c} 倍。放热量相当于原来的多少？`,c,[c*a,a*a,c*c],`Q＝U²t/R。时间倍率乘电压倍率的平方，得 ${c}/${a*a}。`,`/${a*a}`);
+   n(3,V,'return',`超声波在某液体中速度为 ${1000+100*a} m/s。发射后 ${b*10} ms 收到正下方障碍物的回波，距离为？`,(10+a)*b/2,[(10+a)*b,(10+a)*b*5,(10+a)*b/20],`毫秒换秒，声波往返，单程距离＝速度×总时间÷2。`,' m');
+   n(4,O,'share',`串联的 R₁＝${a} Ω，R₂＝${c} Ω，R₁ 两端电压 ${a*b} V。电源电压是多少？`,(a+c)*b,[c*b,a*b,2*a*b],`先求串联电流 ${b} A，再乘总电阻 ${a+c} Ω。`,' V');
+   n(4,I,'hold',`探究电流与电阻关系，电源恒为 ${c} V，定值电阻 ${a*b} Ω 和滑动变阻器串联。要使定值电阻两端保持 ${a} V，变阻器接入电阻？`,b*(c-a),[b*c,a*b,c-a],`电流为 1/${b} A，滑动变阻器分得 ${c-a} V，故电阻为 ${b*(c-a)} Ω。`,' Ω');
+   n(4,W,'motor',`一台直流电机在 ${c} V、1 A 下正常运转，线圈电阻 ${a} Ω。除线圈发热外损耗忽略，输出机械功率？`,c-a,[c,a*a,c+a],`输入功率 UI＝${c} W，线圈发热功率 I²R＝${a} W，二者相减就是机械功率。`,' W');
+   n(4,T,'loss',`用加热器给 ${a} kg 水加热，初温 20 ℃，末温 ${20+b} ℃。消耗电能 ${6*a*b} kJ，水的比热容 4.2 kJ/(kg·℃)。未被水吸收的能量？`,1.8*a*b,[4.2*a*b,6*a*b,1.8*b],`水吸热 4.2×${a}×${b} kJ，消耗的总能量减去水吸热。`,' kJ');
+   n(4,E,'fuel',`燃料热值 ${10+a} MJ/kg，完全燃烧 ${b} kg 后有 40% 的能量用于加热。有效供热多少？`,(10+a)*b*.4,[(10+a)*b,(10+a)*b*.6,(10+a)*.4],`先用热值乘燃料质量，再乘有效比例 40%。`,' MJ');
+   n(4,U,'parallel',`两定值电阻并联在 ${a*b} V 电源上，一条支路电阻 ${a} Ω，干路电流为 ${c} A。另一支路电流多少？`,c-b,[b,c+b,c],`第一支路电流为 ${b} A，干路电流减去该读数得 ${c-b} A。`,' A');
+   n(5,O,'changeR',`电源不变，${a} Ω 与 ${c} Ω 串联，电流 1 A。将 ${a} Ω 换为 ${2*a+c} Ω 后，${c} Ω 电阻两端电压多少？`,c/2,[c,(a+c)/2,2*c],`总阻值由 ${a+c} Ω 变为 ${2*(a+c)} Ω，电流减半为 0.5 A，再乘未变的电阻。`,' V');
+   n(5,I,'sensor',`温度传感器和 ${a} Ω 电阻串联，电源 ${a+c} V。当定值电阻两端读数为 ${a} V，传感器电阻多大？`,c,[a,a+c,c-a],`由定值电阻得电流 1 A，传感器分得 ${c} V，所以是 ${c} Ω。`,' Ω');
+   n(5,W,'bill',`某加热器单独工作，先用 ${A*10} W 加热 12 分钟，再用 ${b*10} W 保温 1 小时。电表累计增加多少千瓦时？`,(2*a+b)/100,[(a+b)/100,(12*a+b)/100,(20*a+b)/100],`12 分钟是 0.2 h。两段分别按 P×t 计算，电量相加，注意统一用 kW。`,' kW·h');
+   n(5,J,'parallelHeat',`额定电压相同的两根电热丝电阻恒定，额定功率分别是 ${a*10} W 与 ${c*10} W。改成串联后，同一时间内第一根与第二根发热量之比？`,c,[a,c*c,a*a],`额定电压相同，电阻与额定功率成反比。串联时电流相同，发热量与电阻成正比。`,`∶${a}`);
+   n(5,T,'mix',`${a} kg、20 ℃ 的水与 1 kg、${20+(a+1)*b} ℃ 的水混合，不计热损失。混合温度？`,20+b,[20+(a+1)*b/2,20+a*b,20+(a+1)*b],`冷热水比热相同，按质量加权平均温度。温升等于两者初温差除以 ${a+1}。`,' ℃');
+   n(5,E,'pump',`水泵输入功率 ${a*100} W，将 ${a*b} kg 水匀速提升 5 m，用时 ${b} s，g＝10 N/kg。损失了多少能量？`,50*a*b,[100*a*b,50*a,10*a*b],`输入电能 ${100*a*b} J，重力势能增加 ${a*b}×10×5 J，差值是损失的能量。`,' J');
+  });
+ }
+ if(id===8){
+  const F='化学式与组成',X='原子与离子',Y='化学变化',A='空气与水',B='质量守恒',S='溶液质量分数',L='溶解度与结晶',M='金属与反应',R='酸碱与盐',E='实验与证据',H='化学与社会';
+  compare(3,E,'sugar','比较蔗糖溶解的快慢，100 mL 水中投入 5 g 蔗糖',[['形态','细颗粒','大块'],['水温','20 ℃','40 ℃'],['操作','静置','持续搅拌']],'完全溶解所需时间');
+  compare(4,E,'marble','比较等质量大理石与足量稀盐酸的反应快慢',[['颗粒','大块','碎粒'],['酸的质量分数','3%','5%'],['温度','20 ℃','30 ℃']],'产生相同少量气体所需时间');
+  compare(4,M,'corrode','比较铁片锈蚀，铁片均半浸在液体中',[['液体','蒸馏水','食盐水'],['铁片表面','裸露','涂油'],['环境温度','20 ℃','35 ℃']],'一周后锈蚀面积');
+  cards(4,E,'judge',[
+   '对照组和实验组只改变颗粒大小。小颗粒组先反应完。若两组同质量的大理石成分相同且酸均足量，哪项符合证据？|小颗粒组平均反应速率更大|小颗粒组生成气体一定更多|大颗粒组的碳酸钙质量一定小|小颗粒充当了催化剂|反应完全，产气总量相同，耗时较短的一组平均速率较大。',
+   '某固体加入过氧化氢溶液后，产生气泡明显加快。仅凭这一点能认定它是催化剂吗？|不能，还要检验反应前后该固体的质量和化学性质|能，只看气泡就够|不能，因为催化剂只能减慢反应|能，气泡越快固体质量必然越大|还需排除参与反应等可能，催化剂的质量与化学性质在反应前后应不变。',
+   '测空气中氧气体积分数，反应消耗氧气不充分，其余条件理想，测量值会怎样？|偏小|偏大|正好不变|一定为零|剩余氧气使装置内气体减少得较少，补入水的体积偏小。',
+   '量筒放平，眼睛位置高于凹液面最低处，俯视读水的体积，记录值与真实值相比如何？|偏大|偏小|相同|必为零|视线斜向下，近侧刻度处的视线高于液面最低处。',
+   '过滤泥水时发现滤液仍浑浊，哪种情况能直接解释？|液面高过了滤纸边缘|滤液本身含有溶解的食盐|滤纸紧贴漏斗内壁|漏斗下端紧靠烧杯内壁|液面高过纸边会让含泥颗粒的液体绕过滤纸进入滤液。',
+   '某无色溶液使酚酞变红，仅据此能确定的是什么？|溶液显碱性|一定是氢氧化钠溶液|一定是纯水|一定是碳酸钠溶液|能判断酸碱性，但多种溶液都可显碱性，无法凭一种现象确定物质。'
+  ]);
+  cards(5,M,'activity',[
+   '铁能从硫酸铜溶液置换出铜，铜能从硝酸银溶液置换出银。按活动性由强到弱排序。|铁、铜、银|铜、铁、银|银、铁、铜|铜、银、铁|两次置换分别说明铁强于铜、铜强于银。',
+   'X、Y 均能从硫酸铜溶液中置换出铜，已知二者均在氢之前。仅凭这些能否排出 X、Y 的先后？|不能，要补做二者之间的比较|能，X 必在 Y 前|能，Y 必在 X 前|能，两者活动性必相同|只得到两者都强于铜，没有相互比较的证据。',
+   '将足量铁粉加入硫酸铜溶液，充分反应后仍有铁剩余，过滤。滤渣的成分是？|铁和铜|只有铁|只有铜|铜和硫酸亚铁|生成铜和可溶的硫酸亚铁，过量的铁及生成的铜留在滤渣中。',
+   '少量铁粉加入足量硫酸铜溶液，充分反应后过滤。滤液中的溶质有？|硫酸亚铁和硫酸铜|只有硫酸亚铁|只有硫酸铜|铁和铜|铁耗尽，硫酸铜有剩余，另有生成的硫酸亚铁。',
+   '把铜片放入硫酸亚铁溶液，另把铁片放入硫酸铜溶液。哪项预期正确？|只有铁片表面出现红色固体|两片都出现红色固体|铜片析出铁，铁片无变化|两片表面都析出银|铁比铜活泼，铜不能从硫酸亚铁溶液中置换铁。',
+   '不考虑氧化膜，比较镁、铁、铜的活动性。只选一种溶液，分别加入三种金属，哪种最容易据是否置换出金属区分三者相对位置？|硫酸亚铁溶液，比较镁、铜能否置换铁|硫酸镁溶液，比较铁、铜能否置换镁|硫酸铜溶液，比较镁、铁能否置换铜|氯化钠溶液，比较三者能否置换钠|选中间金属的盐。镁能置换出铁，铜不能，得到镁强于铁强于铜。'
+  ]);
+  rows(24,(i,a,b)=>{
+   const c=a+b;
+   n(4,X,'e',`某离子模型 X${a%2?'²':''}⁺ 有 ${10+i} 个电子。对应原子的核内质子数为？`,10+i+(a%2+1),[10+i,10+i-(a%2+1),10+2*i],`正离子失去电子，质子数等于电子数加上正电荷数。`,' 个');
+   n(5,S,'split',`质量分数为 ${2*a}% 和 ${2*a+10}% 的同种食盐水混合，前者取 ${b*10} g，后者取 ${a*10} g。若想使最终质量分数为 ${a}%，还需要加多少水？`,10*c+100,[10*b,10*c,20*c+100],`两杯溶质共 ${val(.2*a*c+a)} g。由溶质质量除以目标质量分数求出总质量，再减去原有溶液质量。`,' g');
+  });
+  sort(1,Y,'change','哪一过程也有新物质生成？','哪一过程同样没有新物质生成？',['铁器生锈','纸张燃烧','食物腐败','牛奶变酸','铜表面生成铜绿','木炭在氧气中燃烧','石灰水吸收少量二氧化碳生成白色沉淀','水通电分解'],['冰块融化','食盐晶体研碎','玻璃破裂','干冰升华','水蒸气液化','金属丝弯曲','蔗糖溶于水','水沸腾汽化'],'看有无新物质生成。状态和形状变化本身不能说明发生化学变化。');
+  sort(1,A,'pure','按物质种类划分，下列哪项也属于纯净物？','按物质种类划分，下列哪项也属于混合物？',['纯净的氧气','蒸馏水','纯净的二氧化碳','纯铜','纯净的氯化钠','只含 H₂O 的冰水共存物','纯净的氮气','纯铁'],['洁净的空气','矿泉水','生理盐水','石灰水','黄铜','食醋','纯净的氮气和氧气按体积 4∶1 混合所得气体','稀盐酸'],'只含一种物质才是纯净物。同种物质在不同状态下共存仍可为纯净物。');
+  sort(1,H,'material','哪项同样属于有机合成材料？','哪项同样属于天然有机材料？',['聚乙烯塑料','聚丙烯塑料','涤纶','合成橡胶','尼龙','聚氯乙烯塑料'],['棉纤维','羊毛','蚕丝','天然橡胶','麻纤维','天然木材'],'看来源。合成纤维、合成橡胶与常见塑料由人工合成，棉、麻、丝、毛等来自自然界。');
+  sort(2,F,'oxide','哪项也属于氧化物？','哪一化合物中同样有氧元素但不属于氧化物？',['CO₂','MgO','SO₂','CuO','Fe₂O₃','Al₂O₃','H₂O','CO'],['CaCO₃','NaOH','H₂SO₄','KNO₃','Na₂CO₃','KClO₃','Ca(OH)₂','HNO₃'],'氧化物是仅由两种元素组成且其中一种是氧元素的化合物。含氧未必是氧化物。');
+  sort(2,X,'particle','哪一变化也主要体现分子间的间隔发生变化？','哪一现象同样主要说明分子在不断运动？',['压缩密闭注射器中的空气','注射器内的空气随活塞后拉而膨胀','水变成水蒸气后体积显著增大','水蒸气液化为水后体积缩小'],['远处闻到花香','静置的水中墨色逐渐扩散均匀','开盖后闻到香水气味','糖在水中静置足够久后各处都有甜味'],'扩散反映微粒不断运动；气体容易压缩、气液体积差大，主要因为间隔不同。');
+  sort(2,R,'ion','按物质类别，哪项也属于碱？','按物质类别，哪项也属于盐？',['NaOH','KOH','Ca(OH)₂','Cu(OH)₂','Mg(OH)₂','Ba(OH)₂'],['Na₂CO₃','CaCO₃','NaCl','KNO₃','CuSO₄','NaHCO₃'],'氢氧化物中阳离子为金属离子、阴离子为 OH⁻ 的属于碱。纯碱是碳酸钠，属于盐。');
+  sort(3,Y,'type','哪项也属于化合反应？','哪项也属于分解反应？',['碳在充足氧气中完全燃烧生成二氧化碳','氢气和氧气反应生成水','氧化钙与水反应生成氢氧化钙','镁和氧气反应生成氧化镁','二氧化碳与水反应生成碳酸'],['水通电生成氢气和氧气','过氧化氢分解为水和氧气','碳酸钙分解为氧化钙和二氧化碳','碳酸分解为水和二氧化碳','氯酸钾分解为氯化钾和氧气'],'化合是多种反应物生成一种物质，分解是一种物质变成多种物质。');
+  sort(3,H,'use','哪项也主要利用物质的物理性质？','哪项也主要利用物质的化学性质？',['铜作导线','石墨作电极时用于导电','金刚石切割玻璃','干冰升华吸热用于降温','铝压成薄箔','活性炭吸附色素'],['氮气作食品保护气以减缓氧化','熟石灰中和酸性土壤','氧气支持燃烧','稀盐酸除铁锈','一氧化碳作还原剂','生石灰与水反应作干燥剂'],'物理性质不需发生化学变化就表现出来，反应性、化学稳定性都属于化学性质。');
+  const molecules=[
+    ['H₂O',2,1,0,0],['H₂O₂',2,2,0,0],['CO₂',0,2,1,0],['CO',0,1,1,0],['CH₄',4,0,1,0],
+    ['C₂H₆',6,0,2,0],['C₂H₄',4,0,2,0],['C₂H₂',2,0,2,0],['C₃H₈',8,0,3,0],['C₄H₁₀',10,0,4,0],
+    ['C₆H₆',6,0,6,0],['C₆H₁₂O₆',12,6,6,0],['C₁₂H₂₂O₁₁',22,11,12,0],['CH₄O',4,1,1,0],
+    ['C₂H₆O',6,1,2,0],['C₂H₄O₂',4,2,2,0],['CH₂O₂',2,2,1,0],['C₃H₈O₃',8,3,3,0],
+    ['C₆H₈O₆',8,6,6,0],['C₈H₁₀N₄O₂',10,2,8,4],['NH₃',3,0,0,1],['NO',0,1,0,1],['NO₂',0,2,0,1],
+    ['N₂O',0,1,0,2],['HNO₃',1,3,0,1],['CH₄N₂O',4,1,1,2],['C₃H₆O₃',6,3,3,0],['C₆H₁₂',12,0,6,0],
+    ['C₂H₅NO₂',5,2,2,1],['C₃H₇NO₂',7,2,3,1],['C₉H₈O₄',8,4,9,0],['C₇H₈',8,0,7,0]
+  ];
+  molecules.forEach(([m,h,o,c,z],i)=>{
+   const atoms=h+o+c+z,num=i%4+2, mr=h+o*16+c*12+z*14;
+   n(1,F,'atoms',`一个 ${m} 分子由多少个原子构成？`,atoms,[[h,o,c,z].filter(Boolean).length,atoms+1,atoms-1,mr],`把化学式中各元素原子数相加，未标下标的按 1 个算，共 ${atoms} 个。`,' 个',1);
+   n(2,F,'Mr',`${m} 的相对分子质量是多少？（H 1，C 12，N 14，O 16）`,mr,[atoms,mr+16,mr+1,mr-1],`各相对原子质量乘各自个数再相加，${[h?`${h}×1`:'',c?`${c}×12`:'',z?`${z}×14`:'',o?`${o}×16`:''].filter(Boolean).join('＋')}＝${mr}。`,'',1);
+   const atom=c?'C':o?'O':'H',cnt=c||o||h;
+   n(3,F,'symbol',`化学符号 ${num}${m} 表示的全部分子中共有几个 ${atom} 原子？`,num*cnt,[cnt,num,atoms*num,num+cnt],`一个分子有 ${cnt} 个 ${atom} 原子，前面的 ${num} 表示分子个数，两数相乘。`,' 个',1);
+   const mass=c?12*c:o?16*o:h;
+   n(4,F,'percent',`纯净的 ${m} 样品质量为 ${mr*num} g，其中 ${atom} 元素的质量？（H 1，C 12，N 14，O 16）`,mass*num,[mass,mr*num,(mr-mass)*num,num*cnt],`${atom} 的质量分数为 ${mass}/${mr}，乘样品质量得到 ${mass*num} g。`,' g',1);
+  });
+  const elements='H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr'.split(' ');
+  rows(36,(i,a,b)=>{
+   const c=a+b+1,x=i+1,y=5*(b+1),g=10*a;
+   n(1,X,'atomic',`元素 ${elements[i]} 原子序数为 ${x}。一个中性原子核外有几个电子？`,x,[2*x,x+1,x-1,3*x],`原子序数等于质子数，中性原子的电子数也等于质子数。`,' 个',0);
+   n(1,B,'total',`密闭容器中只有甲、乙反应生成丙。反应后有 ${a} g 甲、${c} g 乙、${b} g 丙。反应前物质总质量？`,a+b+c,[a+c,c,b+c],`无物质逸出或进入，前后总质量相等。三项相加得 ${a+b+c} g。`,' g');
+   n(1,A,'air',`有 ${5*x} L 空气，按氧气的体积分数约为 1/5 估算，氧气约占多少升？`,x,[4*x,5*x,25*x],`估算时用总体积乘 1/5，不能把氮气约占的比例当成氧气比例。`,' L');
+   n(1,S,'solution',`${a} g 食盐全部溶在 ${10*b} g 水中，无损失。盐水总质量？`,a+10*b,[10*b,10*b-a,a*10*b],`溶液质量等于溶质质量加溶剂质量。`,' g');
+   n(1,A,'water',`水电解的模型实验中，同温同压测得氧气 ${x} mL。假设气体收集完全，氢气体积？`,x*2,[x,x/2,x*8],`水分解生成氢气和氧气，等温等压下体积比约为 2∶1。`,' mL');
+   n(2,X,'neutron',`某原子结构模型含 ${g+b} 个质子、${g+b+2*b} 个中子。核内这两类粒子的总数为？`,2*g+4*b,[g+b,g+3*b,2*b],`质子数与中子数相加，不把核外电子计入。`,' 个');
+   n(2,S,'solute',`${g} g 质量分数为 ${b*2}% 的食盐水含食盐多少？`,g*b/50,[g*b/5,g-g*b/50,g*b*2],`溶质质量＝溶液质量×质量分数。${g}×${b*2}%＝${val(g*b/50)} g。`,' g');
+   n(2,L,'max',`某温度下，固体 X 的溶解度为 ${y} g。该温度下 ${a*50} g 水最多能溶解 X 多少克？`,a*y/2,[y,a*y,a*50+a*y/2],`溶解度以 100 g 溶剂为基准。按水量放大到 ${val(a/2)} 倍。`,' g');
+   n(2,B,'left',`密闭反应中只有甲和乙生成丙。起始甲 ${c} g、乙 ${a*2} g，反应后甲余 ${b} g，乙恰好用完。生成丙多少？`,c+2*a-b,[c+2*a,c-b,c+2*a+b],`只有实际消耗的甲参与反应。${c}－${b}＋${2*a}＝${c+2*a-b} g。`,' g');
+   n(2,E,'filtrate',`滤去食盐水中不溶的沙子。过滤前混合物 ${10*c} g，干沙 ${a} g，忽略滤液损失和蒸发，得到多少克滤液？`,10*c-a,[10*c,10*c+a,a],`沙子与盐水分离，溶解的食盐会留在滤液中。混合物总质量减去干沙质量。`,' g');
+   n(2,M,'alloy',`一块 ${g} g 的铜锌合金只含这两种金属，其中锌占 ${y}%。铜的质量？`,g*(100-y)/100,[g*y/100,g,g*(100-y)/10],`铜占 ${100-y}%，乘以合金总质量得 ${val(g*(100-y)/100)} g。`,' g');
+   n(3,B,'gas',`反应前容器和药品共 ${100+g} g；反应后称得 ${100+g-b} g。只有气体逸出、无其他损失。另知剩余固体 ${a} g，逸出气体多少克？`,b,[a+b,100+g-b,g],`称量范围前后一致，减少的质量就是逸出气体的质量。固体已包含在末次称量中。`,' g');
+   n(3,S,'mix',`把质量分数分别为 ${a}% 和 ${a+2*b}% 的两杯食盐水等质量混合。混合后质量分数？`,a+b,[2*a+2*b,a+2*b,b],`两杯等质量，合并溶质质量再除以总质量，相当于取两浓度的平均值。`,'%');
+   n(3,L,'plateau',`恒温下 X 的溶解度为 ${y} g。把 ${y+a} g 固体 X 放入 100 g 水充分搅拌。上层饱和溶液的质量为？`,100+y,[100+y+a,y+a,a],`只有 ${y} g 溶入水。未溶的 ${a} g 不算溶液的一部分。`,' g');
+   n(3,A,'correctVol',`密闭测氧装置总体积 ${g+5*b} mL，内有水 ${g} mL，余下是空气。充分耗尽氧气且不生成气体，冷却后估计可补入多少水？氧气体积分数取 1/5。`,b,[(g+5*b)/5,4*b,g/5],`先扣除原有水体积，空气占 ${5*b} mL；补水量按原空气体积的 1/5 估计。`,' mL');
+   n(3,M,'rust',`去除水分后，铁粉与氧气反应形成固体混合物。原有铁粉 ${g} g，称得反应后的全部固体 ${g+b} g。无固体损失，参加反应的氧气质量为？`,b,[g,g+b,g-b],`氧气转入固体中，固体增重对应结合的氧气质量，不能把产物总质量当成氧气质量。`,' g');
+   n(3,E,'blank',`为比较两次实验的气体产量，记录到甲排液 ${a*c} mL、乙排液 ${a*b} mL。两次各含相同的 1 mL 仪器本底，同温同压。校正后甲比乙多多少？`,a*(c-b),[a*(c-b)-1,a*(c-b)+1,a*(c+b)],`两次均减去 1 mL，差值不变。${a*c}－${a*b}＝${a*(c-b)} mL。`,' mL');
+   n(4,S,'dilute',`将 ${g} g、质量分数 ${3*b}% 的食盐水稀释到 3%，需要加水多少克？`,g*(b-1),[g*b,g*(b+1),g*b*.03],`溶质质量不变，稀释后总质量为原来的 ${b} 倍，减去原溶液才是加水量。`,' g');
+   n(4,L,'crystal',`X 在高、低两温度的溶解度依次为 ${y+a} g 和 ${y} g。用 ${50*b} g 水配成高温饱和溶液，冷却至低温。忽略蒸发，析出无水晶体多少？`,a*b/2,[a,5*a*b,a*b],`每 100 g 水析出 ${a} g。实际水量相当于 ${val(b/2)} 份。`,' g');
+   n(4,B,'ratio',`虚拟反应甲＋乙→丙，恰好完全反应时质量比甲∶乙＝${a}∶${c}。现生成 ${3*(a+c)} g 丙，消耗乙多少？`,3*c,[3*a,3*(a+c),c],`两种反应物的总质量等于生成物质量。每份为 3 g，乙有 ${c} 份。`,' g');
+   n(4,M,'ore',`矿样中氧化铁占 ${y}%，杂质不含铁。若氧化铁中铁元素占 70%，${100*a} g 矿样含铁多少？`,a*y*.7,[a*y,70*a,a*y*.3],`先求氧化铁质量 ${a*y} g，再乘铁元素质量分数 70%。`,' g');
+   n(4,E,'dry',`装有湿晶体的蒸发皿共 ${g+c} g，充分干燥后皿和晶体共 ${g+a} g。空皿 ${g} g。样品中失去的水质量是？假设只失水。`,c-a,[c,a,g+c],`空皿质量前后相同，干燥前后总质量相减。干晶体本身质量为 ${a} g。`,' g');
+   n(4,Y,'rate',`相同条件下，一反应在第 ${a} s 末累计产生气体 ${2*a} mL，第 ${c} s 末达 ${2*a+(a+1)*(c-a)} mL。两次读数间平均每秒产生多少毫升？`,a+1,[2,(a+1)*(c-a),c-a+3],`用这段时间内新增气体体积 ${(a+1)*(c-a)} mL 除以时间差 ${c-a} s。`,' mL');
+   n(5,B,'limit',`甲与乙按质量比 ${a}∶${c} 完全反应，只生成丙。现用甲 ${a*b+1} g、乙 ${c*b} g，反应充分后丙有多少？`,(a+c)*b,[(a+c)*b+1,(a+c)*b-1,c*b],`乙能反应 ${b} 份，只消耗甲 ${a*b} g，尚余 1 g。反应物实际消耗的质量相加。`,' g');
+   n(5,S,'remove',`从 100 g、${2*a}% 的食盐水中取走 ${10*b} g，再加水恢复至 100 g。最终食盐质量分数为？`,2*a*(10-b)/10,[2*a,2*a*b/10,a],`取走的是均匀溶液，剩下 ${100-10*b} g。剩余溶质为 ${val(2*a*(10-b)/10)} g，加水不改变其质量。`,'%');
+   n(5,L,'solids',`某温度下，固体 X 溶解度为 ${y} g。取 ${2*(100+y)} g 该温度的饱和溶液，恒温蒸发 ${g} g 水，充分结晶后析出多少无水晶体？`,a*y/10,[g,2*y,2*y-a*y/10],`有晶体析出时剩余溶液仍饱和，蒸掉的每 100 g 水对应析出 ${y} g 晶体。`,' g');
+   n(5,B,'carbonate',`已知 100 g CaCO₃ 完全分解得 56 g CaO 和 44 g CO₂。石灰石样品 ${c*10} g 充分分解后逸出 CO₂ ${val(4.4*a)} g。杂质不反应，其质量为？`,(c-a)*10,[a*10,c*10-4.4*a,4.4*a],`按气体质量反推碳酸钙为 ${a*10} g，样品总质量再减去它。`,' g');
+   n(5,E,'output',`有 ${100*a} g 粗盐，含可溶性杂质和泥沙共 ${y}%，其余为 NaCl。提纯后得到纯 NaCl ${a*(95-y)} g。未回收到的 NaCl 有多少？`,5*a,[a*y,a*(100-y),a*(5+y)],`初始 NaCl 质量为 ${a*(100-y)} g，减去实际回收的 ${a*(95-y)} g，不能把杂质算成损失。`,' g');
+   n(5,R,'titration',`已知 40 g NaOH 与 36.5 g HCl 恰好反应。用 ${10*a} g、质量分数 ${4*b}% 的 NaOH 溶液完全中和某稀盐酸，酸碱恰好用尽。稀盐酸中 HCl 的质量？`,.365*a*b,[.4*a*b,3.65*a*b,36.5*a],`实际 NaOH 质量为 ${val(.4*a*b)} g。按纯溶质质量比乘以 36.5/40，得 ${val(.365*a*b)} g。`,' g');
+  });
+ }
+}
+
+// 快答语英。语料固定，所有抽样、打乱选项和去重交由公共引擎。
+function sprintLang(id,put){
+ const rows=s=>s.trim().split('\n').map(t=>t.trim().split('|'));
+ // 词簇中三个干扰项与目标词词性一致。组合题同时核验两个词。
+ const pair=(a,b,c,d)=>[a+' · '+b,a+' · '+d,c+' · '+b,c+' · '+d];
+ const picks=(r,i,k)=>[0,1,2,3].map(j=>r[(i+j)%r.length][k]);
+ const q=(l,t,stem,a,e,f)=>put(l,t,stem,a,e,f||t);
+ if(id===0){
+ const vocab=rows(`
+artist|艺术家|A person who creates works of art is an ___.
+inventor|发明家|An ___ is someone who creates a new device that did not exist before.
+visitor|参观者|Every ___ to this museum must get a ticket.
+scientist|科学家|Her work as a ___ includes testing ideas in the lab.
+number|数字|Write the ___ six on the board.
+mistake|错误|I made a spelling ___ and had to correct it.
+prize|奖品|The winner received a book as a ___.
+traffic|交通流量|There was so much ___ that our bus could hardly move.
+speed|速度|The car travelled at a ___ of 60 km an hour.
+distance|距离|What is the ___ between these two towns in kilometres?
+price|价格|The red tag shows the ___ of the coat in yuan.
+memory|记忆力|He has an excellent ___ for names.
+keyboard|键盘|Press the space bar on your ___.
+wheel|车轮|A bicycle has a front ___ and a back one.
+dictionary|词典|Look up the meaning of the new word in a ___.
+screen|屏幕|The film appeared on a large white ___.
+culture|文化|Food and music are part of a country's ___.
+fridge|冰箱|To keep the milk cold, put it in the ___.
+century|世纪|A period of one hundred years is a ___.
+pet|宠物|Our class rabbit is my favourite ___.
+compare|比较|___ the two prices before you decide which one is lower.
+repair|修理|Can you ___ this broken wheel so it works again?
+invite|邀请|Let's ___ our new classmate to the party.
+improve|提高|Speaking every day can ___ your English.
+include|包括|Does the price ___ lunch, or must we pay extra?
+protect|保护|The roof helps ___ us from heavy rain.
+introduce|介绍|Please ___ yourself by telling us your name.
+promise|承诺|I give you my word. I ___ to be there.
+depend|依靠|Young children ___ on adults for food.
+discover|发现|The team hopes to ___ a new planet with this telescope.
+copy|抄写|Please ___ this sentence exactly as it is into your notebook.
+spell|拼写|Can you ___ the word aloud, letter by letter?
+tiny|极小的|The insect is so ___ that we need a special glass to see it.
+wise|明智的|Saving money for later shows good judgement. It was a ___ decision.
+empty|空的|Not a drop of water remained. The glass was ___.
+expensive|昂贵的|The bag costs too much. It is too ___ for me.
+comfortable|舒适的|The soft bed was very ___ to sleep in.
+ancient|古代的|This bowl was made in ___ times, over 2,000 years ago.
+correct|正确的|Your answer is ___, with no mistakes at all.
+similar|相似的|The two drawings look almost the same. They are very ___.
+`);
+ for(let g=0;g<40;g+=4){
+ const r=vocab.slice(g,g+4);
+ r.forEach(([w,m,cl],i)=>{
+ const alt=(i+1)%4,b=(i+2)%4,c=(i+3)%4,reason=`${w} 表示“${m}”。`+(w==='artist'?'painter 特指画家或油漆工，artist 还可指其他艺术家。':'');
+ q(1,'核心词义',`“${w}”在课内常见的意思是哪一个？`,picks(r,i,1),reason,'词义');
+ q(1,'词义辨析',`给词卡配英文。哪一项表示“${m}”？`,picks(r,i,0),reason,'中译英');
+ q(2,'语境选词',cl,picks(r,i,0),cl.replace('___',w)+' '+reason,'单句完形');
+ q(2,'搭配与词义',cl+'\n'+r[alt][2]+'\n依次填入哪一组？',pair(w,r[alt][0],r[b][0],r[c][0]),reason+`第二处是 ${r[alt][0]}（${r[alt][1]}）。`,'双空完形');
+ });
+ }
+ const verbs=rows(`
+write|writes|wrote|written|writing|a short story
+draw|draws|drew|drawn|drawing|a picture of the river
+make|makes|made|made|making|a model plane
+give|gives|gave|given|giving|a talk on pets
+take|takes|took|taken|taking|a photo of the moon
+sing|sings|sang|sung|singing|a folk song
+read|reads|read|read|reading|a science magazine
+choose|chooses|chose|chosen|choosing|a book for the club
+buy|buys|bought|bought|buying|a gift for a friend
+send|sends|sent|sent|sending|a letter to a penfriend
+keep|keeps|kept|kept|keeping|a record of the weather
+find|finds|found|found|finding|a new way to save water
+build|builds|built|built|building|a birdhouse
+tell|tells|told|told|telling|a funny story
+paint|paints|painted|painted|painting|a picture of the sea
+design|designs|designed|designed|designing|a card for the teacher
+prepare|prepares|prepared|prepared|preparing|a meal for the family
+visit|visits|visited|visited|visiting|a local museum
+plan|plans|planned|planned|planning|a class trip
+record|records|recorded|recorded|recording|a short video
+`);
+ for(const [v,p,y,pp,ing,o] of verbs){
+ const forms=(a,...rest)=>[...new Set([a,...rest,v,p,y,ing,'to '+v])].slice(0,4);
+ const active=`${o[0].toUpperCase()}${o.slice(1)}`;
+ q(1,'动词形式',`Can your partner ___ ${o}?`,forms(v),'情态动词 can 后接动词原形 '+v+'。','情态');
+ q(1,'动词形式',`说的是现在的习惯。My neighbour usually ___ ${o} once a year.`,forms(p),'usually 提示习惯，单数主语 my neighbour 用 '+p+'。','一般现在');
+ q(2,'时态线索',`Last month, my sister ___ ${o}.`,forms(y),'last month 指明已经结束的时间段，用一般过去时 '+y+'。','过去');
+ q(2,'完成时',`Our group has just ___ ${o}.`,forms(pp),'has just 后接过去分词 '+pp+'，表示刚刚完成。','分词');
+ q(2,'非谓语动词',`The students hope ___ ${o} next week.`,forms('to '+v),'hope to do 表示希望做某事。','不定式');
+ q(2,'非谓语动词',`How about ___ ${o} this weekend?`,forms(ing),'介词 about 后用动名词 '+ing+'。','动名词');
+ q(3,'完成时',`Since the new term began, Mia ___ ${o} twice.`,['has '+pp,'is '+ing,'have '+pp,'will '+v],'since 引出过去起点，主句强调截至现在的次数。Mia 为单数，用 has '+pp+'。','完成标志');
+ q(3,'主谓一致',`用一般现在时。The girl who sits next to my cousins often ___ ${o} for our club.`,forms(p),'主语是 The girl，who 引导的从句修饰她，cousins 不是主语。','长句主语');
+ q(3,'条件句',`If Li ___ ${o} tomorrow, we will add a star to his chart.`,forms(p,'will '+v),'表示未来的真实条件时，if 从句用一般现在时，Li 是单数。','主将从现');
+ q(3,'被动语态',`${active} ___ by our monitor yesterday.`,['was '+pp,'is '+pp,'were '+pp,'will be '+pp],'单数事物承受动作，yesterday 提示过去，用 was '+pp+'。','过去被动');
+ q(4,'动词综合',`Our teachers encourage us ___ ${o} this month. They have already ___ ${o} themselves.\n两空都用 ${v} 的适当形式。`,pair('to '+v,pp,ing,p),'encourage sb. to do 表示鼓励某人做；have already 后用过去分词 '+pp+'。','双线动词');
+ }
+ const ord='first second third fourth fifth sixth seventh eighth ninth tenth eleventh twelfth thirteenth fourteenth fifteenth sixteenth seventeenth eighteenth nineteenth twentieth twenty-first twenty-second twenty-third twenty-fourth twenty-fifth twenty-sixth twenty-seventh twenty-eighth twenty-ninth thirtieth thirty-first'.split(' ');
+ const nums='one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty twenty-one twenty-two twenty-three twenty-four twenty-five twenty-six twenty-seven twenty-eight twenty-nine thirty thirty-one'.split(' ');
+ ord.forEach((o,i)=>{
+ const j=i===30?i-1:i+1;
+ q(1,'数词',`在英语日期中，“第 ${i+1}”的序数词怎么写？`,[o,nums[i],ord[j],nums[j]],`基数词 ${nums[i]} 表示数量，序数词 ${o} 表示顺序。`,'序数拼写');
+ if(i>0)q(2,'数词',`${i===1?'There is 1 runner':'There are '+i+' runners'} ahead of me. There are no ties. I am in ___ place.`,[o,ord[i-1],nums[i],nums[i-1]],`前面有 ${i} 人，名次是 ${i+1}，用序数词 ${o}。`,'名次');
+ });
+ const cmp=rows(`
+tall|taller|tallest|tree|m
+long|longer|longest|bridge|m
+high|higher|highest|tower|m
+heavy|heavier|heaviest|bag|kg
+old|older|oldest|building|years
+fast|faster|fastest|train|km/h
+wide|wider|widest|river|m
+deep|deeper|deepest|pool|m
+expensive|more expensive|most expensive|camera|yuan
+large|larger|largest|island|km²
+`);
+ cmp.forEach(([adj,more,most,noun,u],j)=>{
+ q(1,'比较等级',`用两者比较的标准句型。Which ${noun} is ___, A or B?`,[more,'the '+most+' than','more '+more,'as '+adj+' as'],'两者比较，'+adj+' 的比较级为 '+more+'。','两者比较');
+ q(2,'比较等级',`Of the three, this ${noun} is the ___.`,[most,more,'much '+more,'as '+adj+' as'],'三者中处于最高等级，the 后搭配 '+most+'。','三者比较');
+ for(let k=0;k<4;k++){
+ const v=[12,24,36,48].map((x,m)=>(x+j+k*(m+1))*(noun==='camera'?100:1));
+ const r=[...v.slice(k),...v.slice(0,k)],letAt=n=>'ABCD'[r.indexOf(v[n])];
+ const table='ABCD'.split('').map((a,i)=>a+' '+r[i]+' '+u).join(' · ');
+ const which=s=>`Four ${noun}s — ${table}\n${s}`;
+ q(3,'比较关系',which(`Which ${noun} is ${more} than ${letAt(0)} but not as ${adj} as ${letAt(2)}?`),[1,2,0,3].map(letAt),`寻找严格处在 ${v[0]} 和 ${v[2]} 之间的量，即 ${v[1]} ${u}。`,'比较区间');
+ q(4,'比较关系',which(`Which ${noun} is the second ${most} of the four, even though it is not the ${most}?`),[2,0,3,1].map(letAt),`按数值从大到小排。second ${most} 是 ${v[2]} ${u}，不是最高的 ${v[3]} ${u}。`,'多重比较');
+ }
+ });
+ const events=rows(`
+a film|bring headphones|present a ticket|the front desk
+a drawing lesson|bring a pencil|pack a ruler|the sports gate
+a painting workshop|bring brushes|bring paints|the art room
+a puppet show|reserve a seat|show a pass|the theatre door
+a bird walk|take notes|draw a bird|the visitor centre
+a writing class|bring a notebook|bring a pen|the school library
+a cooking class|bring a recipe|bring a notebook|the school kitchen
+an online exchange|test the camera|check the microphone|the computer room
+a book sale|bring a cloth bag|show a student card|the reading room
+a science show|reserve a seat|bring a notebook|the science hall
+a chess match|sign in online|bring a chess set|the games room
+a guided tour|reserve a ticket|show an ID card|the museum gate
+`);
+ const hm=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0');
+ const day=['Monday','Tuesday','Wednesday','Thursday','Friday'];
+ events.forEach(([event,act,need,where],i)=>{
+ for(let j=0;j<5;j++){
+ let t=525+15*i+5*j,delta=[20,35,25,30,40][j],off=[10,15,5,10,15][j];
+ const later=(i+j)%2===0,adj=later?delta:-delta,now=t+adj;
+ const schedule=`For ${event}, the start time, which was originally ${hm(t)}, has been moved ${delta} minutes ${later?'later':'earlier'}.`;
+ q(3,'时间变更',schedule+` When will the event start now?`,[now,t,t-adj,now+adj].map(hm),`${later?'later 要往后加':'earlier 要往前减'} ${delta} 分钟，从 ${hm(t)} 变成 ${hm(now)}。`,'时刻变更');
+ q(4,'时间变更',schedule+` Anyone who wants to join must be at ${where} at least ${off} minutes before the new start time. When is the latest you may arrive?`,[now-off,now,t-off,t].map(hm),`新时间是 ${hm(now)}，再向前推 ${off} 分钟，最迟 ${hm(now-off)} 到。`,'最迟到达');
+ const apart=(i+j)%3+1, except=day[j],on=day[(j+apart)%5];
+ const ii=(i+j)%4,day1=ii===0||ii===3?except:on,day2=ii===1||ii===3?except:on,dateOpts=['Only the second rule.','Only the first rule.','Both rules.','Neither rule.'];
+ q(3,'例外与否定',`At ${event}, everyone must ${act} except on ${day1}. Everyone must ${need} except on ${day2}. Which rules apply on ${except}?`,[dateOpts[ii],...dateOpts.filter((_,x)=>x!==ii)],`第一条的例外日是 ${day1}，第二条是 ${day2}。${except} 只执行未被排除的要求。`,'例外日期');
+ const first=`${i%2?'Helpers':'Guests'}`,second=i%2?'Guests':'Helpers';
+ const role=(j+i)%2===0?first:second;
+ const when=(i+j)%4<2?except:on;
+ const checks=[role===first&&when===except,role===second&&when===on];
+ const ans=[`Only the rule to ${act}.`,`Only the rule to ${need}.`,'Both rules apply.','Neither rule applies.'];
+ let correct=checks[0]?1:checks[1]?0:2;
+ q(5,'例外与否定',`For ${event}, everyone must ${act} and ${need}. ${first} need not follow the first rule on ${except}, while ${second.toLowerCase()} may skip the second on ${on}. Which rules apply to ${role.toLowerCase()} on ${when}?`,[ans[correct],...ans.filter((_,index)=>index!==correct)],`同时核对身份和日期。${first} 只在 ${except} 免第一条，${second} 只在 ${on} 免第二条。${role} 在 ${when} ${checks[0]?'免第一条。':checks[1]?'免第二条。':'两条都要遵守。'}`,'例外对象');
+ }
+ });
+ const studies=rows(`
+learn new words|use picture cards|read a list|words recalled
+sort waste|use coloured bins|use plain bins|items sorted correctly
+study a map|draw the route|read directions|places named correctly
+practise spelling|write from memory|copy each word|words spelt correctly
+study a story|draw a time line|read it twice|events remembered
+learn about birds|listen to bird calls|look at photos|birds identified
+practise maths|discuss examples|study alone|problems solved
+study history|draw mind maps|read notes|dates remembered
+practise speaking|record their voices|repeat after a video|sentences spoken correctly
+make paper toys|watch a video|read a guide|toys finished
+learn to read music|practise with a partner|work alone|notes identified
+study a poem|sing it|read it aloud|lines recalled
+`);
+ studies.forEach(([goal,method,other,score],i)=>{
+ for(let j=0;j<5;j++){
+ const a=6+(i*5+j)%7,b=a+[2,-1,-3,4,1][j],c=a+[3,-2,1,-1,-2][j],d=a+[-1,2,-2,3,-3][j];
+ const lead=`To ${goal}, team A chose to ${method}, while team B decided to ${other}.`;
+ const data=` Average number of ${score} per learner (first day → last day): A ${a} → ${b}, B ${c} → ${d}.`;
+ const improve=[b>a,d>c],best=b>d?'A':'B',winner=b-a>d-c?'A':'B';
+ const opts=['A alone','B alone','Both teams','Neither team'];
+ const key=improve[0]?improve[1]?2:0:improve[1]?1:3;
+ q(4,'读表与比较',lead+data+' Which team or teams did better on the last day than on the first?', [opts[key],...opts.filter((_,i)=>i!==key)],`分别纵向比较。A 从 ${a} 到 ${b}，B 从 ${c} 到 ${d}。只算分数上升的组。`,'纵向变化');
+ const methodText=`The students picked their own teams, which had different starting scores.`;
+ q(5,'证据与推断',lead+data+' '+methodText+' Which statement stays within the evidence?',
+ [[
+ `Team ${best} had the higher final average.`,`Team ${a>c?'A':'B'} had the higher starting score.`,`The evidence cannot prove which method works better.`,`Both teams improved by the same amount.`,`The two starting averages differed by ${Math.abs(a-c)}.`
+ ][j],`Team ${best==='A'?'B':'A'} ended with the higher score.`,`Team ${best} used a proven better method.`,`Both teams began at the same level.`],
+ `起点 A ${a}、B ${c}，末次 A ${b}、B ${d}。分组是自选的且起点有别，不能只凭末次均值确定方法优劣。`,'因果边界');
+ const aChange=b-a,bChange=d-c;
+ q(5,'读表与比较',lead+data+' Which description matches the changes in the two averages?',[
+ `A ${aChange>0?'rose':'fell'} by ${Math.abs(aChange)} and B ${bChange>0?'rose':'fell'} by ${Math.abs(bChange)}.`,
+ `A ${aChange>0?'fell':'rose'} by ${Math.abs(aChange)} and B ${bChange>0?'rose':'fell'} by ${Math.abs(bChange)}.`,
+ `A ${aChange>0?'rose':'fell'} by ${Math.abs(aChange)} and B ${bChange>0?'fell':'rose'} by ${Math.abs(bChange)}.`,
+ `A ${aChange>0?'fell':'rose'} by ${Math.abs(aChange)} and B ${bChange>0?'fell':'rose'} by ${Math.abs(bChange)}.`],
+ `将末次减首次。A 得 ${aChange}，B 得 ${bChange}。rise 表上升，fall 表下降。`,'双重变化');
+ }
+ });
+ // 每组短文检验独立的语义关系，不共享作答状态。
+ const scenes=rows(`
+The poster that Kate had put up to find the owner of a lost watch was still on the wall after the owner came back.|find the owner|sell the watch|cover the wall|advertise a clock|the poster|the owner|the watch|the wall|was on the wall
+The map that we made to guide new visitors was missing when our first guest arrived at the station.|guide new visitors|study weather|train drivers|find a lost bag|the map|the station|the guest|a train|was missing
+The box that Jim had painted to collect old books was full by the time the school bell rang.|collect old books|sell paint|keep a bell safe|hold new clothes|the box|the bell|the paint|the school|was full
+The bridge that villagers built to shorten the journey to school stayed open even after the storm damaged a nearby path.|shorten a school journey|stop storms|start a market|store water|the bridge|the path|the storm|a boat|stayed open
+The camera that we borrowed to film birds near the lake stopped working just as a rare bird landed.|film birds|record a concert|guide a boat|teach painting|the camera|the lake|the bird|a guide|stopped working
+The song that my sister wrote to welcome her new classmates won a prize at a festival she could not attend.|welcome new classmates|introduce the judges|ask for a prize|describe a festival|the song|the festival|the class|the teacher|won a prize
+The note that Mum left to remind me of the meeting fell off the fridge while I was feeding the cat.|remind me of a meeting|order a new fridge|name the cat|record a shopping list|the note|the cat|the fridge|the meeting|fell off the fridge
+The path that they opened to connect two villages was closed when heavy rain flooded the valley.|connect two villages|stop a flood|close a road|create a lake|the path|the valley|the rain|a farmer|was closed
+The bus that the club hired to take us to the exhibition arrived late because the road was busy.|take us to an exhibition|carry visitors home|test a new road|collect school fees|the bus|the club|the road|the exhibition|arrived late
+The kite that Sara made to test a new kind of paper got caught in a tree long before the wind died down.|test a kind of paper|measure a tree|send a message|study birds|the kite|the wind|the tree|a bird|got caught in a tree
+The lamp that I bought to read at night broke before I could return the book to the library.|read at night|light the street|sell a book|decorate the library|the lamp|the book|the library|the desk|broke
+The tent that our class brought to keep the tools dry blew away before we could put anything inside.|keep tools dry|sell tickets|catch the wind|shelter wild animals|the tent|the class|the rain|a ticket|blew away
+`);
+ for(const [line,a,b,c,d,s,t,u,v,end] of scenes){
+ q(4,'阅读目的',line+'\nWhat was the original purpose of getting '+s+' ready?',[a,b,c,d],`to 引出原先的目的，即 ${a}。后来的结果和这一目的要分开。`,'目的状语');
+ q(4,'长句主干',line+'\nWhat '+end+'?',[s,t,u,v],`先跳过 that 引出的修饰部分，主干是 ${s} ${end}。`,'定语从句');
+ }
+ const fragments=rows(`
+The note was so small that even Mia, who had found it under the old clock, could hardly read it until she held it close to the lamp.|it|the note|the clock|the lamp|Mia|holding the note near the light|repairing a clock|writing a new note|moving the old clock|it 指 note，until 后的动作使字迹看得清些。
+Though Ben was afraid of speaking in public, he recorded a short story for his brother, who listened to it every night before bed.|it|the recorded story|the bed|public speaking|Ben's brother|making a recording for his brother|listening to his brother every night|speaking to a large crowd|selling a story to a school|who 指弟弟，it 指录下的故事。弟弟听，Ben 录。
+Before we could put the bird back in its nest, which had fallen from a tree, we had to repair it with dry grass.|it|the nest|the bird|a tree|the grass|repairing the fallen nest|repairing the tree|cutting down the tree|taking the bird home|which 修饰 nest。先修鸟巢，再将鸟放回。
+Lily kept the ticket that her grandmother had given her, not because it was expensive but because it reminded her of their first train trip together.|it|the ticket|the train|the trip|her grandmother|keeping a reminder of a shared trip|selling a costly ticket|making a trip alone|choosing a faster train|not because 排除价格。it 指被保留的车票。
+The poster that Leo made for the school fair was almost ready when rain hit it, so he stayed up late to make a new one.|it|the poster|the fair|the rain|a school|making another poster after the rain|leaving the fair early|taking the wet poster home for sale|changing the fair date|when 部分交代意外。雨打湿海报，才要重做。
+Although the dog was too weak to walk, it lifted its head each time the boy who had saved it came near.|it|the dog|the boy|a path|the dog's head|raising its head as the boy approached|running towards the boy|refusing to look at the boy|carrying the boy home|although 先说明小狗虚弱，主句才是抬头回应。
+When I found the ring that my sister had lost, I put it inside a box so that she would have a surprise on her birthday.|it|the ring|a birthday|the box|my sister|hiding a ring for a birthday surprise|buying a ring for myself|giving away my sister's box|throwing away a gift|it 指找到的戒指。so that 引出放入盒子的目的。
+The bridge, which had been closed for months, was finally open, but the old man who used to cross it every day still chose the boat.|it|the bridge|the boat|the man|the town|choosing the boat despite the open bridge|crossing the new bridge by car|closing the bridge for repairs|selling a boat after the bridge opened|cross it 指过桥，but 后说明如今老人仍选船。
+Though the first picture looked perfect to us, the artist put it aside and began again because the smile in the picture was not her mother's.|it|the first picture|the smile|the artist|her mother|starting again to capture a familiar smile|selling the first picture immediately|changing her mother's real smile|teaching us how to paint|put it aside 是先把画放到一边。because 后解释重画的原因。
+After the volunteers moved the shelf that had stood by the door for years, children who used wheelchairs could finally get past it without help.|it|the shelf|the children|a wheelchair|a volunteer|moving furniture to make access easier|asking children to leave by another door|helping each child get a wheelchair|closing the room to children|it 是被移开的架子。移开后孩子能独自通行。
+Rather than throw away the cracked cup, which his father had made by hand, Sam turned it into a pot for a small plant.|it|the cracked cup|his father|the plant|a leaf|giving a damaged object a second use|buying a new cup for Dad|repairing a cup for drinking|throwing away an unwanted plant|rather than 排除扔掉杯子，turn it into 说明把它改作花盆。
+As soon as the bell rang, the girl who had been waiting by the door picked up her bag and handed it to the new student.|it|the bag|the bell|the door|the girl|passing a bag to a new student|leaving her bag behind|ringing the bell for the teacher|standing by the door after everyone left|picked up 和 handed 的宾语都是书包，as soon as 标明时间。
+`);
+ for(const [line,word,a,b,c,d,u,v,w,x,e] of fragments){
+ q(4,'长句主干',line+`\nWhat does “${word}” refer to here?`,[a,b,c,d],e,'代词指代');
+ q(5,'证据与推断',line+'\nWhich action is supported by the text?',[u,v,w,x],e,'动作推断');
+ }
+ const conditions=rows(`
+enter the final|win a local round|get at least 80 points|won a local round|scored 85 points|scored 75 points
+join the book trip|return all old books|read three or more new ones|returned all old books|read four new ones|read only two new ones
+take the advanced class|finish the basic course|complete at least two projects|finished the basic course|completed two projects|completed only one project
+get a free ticket|join the club|attend at least four meetings|joined the club|attended five meetings|attended only three meetings
+receive a reading star|give a talk|write at least three book reviews|gave a talk|wrote three book reviews|wrote only two book reviews
+enter the race|pass a fitness test|be at least 14 years old|passed the fitness test|was 14 years old|was only 13 years old
+borrow the kit|sign the form|bring at least two batteries|signed the form|brought two batteries|brought only one battery
+win the art prize|attend the show|collect 20 votes or more|attended the show|collected 23 votes|collected only 18 votes
+get a travel pass|send in a photo|pay at least 30 yuan|sent in a photo|paid 30 yuan|paid only 28 yuan
+have a story printed|hand in a drawing|write at least 300 words|handed in a drawing|wrote 310 words|wrote only 290 words
+`);
+ for(const [goal,f,g,yes,met,missed] of conditions){
+ for(let k=0;k<4;k++){
+ const pos=k%2===0,passes=k<2;
+ const lead=`To ${goal}, you must both ${f} and ${g}.`;
+ const caseText=`Mia ${pos?yes:'did not '+f} and ${passes?met:missed}.`;
+ const opts=['Both requirements.','Only the second.','Only the first.','Neither requirement.'];
+ q(4,'条件句',lead+' '+caseText+' Which requirements did Mia meet?',[opts[k],...opts.filter((_,n)=>n!==k)],`both ... and ... 连接两项要求。第一项${pos?'达到':'未达到'}，第二项${passes?'达到':'未达到'}。`,'双条件');
+ const positive=k===0;
+ const answer=['Yes, she met both conditions.','No, the first condition was not met.','No, the second condition was not met.','No, neither condition was met.'];
+ q(5,'条件句',`You may ${goal} if you ${f}, but not unless you also ${g}. ${caseText} Can Mia ${goal}? Choose the exact result, listing all missing conditions.`,[answer[k],...answer.filter((_,n)=>n!==k)],`not unless ... also ... 表示后一个条件同样必要。${positive?'两项都满足。':k===1?'缺第一项。':k===2?'缺第二项。':'两项都未满足。'}`,'除非与补充条件');
+ }
+ }
+ const common=rows(`
+the children who live near the park|the children|the park|the nearby school|a neighbour
+the girl who lent me the book|the girl|the book|a reader at home|the shopkeeper
+the two friends who run a boat club|the two friends|the boat club|the two houses|a boatman
+the woman who gave a talk on art|the woman|the talk|the art class|the gallery
+the boy whose father works in a bank|the boy|his father|the bank|a customer
+the visitors who came to see the new bridge|the visitors|the bridge|the builders|the old bridge
+the man who teaches my sister history|the man|my sister|the history book|the school
+the players who practise with our coach|the players|our coach|the team bus|the coach's family
+the singer whose mother owns the shop|the singer|the singer's mother|the shop|the shop's staff
+the students who had borrowed the cameras|the students|the cameras|the owners of the cameras|their teacher
+`);
+ for(const [cl,a,b,c,d] of common){
+ q(4,'长句主干',`Although it was getting late, ${cl} stayed to help us clear the hall. Who stayed to help?`,[a,b,c,d],'主句中的 '+a+' 是 stayed 的主语。who 或 whose 引出的部分只用于说明身份。','句中修饰');
+
+ }
+ return;
+ }
+ if(id!==2)return;
+ const idioms=rows(`
+再接再厉|励|厉|lì|继续努力，争取更好成绩|教练希望队员们夺冠后仍能___。|再励再厉
+一筹莫展|愁|筹|chóu|想不出一点办法|试遍了手头的办法还是打不开这把锁，他___。|一筹莫崭
+抑扬顿挫|措|挫|cuò|声音高低起伏，富有节奏|她朗诵时重音分明，语调___。|仰扬顿挫
+深恶痛疾|极|疾|jí|极端厌恶和痛恨|人们对欺诈行径___。|深恶痛急
+殚精竭虑|惮|殚|dān|耗尽精力，费尽心思|为攻克难题，团队___，常常彻夜工作。|殚精结虑
+锐不可当|挡|当|dāng|来势强劲，无法阻挡|球队一路连胜，攻势___。|锐不可档
+眼花缭乱|撩|缭|liáo|纷繁复杂，看得迷乱|彩灯明灭，花样繁多，叫人___。|眼华缭乱
+白手起家|启|起|qǐ|没有基础或条件很差而创立事业|没有资金和厂房，他们靠双手___。|白守起家
+油光可鉴|见|鉴|jiàn|光亮得像镜子一样能照出人影|头发梳得一丝不乱，又抹了油，真是___。|油光可签
+正襟危坐|禁|襟|jīn|整理衣襟，端正地坐着|他收起笑容，理好衣领，___，等候面试。|正襟危座
+诚惶诚恐|皇|惶|huáng|十分小心谨慎，感到不安|面对这样郑重的托付，他既荣幸，又___。|诚惶成恐
+和颜悦色|言|颜|yán|态度温和，脸色和善|她一点儿也不生气，反倒___地帮我改正。|合颜悦色
+任劳任怨|愿|怨|yuàn|做事不怕辛苦，不计抱怨|无论多辛苦，哪怕被误解，他也___，默默付出。|认劳任怨
+触目伤怀|殇|伤|shāng|看到眼前景象而心里悲伤|故园只余残垣断壁，游子不禁___。|触木伤怀
+妙手偶得|藕|偶|ǒu|技艺高超的人偶然得到佳作|这句绝妙的诗并非反复雕琢，而是诗人___。|妙首偶得
+坦荡如砥|底|砥|dǐ|宽广平坦得像磨刀石|高原上的大路宽广平直，___。|坦荡如抵
+因地制宜|意|宜|yí|根据当地情况制定适合的办法|山区种茶，水乡养鱼，各地发展农业需要___。|因地置宜
+自出心裁|才|裁|cái|出于自己的独创|设计师不沿用旧稿，而是___，让屋顶成了花园。|自处心裁
+重峦叠嶂|障|嶂|zhàng|山峰一层又一层地交叠|远眺群山，___，一峰高过一峰。|重峦迭障
+巧妙绝伦|轮|伦|lún|精巧美妙，无与伦比|这座桥的结构精妙到了极点，堪称___。|巧妙决伦
+络绎不绝|译|绎|yì|人或车船来往不断|开展以来，前来参观的人___。|络绎不决
+惟妙惟肖|消|肖|xiào|描写或模仿得非常逼真|他把小猫伸懒腰的动作模仿得___。|惟妙惟宵
+摩肩接踵|肿|踵|zhǒng|肩挨肩脚碰脚，形容人多拥挤|庙会上游人___，几乎挪不动脚步。|摩肩街踵
+长途跋涉|拔|跋|bá|远距离艰苦行走|队员们翻山涉水，经过数日___才到达目的地。|长途跋设
+美不胜收|盛|胜|shèng|美好的东西多得看不过来|春日花海中万紫千红，处处景致___。|美不胜受
+不折不扣|叩|扣|kòu|完全，毫无折扣|这件事从头到尾都由她策划，她是个___的组织者。|不拆不扣
+名副其实|复|副|fù|名声或称号与实际相符|这座花城果然四季花开，真是___。|名副其时
+相得益彰|章|彰|zhāng|互相配合，长处更突出|清新的插图与隽永的诗句彼此映衬，___。|相得意彰
+振聋发聩|馈|聩|kuì|用语言文字唤醒糊涂麻木的人|这篇呼吁人们正视偏见的文章发人深省，___。|振龙发聩
+屏息敛声|俭|敛|liǎn|暂时停住呼吸，不发出声音|小鹿就在眼前，大家___，生怕惊动它。|屏息敛生
+纷至沓来|踏|沓|tà|纷纷到来，连续不断|比赛刚一结束，各地的贺信便___。|纷至沓莱
+袖手旁观|傍|旁|páng|置身事外，不帮助别人|同伴遇到困难，我们怎能___？|绣手旁观
+戛然而止|嘎|戛|jiá|声音突然中止|指挥手势猛地一收，乐声___。|戛然耳止
+叹为观止|只|止|zhǐ|赞叹所见的事物好到极点|观众惊叹这场表演已经好到了极点，无不___。|叹为观址
+目空一切|窃|切|qiè|什么都不放在眼里，极其傲慢|他自认天下第一，___，谁的建议也听不进。|木空一切
+销声匿迹|消|销|xiāo|隐藏起来，不再出现|热闹一时的小摊一夜间___，再没出现过。|销声逆迹
+不修边幅|副|幅|fú|不注意衣着仪表的整洁|他的衣领翻卷，鞋带散开，一向___。|不休边幅
+人情世故|事|世|shì|为人处世的道理和经验|初入社会，他对待人接物的___还很生疏。|人情世顾
+草长莺飞|鹰|莺|yīng|春天草木生长，黄莺飞舞|江南二月，嫩草冒头，黄莺穿柳，真是___的季节。|草涨莺飞
+周而复始|覆|复|fù|转了一圈又一圈，不断循环|四季更替，___，年年如此。|周而复史
+漫不经心|慢|漫|màn|随随便便，不放在心上|他看都没看清题目，就___地选了一个答案。|漫不精心
+震耳欲聋|振|震|zhèn|声音非常大，耳朵快要震聋|爆破声___，震得耳朵嗡嗡作响。|震尔欲聋
+川流不息|穿|川|chuān|像流水一样接连不断|早高峰，路口的车辆___。|川流不熄
+望文生义|意|义|yì|只按字面牵强解释词义|他只看字面就把“走马”理解成步行，犯了___的毛病。|忘文生义
+如释重负|付|负|fù|解除了沉重负担，感到轻松|确认失踪的队友平安归来，大家这才___。|如失重负
+专心致志|至|致|zhì|一心一意，十分专注|他___地读书，连我几次叫他都没听见。|专心致知
+截然不同|接|截|jié|事物之间界限分明，完全不一样|对同一本书，两人却得出了___的结论，一个赞成，一个反对。|截燃不同
+自圆其说|园|圆|yuán|使自己的说法前后一致，合乎逻辑|他的证词前后矛盾，根本无法___。|自圆齐说
+`);
+ const swapTone=x=>{
+ const rows=['āáǎà','ēéěè','īíǐì','ōóǒò','ūúǔù','ǖǘǚǜ'];
+ return [0,1,2,3].map(i=>x.replace(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/,ch=>{const row=rows.find(r=>r.includes(ch));return row[(row.indexOf(ch)+i)%4]}));
+ };
+ for(let i=0;i<idioms.length;i++){
+ const [word,bad,ch,py,gloss,line,err]=idioms[i],ix=(i+7)%idioms.length,other=idioms[ix];
+ const r=[0,1,2,3].map(k=>idioms[(i+7*k)%idioms.length]);
+ const reason=`“${word}”指${gloss}。`;
+ q(1,'字音辨析',`“${word}”里的“${ch}”读什么？`,swapTone(py),`这里“${ch}”读 ${py}。${reason}`,'声调');
+ q(1,'成语字形',`把“${word.replace(ch,'□')}”补写完整。`,[ch,bad,...'然望衣空情费形首城员原为睹忘声时诗'.split('').filter(z=>z!==ch&&z!==bad)].slice(0,4),`写作“${word}”，不能误写为“${bad}”。`,'单字补写');
+ q(1,'成语释义',`“${word}”最适合哪一种解释？`,r.map(v=>v[4]),reason,'释义');
+ q(2,'成语运用','填入语境最恰当的是哪一项？\n'+line,r.map(v=>v[0]),reason,'语境');
+ q(2,'成语字形',`同时补齐两个词语。\n${word.replace(ch,'□')}　${other[0].replace(other[2],'□')}`,pair(ch,other[2],bad,other[1]),`应写作“${word}、${other[0]}”。`,'双词');
+ const wrong=word.replace(ch,bad),f1=(i%4<2),f2=(i%2===1),a1=f1?wrong:word,a2=f2?other[0].replace(other[2],other[1]):other[0];
+ const corrections=['只修改第一词','两个词各有一处错误','两个词都不必修改','只修改第二词'];
+ q(2,'成语字形',`校对“${a1}、${a2}”。以下哪项处理合适？`,[corrections[i%4],...corrections.filter((_,k)=>k!==i%4)],`正确写法是“${word}、${other[0]}”。`,'改字');
+ q(3,'成语运用',`两个空依次填入哪一组词最合适？\n${line}\n${r[2][5]}`,pair(word,r[2][0],r[1][0],r[3][0]),reason+`“${r[2][0]}”指${r[2][4]}。`,'双语境');
+ q(3,'成语字形',`给表达“${gloss}”和“${r[2][4]}”的两个成语校对，哪组没有错别字？`,pair(word,r[2][0],err,r[2][6]),`两词应写作“${word}、${r[2][0]}”。${reason}`,'整组字形');
+ }
+ const neg=rows(`
+小记者|采访过老师
+参赛者|交了手稿
+社员|借过这本书
+志愿者|完成了培训
+朗读者|参加过彩排
+校报记者|拍过现场照片
+编辑|读过原稿
+同学|看过这场戏
+队员|参加过集训
+观众|听过这首歌
+`);
+ neg.forEach(([name,verb],i)=>{
+ const plain=verb.replace('了','');
+ const no=verb.includes('过')?'没'+verb:'没有'+plain;
+ const cases=[`没有一位${name}没${plain}。`,`并非每位${name}都${verb}。`,`没有一位${name}${verb}。`,`并非所有${name}都${no}。`];
+ const statements=[`每位${name}都${verb}`,`至少一位${name}${no}`,`所有${name}都${no}`,`至少一位${name}${verb}`];
+ const pairs=[[0,1,2,`有人${verb}，有人${no}`],[1,0,2,3],[2,0,3,`有人${verb}，有人${no}`],[3,2,0,1]];
+ cases.forEach((sentence,j)=>{
+ q(3,'否定范围','保持原意不扩大也不缩小，哪一项可以替换这句话？\n'+sentence,pairs[j].map(x=>typeof x==='number'?statements[x]:x),`${['没有一个不，就是全部都','并非每位都，至少有一位例外','没有一位做过，也就是所有人都没做过','否定“所有人都没做”，只保证至少一人做过'][j]}。因此应选“${statements[j]}”。`,'否定改写');
+ });
+ });
+ const oldtxt=rows(`
+三峡|自非亭午夜分，不见曦月|自非|如果不是|自从|自己不愿意|本来错了|山高遮日，正午和半夜分别对应太阳和月亮。
+三峡|略无阙处|阙|缺口|宫殿|城楼|过失|两岸是连绵的山，“阙”同“缺”。
+三峡|沿溯阻绝|溯|逆流而上|顺流而下|水流停止|离开河岸|与“沿”所指顺流而下相对。
+三峡|虽乘奔御风，不以疾也|奔|飞奔的马|奔跑的人|快速的船|湍急的水|“奔”作“乘”的宾语，指飞奔的马。
+答谢中书书|四时俱备|四时|四季|四个时辰|每天四次|某一时刻|山中景色一年四季都有。
+答谢中书书|夕日欲颓|颓|坠落|颓废|变黄|升起|此处描写傍晚落日。
+答谢中书书|沉鳞竞跃|鳞|鱼|鳞片|水波|鱼网|借鱼鳞指代潜游水中的鱼。
+答谢中书书|未复有能与其奇者|与|参与，这里指欣赏|给予|赞同|和、跟|说的是能欣赏这种奇丽景色的人。
+记承天寺夜游|念无与为乐者|念|考虑，想到|朗读|思念故乡|背诵|由想找人分享月色引出寻友。
+记承天寺夜游|怀民亦未寝|寝|睡觉|卧室|停止|起身|“亦未”说明朋友也没有睡。
+记承天寺夜游|相与步于中庭|相与|共同，一起|赠送给对方|互相争论|隔着庭院|二人一起在庭院中散步。
+记承天寺夜游|盖竹柏影也|盖|原来是|遮盖|盖子|胜过|点破前文水中藻荇一般的景象。
+与朱元思书|从流飘荡|从|跟、随|自从|服从命令|跟从者|船随水流漂荡。
+与朱元思书|急湍甚箭|甚|超过|很久|厉害的疾病|最少|急流与飞箭比较速度。
+与朱元思书|窥谷忘反|反|返回|反对|相反|反复|“反”同“返”，强调流连忘返。
+与朱元思书|蝉则千转不穷|穷|穷尽，停止|贫困|窘迫|走到尽头|句中描述蝉鸣不断。
+得道多助，失道寡助|委而去之|委|放弃|委托|委屈|堆积|放弃城池而离去。
+得道多助，失道寡助|池非不深也|池|护城河|池塘|水井|湖泊|与城墙、武器等守城条件并列。
+得道多助，失道寡助|亲戚畔之|畔|背叛|田埂|河岸|陪伴|“畔”同“叛”，写失道寡助的结果。
+得道多助，失道寡助|兵革非不坚利也|兵|兵器|军队|战争|士兵|兵器和甲胄是两种装备。
+富贵不能淫|与民由之|由|遵循|原因|由于|任凭|“之”指正道，得志便与百姓一同遵循。
+富贵不能淫|贫贱不能移|移|使动摇|搬运|迁居|送走|强调贫贱境遇不能动摇志向。
+生于忧患，死于安乐|舜发于畎亩之中|发|兴起，指被任用|出发|派遣|发布|和后面多次出现的“举”呼应。
+生于忧患，死于安乐|人恒过，然后能改|过|犯错误|路过|超过|过去|“过”在这里作谓语，与改错相连。
+生于忧患，死于安乐|而后喻|喻|了解，明白|比喻|劝说|告知别人|联系前文的神色和声音，指被人了解。
+愚公移山|年且九十|且|将近|并且|姑且|即使|与年龄数词连用，表接近。
+愚公移山|寒暑易节|易|更替|容易|轻视|交换物品|寒来暑往，季节交替。
+愚公移山|何苦而不平|苦|愁苦，担心|味道苦|辛劳|使受苦|反问有什么好担心山挖不平的。
+周亚夫军细柳|军细柳|军|驻军|军队|军事|士兵|后面是地点名，这里的“军”作动词。
+周亚夫军细柳|居无何|居|经过，过了|居住|屋舍|占有|这个短语表示过了不久。
+周亚夫军细柳|天子先驱至|先驱|先行引导的人员|最先探索的人|亲自驱车|首先驱赶|指皇帝仪仗中走在前面的人。
+周亚夫军细柳|改容式车|式|同“轼”，这里指扶轼|样式|规章|方式|天子扶着车前横木表示敬意。
+`);
+ oldtxt.forEach(([title,line,w,a,b,c,d,e],i)=>{
+ q(2,'文言实词',`《${title}》“${line}”中的“${w}”怎样理解？`,[a,b,c,d],`“${w}”在这里指${a}。${e}`,'释义辨析');
+ const [title2,line2,w2,a2,b2,c2,d2,e2]=oldtxt[(i+5)%oldtxt.length];
+ q(4,'文言对读',`“${line}”中的“${w}”和“${line2}”中的“${w2}”依次怎么解释？`,pair(a,a2,c,b2),`前者为“${a}”，后者为“${a2}”。${e}${e2}`,'对读词义');
+ });
+ const poems=rows(`
+野望|王绩|树树皆秋色|山山唯落晖|山林笼罩在秋色和夕阳中|秋日山林
+野望|王绩|牧人驱犊返|猎马带禽归|放牛人和出猎者傍晚归来|牧猎晚归
+黄鹤楼|崔颢|晴川历历汉阳树|芳草萋萋鹦鹉洲|晴日树木分明，洲上芳草繁茂|登楼见晴江树草
+黄鹤楼|崔颢|日暮乡关何处是|烟波江上使人愁|薄暮江面烟波引出思乡之情|日暮思乡
+使至塞上|王维|大漠孤烟直|长河落日圆|广阔沙漠中烟柱直上，落日浑圆|塞外落日
+使至塞上|王维|征蓬出汉塞|归雁入胡天|以飘飞的蓬草和归雁自比|出塞漂泊
+渡荆门送别|李白|山随平野尽|江入大荒流|山渐渐消失，江流进入辽阔原野|出峡入平原
+渡荆门送别|李白|仍怜故乡水|万里送行舟|将江水写得有情，表现对故乡的依恋|故水送行
+钱塘湖春行|白居易|几处早莺争暖树|谁家新燕啄春泥|莺争向阳树，燕衔泥筑巢|早莺新燕
+钱塘湖春行|白居易|乱花渐欲迷人眼|浅草才能没马蹄|花渐繁，草刚能遮没马蹄|春花浅草
+饮酒（其五）|陶渊明|采菊东篱下|悠然见南山|不经意间见到南山的闲适|篱下采菊
+饮酒（其五）|陶渊明|山气日夕佳|飞鸟相与还|山间暮色美好，鸟儿结伴归来|暮色归鸟
+春望|杜甫|国破山河在|城春草木深|国都沦陷后草木深密，反衬城中荒凉|春城荒芜
+春望|杜甫|烽火连三月|家书抵万金|战乱中盼望家人消息的急切|战时家书
+雁门太守行|李贺|黑云压城城欲摧|甲光向日金鳞开|以云压城写强敌逼近，甲光写守军威势|敌军压境
+雁门太守行|李贺|报君黄金台上意|提携玉龙为君死|用典写将士报答知遇之恩的决心|将士报恩
+赤壁|杜牧|东风不与周郎便|铜雀春深锁二乔|设想没有东风相助时的另一种历史结局|假设战局逆转
+赤壁|杜牧|折戟沉沙铁未销|自将磨洗认前朝|由沙中断戟引发怀古之思|残戟怀古
+渔家傲|李清照|我报路长嗟日暮|学诗谩有惊人句|感慨路长日暮，空有诗才|词人叹怀才难展
+渔家傲|李清照|九万里风鹏正举|风休住，蓬舟吹取三山去|借鹏飞和行舟表达对理想境界的追求|乘风求索
+`);
+ poems.forEach(([title,author,one,two,why,icon],i)=>{
+ const r=[0,1,2,3].map(n=>poems[(i+n*4)%poems.length]);
+ q(1,'诗词积累',`“${one}”之后紧接的是哪一句？`,r.map(x=>x[3]),`${author}《${title}》原句为“${one}，${two}”。`,'续句');
+ q(2,'诗词积累',`哪句最符合“${icon}”这一画面或主题？`,r.map(x=>x[2]),`“${one}，${two}”写出${why}。`,'情境默写');
+ q(3,'诗词赏析',`“${one}，${two}”的主要内容或表达效果是什么？`,r.map(x=>x[4]),`${author}《${title}》中，这两句写出${why}。`,'诗意');
+ q(4,'诗词赏析',`把两处诗词与意境依次配对。\n①${one}，${two}。\n②${r[1][2]}，${r[1][3]}。`,pair(icon,r[1][5],r[1][5],r[2][5]),`①${why}。②${r[1][4]}。`,'意境对比');
+ });
+ const news=rows(`
+种子交换站|交换本地种子|整理种植手册|生物组
+漫画社|绘制安全漫画|制作展览海报|美术组
+天文社|记录月相|观测木星|科学组
+读书会|分享科幻小说|交换旧书|图书馆
+志愿队|修复破损图书|整理报刊|图书馆
+摄影组|拍摄古桥|采访工匠|校报
+木工社|修补课桌|打磨书架|劳动组
+戏剧社|排练新剧|举行公演|艺术团
+环保社|调查食堂剩餐|发布调查报告|学生会
+地理组|绘制社区地图|标注古树位置|校史馆
+民乐团|演奏粤曲|举办乐器讲座|艺术团
+信息组|更新校园网站|制作电子年鉴|校报
+记者团|采访退休教师|编辑口述史|校史馆
+书法社|书写春联|装裱作品|美术组
+校园电台|录制诗歌节目|征集听众反馈|文学社
+交通队|统计校门车流|绘制分流图|学生会
+`);
+ news.forEach(([org,act,other,help],i)=>{
+ const published=`本周，${org}在${help}的协助下，已组织同学们${act}，下周拟${other}。`;
+ q(2,'新闻要素',published+'\n本次报道中，已开展活动的主办方是谁？',[org,help,'协助者和主办者未区分','无法确定主办方'],`主语是${org}，“在${help}的协助下”交代协助者。`,'主体');
+ q(3,'病句修改',`校报正在校对有关“${act}”的稿件。以下句子没有语病的是哪一项？`,[`${org}组织同学们${act}，大家在实践中学到了新知识。`,`通过参加${org}的这次活动，使我学到了新知识。`,`我之所以参加${org}的活动，是因为喜欢${act}的缘故。`,`${org}把大家的积极性和参与人数都增加了一倍。`],'“通过……使……”掩盖了主语，“是因为……的缘故”句式杂糅，“增加积极性”搭配不当。','病句识别');
+ for(let k=0;k<5;k++){
+ const n=16+2*i+3*k,h=3+k,k2=1+(2*i+k)%5,total=n+h;
+ const count=`${org}有${total}人报名参加“${act}”，其中${h}人请假，其余人全部到场。到场者中，${k2}人只负责拍照。`;
+ const kind=(i+k)%3;
+ const expected=[total,n,n-k2][kind];
+ q(3,'信息筛选',count+`\n校报记者要填“${['报名人数','实际到场人数（含拍照者）','到场且并非只负责拍照的人数'][kind]}”，应填多少？`,[expected,...[total,n,n-k2,total+k2].filter(x=>x!==expected)].map(x=>x+'人'),`报名${total}，到场${total}－${h}＝${n}。到场者再扣除只拍照的${k2}人，余${n-k2}人。注意统计口径。`,'统计口径');
+ const done=(i+k)%2===0,first=done?act:other,next=done?other:act;
+ const materials=`【旧海报】拟请${help}主办，预计${total}人到场。\n【当天记录】由${org}主办，${help}协助。${n}人到场${first}，另拟下月${next}。`;
+ const title=`${org}组织${n}人${first}`;
+ q(4,'新闻标题',materials+'\n以实际情况为准，哪个标题准确交代了主办方、到场人数和已开展的活动？',[title,`${help}组织${n}人${first}`,`${org}组织${total}人${first}`,`${org}组织${n}人${next}`],`当天记录优先。${help}是协助者，${total}人是预计人数，${next}还在计划中。`,'标题拟写');
+ const backed=(i+k)%4;
+ const facts=[`${org}是当天的主办方`,`预计到场${total}人`,`当天实际到了${n}人`,`下月拟${next}`];
+ const falsehood=[`当天活动由${help}主办`,`实际人数比预计多${h}人`,`当天实际到了${total}人`,`${next}已在当天完成`];
+ q(5,'材料核验',materials+'\n哪条表述与材料不符？',[falsehood[backed],...facts.filter((_,p)=>p!==backed)],`反向找错，材料写的是“${facts[backed]}”。实际到场比预计少${h}人。`,'反向核验');
+ }
+ });
+ const stories=rows(`
+旧雨衣|我嫌那件补过三回的雨衣难看。直到放学时看见妈妈站在雨中，自己的半边肩膀湿透了，手里却举着它。第二天，我把雨衣叠得整整齐齐，放到了书包最上面。|嫌弃|珍惜|湿透的肩膀|雨衣背后有妈妈对我的照顾|把雨衣叠好放在书包最上面|开头嫌它难看，结尾珍惜它|书包比从前小了
+空椅子|刚转学，我最怕午饭时找不到座位。那天，坐在窗边的女生把书包抱到腿上，拍拍身旁的椅子。一个月后，班里又来了位新人。我看了看她，也把书包抱到腿上。|怕落单|主动接纳别人|把书包抱到腿上|自己收到过的善意也可以传给别人|我也给新人让出座位|同一个动作从别人身上移到我身上|那位女生不再来上学
+最后一格|我给漫画的结尾写了三行话，弟弟扫了一眼便翻页了。后来，我把台词擦掉，画了一把撑开的伞，伞下只有一只湿漉漉的小狗。弟弟停了好久，问我：“给它撑伞的人呢？”|匆匆翻页|停下来追问|伞下只有一只湿漉漉的小狗|画面留下了让读者补充故事的空间|弟弟停了好久并追问|修改前后弟弟阅读时的反应形成对比|弟弟完全看不懂图画
+铜铃|以前爷爷来接我，总使劲摇那只铜铃，我嫌吵。搬家后，新楼下偶尔也传来铃声，我每次都奔向窗边。街上只有送报的人。我在窗前又站了一会儿。|嫌吵|怀念与期待|在窗前又站了一会儿|我期待再见到摇铃来接我的爷爷|一听见铃声便奔向窗边|同样的铃声引出两种不同反应|爷爷已经改行送报
+草稿|我把错得一塌糊涂的第一稿塞进抽屉。展览那天，小同学只看着成品说：“你真有天分。”晚上，我找出第一稿，第二天把它贴在成品旁边。|想藏起失误|愿意展示过程|把第一稿贴在成品旁边|我希望别人也看见修改与努力|又把第一稿找了出来|同一张草稿先被藏起又被展出|第一稿比成品更漂亮
+慢车|我总催爸爸把车骑快些。一次放学，我坐在他身后，看见他每经过一个水洼就捏一下车闸，路旁几个背着书包的小学生正好走过。第二天，我说：“爸，前面有水，慢点。”|不耐烦|理解并提醒|在水洼前捏车闸|爸爸减速是为了不让水溅到行人|我主动提醒爸爸骑慢些|从催快到提醒减速，前后照应|爸爸不认识回家的路
+一勺糖|奶奶每次都问我，豆浆里放几勺糖。我嫌她总问同一句话。一天她端来两只碗，说：“你说过要少糖，我先放了半勺，再尝尝？”我把椅子往她那边挪了挪。|嫌唠叨|感到亲近|把椅子往她那边挪了挪|反复询问中藏着对我口味的在意|我主动把椅子挪近奶奶|从嫌她多问到愿意靠近她|奶奶已经忘记了我爱喝豆浆
+补丁|我把校服上那个歪歪扭扭的补丁藏在臂弯里。晚上看见爸爸戴着老花镜，捏着针，半天才把线穿了进去。第二天，同桌问起来，我把袖子伸过去：“我爸缝的。”|不好意思|坦然认领|半天才把线穿进去|缝补对爸爸来说很费力，我开始理解这份心意|我把袖子伸给同桌看|前面藏袖子，后面伸袖子|爸爸是职业裁缝
+猫碗|楼下的猫碗总被挪到墙角，我以为有人不喜欢猫。下雨时我看见保安撑着伞，弯腰把碗朝屋檐里又挪了一寸，抬头看了看雨线。第二天，我也在屋檐下放了一碗水。|误会他人|理解并效仿|朝屋檐里又挪了一寸|把碗往里挪是为了让它避雨|我也把水放到屋檐下|开头的误会被雨中的动作解开|保安把猫带回家养了
+歪椅子|那张歪椅子摆在门口，我一直想把它扔了。天黑后，一个卖菜归来的老人停下来，在椅子上歇脚。第二天清早，我找来一块薄木片，把短的那条腿垫平。|嫌弃|主动修好|垫平短腿|我意识到旧椅子能给路人提供方便|我找木片把椅子垫平|从想扔椅子到动手修椅子|老人是椅子原来的主人
+风里的歌|第一次排练，我举着歌谱遮住脸，生怕别人听见我跑调。身旁的小竹放慢速度，陪着我一遍遍地唱。演出那天，我把谱子放低，第一次看清了台下的脸。|胆怯|渐有信心|把谱子放低|同伴耐心陪练使我敢于面对观众|演出时我不再用谱子遮脸|歌谱位置的变化暗示心理变化|小竹在比赛中得了第一名
+灯光|楼道的灯总亮到深夜，我觉得浪费。那晚我补课晚归，隔壁的婆婆听见脚步声，探头说：“回来啦，那就可以关灯了。”第二天，轮到邻家的姐姐值晚班，我也等她进门才按下开关。|不理解|体谅并回报|听见脚步才探头|留灯是在为晚归的人照路|我也等邻家姐姐回来才关灯|前后两个人接力为别人留灯|楼道灯只能在深夜关闭
+一块橡皮|我想把那块只剩指甲大小的橡皮扔掉。翻开旧本子，扉页上还写着转学前同桌留下的一句“写错了就擦，别怕”。我找了个小铁盒，轻轻把橡皮放进去。|觉得没用|珍藏纪念|轻轻把橡皮放进铁盒|旧物承载了同桌对我的鼓励|我特意找了小铁盒保存它|起初想扔，后来小心收好|那块橡皮很值钱
+一厘米|我刚学做木工，总以为差一厘米不碍事。试装时，抽屉在最后一厘米处卡住了。又一个周末，我把尺子放平，量了三遍，才在木板上落下第一笔。|不以为意|认真谨慎|量了三遍才落笔|试装的教训使我重视细小误差|落笔之前反复测量|开头轻视误差，结尾反复核对|尺子的长度发生了变化
+纸船|我朝河里放了一只纸船，兴冲冲地追着它跑。转过弯，几只旧纸船烂在草根边，清洁工正用长夹子去够。我停下来，捞回自己的船，带它去院子里的水盆航行。|兴奋追逐|反思并改变做法|用长夹子去够旧纸船|自己的游戏可能给别人添麻烦|我捞回纸船，改在水盆里玩|放出纸船和捞回纸船形成对照|清洁工禁止我折纸船
+空白页|我一向嫌弟弟在我的画册里乱画。那天爸爸翻到一页，说：“这是你三岁时给我画的，我一直没舍得擦。”晚上，我在新画册的第一页写上弟弟的名字，把彩笔放在旁边。|反感|接纳和邀请|写上弟弟的名字|爸爸珍惜童画的举动让我愿意为弟弟留一页|我为弟弟留下新画册的第一页|从排斥弟弟画画到给他留位置|爸爸要求我把旧画册送人
+`);
+ stories.forEach(([name,txt,a,b,detail,why,action,structure,over],i)=>{
+ const base=`《${name}》\n${txt}\n`;
+ const side=stories[(i+3)%stories.length];
+ q(3,'人物变化',base+'哪一项准确概括了文中主要的前后变化？',[a+' → '+b,b+' → '+a,a+' → '+side[3],side[2]+' → '+b],`用两处表现对照。${structure}，体现从“${a}”到“${b}”的变化。`,'前后对比');
+ q(4,'细节赏析',base+`联系上下文，怎样理解“${detail}”这一细节？`,[why,over,`这一细节只为交代地点，与人物毫无关系`,`它说明人物始终保持着“${a}”的状态`],`结合“${action}”理解变化。${why}。`,'细节作用');
+ q(5,'证据与推断',base+'下列哪项是读者额外添加的情节或判断，缺少文本依据？',[over,why,structure,action],`“${action}”可支持“${why}”。文中没有交代“${over}”。`,'越界判断');
+ q(5,'结构作用',base+'老师要求“结合前后内容，分析结尾的结构作用”。哪一项最切题？',[structure,`文中的“${detail}”非常生动，值得借鉴`,`可以删去结尾，再补充一个人物的经历`,`故事最后的表现是“${b}”，读来令人感动`],`结构题要说明前后怎样联系。${structure}，能指出具体照应或对比。`,'答题指向');
+ });
+ const dataThemes=rows(`
+图书馆|借书量|册|把新书摆到了入口|延长了开放时间
+校广播站|投稿量|篇|增设校园故事栏目|开通线上投稿
+美术社|参展作品数|件|发出了新邀请函|增加了参展年级
+天文社|报名人数|人|添置了望远镜|调整了招新时间
+社区书屋|进馆人次|人次|举办故事会|增加了自习桌
+校刊|发行量|份|采用了彩色封面|新设了发放点
+合唱团|试唱人数|人|更换了宣传海报|增加了试唱场次
+科技节|参赛队数|支|开放组队平台|增加了比赛项目
+回收站|回收旧书数量|本|增加了回收箱|组织了旧书换花活动
+读书节|收到的书评数|篇|开展了演讲活动|延长了收稿时间
+体育馆|入场人次|人次|更新了运动器材|增加了开放日
+志愿队|服务总时长|小时|增设了新岗位|扩大了志愿者招募范围
+展览馆|讲解场次|场|启用了预约系统|招募了新讲解员
+创意市集|摊位数|个|降低了摊位费|扩大了可用场地
+校园剧场|售票总量|张|更换了演出剧目|增加了演出场次
+书法社|练习总时长|小时|举办了比赛|增设了午间练习
+校园农场|收获总量|千克|调整了浇水时间|扩大了种植面积
+校园书店|售书量|册|改变了书架布局|推出了折扣活动
+`);
+ dataThemes.forEach(([org,obj,u,change,other],i)=>{
+ for(let j=0;j<5;j++){
+ const a=70+3*i+4*j,d=[15,-5,-12,18,7][j],b=a+d,e=[-7,-9,5,17,-2][j],c=b+e;
+ const raw=`${org}公布了连续三个月的${obj}（单位为${u}）。\n三月 ${a}　四月 ${b}　五月 ${c}。`;
+ const rise=(d,e)=>d>0?e>0?'逐月增加':'先升后降':e>0?'先降后升':'逐月减少';
+ const dir=rise(d,e);
+ const alternatives=['逐月增加','逐月减少','先升后降','先降后升'];
+ q(3,'图文转换',raw+'\n配图说明怎样概括相邻月份的变化才准确？',[dir,...alternatives.filter(v=>v!==dir)],`四月比三月${d>0?'多':'少'}${Math.abs(d)}${u}，五月比四月${e>0?'多':'少'}${Math.abs(e)}${u}，应写“${dir}”。`,'趋势');
+ const shift=e>0?'增加':'减少',opp=e>0?'减少':'增加';
+ const context=raw+`\n五月初，${org}${change}，也${other}。`;
+ const choice=[
+ [`五月比四月${shift}了${Math.abs(e)}${u}`,`五月比四月${opp}了${Math.abs(e)}${u}`],
+ [`两项调整都在五月初实施`,'两项调整都在四月底前实施'],
+ [`还不能单独确定第一项调整的效果`,`全部变化只可能由第一项调整造成`],
+ [`这三个月${obj}${dir}`,`这三个月${obj}${rise(-d,e)}`]
+ ];
+ const target=(i+j)%4;
+ q(4,'证据与推断',context+'\n编辑要删掉一条材料不能支持的说法，应删哪条？',[choice[target][1],...choice.filter((_,x)=>x!==target).map(p=>p[0])],`核对后应为“${choice[target][0]}”。两件事同时发生，单靠数据不能分清各自影响。`,'相关与因果');
+ const metric=`五月比四月${shift}${Math.abs(e)}${u}`;
+ q(5,'概括与限制',context+'\n写一句摘要，要求呈现五月与四月相比的变化，并说明能否把变化全归功于第二项调整。哪句符合两项要求？',[
+ `${metric}，尚不能认定全由第二项调整引起。`,
+ `${metric}，由此可知第二项调整是唯一原因。`,
+ `五月比四月${opp}${Math.abs(e)}${u}，还不能确定唯一原因。`,
+ `五月初实施了两项新措施，尚难分清各自的影响。`],
+ `先核对比较对象和方向，再限定结论范围。${metric}，但两项措施同时实施，不能只归因于一项。`,'双重要求');
+ }
+ });
+}
+
+// 题元与抽题分开。每个并列情境都要独立判断，不能通过随机生成的干扰项反推答案。
+function sprintSocial(id,put){
+ const rows=s=>s.trim().split('\n').map(r=>r.trim().split('|'));
+ const range=(n,f)=>{for(let i=0;i<n;i++)f(i)};
+ const pick=(v,a,i=0)=>{
+  const out=[v];for(let j=0;j<a.length&&out.length<4;j++){
+   const z=a[(i+j)%a.length];if(!out.includes(z))out.push(z)
+  }return out
+ };
+ const among=(x,i,t)=>pick(x[i][t],x.map(a=>a[t]),(i*5+2)%x.length);
+ const both=(a,b,c,d)=>[a+'；'+c,b+'；'+d,a+'；'+d,b+'；'+c];
+ const four=['甲对、乙对','甲对、乙错','甲错、乙对','甲错、乙错'];
+ const truth=(a,b)=>pick(four[(a?0:2)+(b?0:1)],four);
+ const code='①②③④';
+ // 正确与错误材料均来自同一领域。四项组合中每个事实出现次数相同。
+ function combination(level,topic,stem,units,why,family,seed){
+  const order=[[0,3,1,2],[2,1,3,0],[0,1,2,3],[3,2,0,1],[3,1,0,2],[0,3,2,1]][seed%6];
+  const x=(a,b)=>[code[order.indexOf(a)],code[order.indexOf(b)]].sort().join('');
+  put(level,topic,stem+'\n'+order.map((m,j)=>code[j]+units[m]).join('　'),[x(0,1),x(0,3),x(2,1),x(2,3)],why,family)
+ }
+ if(id===5){
+  const provinces=rows(`北京市|京|北京
+天津市|津|天津
+河北省|冀|石家庄
+山西省|晋|太原
+内蒙古自治区|内蒙古|呼和浩特
+辽宁省|辽|沈阳
+吉林省|吉|长春
+黑龙江省|黑|哈尔滨
+上海市|沪|上海
+江苏省|苏|南京
+浙江省|浙|杭州
+安徽省|皖|合肥
+福建省|闽|福州
+江西省|赣|南昌
+山东省|鲁|济南
+河南省|豫|郑州
+湖北省|鄂|武汉
+湖南省|湘|长沙
+广东省|粤|广州
+广西壮族自治区|桂|南宁
+海南省|琼|海口
+重庆市|渝|重庆
+四川省|川|成都
+贵州省|贵|贵阳
+云南省|云|昆明
+西藏自治区|藏|拉萨
+陕西省|陕|西安
+甘肃省|甘|兰州
+青海省|青|西宁
+宁夏回族自治区|宁|银川
+新疆维吾尔自治区|新|乌鲁木齐
+台湾省|台|台北
+香港特别行政区|港|香港
+澳门特别行政区|澳|澳门`);
+  const note=k=>provinces[k].join('—');
+  const geo='省级行政区',dir='地图与方向',pop='人口密度',clim='气温与降水',scale='比例尺与地形';
+  provinces.forEach(([p,abbr,city],i)=>{
+   put(1,geo,`给${p}的资料夹贴简称标签，哪张可以用？`,among(provinces,i,1),note(i)+'。有的省区有两个简称，按给定选项选择。','简称');
+   if(city!==p.slice(0,2)) put(1,geo,`要到${p}的行政中心参加交流，应买去哪里的车票？`,among(provinces,i,2),note(i)+'。行政中心不一定是境内最大的城市。','行政中心');
+   put(2,geo,`地图图例用“${abbr}”标出一省级行政区。对应的行政中心是？`,among(provinces,i,2),note(i)+'。先还原省区，再对应中心。','图例还原');
+   for(const step of [1,7]){
+    const j=(i+step)%34,[q,b,d]=provinces[j],k=(i+14)%34,l=(i+21)%34;
+    put(3,geo,`按行程顺序填简称：从${city}到${d}。`,both(abbr,provinces[k][1],b,provinces[l][1]),note(i)+'；'+note(j)+'。注意先后顺序。','行程简称');
+    const first=i%3!==1,second=(i+step)%5<2;
+    put(4,geo,`两张名片中，省区与行政中心是否相符？\n甲：${p}—${first?city:provinces[k][2]}\n乙：${q}—${second?d:provinces[l][2]}`,truth(first,second),note(i)+'；'+note(j)+'。','省区纠错');
+   }
+  });
+  const zones=rows(`塔里木盆地|盆地中部连片流动沙丘，城镇多沿盆地边缘分布|塔克拉玛干沙漠|高山融水滋养山麓绿洲
+黄土高原|塬、梁、峁相间，土层疏松，暴雨冲刷强烈|沟壑纵横的黄土地|陡坡退耕与沟道治理并用
+青藏高原|高寒缺氧，高山冰川与湖泊众多|世界屋脊|在热量较好的河谷种青稞
+东北平原|黑土地连片，纬度较高，冬季严寒|我国面积最大的平原|机械化耕作与黑土保护并重
+四川盆地|群山环抱，紫色土分布广，西部有成都平原|都江堰灌区|利用岷江水灌溉农田
+长江三角洲|地处长江入海口附近，河网密布，水乡古镇众多|太湖流域的江南水乡|利用江海联运联系内陆与海外
+华北平原|黄河下游流经，旱作普遍，春季常缺水|黄淮海平原|缓解冬小麦返青期缺水
+云贵高原|石灰岩广布，峰林、溶洞多，地表崎岖|石林与地下河|在当地坝子中集中耕作
+内蒙古高原|地势较平坦，呼伦贝尔等牧区分布其上|辽阔的锡林郭勒草原|按草场承载力安排轮牧
+海南岛|全部位于北回归线以南，北隔琼州海峡|五指山与热带海岛风光|发展热带作物种植与海岛旅游
+三江源地区|长江、黄河和澜沧江发源地所在的高寒区|中华水塔|保护高寒湿地和江河源头
+珠江三角洲|西江、北江、东江下游汇合入海一带|广深等城市所在的三角洲|加强穗港澳之间交通联系`);
+  zones.forEach(([z,a,b,c],i)=>{
+   put(1,'区域特征',`研学笔记：“${a}。”目的地是哪里？`,among(zones,i,0),z+'的典型线索是'+b+'。','研学定位');
+   put(2,'因地制宜',`读到“${b}”，哪项实践与这个地区联系最紧密？`,among(zones,i,3),'定位'+z+'，联系当地条件：'+c+'。','区域实践');
+   [1,3,5].forEach(d=>{
+    const j=(i+d)%zones.length,[w,e,f,g]=zones[j];
+    put(4,'区域特征',`甲地“${a}”，乙地“${e}”。按甲、乙顺序选地区。`,both(z,zones[(i+6)%12][0],w,zones[(i+8)%12][0]),'甲对应'+b+'，乙对应'+f+'。','区域对照');
+    const r=(i+7)%12,t=(i+10)%12;
+    combination(5,'因地制宜',`分别为${z}和${w}找展板。哪两项属于这两地的典型景观或实践？`,[d===3?c:b,d===1?f:g,zones[r][2],zones[t][3]],z+'：'+a+'；'+w+'：'+e+'。','区域综合',i*2+d);
+   })
+  });
+  // 数值为题设模拟资料。错项优先取自单位误读、总量替代、忽略负号等常见错误。
+  // 每四组同类题各用一次 0..3 个小于正解的干扰项。先考虑错算，再补近似值。
+  function numbers(i){
+   let kind=0;
+   return (ans,wrong,unit='')=>{
+    const seed=Math.imul(31*(1+(i>>2))+113*(++kind),0x9e3779b1)>>>0;
+    const low=((seed>>>18)+(i%4)*((seed&256)?3:1))%4;
+    const floor=ans<0?-40:1,ceiling=unit==='%'?99:unit==='℃'?(ans<0?21:49):Infinity;
+    const step=unit==='米'?10:unit==='%'?5:unit==='℃'?1:Math.max(1,Math.round(ans/12));
+    const opts=[ans];
+    for(const [dir,count] of [[-1,low],[1,3-low]]){
+     const near=[1,2,3,4,5].map(d=>ans+dir*d*step);
+     const pool=[...new Set([...wrong,...near])].filter(v=>v>=floor&&v<=ceiling&&dir*(v-ans)>0);
+     for(let j=0;j<count;j++){
+      const idx=j===0&&((seed>>>12)&1)?0:(seed>>>(4*j))%pool.length;
+      opts.push(pool.splice(idx,1)[0]);
+     }
+    }
+    return opts.map(v=>v+unit);
+   }
+  }
+  const loc=['甲','乙','丙','丁'];
+  const table=(items,fields)=>fields+'\n'+items.map((v,i)=>loc[i]+' '+v.join(' / ')).join('　');
+  const rot=(a,i)=>{const j=i%a.length;return a.slice(j).concat(a.slice(0,j))};
+  range(48,i=>{
+   const a=i%8+2,d=40+10*Math.floor(i/8),p=a*d,nums=numbers(i);
+   put(1,pop,`某地有${p}万人，面积${a}万平方千米。人口密度为多少人/平方千米？`,nums(d,[p,a,d*10]),`万人和万平方千米中的“万”抵消，${p}÷${a}＝${d}。`,'密度正算');
+   put(2,pop,`甲县面积${a}千平方千米，人口密度${d}人/平方千米。总人口约多少万人？`,nums(p/10,[p,p*10,d]),`面积换成${a*1000}平方千米，乘${d}后除以10000，得${p/10}万。`,'人口反算');
+   const b=1+Math.floor(i/8),e=10+a,h=a+b,k=d+10*h;
+   put(5,pop,`甲、乙人口密度分别为${d}、${k}人/平方千米，面积分别为${a}、${b}万平方千米。合并后的密度是多少人/平方千米？`,nums(d+10*b,[(d+k)/2,d+k,d+10*a,d,k]),`人口共${a*d+b*k}万人，面积共${h}万平方千米，应求总人口与总面积的比，不能一律平均。`,'合并密度');
+   const arr=rot([[a+1,d+30],[e,d],[2,d+20],[a,d+10]],i);
+   const pt=arr.map(([m,n])=>[m*n,m]),solution=arr.findIndex(x=>x[1]===d+30);
+   put(3,pop,table(pt,'模拟分区　人口（万）/ 面积（万平方千米）')+'\n哪一区人口最稠密？',pick(loc[solution],loc),'各区密度依次为'+arr.map(x=>x[1]).join('、')+'人/平方千米。关注密度而非人口总数。','密度比较');
+   const lo=i%8+1,hi=21+Math.floor(i/8);
+   put(1,clim,`某气象站最暖月均温${hi}℃，最冷月均温－${lo}℃。气温年较差是？`,nums(hi+lo,[hi-lo,hi,lo],'℃'),`气温年较差＝${hi}－（－${lo}）＝${hi+lo}℃。`,'年较差');
+   put(2,clim,`内陆某站气温年较差为${hi+lo}℃，最暖月均温${hi}℃。最冷月均温是多少？`,nums(-lo,[lo,hi+hi+lo,-hi],'℃'),`由最暖月减去年较差，${hi}－${hi+lo}＝－${lo}℃。`,'冷月反推');
+   const temps=rot([[-lo,hi],[-lo-6,hi-2],[4,hi+3],[2,hi+2]],Math.floor(i/3));
+   const dif=temps.map(v=>v[1]-v[0]);
+   put(3,clim,table(temps,'最冷月 / 最暖月均温（℃）')+'\n若只比较气温年较差，哪个站最大？',pick(loc[dif.indexOf(Math.max(...dif))],loc),'逐站相减的结果依次是'+dif.join('、')+'℃。不要只看最暖月。','年较差比较');
+   const cm=a,km=b+1;
+   put(2,scale,`比例尺1∶${km*100000}，公路在图上长${cm}厘米，实际长度是多少？`,nums(km*cm,[km*cm*10,km*cm*100,km+cm],'千米'),`图上1厘米代表${km}千米，乘以${cm}。`,'比例尺');
+   const contour=10*b,base=100*a;
+   put(1,scale,`谷底海拔${base}米，山顶海拔${base+contour*7}米。两处相对高度是？`,nums(7*contour,[2*base+7*contour,base+7*contour,base],'米'),'相对高度是两点海拔之差，不是山顶海拔。','相对高度');
+   put(4,scale,`营地在${base}米等高线上。沿上坡小径依次经过5条更高的等高线，每条只过一次。等高距${contour}米，第5条海拔多少？`,nums(base+contour*5,[base+contour*4,base+contour*6,contour*5],'米'),`含起点共6条线，间隔5个，${base}＋5×${contour}米。`,'等高线间隔');
+   const lat=22+i%8,lon=102+Math.floor(i/8),dx=i%2===0?3:-4,dy=(i%4<2)?5:-2;
+   const pos=(dx>0?'东':'西')+(dy>0?'北':'南');
+   put(2,dir,`甲（${lat}°N，${lon}°E），乙（${lat+dy}°N，${lon+dx}°E）。乙在甲的什么方向？`,pick(pos,['东北','西北','东南','西南']),`乙的东经度更${dx>0?'大':'小'}，北纬度更${dy>0?'大':'小'}，所以偏${pos}。`,'经纬定位');
+   const set=rot([[lat,lon],[lat+2,lon+6],[lat-3,lon+3],[lat+4,lon-4]],i);
+   const i1=set.findIndex(z=>z[1]===lon+6),i2=set.findIndex(z=>z[0]===lat-3);
+   put(3,dir,table(set,'各点纬度（°N）/ 经度（°E）')+'\n哪一点位置最东，哪一点位置最南？请依次选。',both(loc[i1],loc[(i1+1)%4],loc[i2],loc[(i2+1)%4]),'都在东经、北纬范围，先找经度最大，再找纬度最小。','方位审题');
+   const total=(i%8+6)*100,frac=[30,40,50,60,70,80][Math.floor(i/8)],rain=total*frac/100;
+   put(4,clim,`本站全年降水${total}毫米。6—8月合计${rain}毫米，其余月份占全年百分之几？`,nums(100-frac,[frac,frac+10,frac-20,90,80,70],'%'),`题问“其余月份”。（${total}－${rain}）÷${total}＝${100-frac}%。`,'降水比例');
+   const pct=rot([48+b,58+a,70+b,80+a],a+b);
+   const t=[a+2,b+4,14-a,12-b].map((v,k)=>[v*pct[k],100*v]);
+   const idx=pct.indexOf(Math.max(...pct));
+   put(5,clim,table(t,'四站夏季降水量 / 全年降水量（毫米）')+'\n夏季降水占全年比重最高的是？',pick(loc[idx],loc),'比较夏季量与全年量之比。各站占比依次为'+pct.join('%、')+'%。','降水集中度');
+   const pl=rot([[d,5],[d+4,4+a%2],[d+8,6],[d-5,5+a]],Math.floor(i/2));
+   const dist=pl.map(([l,k])=>l*k);
+   const cuts=dist.indexOf(Math.min(...dist));
+   put(5,scale,table(pl.map(([l,k])=>[l/10,k]),'图上路长（厘米）/ 每厘米代表的千米数')+'\n各图按表中比例尺换算，哪条路实际最短？',pick(loc[cuts],loc),'各路实际长度依次为'+dist.map(v=>v/10).join('、')+'千米。要逐图换算。','跨图比较');
+  });
+  const evidence=rows(`黑河—腾冲一线的东南侧人口相对密集|人口疏密有明显地域差异|西北侧完全没有城市|人口分布
+东北平原可见大片机械化耕作区|平坦开阔的耕地便于大型农机作业|机械化农业只受地形影响|因地制宜
+广州与哈尔滨海拔都不高，冬季后者明显更冷|纬度差异是分析冬季气温差的重要因素|两城冬季温差主要由地势阶梯决定|气温与降水
+珠三角多条城际线路开通，通勤范围扩大|区域交通改善能加强城市间联系|城市间的经济差异已经消失|交通与区位
+山谷沿线等高线向高处凸出，河床由北向南降低|该段河水通常向南流|该河必定由南向北流|比例尺与地形
+某地沿等高线修运货小道，另一条路直上陡坡|沿等高线走可减小爬升|沿等高线走一定更短|比例尺与地形
+西北盆地绿洲集中在山麓水源附近|当地农业布局受水源制约|绿洲农业主要靠海洋水汽直接补给|因地制宜
+青藏高原同纬度处比东部平原气温低|海拔差异可造成气温差异|海拔越高气温一定越高|气温与降水
+黑河与腾冲连线两侧的面积占比和人口占比差别很大|比较人口疏密要同时考虑人口和面积|面积大的区域人口密度必然更高|人口分布
+某省新增人口集中在交通便捷的河谷|交通和地形可能影响人口分布|该省人口空间分布一定均匀|人口分布
+某岛港区附近出现大型仓库和集装箱货场|港口有利于发展海运物流|该岛没有发展对外贸易的条件|交通与区位
+某钢铁厂通过海港进口铁矿石，附近有汽车工业基地|原料运输和消费市场都是区位条件|钢铁厂周围必然有大型铁矿|交通与区位
+某果园邻近高速公路，冷链货车当天直达城市|运输条件有助于扩大鲜果销售范围|果园的光热条件取决于高速公路|交通与区位
+长江上游部分河段落差大、水量丰富|有开发水能的自然条件|所有河段都适宜大型船舶直航|河流与资源
+黄土高原部分地区植被恢复后入河泥沙减少|植被恢复有助于保持水土|黄河水中从此没有泥沙|河流与资源
+某河流以高山冰雪融水补给为主，盛夏流量偏大|流量变化可能与气温有关|流量与融冰条件毫无关系|河流与资源
+一条河流最终在内陆湖区消失，未流入海洋|按归宿可归为内流河|只要夏季水多就属于外流河|河流与资源
+我国东部一些地区夏季降水多，冬季较少|水资源有季节分配不均的情况|各季降水量相等|河流与资源
+新疆某地深居内陆，海洋湿润气流不易到达|海陆位置影响当地降水|当地临海且全年湿润|气温与降水
+华北平原春季部分农田灌溉需求大|可因地制宜发展节水灌溉|春季缺水说明全年从不下雨|因地制宜`);
+  evidence.forEach(([u,r,w,t],i)=>{
+   for(const step of [1,3,6,9]){
+    const j=(i+step)%evidence.length,[v,p,q]=evidence[j];
+    const a=(i+step)%4<2,b=(i*3+step)%5>1;
+    put(step===1?2:step===3?3:4,t,`两条地理解释是否合理？\n甲：${u}，说明${a?r:w}。\n乙：${v}，说明${b?p:q}。`,truth(a,b),'甲应理解为'+r+'。乙应理解为'+p+'。','地理因果');
+    if(step>1)combination(5,t,`甲地资料：${u}。乙地资料：${v}。选出与资料相符的两条判断。`,['甲：'+r,'乙：'+p,'甲：'+w,'乙：'+q],'两则材料各有适用范围。甲支持“'+r+'”，乙支持“'+p+'”。','图文推断',i+step);
+   }
+  });
+  range(32,i=>{
+   const dx=i%8+2,dy=Math.floor(i/8)+2,weight=2+i%3;
+   const jobs=rot([[dx,dy+2*weight+(i%2?-1:1)],[dx+2,dy],[dx+3,dy+4],[dx+5,dy+1]],Math.floor(i/2));
+   const sums=jobs.map(([x,y])=>weight*x+y);
+   const m=sums.indexOf(Math.min(...sums));
+   put(5,'交通与区位',table(jobs,'备选厂址至原料地 / 市场的公路里程（千米）')+'\n运入'+weight+'吨原料制成1吨产品。若每吨每千米运费相同，忽略其他费用，哪处总运费最低？',pick(loc[m],loc),'运距乘运量，四处成本系数为'+sums.join('、')+'。原料运距要乘'+weight+'。','工业选址');
+   const steps=rot([[dx+5,dy*3],[dx+4,dy*(i%2?1:2)],[dx+2,dy],[dx,dy]],Math.floor(i/2));
+   const ratios=steps.map(([x,y])=>y/x);
+   put(4,scale,table(steps,'快递进村路段　图上水平距离（厘米）/ 爬升的等高距个数')+'\n同一幅等高线图，均匀上坡。哪段坡最缓？',pick(loc[ratios.indexOf(Math.min(...ratios))],loc),'同图比例尺、等高距相同，比较爬升格数与水平距离之比，越小越缓。','地形选路');
+  });
+  return
+ }
+ if(id===6){
+  // 年份指题中命名的节点，不把一场战争、一项运动都缩在该年。
+  const events=rows(`1839|虎门销烟|林则徐在广东海滩组织集中销毁收缴的鸦片|显示中国人民禁烟的决心|民族危机
+1840|鸦片战争爆发|英军大举侵入中国沿海，清朝被迫应战|英国以武力打开中国市场的战争开始|民族危机
+1842|《南京条约》签订|清政府被迫开放广州等五处通商口岸并割香港岛给英国|中国关税自主权遭到破坏|民族危机
+1851|金田起义|洪秀全在广西桂平发动起义，建号太平天国|太平天国运动兴起|太平天国
+1853|太平天国定都天京|太平军占领南京并改其名，建立都城|形成与清廷对峙的政权|太平天国
+1856|第二次鸦片战争爆发|英军借亚罗号事件炮轰广州|列强为进一步打开中国市场再度动武|民族危机
+1858|《瑷珲条约》签订|俄国强迫清政府割让黑龙江以北、外兴安岭以南大片领土|中国东北大片领土被沙俄侵占|民族危机
+1860|英法联军火烧圆明园|英法侵略者洗劫并焚毁北京西郊的皇家园林|珍贵文化遗产遭到破坏|民族危机
+1864|天京陷落|湘军攻入太平天国都城|这场大规模农民战争走向失败|太平天国
+1865|江南机器制造总局创办|曾国藩、李鸿章在上海兴办近代军事工业，生产枪炮等|体现洋务派以自强为目标兴办军工|近代探索
+1872|轮船招商局创办|李鸿章在上海筹办近代民用轮船航运企业|体现洋务派求富的尝试|近代探索
+1884|新疆建省|清政府在左宗棠收复的西北边疆地区设立行省|加强对西北边疆的治理|近代探索
+1885|台湾建省|清政府将台湾从福建划出设省，任命刘铭传为首任巡抚|加强对东南海疆的治理|近代探索
+1894|黄海海战|邓世昌率致远舰在甲午战争中奋勇作战|体现北洋海军将士抗敌精神|民族危机
+1895|《马关条约》签订|清政府被迫割台湾全岛及所有附属各岛屿等给日本，允许日本在通商口岸开设工厂|外国资本在华设厂获得条约特权|民族危机
+1898|百日维新开始|光绪帝颁布明定国是诏，推动政治、经济、教育等改革|维新派变法主张进入施行阶段|近代探索
+1900|八国联军侵华战争爆发|西摩尔率多国联军从天津向北京进犯，遭到义和团等抵抗|列强发动镇压义和团的侵华战争|民族危机
+1901|《辛丑条约》签订|清政府向十一国赔款白银四亿五千万两，划定北京东交民巷为使馆界|中国完全陷入半殖民地半封建社会的深渊|民族危机
+1905|中国同盟会成立|孙中山等在日本东京把多个革命团体联合起来，确立共同纲领|资产阶级革命派有了全国性统一组织|民主革命
+1911|武昌起义|湖北新军革命党人占领楚望台军械库，多省随后宣布独立|辛亥革命在多地迅速发展|民主革命
+1912|中华民国临时政府成立|孙中山在南京宣誓就任临时大总统|南京临时政府开始运作|民主革命
+1915|《青年杂志》创刊|陈独秀在上海创办后来改名为《新青年》的刊物|新文化运动兴起|思想与组织
+1919|五四运动爆发|巴黎和会上中国外交失败，北京学生走上街头，提出外争主权等要求|成为中国新民主主义革命的开端|思想与组织
+1921|中共一大召开|代表们先在上海开会，后转至嘉兴南湖的游船上|中国共产党诞生|思想与组织
+1922|中共二大召开|大会明确提出反对帝国主义、反对封建主义的民主革命纲领|明确了当时民主革命的主要任务|思想与组织
+1924|国民党一大召开|孙中山在广州主持大会，重新解释三民主义|第一次国共合作正式建立|国共合作与革命道路
+1926|北伐战争正式开始|国民革命军从广东出发，目标指向吴佩孚等北洋军阀|国共合作推动大规模反军阀军事行动|国共合作与革命道路
+1927|南昌起义|周恩来、贺龙、叶挺、朱德等在江西省会领导武装起义|打响武装反抗国民党反动派的第一枪|国共合作与革命道路
+1928|井冈山会师|朱德、陈毅率领的队伍与毛泽东率领的队伍在湘赣边界会合|壮大了井冈山的革命武装力量|国共合作与革命道路
+1929|古田会议|红四军党的第九次代表大会在福建举行，强调思想建党、政治建军|明确党对军队领导的建军原则|国共合作与革命道路
+1931|九一八事变|日军制造柳条湖事件并炮轰东北军北大营|中国人民抗日战争从此开始|抗日战争
+1934|中央红军开始长征|第五次反围剿失利后，中央红军从赣南等地出发|中央红军开始大规模战略转移|国共合作与革命道路
+1935|遵义会议|中央在贵州召开政治局扩大会议，着力纠正军事和组织上的错误|成为中国共产党历史上生死攸关的转折点|国共合作与革命道路
+1936|西安事变和平解决|张学良、杨虎城为逼蒋抗日采取行动，中共代表参与谈判避免新的内战|抗日民族统一战线初步形成|抗日战争
+1937|七七事变|日军在北平西南以士兵失踪为借口挑衅，中国守军奋起抵抗|中国全民族抗战由此开始|抗日战争
+1938|台儿庄战役胜利|李宗仁指挥中国军队在山东南部迎击日军，取得重大胜利|正面战场取得抗战以来当时最大的一场胜仗|抗日战争
+1940|百团大战开始|彭德怀指挥八路军在华北大规模破袭日军交通线和据点|打击日军在华北的交通与据点体系|抗日战争
+1945|抗日战争胜利|日本正式签署投降书，中国人民取得民族解放斗争的伟大胜利|近代以来中国反抗外来侵略第一次取得完全胜利|抗日战争
+1946|全面内战爆发|国民党军队向中原解放区发动大规模进攻|国民党撕毁和平协定发动全面内战|解放战争
+1947|刘邓大军挺进大别山|晋冀鲁豫野战军主力千里跃进，深入国民党统治区|揭开人民解放军战略进攻的序幕|解放战争
+1948|辽沈战役开始|东北野战军首先攻取锦州，继而解放长春、沈阳|战役胜利使东北全境获得解放|解放战争
+1949|开国大典|天安门广场上升起五星红旗，毛泽东宣告中央人民政府成立|中华人民共和国成立|新中国与建设
+1950|《中华人民共和国土地改革法》颁布|规定废除地主阶级封建剥削的土地所有制，实行农民的土地所有制|为新中国成立初期土地改革提供法律依据|新中国与建设
+1953|第一个五年计划开始实施|国家有计划地集中主要力量发展重工业，重点工程包括长春第一汽车制造厂|我国大规模有计划的工业化建设起步|新中国与建设
+1954|第一届全国人民代表大会第一次会议召开|会议通过了新中国第一部宪法|人民代表大会制度正式确立|新中国与建设
+1955|万隆会议|在印度尼西亚举行的亚非会议上，周恩来提出求同存异方针|推动亚非国家间的团结合作|外交与开放
+1956|三大改造基本完成|农业、手工业和资本主义工商业的社会主义改造取得决定性胜利|社会主义基本制度在我国建立起来|新中国与建设
+1957|武汉长江大桥建成通车|新中国首座横跨长江的公铁两用大桥沟通南北|京汉铁路与粤汉铁路直接连接|新中国与建设
+1964|我国第一颗原子弹爆炸成功|西部戈壁上空升起蘑菇云，中国首次成功进行核爆炸试验|我国打破超级大国核垄断取得重大进展|新中国与建设
+1970|东方红一号发射成功|我国自主研制的第一颗人造地球卫星进入轨道|我国迈入独立发射人造地球卫星的国家行列|新中国与建设
+1971|中国恢复在联合国的合法席位|第26届联大通过第2758号决议|中华人民共和国在联合国的一切合法权利得到恢复|外交与开放
+1972|中美《联合公报》发表|尼克松访华，两国在上海发表公报|中美两国关系开始走向正常化|外交与开放
+1978|中共十一届三中全会召开|会议决定把党和国家工作中心转移到经济建设上来，实行改革开放|开启改革开放和社会主义现代化建设新时期|外交与开放
+1979|中美正式建交|中华人民共和国与美国正式建立大使级外交关系|中美两国实现外交关系正常化|外交与开放
+1980|四个经济特区设立|国家在深圳、珠海、汕头和厦门设立对外开放的特殊区域|为扩大对外开放提供试验窗口|外交与开放
+1984|十四个沿海港口城市开放|大连、天津、广州等一批沿海港口城市进一步对外开放|对外开放从最初四个经济特区进一步向沿海城市扩展|外交与开放
+1990|上海浦东开发开放启动|黄浦江以东地区成为扩大对外开放的重要窗口|带动长江流域对外开放|外交与开放
+1997|香港回归祖国|中国恢复对香港行使主权，香港特别行政区成立|一国两制在香港成功实践|统一与发展
+1999|澳门回归祖国|中国恢复对澳门行使主权，澳门特别行政区成立|中葡两国解决了历史遗留的澳门问题|统一与发展
+2001|中国加入世界贸易组织|在多哈举行的部长级会议通过了中国入世的决定，中国随后成为正式成员|我国的对外开放进入新阶段|外交与开放
+2003|神舟五号载人航天飞行成功|杨利伟乘飞船进入太空并安全返回|我国首次实现载人航天飞行|统一与发展`).map(([y,n,a,r,t])=>[+y,n,a,r,t]);
+  const len=events.length;
+  const dates=a=>a.map(x=>x[0]+'年'+x[1]).join('，');
+  const rep=x=>x[0]+'年，'+x[1]+'。'+x[3]+'。';
+  const shown=(a,k=1)=>a.map(x=>x[k]);
+  const topic='时序定位';
+  // 6 种材料呈现顺序 × 每种正解其余 5 项任选 3 项的 10 种组合。
+  // 每 60 题覆盖所有 15 组备选项，且同一组选项的 4 个答案都能成立。
+  const orders=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];
+  const triples=[[0,1,2],[0,1,3],[0,1,4],[0,2,3],[0,2,4],[0,3,4],[1,2,3],[1,2,4],[1,3,4],[2,3,4]];
+  function orderCard(arr,serial,field,offset){
+   const row=(serial*5+offset)%6;
+   const items=orders[row].map(k=>arr[k][field]);
+   const key=arr.map(a=>code[items.indexOf(a[field])]).join(' → ');
+   const errors=orders.map(order=>order.map(k=>code[k]).join(' → ')).filter(z=>z!==key);
+   const pick3=triples[(Math.floor(serial/6)*7+3*row+offset)%10];
+   return [items.map((s,j)=>code[j]+s).join(field===1?'　':'\n'),[key,...pick3.map(k=>errors[k])]];
+  }
+  events.forEach((x,i)=>{
+   const [y,n,a,r,t]=x;
+   const near=events.slice(Math.max(0,Math.min(len-8,i-3)),Math.max(0,Math.min(len-8,i-3))+8);
+   const distract=f=>pick(x[f],shown(near,f),i%5);
+   put(1,t,`“${a}。”与哪一事件直接对应？`,distract(1),rep(x),'史实辨认');
+   put(1,topic,`年表中的“${n}”应填在哪一年？`,distract(0).map(k=>k+'年'),y+'年。'+a+'。','纪年');
+   put(2,t,`给“${n}”配说明。哪一条最贴切？`,distract(2),rep(x),'图说匹配');
+   put(2,'史实与解释',`“${a}。”最适合据此讲解的变化或作用是？`,pick(r,[...events.slice(i+6),...events].map(z=>z[3]),i*3%len),rep(x),'史实作用');
+   put(2,'史实与解释',`要说明“${r}”，优先引用哪一节点的材料？`,distract(1),a+'。对应'+n+'。','解释取证');
+   const era=y<=1900?'19世纪':y<=2000?'20世纪':'21世纪';
+   const half=y%100===0||y%100>50?'下半叶':'上半叶';
+   const box=era+half;
+   put(3,topic,`“${n}”按年份应归入哪个时段？`,pick(box,['19世纪上半叶','19世纪下半叶','20世纪上半叶','20世纪下半叶','21世纪上半叶'],i%2),y+'年属于'+box+'。世纪第一年尾数为01，最后一年为整百年。','世纪定位');
+   if(y>=1912&&y<=1948){
+    const num=y-1911;
+    put(2,'纪年换算',`展签写着“民国${num===1?'元':num}年”。这一年发生了哪件事？`,distract(1),`民国元年为1912年，1911＋${num}＝${y}。${n}。`,'民国纪年');
+    put(3,'纪年换算',`“${a}。”若在当时报刊以民国纪年标注，该用哪一年？`,distract(0).map((k,j)=>k<=1911?'民国'+(num+25+j)+'年':k===1912?'民国元年':'民国'+(k-1911)+'年'),`对应${n}，${y}－1911＝${num}。`,'公元纪年');
+   }
+   if(i<1||i>=len-1)return;
+   const left=events[i-1],right=events[i+1];
+   const pool=[left,...events.slice(i+2,i+6),...events.slice(0,i-1).reverse()];
+   put(3,topic,`“${left[1]}”之后、“${right[1]}”之前，哪件事发生在此区间？`,pick(n,shown(pool.slice(1))),dates([left,x,right])+'。两端不计入。','时段双界');
+   for(const d of [1,2,4]){
+    const a1=events[Math.max(0,i-d)],a2=events[Math.min(len-1,i+d)];
+    const arr=[a1,x,a2];
+    const serial=({1:0,2:1,4:2})[d]*(len-2)+i-1;
+    const [names,no]=orderCard(arr,serial,1,1),[clues,co]=orderCard(arr,serial,2,4);
+    put(d===1?3:4,'时序比较','把三件事从早到晚排列。\n'+names,no,dates(arr)+'。','三事排序');
+    put(5,'材料时序','按材料所指事件从早到晚排序。\n'+clues,co,dates(arr)+'。','材料排序');
+   }
+  });
+  // 展签校订、史料适用时段。每张错签的时间确实来自另一事件。
+  events.forEach((e,i)=>{
+   const j=(i+7)%len,k=(i+11)%len,l=(i+14)%len;
+   const group=[e,events[j],events[k],events[l]];
+   const tag=(m,d)=>group[m][1]+'（'+group[d][0]+'年）';
+   const wrongDate=events[(i+1+i%5)%len][0];
+   const tags=[e[1]+'（'+wrongDate+'年）',tag(1,1),tag(2,2),tag(3,3)];
+   const order=[[1,2,0,3],[0,2,3,1],[1,3,2,0],[2,0,1,3]][i%4];
+   put(3,'史实核对','年表校对。哪张标签的年份标错了？\n'+order.map((m,d)=>code[d]+tags[m]).join('　'),pick(code[order.indexOf(0)],[...code]),dates(group)+'。错签中的事件发生在'+e[0]+'年。','刊误');
+   const other=events[(i+3)%len],match1=i%4<2,match2=i%2===1;
+   put(4,'史实核对',`两组事件与说明是否相符？\n甲：${e[1]}——${(match1?e:events[k])[2]}。\n乙：${other[1]}——${(match2?other:events[l])[2]}。`,truth(match1,match2),'甲的史实是“'+e[2]+'”；乙的史实是“'+other[2]+'”。','展签审核');
+   if(i>=4&&i<len-4){
+    const earlier=events[i-2],later=events[i+2];
+    const x=i%2?earlier:later,w=i%2?later:earlier;
+    put(4,'史料辨析',`原始日记写于${e[0]}年末，作者只记当时已经发生的事。哪项回忆一定属于后人误加？`,shown([later,earlier,events[i-4],events[i-1]]),'日记最晚写到'+e[0]+'年。'+later[1]+'在'+later[0]+'年，此时尚未发生。','日记辨伪');
+    put(5,'史料辨析',`某校刊仅回顾${earlier[1]}当年至${later[1]}当年的史事（含两端）。哪条材料应选入？`,shown([e,events[i-3],events[i+3],events[i+4]],2),`范围为${earlier[0]}—${later[0]}年。${rep(e)}`,'双界选材');
+    combination(5,'史料辨析',`“${e[1]}”纪念展设“此前与此后”栏目。哪两项标注正确？`,['此前：'+events[i-1][2],'此后：'+events[i+1][2],(i%2?'此后':'此前')+'：'+x[2],(i%2?'此前':'此后')+'：'+w[2]],dates([earlier,events[i-1],e,events[i+1],later])+'。','时间校勘',i)
+   }
+  });
+  const ties=rows(`不平等条约的签订|1842,1858,1895,1901|分别涉及通商与割地、沙俄侵地、日本设厂、巨额赔款等|1856,1894,1900,1860
+洋务派近代企业与边疆管理|1865,1872,1884,1885|自强、求富的实业探索和新疆、台湾设省|1851,1864,1898,1911
+辛亥革命前后的民主革命进程|1905,1911,1912|从组织成立到武装起义，再到临时政府成立|1898,1915,1919
+中国共产党早期组织与革命探索|1921,1922,1927,1929|从建党、确定纲领到领导武装起义和军队建设|1905,1911,1912,1915
+中国人民抗击日本侵略的战事|1931,1937,1938,1940|从局部抗战到全民族抗战，涵盖正面战场与敌后战场|1926,1928,1934,1948
+人民解放战争中的重要军事行动|1946,1947,1948|全面内战、战略进攻与战略决战|1938,1940,1926
+新中国成立初期的经济制度与经济建设|1950,1953,1956,1957|土地改革、工业化建设、三大改造和交通建设|1954,1955,1948,1971
+新中国对外关系的突破|1955,1971,1972,1979|亚非合作、联合国合法席位及中美关系正常化|1953,1956,1964,1970
+改革开放后的对外开放进程|1980,1984,1990,2001|经济特区、开放沿海港口城市、开发开放浦东与入世|1955,1971,1972,1970
+新中国科技成就|1964,1970,2003|核试验、人造地球卫星和载人航天|1954,1955,1971`);
+  ties.forEach(([title,inside,why,out],m)=>{
+   const byYear=u=>u.split(',').map(v=>events.find(z=>z[0]===+v));
+   const a=byYear(inside),b=byYear(out);
+   a.forEach((v,i)=>{
+    const u=a[(i+1)%a.length],w=b[i],k=b[(i+1)%b.length];
+    put(2,'史事归类',`“${v[1]}”归在“${title}”单元。还可以收入哪一事件？`,[u[1],...shown(b.slice(0,3))],why+'。','同主题史事');
+    put(3,'史事归类',`主题为“${title}”。第一张卡记有“${v[2]}”，第二张应选哪条？`,[u[2],...shown(b.slice(-3),2)],dates([v,u])+'。'+why+'。','主题配对');
+    combination(4,'史事归类',`选出两条都能直接用于“${title}”的史料线索。`,[v[2],u[2],w[2],k[2]],dates([v,u])+'。'+why+'。','专题选材',i+m);
+   })
+  });
+  // 仿照史料选择题的证据层次。以下为课堂改写或模拟材料，不冒充档案原文。
+  const records=rows(`1842年条约规定，中国须同英国商定进出口税率|清政府不能完全自主制定有关关税|中国从此不再征收任何关税|限制定税权不等于取消征税
+19世纪60年代，江南机器制造总局引入外国机器生产军工产品|洋务派尝试用近代技术增强军备|中国的军事技术已全面领先世界|引进技术只说明采取了新手段，不能据此作国际排名
+19世纪70年代，洋务派创办面向商货运输的轮船企业|近代企业经营扩展到民用运输|旧式运输已全部退出中国市场|新企业出现并不代表旧方式立即消失
+1895年条约允许日本在中国通商口岸开设工厂|列强取得在华投资设厂的特权|清政府将所有工厂转让给日本|取得设厂特权不等于获得原有工厂所有权
+戊戌年间的诏令要求兴办新式学堂、改革教育|变法措施涉及人才培养|各地已经普及了新式学校教育|政令能证明有政策，实施范围还要另查
+1901年签订的条约要求清政府赔付巨额白银|赔款条款加重清政府财政负担|各省实际承担的赔款数额完全相同|总额不能说明各地怎样分摊
+武昌起义后，多省先后宣布独立|武昌起义得到多地响应|中国社会的一切矛盾随即消失|政治响应不能证明全国性问题已经解决
+1919年广州的集会和学生行动都表达维护主权的要求|五四运动的影响扩展到广州|五四运动最先在广州爆发|本地响应材料不能作为全国起点的证明
+1921年毛泽东调查铁路工人的生活，撰文讨论工人组织|早期共产党人关注工人的处境|当年全国工人的工资已经普遍提高|调查和撰文不能直接说明工资变化
+1929年古田会议强调加强红军的思想政治工作|人民军队建设重视政治方向|红军从此只需政治教育，无须军事训练|突出一个方面不能据此排除其他任务
+红军某将领回忆，遵义会议后部队作战变得灵活，主动性增强|亲历者肯定会议后出现的军事变化|这段回忆已经精确列出每次作战的损失|亲历者评价与数量统计不能相互代替
+抗战时期，敌后军民破坏侵略者交通线，日军被迫增兵守备|敌后斗争牵制了日军兵力|全国抗战只靠这一种方式就取得胜利|局部行动的作用不能代替全国抗战的全部条件
+开国大典现场照片中，不少群众挥舞旗帜、热烈欢呼|现场群众表达喜悦之情|仅由照片就能得出全国每户的收入水平|图片能记录现场，看不出全国收入统计
+土地改革前后某村账册显示，当地多户无地农民获得了田地|该村农民占有土地的状况发生变化|全国各村分得的土地面积完全一致|地方个案不能直接推出全国分配细节
+1950年至1952年，国家水利建设经费逐年增加|新中国成立初期重视水利投入|所有水灾和旱灾从此绝迹|投入增加不等于灾害消失
+一五计划时期，大批技术人员前往东北支援汽车、钢铁等项目|人才调配服务于工业建设|全国所有工业均集中在东北|重点地区不等于唯一地区
+1955年周恩来在亚非会议上强调寻求共同点、保留分歧|中国代表团重视团结和协商|所有与会国家的制度已完全相同|求同存异承认差异仍存在
+1956年农业、手工业和资本主义工商业的社会主义改造基本完成|我国生产资料所有制发生深刻变化|我国各地生产技术同年达到相同水平|制度变化与生产技术水平是不同问题
+1957年武汉长江大桥通车，京汉和粤汉铁路得以直接连接|跨江交通条件得到改善|全国各地从此都已通铁路|一座桥的作用不能扩大到全部地区
+1972年尼克松访华，中美在上海发表联合公报|两国关系开始走向正常化|两国已在当年正式建交|正式建交是在1979年
+1980年，深圳、珠海、汕头、厦门设立经济特区|我国在部分地区开展对外开放探索|同年全国各市都已实行经济特区政策|四个地点的政策不能直接扩大成全国政策`);
+  records.forEach(([a,r,w,h],i)=>{
+   const alt=records[(i+9)%records.length];
+   put(3,'证据边界','资料摘意：'+a+'。哪条结论能由此直接支持？',[r,w,alt[1],records[(i+13)%records.length][1]],h+'。','史料推论');
+   put(4,'证据边界','课堂辨析：'+a+'。有人据此断言“'+w+'”。哪条理由最能指出问题？',[h,alt[3],records[(i+6)%records.length][3],records[(i+11)%records.length][3]],'可以得出“'+r+'”。'+h+'。','史料质疑');
+   for(const d of [2,5,8,10]){
+    const [b,s,q,g]=records[(i+d)%records.length],m=(i*3+d)%5<2,n=(i+d)%4<2;
+    if(d<6)put(5,'证据边界','判断两条材料能否支持各自的断语。\n甲：'+a+'。断语：'+(m?r:w)+'。\n乙：'+b+'。断语：'+(n?s:q)+'。',truth(m,n),'甲：'+h+'。乙：'+g+'。','双材料推论');
+    else combination(5,'证据边界','哪两条解读有直接依据？\n甲：'+a+'。\n乙：'+b+'。',['甲：'+r,'乙：'+s,'甲：'+w,'乙：'+q],h+'。'+g+'。','双材料取证',i+d);
+   }
+  });
+  return
+ }
+ if(id===7){
+  const cases=rows(`同一人既是家里的女儿，又是合唱队的队长|人的身份取决于具体的社会关系|一个人在不同群体中只能有一种身份|家庭关系与社团关系对应不同角色|个人与社会
+原先不会分拣图书的学生，在社区跟管理员学会了登记分类|在实践中习得技能也是社会化的表现|社会化只在正式课堂中完成|向他人学习并适应社会生活的过程不限于上课|个人与社会
+一件校服从棉花种植到缝制出厂经过许多人的劳动|个人生活离不开社会分工与合作|能自己付钱就不再需要他人劳动|货币支付没有消除社会分工|个人与社会
+两名同学交换学习方法并各自解决了难题|合理分享可以让双方共同受益|帮助别人必定妨碍自己的成长|互助中双方都有收获|个人与社会
+小组搭建模型，三名同学各做一部分再一起调试|合作既有分工也需要协调|各自完成分工就无需互相沟通|共同调试要求不同环节配合|个人与社会
+图书馆征集志愿者，学生只在承诺的周末到岗|志愿服务也需按约定认真履责|不领报酬就可以不遵守约定|自愿报名后仍承担相应责任|责任与奉献
+同学答应为班级画海报，受伤后及时说明并联系同伴接手|遇到客观困难要及时沟通并设法补救|承诺一旦无法兑现就只能等大家事后发现|说明困难和主动补救有助于减少影响|责任与奉献
+同学劝阻嘲讽行为，并陪受影响者向老师求助|维护正义也要讲方法、善于求助|只有单独与对方正面对抗才算有勇气|借助可信任的成年人也能维护正义|公平正义
+校园比赛事先公示评分标准，所有作品匿名评审|透明规则有助于减少人情干扰|采用同一标准就应当给每人相同分数|公平评价不等于结果平均|公平正义
+学校设置无障碍坡道，让行动不便者也能进入阅览室|考虑实际差异有助于平等参与|平等要求所有人都必须使用同样的楼梯|合理便利可以消除参与障碍|公平正义
+救助名额有限，班级依照事先公布的困难程度和核实结果推荐|按实际需要和公正程序分配有助于公平|谁与评审关系更近就应优先获得名额|公正程序不应被私人关系取代|公平正义
+参加义卖时不在公开展板上写受助者的真实姓名和家庭情况|帮助他人还要尊重受助者隐私|只要是公益活动就可以公开全部受助信息|公益目的不自动带来公开他人信息的许可|责任与奉献
+社区问卷开放线上通道，居民在家就能反馈楼道照明问题|网络拓宽了参与公共事务的渠道|线上反映问题等于居民直接代替部门管理|反映意见与实际履行公共管理职能有区别|网络生活
+同一条停课消息被转发数千次，但发帖者说不清出处|判断真伪需要找到可靠的原始来源|转发次数足以证明消息属实|传播热度不能代替事实证据|网络生活
+旧暴雨视频被裁去时间，配上“今天本市”的标题再发|核实信息要检查时间和地点|只要视频内容真实就能证实新标题|真实旧画面也可能被放到错误语境|网络生活
+朋友圈发现商家服务问题，发帖时保留事实并遮住无关人员联系方式|表达批评时也要保护无关者信息|批评有事实依据就能公布旁人电话|批评对象和无关人员要分清|网络生活
+学校论坛设置举报入口、复核和申诉程序|维护网络秩序需要适当规则与程序|设置发帖规则必定取消表达自由|规则可以保护合法表达并限制侵害行为|网络生活
+同学利用在线课程解决难题，却因反复刷推荐视频耽误作业|网络的作用与使用方式有关|一次分心就证明所有网络学习都无益|学习资源和过度使用的影响可以同时存在|网络生活
+市民线上预约后按时入馆，馆外排队时间缩短|恰当的规则有助于维护有序生活|没有人排长队就说明预约规则失去意义|秩序改善本身可能是执行规则的结果|规则与秩序
+因读者增多，图书馆经征求意见调整旧的借书上限|规则要根据实际变化按程序改进|制定过的规则无论环境怎样都不能改动|保留规则的价值不排斥合理修订|规则与秩序
+考场暂时无人巡视，学生依然独立作答|无人监督时遵守约定体现自律|只有外部监督才能使规则生效|自觉约束也能促成守规行为|规则与秩序
+同学觉得球场预约时段不合理，先按现行规则参加，再向学校提建议|遵守现行合理程序与提出改进意见可以并行|只要提出修改办法旧规则就自动失效|提出意见与完成修改是两件事|规则与秩序
+在候车室接到电话，乘客降低音量并移到通话区|享受个人便利也要顾及公共秩序|只要拥有自己的手机就能在任何场所外放|使用个人物品也要考虑对他人的影响|规则与秩序
+工作人员礼貌说明插队会影响他人，并引导来人到队尾|劝导时要尊重对方并说清理由|维护秩序只能靠公开羞辱违规者|合理引导比人身攻击更符合文明要求|规则与秩序
+店员发现顾客多付款，核对后主动退回差额|诚信要求实事求是并守信经营|只要顾客没发现就可以把多收的钱当收入|对方不知情不能改变实际交易金额|诚信与尊重
+社团调查数据不支持原来的猜想，小组保留真实结果并修正结论|实事求是比迎合预期更重要|为了验证猜想可以只留下有利数据|有意剔除不利证据会歪曲结论|诚信与尊重
+朋友问及另一位同学不想公开的家庭情况，知情者坦言不便转述|诚信与尊重他人隐私可以兼顾|讲诚信就应满足他人打听隐私的要求|如实说明不能透露并非编造事实|诚信与尊重
+辩论时先复述对方要点，再指出材料中存在的问题|尊重不同意见不妨碍有理有据地反驳|尊重对方就必须完全接受其结论|尊重人格与赞同观点是两个问题|诚信与尊重
+参赛作品借用了同伴的设计，经同意后标明了同伴贡献|诚实说明贡献来源是尊重劳动成果的表现|同一小组的创意都可以说成自己独立完成|共同创作不等于个人独创|诚信与尊重
+社区志愿者听完老人需求后再决定是否代办事项|关爱别人要考虑对方的真实需要|帮助别人就能替别人作出全部决定|被帮助者仍有自己的意愿|责任与奉献
+学校通过模拟宪法宣誓和朗读条文开展主题教育|体验活动有助于增强宪法意识|一次主题活动就能消除所有违法现象|有教育作用不代表能保证所有人的未来行为|宪法与法治
+一部普通法律的制定依据中写明“根据宪法”|宪法是其他法律的立法基础和立法依据|普通法律与宪法的法律效力完全相同|其他法律不能同宪法相抵触|宪法与法治
+从国家根本制度到公民基本权利都能在宪法中找到规定|宪法规定国家生活中带有全局性、根本性的问题|宪法必须详列生活中每件纠纷的处理细节|根本性规定与具体实施细则层次不同|宪法与法治
+办事部门列明权力依据、办事流程和监督方式|规范权力运行有助于防止权力被滥用|提高办事效率就无需权力边界|效率不能取代权限和程序|宪法与法治
+社区宣传既有诚信故事，也有法律知识讲座|道德教化与法治教育可以相互促进|有了道德要求就不用法律规范|道德和法律的作用并不相互排斥|宪法与法治
+同学享有受教育的机会，也按要求完成规定的学习任务|受教育既是公民的基本权利也是基本义务|受教育既然是权利就不可能同时是义务|部分权利与义务具有双重属性|权利与义务
+居民依法反映噪声扰民问题，并提供真实记录|行使监督和表达诉求要尊重事实|只要诉求合理就可以虚构关键细节|正当目标不能使虚构事实变得正当|权利与义务
+居民和物业对服务费用有分歧，双方平等沟通后达成一致|双方可通过协商解决分歧|双方自己谈妥就是法院作出判决|协商不以法院裁判为前提|依法维权
+两家邻居在人民调解委员会帮助下自愿达成协议|第三方居中疏导可帮助当事人化解矛盾|调解就是调解员替双方强行作决定|自愿达成一致是这个例子的要点|依法维权
+商家服务与约定不符，消费者保存订单和沟通记录|原始凭证有助于说明争议中的事实|只要留下一张订单就一定能证明全部主张|证据只能支持与其内容相关的主张|依法维权
+协商未果，买家就买卖合同争议向法院提起民事诉讼|诉讼是依法解决争议的途径之一|只要协商失败就再没有解决争议的办法|协商并非唯一途径|依法维权
+班委反映校园拥堵问题前，既听走读生意见也听住宿生意见|多听不同群体意见有助于了解实际情况|征求意见等于每条意见都要原样执行|了解意见后还需分析和权衡|公共参与
+人大代表进社区听取意见，将居民建议整理后带到会议上|人大代表应当密切联系人民群众|居民提议经转交后就立即成为法律|反映建议与完成立法程序不能混同|公共参与
+村民在议事会上讨论公共水渠维护方案并提出建议|参与公共讨论可以贡献治理智慧|只要发表个人意见就能独自决定公共事项|共同事务需按相应程序作出决定|公共参与
+志愿团队记录背街小巷无障碍设施的缺口并提交改进方案|社会调查能为公共决策提供参考|个人提交的方案必然直接替代原规划|建言与最终决策存在区别|公共参与
+社区组织辨别可疑信息和保护重要资料的科普活动|维护国家安全也需要普通公民积极参与|维护国家安全只是专门机关的事|专门机关履职不排斥公民承担责任|国家利益
+一地改善农田设施，同时减少粮食储运损失|保障粮食供给与维护国家安全有关|国家安全只涉及军事领域|总体国家安全观涵盖多种安全领域|国家利益
+沿海多地协作治理入海污染，修复红树林生境|保护生态环境也是维护安全的重要方面|生态安全与社会发展互不相关|良好生态是可持续发展的基础|国家利益
+学校组织学生参观国防教育展，了解边防官兵生活|国防教育能增进守护国家的责任意识|未成年人了解国防毫无意义|学习国防知识有助于培养家国情怀|国家利益`);
+  const N=cases.length;
+  cases.forEach(([u,v,w,h,t],i)=>{
+   const a=cases[(i+13)%N],b=cases[(i+24)%N],c=cases[(i+36)%N];
+   put(1,t,`${u}。哪一解读最贴近这件事？`,[v,a[1],b[1],c[1]],h+'。','判断主旨');
+   put(2,t,`要为“${v}”找例子，哪一项最直接？`,[u,a[0],b[0],c[0]],u+'。'+h+'。','材料取证');
+   put(2,t,`${u}。有人说“${w}”。哪条理由最直接回应这句话？`,[h,a[3],b[3],c[3]],v+'。'+h+'。','辨析理由');
+   const scenario='“'+u+'”';
+   const contrast=i%3?b:a;
+   put(3,t,`问的是不恰当的解读。哪条评论需要修改？\n材料：${scenario}`,[w,v,h,'这个事例可以联系“'+t+'”来分析'],h+'。注意找与材料或所学相悖的评论。','反向设问');
+   for(const step of [1,4,9,16]){
+    const [z,p,q,r]=cases[(i+step)%N];
+    const seed=(step+i*7+Math.floor(i/3))%6;
+    const ok1=(i+step)%4<2,ok2=(i*3+step)%7<3;
+    put(step<5?3:4,t,`两条旁批是否恰当？\n甲：${u}，所以${ok1?v:w}。\n乙：${z}，所以${ok2?p:q}。`,truth(ok1,ok2),'甲：'+h+'。乙：'+r+'。','双例旁批');
+    if(step!==1)combination(5,t,`从两段材料中选出合理判断。\n甲：${u}。\n乙：${z}。`,['甲：'+h,'乙：'+r,'甲：'+w,'乙：'+q],'甲表明'+v+'。乙表明'+p+'。','材料双证',seed);
+    if(step===4||step===16)put(4,t,`两项说法都需要辨析。哪组修正按顺序切中问题？\n甲说“${w}”。乙说“${q}”。`,both(v,h===contrast[3]?a[1]:contrast[1],p,c[1]),'甲：'+h+'。乙：'+r+'。','观点纠偏');
+   }
+  });
+  const plans=rows(`同学向你求助，但明确说不愿公开遭遇|先征求本人意见，商量合适的帮法|发真实姓名动员大家一起想办法|关爱和保护隐私应当兼顾|责任与奉献
+在站台看见陌生乘客需要协助使用自助设备|先问是否需要帮助，再提示公开操作步骤|直接拿过对方手机查看个人信息|帮忙应尊重意愿和个人边界|责任与奉献
+负责图书整理却因病不能到岗|及时联系负责人，协商调整安排|活动结束再看是否有人问起|承担责任包括及时补救|责任与奉献
+社团要采访社区环卫工人|先介绍采访用途，约在方便的时间交流|为追求真实，悄悄拍摄私人休息场景|社会实践要尊重受访者|个人与社会
+小组成员经验不同，任务量又比较大|根据特长分工，约好共同核对的时间|每人只管自己一段，取消必要的衔接|合作既要分工也要协调|个人与社会
+组织社区长者手机使用讲堂|先了解实际困难，再设计演示步骤|只按讲师偏好选题，不问学员需求|亲社会服务应关注真实需求|个人与社会
+队友在比赛中失误，其他人跟着起哄|制止讥讽，课后一起分析原因|给他起外号，提醒他别再犯错|指出问题也要尊重人格|诚信与尊重
+班级匿名评比时发现好友的作品|仍按相同量表打分|以鼓励朋友为由暗加几分|私人关系不应影响公正评价|公平正义
+听障同学想参加有声资料分享会|征求意见后补充字幕和文字提要|认为统一播放音频已经足够公平|平等参与有时需要不同支持|公平正义
+课间见到同学被围堵，自己难以安全制止|尽快向在场老师求助并说明地点|先发视频到群里等大家表态|维护正义要讲时机和方法|公平正义
+在校报里发现自己署名的文章错引了数据|联系编辑公开更正并补上可靠出处|等到有人质疑再悄悄更换原文|诚实也体现在面对自己的错误|诚信与尊重
+摊主找零钱时多给了十元|当场说明并核实后退回|当作没有约定过的优惠收下|交易中要诚实守信|诚信与尊重
+同学在辩论中提出与你相反的看法|针对论据提问，听完对方的说明|先嘲笑对方口音，再谈自己的论据|辩论要检验观点和证据，口音不影响论证是否成立|诚信与尊重
+群内流传无出处的紧急停课截图|比对日期、对象和学校正式通知|转到更多群，通过点赞量判断|核实来源比统计传播量重要|网络生活
+收到求转发的旧寻物启事，带有电话和住址|先核对是否仍有效及是否获准扩散|重新加上“今天”并同步全部信息|要检查时效，也要尊重隐私|网络生活
+看到有人对同学发布侮辱性留言|不跟风，保留线索并向平台或老师反映|转发原帖公开对骂，扩大影响|维护正义也要避免二次伤害|网络生活
+想反馈公园设施破损，照片里有路人证件|遮去无关信息后向管理方反馈|保留证件细节公开发帖以示真实|问题证据不需要无关者的个人信息|网络生活
+用网络查资料时频繁被娱乐推送打断|限定检索任务和时段，关闭非必要推送|同时刷短视频，以接触更多信息为由拖延|要学会有目的地选择信息|网络生活
+借阅规定已不适应图书馆的新开放时间|记录具体问题，向管理方提出修订建议|发布个人改写版，声称从今天起生效|规则的改进需要合适程序|规则与秩序
+同伴想插到你前面排队|解释排队规则，请他按顺序等候|替所有排队者同意他插队|不能替其他人放弃顺序权益|规则与秩序
+自习区有人持续大声聊天|礼貌说明影响，建议移步交流区|用更大的音量斥责，直到对方闭嘴|劝导也要遵守公共秩序|规则与秩序
+没有人巡视，借来的器材已到归还时间|按约定归还，需要继续使用就申请续借|等管理人员催促后再归还|自律不依赖他人是否在场|规则与秩序
+买来的球鞋和商家承诺的型号不符|核对订单、保存实物信息，联系店家协商|先把店员家属资料写进差评施压|依法维权不能伤害无关人员|依法维权
+两户邻居就公共过道使用发生争议|协商不成可请社区调解组织帮助|擅自封住过道迫使对方接受条件|解决纠纷应选择正当途径|依法维权
+网购售后始终没有达成一致|整理订单和往来记录，依法寻求帮助|编造更严重的损失以提高赔偿金额|维权要以真实事实为依据|依法维权
+同学要发布对食堂服务的批评|核实经过，针对问题提出具体意见|加上未经核实的传闻让文字更有冲击力|表达意见有尊重事实的边界|权利与义务
+在家练琴的时间与邻居夜间休息冲突|与邻居协商时段并采取减噪措施|凭个人喜好决定音量，不考虑周边|行使权利应考虑他人正当权益|权利与义务
+班级征集改进体育设施的意见|收集不同年级的使用情况和具体建议|只听校队队员意见并称全校都赞成|样本要能反映相关群体需求|公共参与
+小区计划改造旧花园供居民活动|邀请老人、儿童家长等不同群体讨论|只调查同一栋楼的几位好友就替全区决定|公共事务应尽量听取多方意见|公共参与
+拟写校园文明公约，学生意见有分歧|公开草案和理由，听取不同意见后调整|把讨论中的第一稿当作全体已同意的公约|意见征集要有实质讨论|公共参与
+开展宪法主题班会，制作国家机构分工图|核对宪法文本，注明各机构权责依据|只按机构名称长短排定权力大小|国家机构的职责分工有规范依据|宪法与法治
+制作“宪法与我”展板|用上学经历联系受教育权和义务|把学校一切日常安排都说成宪法原文|宪法规定基本权利义务，不包办具体细节|宪法与法治`);
+  const P=plans.length;
+  plans.forEach(([u,r,w,h,t],i)=>{
+   const k=plans[(i+13)%P],m=plans[(i+19)%P];
+   const a=plans[(i+9)%P],b=plans[(i+23)%P],c=plans[(i+27)%P];
+   put(1,t,`${u}。下面哪个做法恰当且直接回应问题？`,[r,w,a[1],b[1]],h+'。','日常选择');
+   put(1,t,`“${h}。”哪种情境最适合具体运用这条建议？`,[u,a[0],b[0],c[0]],r+'，能直接处理这个情境中的问题。','情境归类');
+   put(2,t,`${u}。建议“${r}”，最直接的理由是什么？`,[h,k[3],m[3],c[3]],h+'。要对应情境中的实际需要。','行动依据');
+   for(const step of [2,8,14,20,25]){
+    const [v,p,q,y]=plans[(i+step)%P];
+    const ok1=(i+step)%4<2,ok2=(i*5+step)%7>3;
+    if(step!==25)put(step===2||step===8?2:3,t,`以下处理分别是否合适？\n甲：${u}，决定${ok1?r:w}。\n乙：${v}，决定${ok2?p:q}。`,truth(ok1,ok2),'甲：'+h+'。乙：'+y+'。','双情境决策');
+    if(step<10||step===25)combination(step===2?3:4,t,`选出两条可取做法。\n甲：${u}。乙：${v}。`,['甲：'+r,'乙：'+p,'甲：'+w,'乙：'+q],h+'。'+y+'。','方案组合',i+step);
+    if(step>10)put(5,t,`甲：${u}。乙：${v}。\n哪组建议分别回应了两人的问题，且做法都恰当？`,both(r,w,p,q),h+'。'+y+'。','综合决策');
+   }
+  });
+  const channels=rows(`平等协商|双方当事人直接沟通，商量解决办法|顾客与店主核对货单，商定退还错收的费用
+人民调解|人民调解委员会居中疏导，双方自愿达成协议|邻里经人民调解员劝解，自愿签订和解协议
+民事诉讼|以平等主体间的民事争议为由，向人民法院起诉|店主将拖欠约定货款的买家起诉到法院
+商事仲裁|商事争议的当事人按有效仲裁协议申请仲裁机构裁决|两家企业依据采购合同的仲裁条款请约定的仲裁委员会裁决`);
+  const actions=rows(`全国人大|国家权力机关|审议并通过国家年度预算
+国务院|最高国家行政机关|统筹管理国家的教育、科学等行政工作
+人民法院|国家的审判机关|对纠纷案件依法进行审理和判决
+人民检察院|国家的法律监督机关|对符合条件的刑事案件依法提起公诉
+监察委员会|国家的监察机关|依法对行使公权力的公职人员进行监察`);
+  actions[0][1]='最高国家权力机关';
+  const rights=rows(`受教育权|适龄儿童按规定进入学校学习|保障每名适龄儿童依法入学
+财产权|市民合法拥有自己的住房并依法处置|依法保护公民合法拥有的房屋和存款
+通信秘密|个人的私人信件内容不应被随意拆阅|保护个人信件内容不被他人任意查看
+监督权|市民就政府部门办事作风提出真实批评|开设渠道接受公民对国家机关工作的建议
+劳动权|公民依法获得劳动就业的机会|为求职者创造平等就业条件
+人格尊严|任何人不得以侮辱性称呼贬损他人|禁止以侮辱手段伤害他人人格`);
+  [[channels,'依法维权','争议解决途径'],[actions,'国家机构','国家机构'],[rights,'权利与义务','公民权利']].forEach(([group,t,tag])=>{
+   group.forEach(([n,desc,u],i)=>{
+    put(1,t,`${tag}辨认：${desc}。对应哪项？`,among(group,i,0),n+'。例如，'+u+'。','基础概念');
+    put(2,t,`“${u}。”以${tag}为切入点，最直接对应哪项？`,among(group,i,0),n+'：'+desc+'。','概念应用');
+    put(1,t,`围绕“${n}”制作卡片，应选择哪个例子？`,among(group,i,2),desc+'。例如，'+u+'。','概念选例');
+    group.forEach(([other,meaning,sample],j)=>{
+     if(i===j)return;
+     const rest=group.filter(v=>v[0]!==n&&v[0]!==other);
+     put(4,t,`依次辨认下列事例最直接体现的${tag}。\n甲：${u}。\n乙：${meaning}。`,both(n,rest[0][0],other,rest[1][0]),n+'对应“'+desc+'”；'+other+'对应“'+sample+'”。','职能与概念对照');
+    })
+   })
+  });
+  const surveys=rows(`图书室开放时间|支持周日开放|开放后借阅量提高|实际借阅统计
+垃圾分类|赞成增设分类箱|投放错误率下降|分类前后的实地记录
+志愿服务|愿意参加周末助老|已经完成助老服务|服务签到及内容记录
+交通文明|赞成设置过街提示|违规穿行次数减少|路口前后观察记录
+诚信宣传|支持开设诚信课堂|失信行为减少|行为变化的跟踪调查
+网络素养|希望开展辨谣培训|能准确识别虚假消息|辨谣任务的实际表现
+社区议事|倾向线上留言|建议已得到落实|办理反馈与实地核查
+无障碍设施|赞成完善坡道|所有出行困难已经解决|设施验收和使用反馈
+食物节约|支持小份菜|餐厨垃圾总量下降|同口径的垃圾称量记录
+规则意识|赞同修改借阅规则|修改草案已正式生效|正式公布的规则文本
+公共参与|想参与议事协商|已参加了讨论|会议出席和讨论记录
+权利保护|愿意学习依法维权|遇到纠纷能熟练处理|纠纷处理的模拟任务表现`);
+  surveys.forEach(([t,a,b,c],i)=>{
+   const u=surveys[(i+1)%surveys.length],v=surveys[(i+7)%surveys.length];
+   put(3,'材料证据',`关于“${t}”，问卷只调查有多少人${a}。要进一步判断“${b}”，最该补哪项？`,[c,'增加同一意愿问题的回答人数',u[3],'统计该问卷链接被转发的次数'],'态度与实际结果不能等同。要看'+c+'。','材料补证');
+   for(let j=0;j<4;j++){
+    const n=100*(j+1),k=51+i*3+j,x=(j+1)*k,y=2*(j+1)*(k-4);
+    const turn=j%2,rev=(i+j)%2===0,att=(i+j*3)%4<2;
+    const data=`“${t}”调查。甲组${rev?n*2:n}人中${rev?y:x}人${a}，乙组${rev?n:n*2}人中${rev?x:y}人这样选择。`;
+    const claim=att?'参与问卷的两组都有人'+a:b;
+    put(5,'材料证据',data+`哪组有更高的意愿比例？结果能否直接证明“${claim}”？`,both(rev?'乙组':'甲组',rev?'甲组':'乙组',att?'能':'不能',att?'不能':'能'),`甲组${rev?k-4:k}%，乙组${rev?k:k-4}%。两组都有人表示这种意愿，实际结果要核对${c}。`,'意愿与证据');
+    const back=turn===1;
+    const nums=back?[k-4,k]:[k,k-4];
+    const a1=nums[0]>nums[1];
+    put(4,'材料证据',`同一批居民在两次“${t}”问卷中，${a}的比例先为${nums[0]}%，后为${nums[1]}%。仅据此，哪项严谨？`,[`受访者中该意愿占比${a1?'下降':'上升'}4个百分点`,`受访者中该意愿占比${a1?'上升':'下降'}4个百分点`,`能确认辖区全体居民都${a}`,`可以据此认定${b}`],'只比较受访者的意愿，占比差用百分点表述。不能替代'+c+'。','调查边界');
+   }
+  });
+ }
+}
+
+// 生物学 · 成对概念、结构功能、因果及读表。组内一一匹配，标签相同可做同类复习。
+function sprintBio(id,put){
+ if(id!==4)return;
+ const rotate=(xs,i)=>xs.slice(i).concat(xs.slice(0,i));
+ const out=(l,t,f,q,a,r)=>put(l,t,q,a.map(String),r,f);
+ const sets=[
+ ['眼与视觉','角膜|眼球前方无色透明、首先让光透过的膜;瞳孔|虹膜中央可随光线改变大小的孔;晶状体|可改变曲度以看清不同距离物体的结构;视网膜|眼球中感光并形成物像的部位;视神经|将来自眼球的神经冲动传向脑的通路;视觉中枢|大脑皮层中形成视觉的部位;巩膜|眼球最外层白色坚韧的保护膜;虹膜|调控瞳孔大小的有色结构'],
+ ['耳与听觉','耳郭|收集外界声波;外耳道|把耳郭收集的声波传至鼓膜;鼓膜|接收声波而振动的薄膜;听小骨|将鼓膜的振动传向内耳的一组小骨;耳蜗|含有听觉感受器的内耳结构;听觉神经|把耳蜗产生的神经冲动传向脑;听觉中枢|在大脑皮层形成听觉;咽鼓管|沟通鼓室与咽部，帮助平衡鼓膜两侧气压'],
+ ['反射弧','感受器|接受刺激并产生神经冲动的起始环节;传入神经|把神经冲动从感受器传向神经中枢;神经中枢|接收并处理传入的信息，发出指令;传出神经|把神经冲动从中枢传向效应器;效应器|在反射弧末端作出反应的结构'],
+ ['神经系统','大脑皮层|具有语言、视觉等多种高级中枢;小脑|协调运动，维持身体平衡;脑干|具有调节呼吸和心跳的基本生命活动中枢;脊髓|位于椎管内，可完成膝跳反射并传导信息;神经元|神经系统结构和功能的基本单位;中枢神经系统|脑和脊髓合起来的总称'],
+ ['运动系统','关节头|关节面中凸起的部分;关节窝|关节面中凹陷的部分;关节软骨|覆盖关节面，减少摩擦并缓冲震动;关节囊|包绕关节的结缔组织结构;肌腹|骨骼肌中间较粗、能收缩的部分;肌腱|骨骼肌两端通常附着在骨上的部分;骨|运动中起杠杆作用的硬结构;关节|骨与骨的可活动连接，起支点作用'],
+ ['生命活动调节','胰岛素|由胰岛分泌，促进血糖降低;生长激素|由垂体分泌，促进人体生长;甲状腺激素|由甲状腺分泌，促进发育和代谢;神经调节|借助神经系统、通常迅速且定位较准的调节方式;激素调节|内分泌腺分泌的激素经血液等运输发挥作用的调节方式'],
+ ['生态系统组成','生产者|草地中能通过光合作用制造有机物的草;消费者|林间取食树叶的毛毛虫;分解者|分解枯枝落叶中有机物的腐生真菌;非生物部分|湿地中的水、阳光和空气;生态系统|森林里所有生物与环境共同构成的统一整体;生物圈|地球上最大的生态系统'],
+ ['种间关系','捕食|猫头鹰捕捉并吃掉田鼠;竞争|水稻和杂草争夺阳光、水分和无机盐;寄生|菟丝子从寄主吸收营养并使其受害;互利共生|地衣中真菌与藻类紧密生活且双方获益'],
+ ['保护多样性','遗传多样性|同种水稻具有许多遗传特性不同的品种;物种多样性|一片山林内记录到多种鸟类和植物;生态系统多样性|一个地区既有森林又有草原和湿地;就地保护|在原生境为珍稀动物划定自然保护区;迁地保护|将濒危植物移至原生境之外的植物园保护'],
+ ['生殖与发育','有性生殖|经两性生殖细胞结合产生新个体;无性生殖|不经两性生殖细胞结合而由母体直接产生新个体;完全变态发育|家蚕一生经历卵、幼虫、蛹、成虫;不完全变态发育|蝗虫由卵经若虫到成虫，无蛹期;体外受精|蛙的精子与卵细胞在水中结合的受精方式;胎生|幼体在母体内发育到一定阶段后产出'],
+ ['遗传与变异','染色体|细胞核中主要由蛋白质和DNA组成的结构;基因|具有遗传效应的DNA片段;性状|生物的形态结构、生理和行为等特征;相对性状|同一种生物同一性状的不同表现类型;遗传|亲子间在性状上的相似性;变异|亲子及子代个体之间性状上的差异;可遗传变异|遗传物质改变引起、能够传给后代的差异'],
+ ['种子与果实','胚根|种子萌发时通常最先突破种皮，发育成根;胚芽|萌发后发育成幼苗的茎和叶;子叶|菜豆种子中储存营养物质的主要部位;胚乳|玉米种子中储存淀粉的主要部位;种皮|直接包在种子外、由珠被发育而成;果皮|由子房壁发育而成;种子|由胚珠发育而成;果实|通常由整个子房发育而成'],
+ ['植物的物质运输','根毛|根尖成熟区表皮细胞向外突起形成，增大吸收面积;导管|运输水和无机盐的管道;筛管|运输叶片制造的有机物的管道;气孔|叶片气体交换和水蒸气散出的门户;保卫细胞|围成气孔并控制它开闭的细胞;叶绿体|绿色植物进行光合作用的场所;线粒体|植物细胞进行有氧呼吸的主要场所'],
+ ['细胞结构','细胞膜|位于细胞质外侧，控制物质进出;细胞壁|植物细胞膜外的保护和支持结构;细胞核|动植物细胞中通常储存主要遗传信息的结构;液泡|成熟植物细胞中常较大，内含细胞液;叶绿体|绿色植物细胞转化光能的场所;线粒体|动植物细胞共有的有氧呼吸主要场所;细胞质|细胞膜以内、细胞核以外的部分'],
+ ['人体消化','口腔|淀粉开始被消化的位置;胃|蛋白质开始被消化的器官;小肠|消化食物和吸收营养物质的主要场所;肝脏|分泌胆汁的消化腺;胰腺|分泌胰液的消化腺;食道|将吞下的食物从咽送到胃的管道;大肠|连接小肠，吸收部分水等并形成粪便的部位'],
+ ['血液循环','左心室|将血液泵入主动脉的心腔;右心室|将血液泵入肺动脉的心腔;左心房|接收肺静脉血液的心腔;右心房|接收上下腔静脉血液的心腔;毛细血管|管壁极薄，适合进行物质交换的血管;动脉|将血液从心脏送向身体各处的血管总称;静脉|把血液从身体各处送回心脏的血管总称'],
+ ['动物类群','鱼类|鲫鱼等用鳃呼吸、主要靠鳍协调游泳的类群;两栖动物|青蛙所属类群，幼体用鳃呼吸，成体可用皮肤辅助呼吸;爬行动物|壁虎所属类群，体表有角质鳞片;鸟类|身体被覆羽毛、前肢变为翼的类群;哺乳动物|鲸所属类群，具有哺乳特征;节肢动物|蝗虫所属类群，体表有外骨骼，身体和附肢分节;环节动物|蚯蚓所属类群，身体由许多相似体节构成;软体动物|河蚌所属类群，具有外套膜']
+ ];
+ sets.forEach(([t,def],k)=>{
+  const xs=def.split(';').map(v=>v.split('|'));
+  xs.forEach(([what,meaning],i)=>{
+   const opts=rotate(xs,i).slice(0,4),why=what+'与“'+meaning+'”对应。',f='bio-'+k;
+   out(1,t,f,'「'+t+'」线索卡：'+meaning+'。对应哪个概念？',opts.map(p=>p[0]),why);
+   out(2,t,f,'复习“'+t+'”时，哪一张解释卡与「'+what+'」最准确地匹配？',opts.map(p=>p[1]),why);
+   const pair=(a,b)=>opts[a][0]+'—'+opts[b][1];
+   const marker=rotate(xs,(i+xs.length-1)%xs.length)[0];
+   out(3,t,f,'检查“'+t+'”笔记。已知「'+marker[0]+'」对应“'+marker[1]+'”，下列哪一组搭配有误？',
+    [what==='中枢神经系统'?'中枢神经系统—仅由脊髓及脊神经组成':what==='体外受精'?pair(0,3):pair(0,2),pair(1,1),pair(2,2),pair(3,3)],why+'题目找错误搭配。');
+   const right=opts[1][0]+'、'+what;
+   out(4,t,f,'两张标签脱落了。①'+opts[1][1]+'；②'+meaning+'。按①②顺序贴回，哪一组准确？',[right,what+'、'+opts[1][0],opts[1][0]+'、'+opts[2][0],opts[3][0]+'、'+what],
+    '先看①，应选'+opts[1][0]+'；②再看功能或定义，选'+what+'。');
+  })
+ });
+ const webs=[
+ ['水稻','稻飞虱','蜘蛛','蛙','蛇'],['青草','蝗虫','蛙','蛇','鹰'],['草','田鼠','蛇','鹰','狐'],['榕树','毛毛虫','山雀','鹰','蛇'],['浮游植物','浮游动物','小鱼','大鱼','水鸟'],['藻类','水蚤','小鱼','大鱼','鱼鹰'],['白菜','菜青虫','麻雀','鹰','蛇'],['青草','野兔','狐','狼','鹰'],['小麦','田鼠','猫头鹰','鹰','蛇'],['草','蝗虫','蜥蜴','蛇','鹰']
+ ];
+ webs.forEach(([g,x,y,z,w],n)=>{
+  const t='食物链与能量',plain=g+'→'+x+'→'+y, f='chain',r='从生产者'+g+'出发，箭头由被吃者指向取食者。';
+  const line='题设简化链为“'+plain+'”，只按这三者的关系作答。';
+  out(1,t,f,line+'谁是生产者？',[g,x,y,'三者都是'],r);
+  out(1,t,f,line+'谁直接取食生产者？',[x,y,g,'没有消费者'],r);
+  out(2,t,f,'只考虑'+x+'吃'+g+'、'+y+'吃'+x+'。哪条完整表示这种取食关系？',[plain,y+'→'+x+'→'+g,g+'→'+y+'→'+x,'阳光→'+plain],r);
+  out(2,t,f,line+'标记的有机物最先从哪个环节传给'+y+'？',[x,g,y,'阳光'],y+'直接取食'+x+'，看紧邻它的上一个环节。');
+  out(3,t,f,line+'以下哪项不符合图意？',[y+'直接以'+g+'为食',x+'是消费者',g+'是第一营养级',y+'是第三营养级'],r+'“直接”不能跳过中间环节。');
+  out(3,t,f,line+'若'+x+'短期内突然减少，其他条件不变，下列哪个直接影响合理？',[y+'可得到的食物减少',g+'受到的取食压力增大',y+'开始自己制造有机物',g+'会立即消失'],x+'是'+y+'的食物，又取食'+g+'。');
+  out(4,t,f,line+'某难降解物质沿链逐级富集，哪项同时符合能量传递和富集规律？',[g+'所在营养级能量最多，'+y+'体内该物质浓度最高',g+'二者都最高',y+'二者都最高',y+'所在营养级能量最多，'+g+'体内该物质浓度最高'],'沿食物链传递的能量逐级递减。题设物质的浓度变化方向相反。');
+  const net='观察记录只包括以下关系：'+x+'取食'+g+'，'+y+'取食'+x+'，另有一种动物甲同时捕食'+x+'和'+y+'。';
+  out(4,t,'web',net+'甲与'+y+'的关系是？',['既有捕食又有竞争','只有捕食','只有竞争','合作共生'],'甲捕食'+y+'，二者还争夺'+x+'。');
+  out(5,t,'web',net+'从生产者到甲有几条不同的路径，甲处于哪些营养级？',['2条，第3和第4','2条，第2和第3','1条，只在第4','3条，第2至第4'],'经'+x+'到甲是三级，经'+x+'再经'+y+'到甲是四级。');
+  out(5,t,'web',net+'若甲数量下降，为什么不能仅凭这张网断言'+x+'一定持续增加？',
+   ['直接被甲吃的压力减小，但'+y+'也可能增加','甲从未取食'+x,y+'只吃'+g,x+'可以直接利用阳光生产有机物'],'甲也捕食'+y+'，有两条影响方向可能不同的路径。');
+ });
+ const tr=(v,suffix='')=>v.map(x=>x+suffix);
+ const calc=(l,t,f,q,right,wrong,r,suffix='')=>{
+  let h=29;for(const ch of q)h=(Math.imul(h,33)+ch.charCodeAt(0))>>>0;
+  const near=Math.max(1,Math.round(right/12));
+  const pool=Array.from(new Set([...wrong,right-near,right+near,right-2*near,right+2*near,right-3*near,right+3*near,right+4].filter(v=>v!==right&&v>0&&(suffix!=='%'||v<=100))));
+  const values=[right,pool.shift()];for(let n=0;n<2;n++){values.push(pool.splice(h%pool.length,1)[0]);h>>>=4}
+  out(l,t,f,q,tr(values,suffix),r)
+ };
+ for(let n=0;n<24;n++){
+  const m=[5,10,12,15][n%4],b=[4,5,10,20,40,60][n>>2],power=m*b,t='显微镜观察';
+  calc(1,t,'magnify','目镜 '+m+'×，物镜 '+b+'×。物像的放大倍数为多少？',power,[m+b,m,b,power*2],m+'×'+b+'＝'+power+'。两镜倍数相乘。','倍');
+  calc(2,t,'magnify','要以 '+power+' 倍观察表皮细胞，若目镜是 '+m+'×，需要的物镜为？',b,[power-m,power,m+b,b*2],power+'÷'+m+'＝'+b+'。','×');
+  const turn=['左上','上','右上','左','右','左下','下','右下'][n%8],opp=['右下','下','左下','右','左','右上','上','左上'][n%8];
+  out(3,t,'field','在 '+m+'× 目镜与 '+b+'× 物镜下，物像偏视野'+turn+'方。想把物像移到中央，怎么做？',
+   ['先向'+turn+'移动玻片','先向'+opp+'移动玻片','先换高倍，再大幅转动粗准焦螺旋','保持玻片不动，调光圈将物像移到中央'],'显微镜下成倒像，物像偏哪边就把玻片往哪边移。先居中再换高倍。');
+  const a=20+5*n,c=10+n%6,p=a*c/10;
+  const count=30+n*2,away=2+n%8,total=count+away;
+  calc(1,'种子萌发','sprout','播下100粒种子，'+total+'粒未萌发。发芽率是多少？',100-total,[total,100-away,count,100], '发芽率＝萌发数÷总数×100%，萌发数是'+(100-total)+'。','%');
+  const size=80+20*(n%6),rate=60+5*Math.floor(n/6),spr=size*rate/100;
+  calc(2,'种子萌发','sprout',size+'粒同种种子中，'+spr+'粒已萌发，其余仍未萌发。记录时发芽率为？',rate,[100-rate,spr,size-spr,rate+5],spr+'÷'+size+'×100%＝'+rate+'%。','%');
+  const v=45+n,inc=3+n%7;
+  const h='同一时刻，三次读数（相对湿度）如下。\n空地 '+(v-1)+'%、'+(v+1)+'%、'+v+'%\n草地 '+(v+inc+2)+'%、'+(v+inc-1)+'%、'+(v+inc-1)+'%';
+  calc(4,'环境数据解读','humidity',h+'\n草地平均值比空地高几个百分点？',inc,[inc+1,inc+3,inc*3,v],'两组分别求和除以3。草地平均值'+(v+inc)+'%，空地'+v+'%，再相减。','个百分点');
+  const ga=3+(n%8),na=1+Math.floor(n/8),day=8+(n%3)*2;
+  const bal=ga*day-na*24;
+  const dat='假设植物每小时呼吸消耗 '+na+' 单位有机物，光照下每小时通过光合作用制造 '+ga+' 单位，每天光照 '+day+' 小时。';
+  const words=v=>v<0?'减少'+(-v):v===0?'不变':'增加'+v;
+  const arr=Array.from(new Set([bal,ga*day,ga*day-na*(24-day),(ga-na)*day,ga*24-na*24,bal+1])).slice(0,4);
+  out(5,'光合与呼吸','balance',dat+'一昼夜后有机物净变化是多少（单位）？',arr.map(words),'制造量只算光照时间，呼吸按全天算。'+ga+'×'+day+'－'+na+'×24＝'+bal+'。');
+  const x0=30+n,y0=4+n%8,k0=2+n%4;
+  calc(5,'光合与呼吸','rate','同一植物密闭测定示意：光下'+k0+'小时容器中氧气增加'+(x0*k0)+'毫升，暗处'+k0+'小时减少'+(y0*k0)+'毫升。呼吸速率不变，光下每小时光合放氧总量为？',x0+y0,[x0-y0,x0,x0*k0+y0*k0,y0],'总放氧＝光下净增量＋同期呼吸耗氧量。每小时为'+x0+'＋'+y0+'。','毫升');
+  const u=2+n%4,base=2+Math.floor(n/4),num=base*u*u;
+  calc(4,t,'area','物镜倍数变成原来的'+u+'倍，目镜不变。原来整个视野内均匀布满约'+num+'个同样大小的细胞，换镜后大约能看到多少个？',base,[base*u,num,num*u],'按视野面积估算，直径缩为原来的1/'+u+'，数量约为'+num+'÷'+u+'²。','个');
+  const len=2*(6+n),line='某二倍体动物体细胞中有'+len+'条染色体。';
+  calc(1,'染色体数目','chrom',line+'一般有多少对同源染色体（假设全部成对）？',len/2,[len,len*2,len/2+1],'每两条配成一对。','对');
+  calc(2,'染色体数目','chrom',line+'正常形成的生殖细胞中有多少条染色体？',len/2,[len,len*2,len/2-1],'生殖细胞的染色体数通常为体细胞的一半。','条');
+  calc(3,'染色体数目','chrom',line+'正常受精形成的受精卵连续完成两次有丝分裂后，每个子细胞中有多少条染色体？',len,[len*2,len/2,len*4],'受精恢复体细胞数目，有丝分裂前后每个细胞的染色体数保持不变。','条');
+  const pairs=[['Aa','Aa',1],['Aa','aa',2],['aa','Aa',2]],z=pairs[n%3],k=40+4*Math.floor(n/3);
+  const cross='某植物的高茎（A）对矮茎（a）为完全显性。母本'+z[0]+'、父本'+z[1]+'。';
+  calc(4,'性状遗传','cross',cross+'若有'+k+'株后代，理论上预计矮茎约几株？',k*z[2]/4,[k,k/4,k*3/4,k/2,0],'矮茎是aa。双亲各提供一个a的概率相乘，得到'+(z[2]===1?'1/4':'1/2')+'。','株');
+ }
+ // 实验推理与数据辨析。读数都是虚构的课堂图表数据。
+ for(let n=0;n<18;n++){
+  const base=38+n,g=2+n%5,r=1+n%3,v=base+g;
+  const a='校园记录：上午裸地湿度'+base+'%，草地'+v+'%；下午裸地'+(base+r)+'%，草地'+(v+r)+'%。';
+  out(3,'环境数据解读','compare',a+'以下结论哪项没有依据？',
+   ['校园任何地方种草都能让空气湿度恰好提高'+g+'个百分点','草地上午湿度较高','裸地下午比上午高'+r+'个百分点','两地下午的湿度相差'+g+'个百分点'],'只测了两地两个时段，不足以断言其他地点也有相同差值。');
+  const d='测三处草地，上午相对湿度依次为'+base+'%、'+(base+g)+'%、'+(base+2*g)+'%；另三处裸地在下午测得平均值'+(base-r)+'%。';
+  out(5,'环境数据解读','confound',d+'想判断植被影响，哪项同时算对差值并找到了设计问题？',
+  [g+r+'个百分点，时段不一致',g+'个百分点，时段不一致',g+r+'个百分点，已有充分因果证据',2*g+r+'个百分点，样本数不同'],'草地平均为'+v+'%，与裸地相差'+(g+r)+'个百分点。时段和植被都变了，不能把差别只归给植被。');
+  const pop=50+10*n,low=pop/10*6,high=pop/10*8;
+  const msg='同批种子，甲乙各'+pop+'粒。甲组15℃、湿润，萌发'+low+'粒；乙组25℃、湿润，萌发'+high+'粒。其余条件适宜且相同。';
+  out(3,'种子萌发','limit',msg+'结果能支持哪一判断？',
+   ['这批种子在25℃下的发芽率更高','25℃一定是最适温度','不需要水分也可以萌发','乙组发芽率比甲组高'+(high-low+1)+'个百分点'],'甲60%、乙80%，只比较了两个温度，不能确定最适温度。');
+  const comp='同种种子甲组'+(2*pop)+'粒有'+(2*low)+'粒萌发，乙组'+pop+'粒有'+high+'粒萌发。';
+  out(5,'种子萌发','sample',comp+'不考虑其他因素，只描述当前结果，哪项正确？',
+   ['甲萌发粒数更多，乙发芽率高20个百分点','乙萌发粒数更多，发芽率也更高','甲萌发粒数更多，甲的发芽率高20个百分点','甲乙发芽率相同'],'分母不同要算比例。甲是60%，乙是80%；粒数则甲更多。');
+  const day=9+n%6,extra=2+(n%3),gain=5+Math.floor(n/6),cost=2;
+  const daily='每天光照'+day+'小时，每小时净增有机物'+gain+'单位，黑暗中每小时消耗'+cost+'单位。';
+  calc(5,'光合与呼吸','net',daily+'光照延长'+extra+'小时，暗期相应缩短，各速率不变。与原来相比，每天净积累增加多少单位？',extra*(gain+cost),[extra*gain,extra*(gain-cost),extra*cost], '延长光照既增加了光下净积累，又减少暗期消耗。'+extra+'×（'+gain+'＋'+cost+'）。');
+  const total=16+n,light=2+n%4,night=1+n%3,dark=total-night;
+  const vals=[light+night,light,night+light*2,light+night+2];const dailyNet=light*2+night;
+  calc(4,'光合与呼吸','leaf','面积相同的叶片起始干重均为'+total+'毫克，分别置于光下和暗处相同时间，干重变为'+(total+light)+'毫克和'+dark+'毫克。呼吸消耗相同且无有机物出入，光下制造了多少有机物？',light+night,[light,night,light+night+2,light+night+5],'暗处减少'+night+'毫克，代表呼吸消耗，需加回光下净增加的'+light+'毫克。','毫克');
+ }
+ // 食物网数据仅按题设，不把能量的固定传递比例外推至自然界。
+ const chains=[['绿藻','水蚤','小鱼'],['草','鼠','蛇'],['浮游植物','浮游动物','鱼'],['草','兔','狐'],['稻','蝗虫','蛙'],['榕树','毛虫','山雀']];
+ for(const [g,x,y] of chains)for(let n=0;n<5;n++){
+  const size=2000+1000*n,f='flow',t='食物链与能量',head=g+'→'+x+'→'+y;
+  calc(4,t,f,'在“'+head+'”这条简化链中，题设相邻级间能量传递效率均为10%。生产者固定'+size+'千焦，传给第三营养级多少？',size/100,[size/10,size,size/1000],'从生产者到第三营养级经过两次传递，连乘两次10%。','千焦');
+  calc(5,t,f,'简化链“'+head+'”中，先按20%、再按10%传递能量。若'+y+'获得'+size/50+'千焦，生产者需固定多少能量？',size,[size/5,size*2,size/10],'由末端倒推，先除以10%，再除以20%。','千焦');
+ }
+ const seq=['感受器','传入神经','神经中枢','传出神经','效应器'];
+ const reflexes=['缩手反射','膝跳反射','眨眼反射','瞳孔对光反射','排尿反射','吞咽反射'];
+ for(const name of reflexes)for(let i=0;i<4;i++){
+  const a=seq[i],b=seq[i+1],t='反射弧';
+  out(3,t,'neural','补全'+name+'的简化反射弧。神经冲动经过'+a+'之后，下一环节是？',rotate(seq,i+1).slice(0,4),seq.join('→')+'。');
+  const tag=['①','②','③','④','⑤'],list=seq.map((v,j)=>[i,i+1].includes(j)?tag[j]:v);
+  out(5,t,'path','模型中'+name+'的反射弧为'+list.join('→')+'。若信号能到'+tag[i]+'却不能继续向下传，哪项同时写对'+tag[i+1]+'名称和反射结果？',
+   [b+'，反射不能完成',b+'，反射仍照常完成',a+'，反射不能完成',seq[(i+2)%5]+'，反射仍能完成'],'反射弧的顺序为'+seq.join('→')+'。环节中断则对应反射不能正常完成。');
+ }
+ const trait=['圆粒和皱粒','高茎和矮茎','紫花和白花','黄色子叶和绿色子叶','饱满豆荚和不饱满豆荚','腋生花和顶生花'];
+ for(const row of trait){
+  const [one,two]=row.split('和'),t='性状遗传',base='题设豌豆'+one+'（A）对'+two+'（a）为完全显性，忽略其他影响。';
+  for(const [p,q,num] of [['AA','Aa',0],['AA','aa',0],['Aa','Aa',25],['Aa','aa',50],['aa','aa',100]]){
+   out(2,t,'prob',base+'亲本'+p+'与'+q+'杂交。后代出现'+two+'的概率是多少？',tr([num,...[0,25,50,100].filter(b=>b!==num)],'%'),'后代需为aa。两亲本传出a的概率分别为'+(p==='AA'?'0':p==='Aa'?'1/2':'1')+'和'+(q==='Aa'?'1/2':'1')+'，相乘即可。');
+  }
+  out(5,t,'infer',base+'两个'+one+'亲本的后代出现'+two+'。以下哪项正确？',['双亲都是Aa，下一株为aa的概率仍为1/4','双亲都是AA，后代偶然出现aa','双亲一个AA、一个Aa','后面连续三株必定都表现为'+one],'出现aa说明双亲都能提供a；双亲为显性，故均为Aa。概率不保证每四株恰好出现一株。');
+ }
+}
+
+// 低分辨率逐帧绘制，三层视差、踏步和围巾按时钟驱动。
+function chasePaint(canvas,progress,kind,level,remaining,pace){
+ const c=canvas.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const night=['#282057','#203362','#323055','#42265d','#23204f'][level]||'#282057';
+ const end=['#fc9264','#44cdcc','#fab361','#fc826f','#ad78ed'][level]||'#fc9264';
+ const box=(x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))};
+ function line(x,y,a,b,n,col){c.strokeStyle=col;c.lineWidth=n;c.lineCap='square';c.beginPath();c.moveTo(Math.round(x),Math.round(y));c.lineTo(Math.round(a),Math.round(b));c.stroke()}
+ const path=(points,n,col)=>{for(let j=1;j<points.length;j++)line(...points[j-1],...points[j],n,col)};
+ const kite=(x,y,r,col)=>{for(let k=-r;k<=r;k++)box(x-r+Math.abs(k),y+k,(r-Math.abs(k))*2+1,1,col)};
+ const sprite=(x,y,rows,p)=>rows.forEach((r,j)=>{for(let i=0;i<r.length;i++)if(p[r[i]])box(x+i,y+j,1,1,p[r[i]])});
+ const ink='#15142d',water='#52dfcd',gold='#ffcc42',white='#fff2c4';
+ const time=still?0:performance.now()*.001,stamp=kind==='caught'?0:time,fast=remaining<.2;
+ const u=stamp*(fast?14:10),step=Math.sin(u),hop=Math.abs(Math.cos(u));
+ const sky=c.createLinearGradient(0,0,0,83);sky.addColorStop(0,night);sky.addColorStop(.92,end);c.fillStyle=sky;c.fillRect(0,0,336,98);
+ for(let k=0;k<26;k++)box((11+k*67)%336,(k*k*7+5)%43,1,1,white);
+ for(let y=-16;y<=16;y++){const m=Math.floor(Math.sqrt(256-y*y));box(242-m,26+y,m*2,1,white)}
+ for(let i=0;i<5;i++){const x=350-((stamp*5+i*83)%443);box(x,32+(i*17)%21,39,2,'#fff4ce88');box(x+17,30+(i*17)%21,30,1,'#fff4ce88')}
+ for(let n=0;n<2;n++){
+  c.fillStyle=n?'#493667':'#625684';c.beginPath();c.moveTo(0,84);
+  for(let k=0;k<=336;k+=2){const v=k+stamp*(9+n*9);c.lineTo(k,Math.round(59+n*11+9*Math.sin(v/27)+5*Math.cos(v/11)+3*Math.sin(v/7)))}c.lineTo(336,84);c.fill()
+ }
+ // 远处的屋脊、纸灯和竹林
+ for(let n=0;n<4;n++){
+  const x=380-((stamp*28+n*121)%484),y=36+(n%2)*11;
+  for(let k=0;k<3;k++){
+   const w=8+k*4,h=y+9*k;box(x-w,h+5,2*w,10,'#302552');
+   for(let a=-1;a<=1;a++)box(x+a*5-1,h+6,2,3,a===0?'#ffdc69':'#ff9763');
+   for(let a=0;a<6;a++)box(x-a*3-k*4,h+a,1+6*a+k*8,1,'#221d41');
+   box(x-w-8,h+3,4,2,'#221d41');box(x+w+4,h+3,4,2,'#221d41')
+  }box(x-1,y-6,2,9,'#221d41')
+ }
+ for(let j=0;j<6;j++){const x=359-((stamp*57+j*67)%402);box(x,60,3,27,'#292248');for(let k=0;k<3;k++)path([[x-8,51+k*7],[x,62+k*5],[x+7,55+k*7]],3,'#292248')}
+ box(0,80,336,18,ink);box(0,80,336,2,'#ffae6a');box(0,83,336,4,'#754e63');
+ for(let i=0;i<18;i++){const x=349-((stamp*125+i*21)%378);box(x,82,2,6,ink);box(x+4,90+(i*3)%5,10,2,'#413556')}
+ const caught=kind==='caught',safe=kind==='safe',preview=kind==='preview';
+ const runner=caught?229:safe?284:Math.round(201+53*progress);
+ const gap=caught?24:safe?220:preview?150:Math.max(38,Math.min(206,41+remaining*109+pace*82));
+ const tiger=runner-gap;
+ // 逐帧绘制追逐者。前后脚错开落地，尾巴以腰为旋转中心。
+ c.save();c.translate(tiger,Math.round(59-hop*3));
+ const shadow='#6b3342',fur='#ff9032';
+ for(let j=0;j<4;j++){
+  const front=j%2,dx=front?11:-15,s=Math.sin(u+(front?1.1:3.7)+(j>1?Math.PI:0));
+  const foot=dx+10*s,fy=20+hop*3-Math.max(0,Math.cos(u+(front?1.1:3.7)+(j>1?Math.PI:0)))*7;
+  const leg=[[dx,5],[dx+(front?-4:6)+s*5,12],[foot,fy-2],[foot+4,fy-2]];
+  path(leg,7,ink);path(leg,4,j<2?shadow:fur);box(foot+1,fy-3,5,2,white)
+ }
+ const tail=[[-17,2],[-28,-1],[-32,-10+step*4],[-41,-12+step*6],[-44,-8+step*6]];
+ path(tail,6,ink);path(tail,3,fur);
+ box(-24,-6,42,16,ink);box(-21,-8,38,19,ink);box(-21,-5,38,13,fur);box(-15,6,26,3,white);
+ for(let j=0;j<4;j++){const x=-19+j*8;box(x,-6,5,3,ink);box(x+2,-3,3,j%2?4:7,ink)}
+ box(7,-12,25,20,ink);box(9,-17,6,7,ink);box(23,-17,6,7,ink);
+ box(9,-10,21,15,fur);box(14,-12,13,3,fur);box(11,-14,3,5,'#ffad75');
+ box(12,-8,6,3,ink);box(16,-5,5,3,ink);box(20,-8,11,6,ink);
+ box(22,-6,7,3,fast||caught?'#ff493d':gold);box(25,-6,3,2,white);
+ box(19,0,16,8,ink);box(18,-1,14,4,white);box(29,-1,5,2,ink);
+ box(23,3,2,4,white);box(29,3,2,3,white);box(22,8,10,2,white);
+ c.restore();
+ c.save();c.translate(runner,Math.round(caught?61:53-hop*3));
+ if(caught)c.rotate(-.26);
+ for(let j=0;j<2;j++){
+  const s=step*(j?-1:1),y=25+hop*3-Math.max(0,Math.cos(u)*(j?-1:1))*9;
+  let leg=[[-3,9],[-3+s*9,16-4*s],[-6+s*12,y-2],[-3+s*12,y-2]];
+  path(leg,7,ink);path(leg,4,j?'#393553':'#63548b');box(-7+s*12,y-6,5,2,white);
+  path([[0,-1],[s*9,3],[s*12,2-s*6]],6,ink);
+  box(s*12-2,-s*6,5,5,white)
+ }
+ box(-8,-3,15,15,ink);box(-6,-1,10,8,'#484268');box(-8,7,14,3,water);
+ const scarf=[[1,-2],[-14,-6],[-21,-3+step*2],[-32,-8+step*4],[-39,-5+step*3]];
+ path(scarf,6,ink);path(scarf,3,'#ff5c46');
+ const face=['..KK........KK..','..KPK......KPK..','..KPPKKKKKKPPK..','..KKKGGGGGGKKK..','.KKKKKKWWWWKKKK.','.KTTTTKWYYWKTTK.','.KTTTTKWWWWKTTK.','.KKKKKKKKKKKKKK.','.KGKKKKKKKKKKKK.','.KKKKKWWWKKWWWK.','.KKKKKYYYKKYYYK.','.KGKKKKKKPPKKGK.','..KKKKKKKKKKKK..','...RRRRRRRRRR...'];
+ c.save();c.translate(-10,-24);c.scale(1.7,1.7);sprite(0,0,face,{K:ink,T:water,G:'#534e77',P:'#f584a9',W:white,Y:gold,R:'#ff5c46'});c.restore();
+ c.restore();
+ if(!caught)for(let j=0;j<9;j++){
+  const p=(time*2+j/9)%1,x=(j%2?tiger:runner)-14-32*p;
+  box(x,78-p*(8+j%4),4-3*p,2,j%2?gold:white)
+ }
+ if(fast&&!caught&&!safe){c.fillStyle='#ed423323';c.fillRect(0,0,336,98)}
+ if(!preview&&!caught&&!safe)for(let j=0;j<3;j++)kite(291+j*13,52+Math.sin(stamp*4+j)*4,4,gold);
+ if(caught){for(let j=0;j<4;j++)kite(runner+12+j*9,35+Math.sin(j*2)*6,3,white)}
+}
+
+// 百忍试炼。每份题用稳定题干索引，闯关、变式复习、家长兑现互不抵扣。
+const Sprint=(()=>{
+ const names=['初忍','疾风','幻术','影分身','影级'],skills=['基础记忆','知识理解','审题辨析','换题应用','综合推理'];
+ const limits=[25,35,25,35,25,25,20,20,30],tiers=[[60,1,'见习忍者'],[70,2,'下忍'],[80,3,'中忍'],[90,5,'上忍'],[95,8,'精英上忍'],[100,10,'影级忍者']];
+ const rank=score=>tiers.slice().reverse().find(x=>score>=x[0])||[0,0,'继续修炼'];
+ const day=()=>Math.floor((Date.now()+28800000)/86400000),week=()=>day()-(day()+3)%7;
+ const key=i=>'neko.hundred.v1.'+i, empty=()=>({v:1,run:null,last:null,wrongs:{},learn:{},weeks:{},recent:[],beads:0,logs:[],extra:{},mini:null});
+ const limit=x=>Math.min(100,Math.max(0,x));
+ const mixed=items=>{const a=items.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+ const code=str=>{let h=2166136261;for(let i=0;i<str.length;i++)h=Math.imul(h^str.charCodeAt(i),16777619);return (h>>>0).toString(36)};
+ const caches=new Map();
+ function bank(i){
+  if(caches.has(i))return caches.get(i);
+  let list=[],map=new Map(),stems=new Set();
+  function add(l,t,s,a,r,f){
+   s=String(s).trim();a=a.map(x=>String(x).trim());t=String(t);f=String(f||t);
+   if(stems.has(s)||new Set(a).size!==4||a.length!==4||a.includes('')||!r||!s)return;
+   const k=code(s),g=code(t+'|'+f);
+   if(map.has(k))throw Error('题号冲突 '+i+' '+k);
+   const q={k,l,t,s,a,r:String(r),f,g};list.push(q);map.set(k,q);stems.add(s)
+  }
+  const fn=[sprintLang,sprintStem,sprintLang,sprintStem,sprintBio,sprintSocial,sprintSocial,sprintSocial,sprintStem][i];
+  fn(i,add);
+  const data={list,map};caches.set(i,data);return data
+ }
+ // 旧闯关保留其原有三选一题型，单独进入错题复习，不混入100题抽取池。
+ function oldCases(i){
+  if(i===8)return [];
+  const out=[];
+  for(const idx of [2*i,2*i+1])for(let j=0;j<3;j++){
+   const r=db.training?.[idx];if(!r)continue;
+   const g=gateItems(idx,r)[j];
+   for(const q of [g,...caseSet(idx,j)])for(const focus of j===1?[false,true]:[false]){
+    const a=focus?q.focus:q.opts,ans=focus?q.hit:q.key;
+    if(!a?.[ans])continue;
+    const f='gate'+idx+'_'+j+(focus?'c':'a'),t=GATES[idx]+' · '+(focus?'找条件':j===0?'基础':j===1?'应用':'迁移');
+    const s=q.stem+(focus?'\n'+(q.prompt||'应抓住哪一处条件？'):'');
+    const k=f+code(s);
+    if(out.some(x=>x.k===k))continue;
+    out.push({k,l:j+1,t,s,a:[a[ans],...a.filter((_,n)=>n!==ans)],r:focus?'关键是“'+a[ans]+'”。'+(q.note||''):q.why||q.note||'',f,g:f,legacy:true})
+   }
+  }
+  return out
+ }
+ function valid(v){
+  const obj=x=>x&&typeof x==='object'&&!Array.isArray(x),num=Number.isSafeInteger;
+  const okRun=x=>!x||(obj(x)&&Array.isArray(x.deck)&&x.deck.length===100&&new Set(x.deck).size===100&&x.deck.every(k=>typeof k==='string')&&Array.isArray(x.order)&&x.order.length===100&&x.order.every(o=>typeof o==='string'&&o.split('').sort().join('')==='0123')&&Array.isArray(x.log)&&x.log.length<=100&&x.log.every(a=>Array.isArray(a)&&num(a[0])&&a[0]>=-1&&a[0]<=3&&num(a[1])&&a[1]>=0)&&num(x.end)&&num(x.since));
+  return obj(v)&&v.v===1&&okRun(v.run)&&okRun(v.last)&&obj(v.weeks)&&Object.entries(v.weeks).every(([d,x])=>/^\d{1,6}$/.test(d)&&num(x.best)&&x.best>=0&&x.best<=100&&num(x.paid)&&x.paid>=0&&x.paid<=rank(x.best)[1])&&obj(v.wrongs)&&Object.entries(v.wrongs).every(([k,x])=>/^[a-z0-9_]+$/i.test(k)&&Array.isArray(x)&&x.slice(0,3).every(num)&&x.length===3)&&obj(v.learn)&&Object.entries(v.learn).every(([k,x])=>/^[a-z0-9_]+$/i.test(k)&&obj(x)&&num(x.step)&&Array.isArray(x.recent))&&Array.isArray(v.logs)&&v.logs.every(x=>num(x.score)&&num(x.submitted))&&num(v.beads)&&v.beads>=0&&Array.isArray(v.recent)&&(!v.mini||obj(v.mini)&&typeof v.mini.g==='string'&&Array.isArray(v.mini.ids)&&v.mini.ids.length===3&&Array.isArray(v.mini.picks)&&v.mini.picks.every(num)&&v.mini.picks.length<=3&&Array.isArray(v.mini.orders)&&v.mini.orders.length===3&&v.mini.orders.every(a=>typeof a==='string'&&/^[0-3]{2,4}$/.test(a)))
+ }
+ let id=0,state,source,root,interval=0,delay=0,view='',pause=null,scroll=0,group='',flt='todo',back='subject',warn=false;
+ const temp={};
+ function load(i){
+  try{const raw=localStorage.getItem(key(i));if(raw){const x=JSON.parse(raw);if(!valid(x))throw Error();return x}}
+  catch{warn=true}
+  return temp[i]||empty()
+ }
+ function save(i,x){
+  temp[i]=x;
+  try{localStorage.setItem(key(i),JSON.stringify(x));return true}
+  catch{warn=true;if(typeof notify==='function')notify('空间不足，百忍进度只保留在当前页面');return false}
+ }
+ function snapshot(){return ALL_SUBJECTS.map((_,i)=>load(i))}
+ function checkBackup(xs){if(xs!==undefined&&(!Array.isArray(xs)||xs.length!==9||!xs.every(valid)))throw Error('快答进度有误')}
+ function recover(xs){
+  if(!xs)return true;
+  checkBackup(xs);
+  return xs.map((x,i)=>{
+   const old=load(i);for(const [w,b] of Object.entries(old.weeks)){
+    const c=x.weeks[w]||{best:0,paid:0};x.weeks[w]={best:Math.max(c.best,b.best),paid:Math.max(c.paid,b.paid)}
+   }
+   x.beads=Math.max(old.beads,x.beads);return save(i,x)
+  }).every(Boolean)
+ }
+ function deck(i,x){
+  const {list,map}=bank(i),last=new Set(x.recent),recent=new Set(x.last?.deck||[]);
+  const bad=new Set(),weak=new Set();
+  for(const k of Object.keys(x.wrongs)){
+   const q=map.get(k);if(!q||x.learn[q.g]?.step>=3)continue;
+   bad.add(q.g);weak.add(q.t)
+  }
+  const h=new Map(),topics=new Map(),taken=[],buckets=[0,1,2,3,4].map(()=>[]);
+  let target=25;
+  const pool=mixed(list).map(q=>({q,noise:Math.random(),cost:recent.has(q.k)?500:last.has(q.k)?35:0}));
+  function best(l,review){
+   let winner,top=1e9;
+   for(const v of pool){
+    const q=v.q;if(v.used||l&&q.l!==l||buckets[q.l-1].length>=20)continue;
+    if(review&&(!weak.has(q.t)||x.wrongs[q.k]||recent.has(q.k)||(h.get(q.g)||0)>=4))continue;
+    const p=v.noise+v.cost+(h.get(q.g)||0)*4+(topics.get(q.t)||0)*1.8+(review&&!bad.has(q.g)?3:0);
+    if(p<top){winner=v;top=p}
+   }
+   if(!winner)return false;
+   const q=winner.q;winner.used=true;buckets[q.l-1].push(q);
+   h.set(q.g,1+(h.get(q.g)||0));topics.set(q.t,1+(topics.get(q.t)||0));return true
+  }
+  if(weak.size)while(target&&best(0,true))target--;
+  for(let i=1;i<=5;i++){
+   const row=buckets[i-1];while(row.length<20)if(!best(i,false))throw Error('本级题目不足');
+   const pending=mixed(row);
+   while(pending.length){
+    let at=pending.findIndex(q=>!taken.slice(-3).some(p=>p.t===q.t));
+    if(at<0)at=pending.findIndex(q=>q.g!==taken.at(-1)?.g);
+    taken.push(pending.splice(Math.max(0,at),1)[0]);
+   }
+  }
+  const order=mixed(Array.from({length:100},(_,n)=>n%4)).map(slot=>{const p=mixed([1,2,3]);p.splice(slot,0,0);return p.join('')});
+  return {deck:taken.map(q=>q.k),order,log:[],end:0,since:0,review:25-target}
+ }
+ function record(x,q,pick){
+  const prior=x.wrongs[q.k];
+  x.wrongs[q.k]=[pick,Date.now(),(prior?.[2]||0)+1];
+  const old=x.learn[q.g];x.learn[q.g]={step:0,recent:old?.recent||[]};
+  if(x.mini?.g===q.g&&x.mini.done)x.mini=null
+ }
+ function groups(i,x,src){
+  const rows=new Map();
+  for(const [k,v] of Object.entries(x.wrongs)){
+   const q=src.map.get(k);if(!q)continue;
+   if(!rows.has(q.g))rows.set(q.g,{q,items:[],plan:x.learn[q.g]||{step:0,recent:[]}});
+   const r=rows.get(q.g);r.items.push({q,v});if(v[1]>=(x.wrongs[r.q.k]?.[1]||0))r.q=q
+  }
+  return [...rows.values()].sort((a,b)=>a.plan.step-b.plan.step||x.wrongs[b.q.k][1]-x.wrongs[a.q.k][1])
+ }
+ const stat=r=>r.log.filter(a=>a[0]===0).length;
+ // 每题独立计时。计入题干及四个选项，外文按词、中文按字估读，另给运算推理时间。
+ function seconds(i,q){
+  const text=q.s+' '+q.a.join(' '),words=(text.match(/[a-z]+(?:['-][a-z]+)*/ig)||[]).length;
+  const glyphs=text.replace(/[a-z\s]/ig,'').length;
+  const think=[3,6,3,5,3,4,3,3,5][i]+[0,0,0,1,3,5][q.l];
+  return Math.max(10,Math.ceil(glyphs/7+words/2.2+think))
+ }
+ function duration(i,r,src){
+  return 1000*seconds(i,src.map.get(r.deck[r.log.length]))
+ }
+ function process(x,i,src,pick,now){
+  const r=x.run;if(!r||!r.end||r.log.length>=100)return;
+  const expired=now>=r.end;
+  {
+   const j=r.log.length,answer=expired?-1:pick,q=src.map.get(r.deck[j]);
+   r.log.push([answer,Math.max(0,Math.min(now,r.end)-r.since)]);r.since=Math.min(now,r.end);
+   if(answer!==0)record(x,q,answer);
+  }
+  r.end=0;
+  if(r.log.length!==100)return;
+  r.score=stat(r);r.submitted=now;r.week=week();
+  const w=x.weeks[r.week]??={best:0,paid:0};w.best=Math.max(w.best,r.score);
+  x.recent=[...r.deck,...x.recent].slice(0,300);
+  r.beads=bonuses(r).beads;x.beads+=r.beads;x.last=r;x.run=null;
+  x.logs=[{score:r.score,submitted:now},...x.logs].slice(0,20)
+ }
+ function bonuses(r){
+  let chain=0,max=0,beads=0,bonus=0;
+  r.log.forEach(([a],j)=>{chain=a===0?chain+1:0;max=Math.max(max,chain);
+   bonus=chain&&chain%20===0?5:chain%20===10?3:chain%20===5?1:0;beads+=bonus
+  });
+  return {chain,max,beads,bonus}
+ }
+ function expire(x,i,src){
+  if(x.run?.end&&x.run.end<=Date.now()){process(x,i,src,-1,Date.now());save(i,x)}
+ }
+ function srcFor(i){
+  const base=bank(i),extra=oldCases(i),map=new Map(base.map);
+  if(i===3||i===8)extra.push(...camp.sprintCases(i));
+  for(const q of extra)map.set(q.k,q);
+  return {list:base.list.concat(extra),map}
+ }
+ function variations(x,src,row){
+  const {q,plan}=row;
+  const recent=new Set([...(x.last?.deck||[]),...(x.run?.deck||[]),...plan.recent]);
+  const pool=src.list.filter(t=>t.k!==q.k&&t.t===q.t&&(t.legacy===q.legacy));
+  const selected=[];
+  for(let l of [1,3,5]){
+   let best=null,top=1e9;
+   for(const t of pool){
+    if(selected.includes(t)||t.s===q.s)continue;
+    const cost=(t.g!==q.g?7:0)+(x.wrongs[t.k]?100:0)+(recent.has(t.k)?40:0)+(plan.recent.slice(0,3).includes(t.k)?120:0)+Math.abs(t.l-l)+Math.random();
+    if(cost<top){top=cost;best=t}
+   }
+   if(best)selected.push(best)
+  }
+  if(selected.length<3)return null;
+  return {ids:selected.map(t=>t.k),picks:[],orders:selected.map(t=>mixed(t.a.map((_,i)=>i)).join('')),g:q.g,done:false}
+ }
+ // ui
+
+ const b=(action,label,cls='spBtn')=>`<button type="button" class="${cls}" data-sp="${action}">${label}</button>`;
+ const title=i=>ALL_SUBJECTS[i];
+ const hints=['英语词句、长句与阅读','几何、代数与应用','积累、古诗文与阅读','以九年级电学、热学为主','生命调节、生态与遗传','地图、气候与区域','时间线、因果与史料','情境判断与材料辨析','物质、实验与推理'];
+ const money=x=>rank(x.best)[1]-x.paid;
+ const stamp=d=>new Date(+d*86400000).toISOString().slice(0,10);
+ const nowWeek=()=>state.weeks[week()]||{best:0,paid:0};
+ const subjectNote=x=>x.run?'继续第 '+(x.run.log.length+1)+' 题':x.last?'上局 '+x.last.score+' 分':'100 题 · 限时四选一';
+ function door(i){
+  return btn('sprint:'+i,`<i class="spBolt">ϟ</i><span class="grow"><strong>百忍试炼</strong><small>${subjectNote(load(i))}</small></span><b>快闪</b>${icon('next',17)}`,'spDoor')
+ }
+ function ledgerDoor(){
+  const xs=snapshot(),n=xs.reduce((sum,x)=>sum+Object.values(x.weeks).reduce((v,w)=>v+money(w),0),0);
+  return btn('spHub',`<i class="spBolt">ϟ</i><span class="grow"><strong>百忍试炼 · 周榜</strong><small>九科成绩、拼豆和兑现记录</small></span>${n?'<b>待领 '+n+' 元</b>':''}${icon('next',17)}`,'spDoor')
+ }
+ function noteSummary(){
+  let out='',total=0,pending=0;
+  snapshot().forEach((x,i)=>{
+   const n=Object.keys(x.wrongs).length;if(!n)return;
+   const due=Object.values(x.learn).filter(p=>p.step<3).length;
+   pending+=due;total+=n;
+   out+=btn('spBook:'+i,`<b>${title(i)}</b><span class="grow">${n} 道错题 · ${due?due+' 组待练':'看复习记录'}</span>${icon('next',16)}`,'nb-line')
+  });
+  return `<div class="panel spNotes"><h2>游戏错题 · ${total} 道</h2><p class="sub">${pending?'今天有 '+pending+' 组可以练。':'百忍试炼自动收录错答和超时。'} 同一错点换三道新题，当场复测。</p>${out||btn('spHub','去百忍试炼','medium')}</div>`
+ }
+ function stop(){clearInterval(interval);clearTimeout(delay);interval=delay=0}
+ function draw(html,stay=false){
+  stop();root.innerHTML=`<section class="sp">${warn?'<div class="warning">无法保证本机保存，请先备份记录。</div>':''}${html}</section>`;
+  if(!stay)window.scrollTo(0,0)
+ }
+ const head=(word,ret='home',right='')=>`<div class="spTop">${b(ret,icon('back',18),'spBack')}<b>${word}</b>${right}</div>`;
+ const tag=(s,cl='')=>`<span class="spTag ${cl}">${s}</span>`;
+ const scene=(type='')=>`<div class="spWorld ${type}"><canvas class="spTrail" aria-label="忍猫在林间奔跑，猛虎紧追" width="336" height="98"></canvas>${type==='spFinish'?'<div class="spGate"></div><i class="spFlash">过关</i>':''}</div>`;
+ function animate(kind,l,p=0){
+  const canvas=root.querySelector('canvas.spTrail'),motion=!matchMedia('(prefers-reduced-motion: reduce)').matches,start=performance.now();
+  const frame=()=>{
+   if(!canvas.isConnected){clearInterval(interval);return}
+   if(document.hidden)return;
+   const done=kind==='safe',phase=done&&motion?Math.min(1,(performance.now()-start)/780):1;
+   chasePaint(canvas,p,done&&phase<.95?'preview':kind,l,1,0);
+   if(!motion||done&&phase===1)clearInterval(interval)
+  };
+  interval=setInterval(frame,50);frame()
+ }
+ function intro(){
+  pause=null;view='lobby';const r=state.run,w=nowWeek(),amount=money(w),n=Object.keys(state.wrongs).length,active=r?.end>0;
+  const detail=r?(r.log.length+' / 100 已答　·　'+stat(r)+' 分'):'100 道四选一　·　每题 1 分';
+  draw(head(title(id)+' · 百忍试炼','leave',b('hub','九科周榜','spLink'))+
+   `<article class="spCard spCover"><div class="spTitle"><span>追风篇　/　${title(id)}</span><h1>百忍试炼</h1><p>${detail}</p></div>${scene()}
+    <div class="spPad"><div class="spLine"><b>本周最高 ${w.best} 分</b>${tag(amount?'待领 '+amount+' 元':w.paid?'已领 '+w.paid+' 元':'满分 10 元')}</div>
+    <div class="spTiers">${tiers.map(([v,n])=>`<div class="${w.best>=v?'hit':''}">${v}分<b>${n}元</b></div>`).join('')}</div>
+    <p class="spHelp">每周一更新，每科按最高档补差额。由家长兑现。95 分解锁专属拼豆图纸。</p>
+    ${b(r?'resume':'begin',(r?'继续第 '+(r.log.length+1)+' 题':'出发，甩开猛虎')+'　→','spBtn mainBtn')}
+    <p class="spHelp">${active?'离开时当前题仍在计时，下一题等你回来。':'每题 10 秒起，长题与计算题加时。超时自动换题。每 20 题休息，可当场补错。'}</p></div></article>
+    <div class="spTwin">${b('book','错题本 · '+n)}${b(state.last?'report':'hub',state.last?'上局战报':'奖励记录')}</div>
+    <article class="spCard spPad"><div class="spLine"><b>五段试炼</b><small>${hints[id]}</small></div>
+     ${names.map((name,k)=>`<div class="spRank"><b>0${k+1}　${name}</b><span>${skills[k]}</span><small>${r&&r.log.length>=(k+1)*20?'已过关':(k*20+1)+'–'+(k*20+20)}</small></div>`).join('')}
+     <p class="spHelp">按教材知识点和试卷题型编写的变式。优先取未见题，最多 25 题针对历史易错点，题量不足用同级新题补位。限时成绩不折算校考分。</p></article>`);
+  animate('preview',0)
+ }
+ function ready(){
+  const r=state.run;if(!r)return report();
+  if(r.end&&r.end<=Date.now()){expire(state,id,source);return checkpointOrIntro()}
+  if(!r.end){
+   r.since=Date.now();r.end=r.since+duration(id,r,source);save(id,state)
+  }
+  view='play';
+  const j=r.log.length,k=r.deck[j],q=source.map.get(k),level=Math.floor(j/20),st=bonuses(r),budget=r.end-r.since;
+  const partial=r.log.slice(level*20);
+  draw(head(title(id)+'　'+names[level]+'　'+(j+1)+'/100','lobby',tag('连对 '+st.chain))+
+   `<div class="spDash">${scene()}<div class="spTimer"><div><i></i></div><strong>—</strong></div>
+   <div class="spMile">${Array.from({length:20},(_,i)=>`<i class="${i<partial.length?(partial[i][0]===0?'green':partial[i][0]<0?'grey':'red'):i===partial.length?'current':''}"></i>`).join('')}</div></div>
+   <article class="spCard spPad spPlay"><div class="spLine"><small>${skills[level]} · 第 ${j%20+1} / 20 题</small><b>${stat(r)} 分</b></div>
+   <div class="spQ">${esc(q.s)}</div>${options(q,r.order[j],'pick')}<div class="spFeed" aria-live="polite"></div></article>
+   <p class="spHelp middle">点选即提交 · 离开时本题仍计时</p>`);
+  const canvas=root.querySelector('canvas'),meter=root.querySelector('.spTimer i'),digits=root.querySelector('.spTimer strong');
+  const tick=()=>{
+   if(view!=='play'||!canvas.isConnected)return;
+   const delta=r.end-Date.now(),left=Math.max(0,Math.min(1,delta/budget));
+   if(delta<=0){answer(-1);return}
+   digits.textContent=Math.ceil(delta/1000)+'s';meter.style.transform='scaleX('+left+')';meter.parentNode.parentNode.classList.toggle('rush',delta<=3000);
+   if(!document.hidden)chasePaint(canvas,(j%20)/20,'run',level,left,0)
+  };
+  interval=setInterval(tick,45);tick()
+ }
+ function options(q,o,cmd,chosen){
+  return `<div class="spChoices">${o.split('').map((v,z)=>`<button type="button" data-sp="${cmd}:${v}" ${chosen==null?'':'disabled'} class="${chosen==null?'':+v===0?'yes':+v===chosen?'no':''}"><i>${'ABCD'[z]}</i><span>${esc(q.a[+v])}</span></button>`).join('')}</div>`
+ }
+ function answer(pick){
+  if(view!=='play'||!state.run?.end)return;
+  stop();view='feedback';const r=state.run,now=Date.now(),j=r.log.length;
+  process(state,id,source,pick,now);save(id,state);
+  const actual=r.log[j][0],st=bonuses(r),timed=actual<0,good=actual===0;
+  if(!root.isConnected)return;
+  for(const el of root.querySelectorAll('[data-sp^="pick:"]')){
+   el.disabled=true;
+   const n=Number(el.dataset.sp.split(':')[1]);if(n===actual)el.classList.add(good?'yes':'no')
+  }
+  const msg=timed?'追上了！超时收进错题本':good?st.bonus?st.chain+' 连击！ +'+st.bonus+' 颗拼豆':'答对了　+1':'已记入错题本';
+  const feed=root.querySelector('.spFeed');feed.className+=' show '+(good?'good':'bad')+(st.bonus?' combo'+Math.min(st.chain,20):'');feed.textContent=msg;
+  if(timed){root.querySelector('.spTimer strong').textContent='0s';root.querySelector('.spTimer i').style.transform='scaleX(0)';chasePaint(root.querySelector('canvas'),0,'caught',Math.floor(j/20),0,0)}
+  delay=setTimeout(()=>{
+   if(!root.isConnected||view!=='feedback')return;
+   if(r.log.length%20===0)return checkpoint(r);
+   if(document.hidden)return intro();
+   ready()
+  },timed?980:st.bonus?820:480)
+ }
+ function checkpointOrIntro(){
+  if(!state.run)return checkpoint(state.last);
+  if(state.run.log.length&&state.run.log.length%20===0)return checkpoint(state.run);
+  return intro()
+ }
+ function pendingRows(r){
+  const here=new Set(r.deck.slice(r.log.length-20,r.log.length).filter((k,n)=>r.log[r.log.length-20+n][0]!==0));
+  return groups(id,state,source).filter(row=>row.plan.step<3&&row.items.some(it=>here.has(it.q.k)))
+ }
+ function checkpoint(r){
+  pause=r;
+  const need=pendingRows(r);
+  view='pass';const j=r.log.length,level=j/20-1,part=r.log.slice(-20),ok=part.filter(v=>v[0]===0).length,late=part.filter(v=>v[0]===-1).length;
+  draw(`<article class="spCard spResult"><div class="spTitle"><span>第 ${level+1} 段 / 5　·　${names[level]}</span><h1>${ok===20?'全对！完美冲线':j===100?'终点抵达':'冲过关门！'}</h1></div>${scene('spFinish')}
+   <div class="spPad"><div class="spLine"><strong>本段答对 ${ok} / 20</strong>${tag('累计 '+stat(r)+' 分')}</div>
+   <div class="spGems">${part.map(([v],n)=>`<i style="--n:${n}" class="${v===0?'green':v<0?'grey':'red'}">${v===0?'✓':v<0?'–':'×'}</i>`).join('')}</div>
+   <div class="spMetrics"><span>答错<b>${20-ok-late}</b></span><span>超时<b>${late}</b></span><span>本段连击<b>${bonuses({log:part}).max}</b></span></div>
+   <p class="spHelp">本局已获得 ${bonuses(r).beads} 颗连击拼豆。${j===100?'查看战报和本周红包。':'现在可以休息，下一段点开才计时。'}</p>
+   ${need.length?`<div class="spHint"><b>本段有 ${need.length} 组错点</b><p>${esc([...new Set(need.map(v=>v.q.t))].slice(0,4).join('、'))}${need.length>4?'…':''}</p>
+    ${b('remedy','现在补错 · 每组 3 题','spBtn mainBtn')}<small>当场复测，不计时，不改变本段得分。</small></div>`:ok===20?'':'<p class="spHint">本段错点已全部通过复测！</p>'}
+   ${b(j===100?'report':'resume',j===100?'查看最终战报　→':'继续追逐 · '+names[level+1]+'　→','spBtn mainBtn')}
+   ${b('lobby','返回试炼首页','spLink')}</div></article>`);
+  animate('safe',level,1)
+ }
+
+ const hintTime=p=>p.step===3?'当场通过':'待练';
+ function details(q,pick,k){
+  return `<details class="spDetails"><summary>${k} · ${pick===-1?'超时':pick===0?'正确':'答错'}　${esc(q.t)}</summary><div class="spQ">${esc(q.s)}</div><p>${pick===-1?'本题没有作答':('当时选择　'+esc(q.a[pick]))}</p><p><b>正确答案　${esc(q.a[0])}</b></p><div class="spHint">${esc(q.r)}</div></details>`
+ }
+ function report(){
+  const r=state.last;if(!r)return intro();pause=null;view='report';
+  const sums=skills.map((_,j)=>stat({log:r.log.slice(20*j,20*j+20)})),w=state.weeks[r.week],weak={};
+  r.log.forEach(([ans],i)=>{const q=source.map.get(r.deck[i]);if(q&&ans!==0)weak[q.t]=(weak[q.t]||0)+1});
+  const take=Object.entries(weak).sort((a,b)=>b[1]-a[1]).slice(0,3);
+  draw(head('百忍战报 · '+title(id),'lobby',b('hub','奖励','spLink'))+
+  `<article class="spCard spResult"><div class="spTitle"><span>${rank(r.score)[2]}　/　${title(id)}</span><h1>${r.score} 分 · ${rank(r.score)[1]} 元档</h1></div>
+  <div class="spPad"><div class="spLine"><b>当周最高 ${w?.best||0} 分</b>${tag('待领 '+(w?money(w):0)+' 元')}</div>
+  <div class="spMetrics"><span>超时<b>${r.log.filter(v=>v[0]===-1).length}</b></span><span>最长连击<b>${bonuses(r).max}</b></span><span>连击拼豆<b>+${r.beads}</b></span></div>
+  ${sums.map((n,i)=>`<div class="spRank"><span>${skills[i]}</span><progress value="${n}" max="20"></progress><b>${n}/20</b></div>`).join('')}
+  <p class="spHelp">作答用时 ${Math.round(r.log.reduce((a,v)=>a+v[1],0)/6000)/10} 分钟 · 含易错点定向题 ${r.review} 道。考查方向按段统计，不等于个人失分原因。</p>
+  ${take.length?'<b>优先复习</b><p>'+take.map(([t,n])=>esc(t)+' × '+n).join('　')+'</p>':'<b>全对！过几天再换一卷试试。</b>'}
+  ${b('book','去错题本 · 举一反三','spBtn mainBtn')}${b('hub','查看红包和拼豆图纸','spLink')}</div></article>
+  <article class="spCard spPad"><b>逐题看解析</b>
+  ${[0,1,2,3,4].map(j=>`<details class="spDetails"><summary>${names[j]} · ${sums[j]}/20</summary>${r.log.slice(20*j,20*j+20).map(([v],i)=>{const q=source.map.get(r.deck[j*20+i]);return q?details(q,v,j*20+i+1):''}).join('')}</details>`).join('')}</article>
+  ${b('lobby','回试炼首页','spBtn mainBtn')}`)
+ }
+ function book(){
+  pause=null;view='book';
+  const rows=groups(id,state,source),n=rows.filter(x=>x.plan.step<3).length;
+  const show=rows.filter(({plan:p})=>flt==='all'||(flt==='end'?p.step===3:p.step<3));
+  const m=state.mini;
+  draw(head(title(id)+' · 错题本','lobby',b('notebook','九科汇总','spLink'))+
+   `<article class="spCard spPad"><div class="spLine"><b>${Object.keys(state.wrongs).length} 道 · ${rows.length} 组错点</b>${tag('待练 '+n+' 组')}</div>
+   <p class="spHelp">看原答，做三道变式。全对就当场通过，没过可以马上换题。原题和解析随时能看。</p>
+   ${m&&!m.done?b('practice','接着练 · '+esc(source.map.get(m.ids[0])?.t||''),'spBtn mainBtn'):''}
+   <div class="spFilters">${[['todo','待练'],['end','已通过'],['all','全部']].map(([k,n])=>b('filter:'+k,n,flt===k?'active':'')).join('')}</div></article>
+   ${show.slice(0,scroll+12).map(({q,items,plan})=>`<article class="spCard spPad"><div class="spLine"><b>${esc(q.t)}</b>${tag(hintTime(plan))}</div>
+    <small>${q.legacy?'主线小关':'百忍试炼'} · ${items.length} 道 · ${plan.step===3?'三题已全对':'三题当场复测'}</small>
+    <p class="spShort">${esc(q.s)}</p>
+    ${b('group:'+q.g,'查看原题 · 举一反三　→','spBtn mainBtn')}</article>`).join('')||'<div class="spCard spPad">'+(rows.length?'这栏暂时没有错题，试试「全部」。':'还没有错题。快答出错或超时后，回来就能看到。')+'</div>'}
+   ${show.length>scroll+12?b('more','再看 12 组'):''}`)
+ }
+ const rowNow=()=>groups(id,state,source).find(x=>x.q.g===group);
+ function oneGroup(){
+  view='group';const row=rowNow();if(!row)return book();
+  const {items,q,plan}=row;items.sort((a,b)=>b.v[1]-a.v[1]);
+  draw(head('拆解错点',pause?'returnPass':'book',tag(hintTime(plan)))+
+   `<article class="spCard spPad"><h2>${esc(q.t)}</h2>
+   <p class="spHelp">错题保留原答。下面用新题检验方法，不计时，不扣星。</p>
+   ${b('train',state.mini?.g===group&&!state.mini.done?'接着练这组':'换三题 · 举一反三','spBtn mainBtn')}
+   ${items.map(({q,v},i)=>details(q,v[0],'原题 '+(i+1)+' · '+v[2]+' 次')).join('')}</article>`);
+  root.querySelector('details').open=true
+ }
+ function train(){
+  const row=rowNow();if(!row)return book();
+  const m=state.mini;
+  if(m&&!m.done&&m.g!==group){
+   draw(head('更换练习','backGroup')+'<article class="spCard spPad"><b>另一组还有没做完的题</b><p>换组只放弃这次三题练习，已通过的复测记录不受影响。</p>'+b('practice','先完成上一组','spBtn mainBtn')+b('replace','放弃上组，练这组','spLink')+'</article>');return
+  }
+  if(!m||m.done){
+   state.mini=variations(state,source,row);
+   if(!state.mini){notify('这个错点暂时没有足够的新题');return}
+   save(id,state)
+  }
+  practice()
+ }
+ function practice(){
+  const m=state.mini;if(!m)return book();group=m.g;view='practice';
+  const j=m.picks.length-(m.shown?1:0),q=source.map.get(m.ids[j]);if(!q)return book();
+  const pick=m.picks[j],ok=pick===0,n=m.picks.filter(v=>v===0).length;
+  draw(head('举一反三 · '+(j+1)+'/3','backGroup',tag('不限时'))+
+   `<article class="spCard spPad"><b>${esc(q.t)}</b><div class="spQ">${esc(q.s)}</div>${options(q,m.orders[j],'choose',pick)}
+    ${m.shown?`<div class="spHint"><b>${ok?'答对了':'再看这一步'}</b><p>${esc(q.r)}</p></div>
+     ${m.done?`<p><b>这轮答对 ${n} / 3</b>　${n===3?hintTime(state.learn[group]):'先消化解析，再换三题'}</p>${n<3?b('train','再换一组','spBtn mainBtn'):''}${pause?((n===3&&pendingRows(pause).length?b('remedy','继续下一个错点','spBtn mainBtn'):'')+b('returnPass','回到本段成绩','spBtn mainBtn')):b('book','回错题本','spBtn mainBtn')}`:b('another','下一道变式　→','spBtn mainBtn')}`:''}</article>`)
+ }
+ function miniPick(n){
+  const m=state.mini;if(!m||m.shown||m.done)return;
+  const q=source.map.get(m.ids[m.picks.length]);if(!q||q.a[n]==null)return;
+  m.picks.push(n);m.shown=true;
+  if(n!==0)record(state,q,n);
+  if(m.picks.length===3){
+   const p=state.learn[m.g];m.done=true;
+   p.recent=[...m.ids,...p.recent].slice(0,15);
+   p.step=m.picks.every(v=>v===0)?3:0;
+  }
+  save(id,state);practice()
+ }
+ const paints=['#558aff','#ff9367','#f779a3','#9180ee','#52cf90','#37c7c7','#e0a037','#769ed9','#fc6974'];
+ const motif=['.KK.....KK.','.KAK...KAK.','.KAAKKKAAK.','KAAAAAAAAAK','KKKWKKKWKKK','K.KWK.KWK.K','KAAAAWAAAAK','.KKAAAAAKK.','..KRKKKRK..','..KRRRRRKK.','...KKKKK.KK'];
+ function chart(i){
+  const colors={K:'#27243c',A:paints[i],W:'#fff6d0',R:'#ff5e42'},pic=motif.join('');
+  const board=(reveal)=>`<div class="spBead" style="--paint:${paints[i]}">${Array.from(pic,(v,j)=>`<i style="--dot:${v==='.'||reveal!=null&&pic.slice(0,j).replaceAll('.','').length>=reveal?'#e9e4da':colors[v]}"></i>`).join('')}</div>`;
+  const x=load(i),owned=Object.values(x.weeks).some(w=>w.best>=95);
+  return `<details class="spDetails"><summary>${title(i)} · ${owned?'已解锁追风猫图纸':'95 分解锁图纸'} · ${x.beads} 豆</summary>
+   ${board(owned?null:Math.min(55,x.beads))}<p class="spHelp">${owned?'11 × 11 拼豆图 · 浅灰留空。可截图照着拼。':'连对 5、10、20 题分别点亮 1、3、5 颗豆，每 20 连击循环。满 95 分点亮整张图。'}</p>
+   ${owned?Object.keys(colors).map(v=>`<span class="spChip" style="border-color:${colors[v]}">${pic.split(v).length-1}颗</span>`).join(''):''}</details>`
+ }
+ function hub(){
+  view='hub';
+  const all=snapshot(),owed=all.reduce((n,x)=>n+Object.values(x.weeks).reduce((s,r)=>s+money(r),0),0);
+  draw(head('百忍试炼 · 九科周榜','home')+`<article class="spCard spPad"><div class="spLine"><b>待兑现合计 ${owed} 元</b>${tag('本周一 '+stamp(week()).slice(5))}</div><p class="spHelp">每科每周只计最高档，提分补差。按北京时间周一换周，历史未领保留。家长手动兑现，仅记录在本机。与终卷奖励分开记账。</p></article>
+   ${all.map((x,i)=>{
+    const w=x.weeks[week()]||{best:0,paid:0};
+    return `<article class="spCard spPad"><div class="spLine"><h2>${title(i)}</h2>${b('open:'+i,subjectNote(x)+' ›','spLink')}</div>
+      <div class="spLine"><b>本周 ${w.best} 分</b><small>已领 ${w.paid} 元 · 待领 ${money(w)} 元</small></div>
+      ${Object.entries(x.weeks).reverse().map(([k,v])=>money(v)>0?b('pay:'+i+'-'+k,'家长确认 · '+stamp(k).slice(5)+' 当周补领 '+money(v)+' 元','spBtn mainBtn'):'').join('')}
+      ${chart(i)}
+      ${x.logs.length?`<details class="spDetails"><summary>历史战绩与兑现记录</summary>${Object.entries(x.weeks).reverse().map(([k,v])=>`<p>${stamp(k)} 当周 · 最高 ${v.best} 分，已领 ${v.paid} 元</p>`).join('')}<b>最近 20 局</b>${x.logs.map(l=>`<p>${new Date(l.submitted).toLocaleDateString()}　${l.score} 分</p>`).join('')}</details>`:''}
+     </article>`
+   }).join('')}`)
+ }
+
+ function setState(i){
+  id=i;warn=false;state=load(i);source=srcFor(i);
+  if(state.run?.deck.some(k=>!source.map.has(k))){state.run=null;notify('题目有更新，请开新一局；已结算成绩保留')}
+  if(state.mini&&state.mini.ids.some(k=>!source.map.has(k)))state.mini=null;
+  expire(state,id,source)
+ }
+ function open(i,which='lobby',from='subject'){
+  if(!ALL_SUBJECTS[i])return;
+  stop();pause=null;back=from;screenName='sprint';
+  app.innerHTML='<main class="spRoot"></main>';root=app.firstElementChild;
+  setState(+i);root.addEventListener('click',handle);
+  if(which==='hub')return hub();
+  if(which==='book'){flt='all';scroll=0;return book()}
+  if(which==='report')return report();
+  intro()
+ }
+ function handle(e){
+  const el=e.target.closest('button[data-sp]');if(!el||el.disabled||!root.contains(el))return;
+  const [action,v]=el.dataset.sp.split(':');
+  if(action==='returnPass'&&pause)return checkpoint(pause);
+  if(action==='remedy'&&pause){
+   const next=pendingRows(pause)[0];if(!next)return checkpoint(pause);
+   group=next.q.g;return oneGroup()
+  }
+  if(action==='pick')return answer(+v);
+  if(action==='choose')return miniPick(+v);
+  if(action==='another'){state.mini.shown=false;save(id,state);return practice()}
+  if(action==='open'){setState(+v);back='hub';return intro()}
+  if(action==='pay'){
+   const [i,k]=v.split('-').map(Number),x=load(i),w=x.weeks[k];
+   if(w&&money(w)>0&&confirm(title(i)+' · '+stamp(k)+' 当周最高 '+w.best+' 分。仅当家长已实际发放 '+money(w)+' 元后确认。本操作不会转账。')){
+    const y=load(i);if(y.weeks[k]?.best===w.best&&y.weeks[k]?.paid===w.paid){
+     y.weeks[k].paid=rank(w.best)[1];save(i,y);if(i===id)state=y
+    }
+   }
+   return hub()
+  }
+  if(action==='home'||action==='notebook'||action==='leave'){
+   stop();
+   if(action==='leave'){
+    if(back==='camp')return academyAct('science',id===3?'P':'C');
+    if(back==='hub')return hub();
+    if(back==='subject'){courseID=id;return go('subject')}
+    return go(back)
+   }
+   return go(action)
+  }
+  if(action==='hub')return hub();
+  if(action==='report')return report();
+  if(action==='lobby'){expire(state,id,source);return intro()}
+  if(action==='filter'){flt=v;scroll=0;return book()}
+  if(action==='book'){scroll=0;flt='all';return book()}
+  if(action==='more'){scroll+=12;return book()}
+  if(action==='group'){group=v;return oneGroup()}
+  if(action==='backGroup')return oneGroup();
+  if(action==='train')return train();
+  if(action==='replace'){state.mini=null;return train()}
+  if(action==='practice')return practice();
+  if(action==='begin'&&!state.run){
+   state.run=deck(id,state);return ready()
+  }
+  if(action==='resume'&&state.run)return ready()
+ }
+ function gateError(idx,j,sourceQ,n,focus){
+  const i=idx>>1,q=oldCases(i).find(q=>q.f==='gate'+idx+'_'+j+(focus?'c':'a')&&q.s===sourceQ.stem+(focus?'\n'+(sourceQ.prompt||'应抓住哪一处条件？'):''));
+  if(!q)return;
+  const raw=focus?sourceQ.focus:sourceQ.opts,pick=q.a.indexOf(raw[n]);
+  if(pick<=0)return;
+  const x=load(i);record(x,q,pick);save(i,x)
+ }
+ window.addEventListener('storage',e=>{
+  if(screenName!=='sprint'||!e.key?.startsWith('neko.hundred.v1.'))return;
+  if(view==='hub')return hub();
+  if(e.key!==key(id))return;
+  setState(id);intro();notify('另一页有新进度，已同步')
+ });
+ document.addEventListener('visibilitychange',()=>{
+  if(document.hidden||screenName!=='sprint'||!root?.isConnected)return;
+  if(view==='play'&&state.run?.end<=Date.now())answer(-1);
+  else if(view==='lobby'){expire(state,id,source);intro()}
+ });
+ function labError(level,q,pick){
+  const i=level[0]==='p'?3:8;
+  const item=camp.sprintCases(i).find(v=>v.f===level&&v.s===q.stem);
+  if(!item)return;
+  const n=item.a.indexOf(q.opts[pick]);if(n<1)return;
+  const x=load(i);record(x,item,n);save(i,x)
+ }
+ return {door,ledgerDoor,noteSummary,open,stop,load,snapshot,checkBackup,recover,gateError,labError}
+})();
+
 const $=s=>document.querySelector(s),app=$('#app');
 const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 const icons={
@@ -12469,6 +14674,7 @@ function dictation(){
 }
 function go(name,stay=false){
   if(window.speechSynthesis&&window.speechSynthesis.speaking)window.speechSynthesis.cancel();
+  if(screenName==='sprint')Sprint.stop();
   screenName=name;
   if(name==='cnCheck'){
     app.innerHTML='<div id="cnBox"></div>';
@@ -12513,6 +14719,8 @@ Finals.bind(app,()=>screenName==='trial'&&examView==='write'&&db.trials?.[course
 app.addEventListener('click',e=>{
   const b=e.target.closest('button[data-a]');if(!b||b.disabled||!app.contains(b))return;
   const [a,value]=b.dataset.a.split(':');
+  if(a==='sprint'||a==='spBook'||a==='spReport')return Sprint.open(+value,a==='spBook'?'book':a==='spReport'?'report':'lobby',screenName);
+  if(a==='spHub')return Sprint.open(0,'hub','home');
   if(a==='sound')return say(value);
   if(a==='go')return go(value);
   if(academyAct(a,value))return;
@@ -12543,7 +14751,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':f621e802f3fe188d';
+    const cacheName = 'neko-beads:' + scope + ':89cb95bc4bead082';
     const ready = !!(await caches.match(scope, {cacheName})) &&
                   !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
