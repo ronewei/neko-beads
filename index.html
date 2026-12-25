@@ -857,6 +857,59 @@ nav button{padding:0 12px}
 }
 @media print{header:has(+.campSlot){display:none!important}}
 
+.fPaper,.fReview{min-width:0;overflow-wrap:anywhere;color:#26213d}
+.fHead,.fEntry,.fNav,.fTrack,.fMeta,.fMarks{display:flex;align-items:center;gap:8px}
+.fHead{justify-content:space-between}
+.fHead strong{font-size:20px}
+.fHead strong small{display:inline;font-size:14px;color:#766d82}
+.fHead button{font-size:14px;min-height:38px;color:#5c4498}
+.fTrack{gap:3px;margin:8px 0 16px}
+.fTrack i{flex:1;height:7px;border-radius:3px;background:#eae4db}
+.fTrack i:nth-child(5),.fTrack i:nth-child(11),.fTrack i:nth-child(17){margin-left:4px}
+.fTrack i.done{background:#7b69b4}
+.fTrack i.now{background:#ffd451;outline:2px solid #292442}
+.fMeta{font-size:13px;color:#5d536d;flex-wrap:wrap;gap:5px}
+.fMeta b{background:#ece6ff;color:#4b347f;padding:5px 9px;border-radius:8px}
+.fPaper .fStem,.fReview .fStem{font-size:17px;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere;font-weight:550;margin:15px 0 17px}
+.fStep{font-size:15px;font-weight:750;margin:16px 0 9px}
+.fWhy{border-top:1px dashed #b4a7bd;margin-top:16px;color:#493489}
+.fPaper [hidden]{display:none}
+.fChoices{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+.fChoices .fOption{display:flex;gap:10px;align-items:center;text-align:left;width:100%;margin:0;min-height:50px;border:2px solid #e6ded4;border-radius:13px;padding:10px;line-height:1.5;font-size:16px;color:#28213a;background:#faf8f3}
+.fOption span{min-width:0;overflow-wrap:anywhere}
+.fOption i{display:grid;place-items:center;flex:0 0 28px;height:28px;background:#ede7de;border-radius:8px;font:800 15px/1 Arial}
+.fChoices .chosen{background:#fff1b7;border-color:#28213a}
+.fChoices .chosen i{background:#ffcd42}
+.fWhy .chosen{background:#eae6ff;border-color:#59458c}
+.fWhy .chosen i{background:#614d99;color:white}
+.fEntry{font-size:15px;margin:18px 0 10px}
+.fEntry input{min-width:0;width:0;flex:1;font:inherit;font-size:17px;line-height:1.5;padding:12px;border-radius:12px;background:white;color:#24213c;border:2px solid #8e80af}
+.fEntry input:focus{border-color:#25213c;outline:3px solid #ffdc74}
+.fEntry b{max-width:28%}
+.fEntry button{background:#eee9ff;border-radius:10px;color:#463481;min-width:46px;min-height:46px;padding:3px;font-size:15px}
+.fNav{margin:20px 0;gap:10px}
+.fNav button,.fPaper .fMain,.fBack{font-size:16px;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:14px;font-weight:750}
+.fNav button,.fPaper .fMain{flex:1;background:white;border:2px solid #28213a;box-shadow:0 3px #28213a;color:#27213d}
+.fNav .fNext,.fPaper .fMain{flex:1.6;background:#ffd249}
+.fPaper .fMain,.fBack{width:100%;margin:14px 0 5px}
+.fPaper button:disabled{background:#f5f2ed;border-color:#ddd6cb;box-shadow:none;color:#8a8085}
+.fPaper .fGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:16px 0 12px}
+.fGrid button{background:#f7f3ec;border:2px solid transparent;min-height:44px;padding:2px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:4px;color:#655b6d;line-height:1.2;border-radius:10px}
+.fGrid button b{font-size:14px}
+.fGrid button.picked{background:#eee9ff;color:#513d82}
+.fGrid button.on{background:#ffe397;color:#28213a;border-color:#28213a}
+.fPaper .fNote,.fReview .fNote,.fNote{font-size:13px;line-height:1.6;color:#605672;margin:10px 0}
+.fMarks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:14px 0}
+.fMarks div{display:grid;padding:9px 2px;gap:4px;text-align:center;border-radius:11px;color:#352956;background:#f8f5ff;font-size:13px}
+.fMarks div:nth-child(n+3){background:#eee8ff}
+.fMarks strong{font-size:15px}
+.fReview p{line-height:1.6;margin:10px 0}
+.fReview .exReviewOption{padding:8px;margin:4px 0;font-size:15px;border-radius:8px;line-height:1.5}
+.fReview .exReviewOption.wrong{background:#ffe5d9}
+.fReview .exReviewOption.right{background:#d5f7eb}
+.fReview .fAnalysis{padding:10px 12px;background:#f5f1ff;border-radius:10px;white-space:pre-line}
+@media(max-width:365px){.fPaper .fGrid{gap:4px}.fGrid button,.fGrid button b{font-size:12px;gap:2px}.fMarks strong{font-size:13px}.fMeta{font-size:12px}.fPaper .fStem,.fReview .fStem{font-size:16px}.fHead strong{font-size:18px}.fChoices .fOption{padding:8px;font-size:15px}}
+
 </style>
 <template id="campSkin"><style>
 *{box-sizing:border-box}:host{--ink:#162d3b;--line:#203746;--paper:#fffdf7;--dark:#172f40;--green:#0c695c;--mint:#80ebc6;--gold:#ffca51;--hot:#bf462f;--muted:#526572;margin:0;color:var(--ink);background:radial-gradient(#e7dccc 1px,transparent 1px) 0 0/16px 16px,#fff7e5;font:15px/1.56 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
@@ -981,6 +1034,58 @@ h1,h2,h3,p,ol{margin:0}button,input,select{font:inherit}button,select{cursor:poi
 .beadUp{animation:beadUp .34s var(--delay) both ease-out}
 .newPart .hongbao,.receipt .hongbao{animation:latch .55s ease-out}
 }
+.fPaper,.fReview{min-width:0;overflow-wrap:anywhere;color:#26213d}
+.fHead,.fEntry,.fNav,.fTrack,.fMeta,.fMarks{display:flex;align-items:center;gap:8px}
+.fHead{justify-content:space-between}
+.fHead strong{font-size:20px}
+.fHead strong small{display:inline;font-size:14px;color:#766d82}
+.fHead button{font-size:14px;min-height:38px;color:#5c4498}
+.fTrack{gap:3px;margin:8px 0 16px}
+.fTrack i{flex:1;height:7px;border-radius:3px;background:#eae4db}
+.fTrack i:nth-child(5),.fTrack i:nth-child(11),.fTrack i:nth-child(17){margin-left:4px}
+.fTrack i.done{background:#7b69b4}
+.fTrack i.now{background:#ffd451;outline:2px solid #292442}
+.fMeta{font-size:13px;color:#5d536d;flex-wrap:wrap;gap:5px}
+.fMeta b{background:#ece6ff;color:#4b347f;padding:5px 9px;border-radius:8px}
+.fPaper .fStem,.fReview .fStem{font-size:17px;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere;font-weight:550;margin:15px 0 17px}
+.fStep{font-size:15px;font-weight:750;margin:16px 0 9px}
+.fWhy{border-top:1px dashed #b4a7bd;margin-top:16px;color:#493489}
+.fPaper [hidden]{display:none}
+.fChoices{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+.fChoices .fOption{display:flex;gap:10px;align-items:center;text-align:left;width:100%;margin:0;min-height:50px;border:2px solid #e6ded4;border-radius:13px;padding:10px;line-height:1.5;font-size:16px;color:#28213a;background:#faf8f3}
+.fOption span{min-width:0;overflow-wrap:anywhere}
+.fOption i{display:grid;place-items:center;flex:0 0 28px;height:28px;background:#ede7de;border-radius:8px;font:800 15px/1 Arial}
+.fChoices .chosen{background:#fff1b7;border-color:#28213a}
+.fChoices .chosen i{background:#ffcd42}
+.fWhy .chosen{background:#eae6ff;border-color:#59458c}
+.fWhy .chosen i{background:#614d99;color:white}
+.fEntry{font-size:15px;margin:18px 0 10px}
+.fEntry input{min-width:0;width:0;flex:1;font:inherit;font-size:17px;line-height:1.5;padding:12px;border-radius:12px;background:white;color:#24213c;border:2px solid #8e80af}
+.fEntry input:focus{border-color:#25213c;outline:3px solid #ffdc74}
+.fEntry b{max-width:28%}
+.fEntry button{background:#eee9ff;border-radius:10px;color:#463481;min-width:46px;min-height:46px;padding:3px;font-size:15px}
+.fNav{margin:20px 0;gap:10px}
+.fNav button,.fPaper .fMain,.fBack{font-size:16px;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:14px;font-weight:750}
+.fNav button,.fPaper .fMain{flex:1;background:white;border:2px solid #28213a;box-shadow:0 3px #28213a;color:#27213d}
+.fNav .fNext,.fPaper .fMain{flex:1.6;background:#ffd249}
+.fPaper .fMain,.fBack{width:100%;margin:14px 0 5px}
+.fPaper button:disabled{background:#f5f2ed;border-color:#ddd6cb;box-shadow:none;color:#8a8085}
+.fPaper .fGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:16px 0 12px}
+.fGrid button{background:#f7f3ec;border:2px solid transparent;min-height:44px;padding:2px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:4px;color:#655b6d;line-height:1.2;border-radius:10px}
+.fGrid button b{font-size:14px}
+.fGrid button.picked{background:#eee9ff;color:#513d82}
+.fGrid button.on{background:#ffe397;color:#28213a;border-color:#28213a}
+.fPaper .fNote,.fReview .fNote,.fNote{font-size:13px;line-height:1.6;color:#605672;margin:10px 0}
+.fMarks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:14px 0}
+.fMarks div{display:grid;padding:9px 2px;gap:4px;text-align:center;border-radius:11px;color:#352956;background:#f8f5ff;font-size:13px}
+.fMarks div:nth-child(n+3){background:#eee8ff}
+.fMarks strong{font-size:15px}
+.fReview p{line-height:1.6;margin:10px 0}
+.fReview .exReviewOption{padding:8px;margin:4px 0;font-size:15px;border-radius:8px;line-height:1.5}
+.fReview .exReviewOption.wrong{background:#ffe5d9}
+.fReview .exReviewOption.right{background:#d5f7eb}
+.fReview .fAnalysis{padding:10px 12px;background:#f5f1ff;border-radius:10px;white-space:pre-line}
+@media(max-width:365px){.fPaper .fGrid{gap:4px}.fGrid button,.fGrid button b{font-size:12px;gap:2px}.fMarks strong{font-size:13px}.fMeta{font-size:12px}.fPaper .fStem,.fReview .fStem{font-size:16px}.fHead strong{font-size:18px}.fChoices .fOption{padding:8px;font-size:15px}}
 
 
 :host{display:block;background:transparent;--ink:#232039;--line:#232039;--paper:#fffefa;--mint:#72e5c3;--gold:#ffcc4b}
@@ -997,7 +1102,7 @@ main{padding:0!important;width:100%;margin:0}
 #root .shelf small{overflow-wrap:anywhere}
 </style><div id="notice"></div><header class="mast" id="mast" hidden></header><main id="root"></main></template>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:afb351f8b28903b3 -->
+<!-- neko-shell:21447187623f0806 -->
 </head>
 <body>
 <div id="app"></div>
@@ -3566,6 +3671,552 @@ function nextDraw(pool,groups,last){
  return mixList(chosen)
 }
 
+// 两个年级共用。旧卷按 10 × 10 回读；新卷保留抽题编号、变式种子和选项排列。
+const PAYOUTS=[[60,3],[70,5],[80,10],[90,15],[100,20]];
+function payout(n){return PAYOUTS.reduce((amt,[line,yuan])=>n>=line?yuan:amt,0)}
+const Finals=(()=>{
+ const phases=[['探路',4,2],['辨线索',6,4],['破局',6,6],['登顶',4,8]];
+ const points=phases.flatMap(([,n,w])=>Array(n).fill(w));
+ const size=points.length;
+ const band=i=>i<4?0:i<10?1:i<16?2:3;
+ const num=(n,end)=>Number.isInteger(n)&&n>=0&&n<end;
+ const html=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+ const norm=v=>String(v).normalize('NFKC').toLowerCase().trim().replace(/[−﹣–]/g,'-').replace(/\s+/g,' ').replace(/。$/,'');
+ const decimal=/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/;
+ function matches(q,v){
+   if(typeof v!=='string'||!v.trim())return false;
+   const input=norm(v),unit=norm(q.unit||'');
+   const plain=unit&&input.endsWith(unit)?input.slice(0,-unit.length).trim():input;
+   return [q.answer,...(q.accepts||[])].some(a=>{
+     const key=norm(a);
+     if(key===plain||key===input)return true;
+     if(!decimal.test(key))return false;
+     if(decimal.test(plain))return Number(plain)===Number(key);
+     const parts=plain.split('/').map(t=>t.trim());
+     return parts.length===2&&parts.every(t=>decimal.test(t))&&Number(parts[1])!==0&&Number(parts[0])/Number(parts[1])===Number(key)
+   })
+ }
+ function right(s,q,i){
+   if(q.answer!==undefined)return matches(q,s.picks[i]);
+   return s.picks[i]===q.key&&(!q.reason||s.basis[i-10]===q.reason.key)
+ }
+ function score(s,items){return items.reduce((n,q,i)=>n+(right(s,q,i)?s.format===2?points[i]:10:0),0)}
+ function filled(s,i){
+   const k=s.picks[i];
+   if(typeof k==='string')return !!norm(k)&&!/^[-+.]+$/.test(norm(k));
+   return k!==-1&&(i<10||s.basis[i-10]!==-1)
+ }
+ const count=s=>s.picks.reduce((n,_,i)=>n+Number(filled(s,i)),0);
+ // 避免连着两份遇到同题。优先换情境，其次换参数；每个层级覆盖所有小关。
+ function draw(pool,groups,previous,seen){
+   const chosen=[],used=new Set(),skills=new Set();
+   const old=new Set((previous?.draw||[]).map(k=>pool.get(k)?.stem));
+   const all=mixList([...pool]);
+   const shape=q=>q.skill||q.stem.replace(/\d+(\.\d+)?/g,'#');
+   for(let j=0;j<10;j++){
+     const group=groups[j%groups.length];
+     let best,rank=Infinity;
+     for(const pair of all){
+       const q=pair[1];
+       if(q.group!==group||used.has(q.stem))continue;
+       const basic=q.part!==undefined?q.part===0:q.step===1;
+       const r=100*Number(old.has(q.stem))+20*Number(seen.has(q.stem))+8*Number(basic!==(j<4))+
+         4*Number(skills.has(shape(q)))+Number(!q.skill);
+       if(r<rank){rank=r;best=pair}
+     }
+     if(!best)throw Error('阶段题库不足 '+group);
+     chosen.push(best[0]);used.add(best[1].stem);skills.add(shape(best[1]))
+   }
+   return chosen
+ }
+ function extend(s,previous){
+   const version=previous?.format===2?(previous.version+1)%10000:Math.floor(Math.random()*10000);
+   return {...s,format:2,version,picks:s.picks.concat(Array(10).fill(-1)),basis:Array(10).fill(-1),
+     extraOrder:Array.from({length:10},()=>mixList([0,1,2,3])),reasonOrder:newOrder(10)}
+ }
+ function make(pool,groups,previous,seen){
+   const aim=mixList(groups);
+   return extend({at:0,picks:Array(10).fill(-1),draw:draw(pool,aim,previous,seen),order:newOrder(10)},previous)
+ }
+ function valid(s,pool,items,draft){
+   if(!s||!Array.isArray(s.picks)||!validDraw(s,pool))return false;
+   const modern=s.format===2,n=modern?size:10;
+   if(s.picks.length!==n||(!modern&&s.format!==undefined)||(draft&&!num(s.at,n)))return false;
+   if(modern&&(!num(s.version,10000)||!Array.isArray(s.basis)||s.basis.length!==10||
+      !s.reasonOrder||!validOrder(s.reasonOrder,10)||!Array.isArray(s.extraOrder)||s.extraOrder.length!==10||
+      !s.extraOrder.every(o=>Array.isArray(o)&&o.length===4&&new Set(o).size===4&&o.every(k=>num(k,4)))))return false;
+   const all=items();
+   return all.length===n&&s.picks.every((v,i)=>{
+     const q=all[i];
+     if(!q)return false;
+     if(i<10)return num(v,3)||draft&&v===-1;
+     const r=s.basis[i-10];
+     if(q.answer!==undefined)return r===-1&&(draft&&v===-1||typeof v==='string'&&v.length<=64&&(draft||filled(s,i)));
+     return (num(v,4)||draft&&v===-1)&&(draft&&r===-1||v!==-1&&num(r,3))
+   })
+ }
+ const order=(s,i)=>i<10?choiceOrder(s,i):s.extraOrder[i-10];
+ const reasons=(s,i)=>optionOrders[s.reasonOrder[i-10]];
+ function symbol(s,i){
+   if(!filled(s,i))return typeof s.picks[i]==='number'&&s.picks[i]!==-1?'半':'·';
+   if(typeof s.picks[i]==='string')return '填';
+   return 'ABCD'[order(s,i).indexOf(s.picks[i])]
+ }
+ function pick(s,i,q,k,basis=false){
+   if(i!==s.at||!q.opts||!num(k,basis?3:q.opts.length))return false;
+   if(basis){
+     if(!q.reason||s.picks[i]===-1)return false;
+     s.basis[i-10]=k
+   }else{
+     if(q.reason&&s.picks[i]!==k)s.basis[i-10]=-1;
+     s.picks[i]=k
+   }
+   return true
+ }
+ // 选择时只更新按钮状态，保留滚动位置、输入法和正在使用的草稿纸。
+ function update(root,s){
+   const i=s.at,box=root.querySelector('.fPaper');
+   if(!box)return;
+   for(const b of box.querySelectorAll('[data-opt]')){
+     const on=Number(b.dataset.opt)===(b.dataset.step==='2'?s.basis[i-10]:s.picks[i]);
+     b.classList.toggle('chosen',on);b.classList.toggle('sel',on);b.setAttribute('aria-pressed',String(on))
+   }
+   const r=box.querySelector('.fWhy');
+   if(r)r.hidden=s.picks[i]===-1;
+   const b=box.querySelector('[data-slot="'+i+'"]');
+   b.classList.toggle('picked',filled(s,i));b.classList.toggle('answered',filled(s,i));
+   b.querySelector('b').textContent=symbol(s,i);
+   b.setAttribute('aria-label',label(s,i));
+   const line=root.querySelector('[data-done]');
+   if(line)line.textContent='已答 '+count(s)+' / '+size;
+   box.querySelector('[data-index="'+i+'"]').classList.toggle('done',filled(s,i));
+   box.querySelector('.fNext').textContent=nextCaption(s)
+ }
+ function bind(root,getDraft,save){
+   root.addEventListener('click',e=>{
+     if(!e.target.matches('button[data-sign]'))return;
+     const input=e.target.parentElement.querySelector('input[data-entry]');
+     if(!input||!getDraft())return;
+     const raw=norm(input.value);
+     input.value=raw.startsWith('-')?raw.slice(1):'-'+raw.replace(/^\+/,'');
+     input.dispatchEvent(new Event('input',{bubbles:true}));
+     input.focus()
+   });
+   root.addEventListener('input',e=>{
+     const input=e.target;
+     if(!input.matches('input[data-entry]'))return;
+     const s=getDraft(),i=+input.dataset.entry;
+     if(!s||i<10||s.at!==i)return;
+     const val=input.value.slice(0,64);
+     s.picks[i]=norm(val)?val:-1;save();update(root,s)
+   })
+ }
+ const label=(s,i)=>'第'+(i+1)+'题，'+(filled(s,i)?'已答 '+symbol(s,i):symbol(s,i)==='半'?'待选依据':'未答');
+ const nextCaption=s=>s.at===size-1?'检查答卷':!filled(s,s.at)?'先跳过 →':'下一题 →';
+ function body(s,q,check,retry,lab){
+   const i=s.at,n=count(s),part=band(i),w=points[i],current=s.picks[i];
+   const attr=(outer,inner)=>lab?'data-act="'+inner+'"':'data-a="'+outer+'"';
+   const jump=k=>attr('exJump:'+k,'jump:'+k);
+   const review=attr('exCheck','review');
+   const grid='<div class="fGrid '+(lab?'examGrid':'exGrid')+'">'+s.picks.map((v,k)=>
+    '<button '+jump(k)+' data-slot="'+k+'" class="'+(filled(s,k)?'picked answered ':'')+(!check&&i===k?'current on':'')+'" aria-label="'+label(s,k)+'">'+(k+1)+'<b>'+symbol(s,k)+'</b></button>').join('')+'</div>';
+   const notice=retry?'这次练习不重复计奖。':'首卷按最终成绩定红包，交卷后看解析。';
+   if(check){
+     const empty=s.picks.findIndex((v,k)=>!filled(s,k));
+     return '<section class="fPaper"><h2>'+(empty<0?'最后核对一次':'还有 '+(size-n)+' 题未完成')+'</h2><p class="fNote">点题号可回改。圆点为未答，“半”表示还差依据。'+notice+'</p>'+grid+
+       (empty<0?'':'<button class="fMain" '+jump(empty)+'>补答第 '+(empty+1)+' 题</button>')+
+       '<button class="fMain" '+attr('exSubmit','finish')+(empty<0?'':' disabled')+'>'+(retry?'提交进阶练习':'确认交卷，结算首卷')+'</button><button class="fBack" '+jump(i)+'>继续检查</button></section>'
+   }
+   const type=q.reason?'结论＋依据':q.opts?'单选':'独立填答';
+   const choices=(item,seq,step)=>'<div class="fChoices">'+seq.map((k,j)=>{
+     const on=(step===2?s.basis[i-10]:current)===k;
+     return '<button '+attr((step===2?'exBasis:':'exPick:')+i+'-'+k,(step===2?'basis:':'choose:')+k)+' data-opt="'+k+'" data-step="'+step+'" class="fOption '+(lab?'opt':'trChoice')+(on?' sel chosen':'')+'" aria-pressed="'+on+'"><i>'+(step===2?j+1:'ABCD'[j])+'</i><span>'+html(item.opts[k])+'</span></button>'
+   }).join('')+'</div>';
+   const head='<div class="fHead"><strong>第 '+(i+1)+' 题 <small>/ 20</small></strong><button '+review+'>核对答题卡 ›</button></div>'+
+     '<div class="fTrack">'+s.picks.map((v,k)=>'<i data-index="'+k+'" class="'+(filled(s,k)?'done ':'')+(k===i?'now':'')+'"></i>').join('')+'</div>'+
+     '<div class="fMeta"><b>'+phases[part][0]+' · '+w+' 分</b> '+type+(q.reason?' · 两步都对得分':'')+'</div>';
+   const ask='<p class="fStem stem instructions">'+html(q.stem)+'</p>';
+   const numeric=q.answer!==undefined&&decimal.test(norm(q.answer));
+   const answer=q.opts?(q.reason?'<div class="fStep">① 先选结论</div>':'')+choices(q,order(s,i),1)+
+     (q.reason?'<div class="fWhy" '+(current===-1?'hidden':'')+'><div class="fStep">② 再选依据</div>'+choices(q.reason,reasons(s,i),2)+'</div>':''):
+     '<div class="fEntry"><input type="text" inputmode="'+(numeric?'decimal':'text')+'" data-entry="'+i+'" maxlength="64" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="第'+(i+1)+'题答案" placeholder="'+(q.unit?'只填数值':'在这里填答案')+'" value="'+(current===-1?'':html(current))+'"><b>'+html(q.unit||'')+'</b>'+(numeric?'<button type="button" data-sign aria-label="切换正负号">＋/−</button>':'')+'</div>';
+   const nav='<div class="fNav"><button '+(lab?jump(i-1):'data-a="exPrev:'+i+'"')+(i===0?' disabled':'')+'>上一题</button><button class="fNext" '+(i===size-1?review:lab?jump(i+1):'data-a="exNext:'+i+'"')+'>'+nextCaption(s)+'</button></div>';
+   return '<section class="fPaper">'+head+ask+answer+nav+(lab?'<div id="scratch"></div>':'')+grid+
+    '<p class="fNote">点题号可回改。圆点为未答，“半”表示还差依据。'+notice+'</p></section>'
+ }
+ function breakdown(s,items){
+   if(s.format!==2)return '<p class="fNote">旧版 10 题卷 · 原成绩保留</p>';
+   const marks=phases.map(([title,n,w],k)=>{
+     const got=items.reduce((total,q,i)=>total+(band(i)===k&&right(s,q,i)?w:0),0);
+     return '<div><span>'+title+'</span><strong>'+got+' / '+(w*n)+'</strong></div>'
+   });
+   const missed=items.filter((q,i)=>!right(s,q,i)&&q.reason&&q.key===s.picks[i]).length;
+   return '<div class="fMarks">'+marks.join('')+'</div>'+(missed?'<p class="fNote">有 '+missed+' 题结论对了，依据还要再看。展开错题，找出漏掉的条件。</p>':'')
+ }
+ function explain(s,q,i){
+   const given=s.picks[i];
+   const choice=(group,k,seq,abc)=>abc[seq.indexOf(k)]+'　'+html(group.opts[k]);
+   let detail;
+   if(!q.opts){
+     detail='<p>你的填答　'+html(given)+'</p><p>参考答案　'+html(q.answer)+' '+html(q.unit||'')+'</p>'
+   }else{
+     detail=order(s,i).map(k=>'<div class="exReviewOption '+(k===q.key?'right':k===given?'wrong':'')+'">'+choice(q,k,order(s,i),'ABCD')+(k===given?' · 你的选择':'')+(k===q.key?' ✓':'')+'</div>').join('');
+     if(q.reason){
+       const key=q.reason.key,r=s.basis[i-10],show=k=>choice(q.reason,k,reasons(s,i),'123');
+       detail+='<p><b>'+(given===q.key?'结论正确':'结论有误')+' · '+(key===r?'依据正确':'依据有误')+'</b></p><p>你的依据　'+show(r)+'</p>'+(key===r?'':'<p>正确依据　'+show(key)+'</p>')
+     }
+   }
+   return '<div class="fReview"><p class="fNote">'+(s.format===2?phases[band(i)][0]+' · '+points[i]+' 分':'10 分')+(q.skill?' · '+html(q.skill):'')+'</p><p class="fStem stem">'+html(q.stem)+'</p>'+detail+'<p class="fAnalysis"><b>解析　</b>'+html(q.why)+'</p></div>'
+ }
+ return {make,extend,valid,right,score,body,count,pick,update,bind,explain,breakdown,points,size}
+})();
+
+// 终卷独立题。每组两套材料，数值、人物与卡片编号随卷变化。所有变化只由卷号决定。
+function humanDepth(c,version){
+ const b=version%2,n=Math.floor(version/2);
+ const fill=(topic,skill,stem,answer,why,accepts=[])=>({topic,skill,stem,answer:String(answer),unit:'',why,accepts});
+ const pair=(topic,skill,stem,opts,key,proof,p,why)=>({topic,skill,stem,opts,key,reason:{opts:proof,key:p},why});
+ const time=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+ const shift=(xs,k)=>xs.slice(k%xs.length).concat(xs.slice(0,k%xs.length));
+ // 读完材料，按题目的限定重排卡片。卡片编号与原顺序没有固定对应。
+ function cards(topic,skill,prompt,parts,indices,explain,seed){
+  const marks=['甲丙丁乙','乙丁甲丙','丙甲乙丁','丙丁甲乙','丙乙甲丁','乙甲丙丁','丁乙丙甲','丁乙甲丙'][(version+seed)%8];
+  const rows=parts.map((x,i)=>marks[i]+'　'+x).sort((x,y)=>'甲乙丙丁'.indexOf(x[0])-'甲乙丙丁'.indexOf(y[0]));
+  const ids=indices.map(i=>marks[i]);
+  return fill(topic,skill,rows.join('\n')+'\n'+prompt+'（依次填'+ids.length+'个编号，不加标点）',ids.join(''),explain+' 对应'+ids.join('、')+'。',[ids.join('、'),ids.join(' '),ids.join('，'),ids.join(',')])
+ }
+ if(c===0){
+  const names=shift(['Amy','Ben','Joy','Sam'],version),[a,d,e]=names,t=800+5*(n%9),k=8+n%7,
+    group=shift(names,(n*3+b+1)%4).join(', ').replace(/, (\w+)$/,' and $1'),delta=n%5;
+  return [
+   b?fill(0,'追踪例外',group+' each made a mask. Everyone except '+a+' and '+e+' took a mask home. Of the two who left theirs at school, only '+e+' returned before dark to get it.\nWhose mask was still at school at dark? 写英文名。',a,
+     '第一轮留下的是 '+a+' 和 '+e+' 的面具。只有 '+e+' 回来取走了自己的，所以剩下的是 '+a+' 的。'):
+    fill(0,'名单交集',group+' made up a team. Everyone except '+d+' painted the wall. Only '+a+' and '+d+' stayed to clean the brushes after the others had left.\nWho did both jobs? 写英文名。',a,
+     '清洗刷子的两人中，'+d+' 没有刷墙。两项都做的只有 '+a+'。'),
+   b?fill(1,'预留时间','The coach, who had asked us to arrive 15 minutes before the match, moved the match from '+time(t)+' to '+time(t+40+delta)+'. The walk from the station takes 18 minutes.\nHow many minutes after '+time(t)+' can we leave the station at the latest? 只填数字。',7+delta,
+     '先按新开场时间倒推 15 分钟，再扣掉步行的 18 分钟。比原开场时刻晚 '+(40+delta)+'−15−18＝'+(7+delta)+' 分钟出发就来得及。'):
+    fill(1,'倒推时刻','Our show, which was due to begin at '+time(t)+', will start 25 minutes later. The sound check must finish 10 minutes before the show and takes 18 minutes.\nAt '+time(t-16-delta)+', how many minutes are left before the check must start? 只填数字。',13+delta,
+     '新开场是 '+time(t+25)+'，试音须在 '+time(t+15)+' 结束，即 '+time(t-3)+' 开始。从 '+time(t-16-delta)+' 算起还剩 '+(13+delta)+' 分钟。'),
+   b?pair(0,'限定对象','Everyone who had drawn a map except Lee received a badge. Lee went home early. Jo, who had written the guide but had not drawn a map, stayed until the end.\nWhat do we know about Jo?',
+     ['Jo received a badge for staying.','Jo left before Lee.','Jo was the only writer.','We cannot tell if Jo got a badge.'],3,
+     ['The time a person left decided the award.','The sentence about badges covers only map makers.','Every person who stayed was a map maker.'],1,
+     'who had drawn a map 限定了讨论的人。Jo 没有画地图，原文未说其他工作有没有奖章，不能由留下来就推断获奖。'):
+    pair(0,'排除范围','Everyone except the two new members came to the hall. All those who came, except May, tried the dance. May helped with the music while the others danced.\nWhich point must be true?',
+     ['May was one of the new members.','May came but did not try the dance.','Only the two new members missed the dance.','May danced after helping.'],1,
+     ['The two exceptions refer to different actions.','Both exceptions refer to entering the hall.','Helping with music counts as practising the dance.'],0,
+     '第一层排除的是没到场的新成员。第二层先限定到场者，再排除没有试跳的 May。她到场了。'),
+   b?pair(1,'锚定时刻','The ferry we planned to take at 14:40 now leaves 20 minutes earlier. The 14:05 bus gets to the pier at 14:18. Tickets must be picked up at least five minutes before the ferry leaves.\nIf we still need our tickets, can we take that bus?',
+     ['Yes, with two minutes to spare.','No, we miss the boat by three minutes.','No, we reach the pier three minutes too late for the tickets.','Yes, with seventeen minutes to spare.'],2,
+     ['Compare the bus departure with the ticket deadline.','Compare the bus arrival with the new sailing time only.','Compare the bus arrival with the new ticket deadline.'],2,
+     '开船改到 14:20，取票最迟 14:15。到码头时离开船还有两分钟，却比取票截止晚三分钟。'):
+    pair(1,'变更范围','The film that was due to start at 15:10 will begin 20 minutes late. The 10-minute talk, which follows the 45-minute film without a break, will still take place. The bus leaves at 16:30.\nHow much time is left between the end of the talk and the bus?',
+     ['5 minutes.','15 minutes.','25 minutes.','35 minutes.'],0,
+     ['Only the film moves. The talk keeps its old start time.','The talk begins as soon as the film actually ends.','The bus is delayed by the same amount as the film.'],1,
+     '电影改到 15:30 开始，16:15 结束。讲座紧接电影，到 16:25 结束。班车未更改，间隔 5 分钟。'),
+   b?fill(0,'两次筛选','Of the '+(2*k)+' students who made paper birds, everyone except four took part in the fair. Half of those who took part sold a bird, and all the sellers except two gave their money to the club.\nHow many sellers gave money to the club? 只填数字。',k-4,
+     '先去掉 4 名没参展的，再把参展人数减半得到卖出作品的人数，最后去掉 2 人。('+2*k+'−4)÷2−2＝'+(k-4)+'。'):
+    fill(0,'还原总体','Everyone in the club except three students sent in a story. Of those who sent one in, all except five read theirs aloud. The teacher heard '+k+' different students read.\nHow many students were in the club? 只填数字。',k+8,
+     '从朗读的 '+k+' 人往回推。加上交稿未朗读的 5 人，再加上没交稿的 3 人，共 '+(k+8)+' 人。'),
+   b?fill(1,'跨段衔接','A 40-minute class started at '+time(t)+' as planned. A 10-minute break was to follow, but the class ran '+k+' minutes late and the break was cut to 4 minutes.\nHow many minutes later than planned did the next class begin? 只填数字。',k-6,
+     '上节课拖了 '+k+' 分钟，课间由 10 分钟缩到 4 分钟，追回了 6 分钟。实际推迟 '+(k-6)+' 分钟。'):
+    fill(1,'倒推变更','A bus that left '+k+' minutes later than planned arrived at the park only 4 minutes late. The trip usually takes 35 minutes.\nHow many minutes did the trip actually take? 只填数字。',39-k,
+     '到达只晚了 4 分钟，说明路上节约了 '+(k-4)+' 分钟。本次用时 35−'+(k-4)+'＝'+(39-k)+' 分钟。'),
+   b?pair(0,'例外嵌套','Everyone on the team except Ray and Kim booked a seat. Of those who booked, everyone except Fay came by train. Kim joined the team at the gate, while Ray stayed at home.\nWhich person booked a seat but did not come by train?',
+     ['Ray.','Kim.','Fay.','Nobody.'],2,
+     ['Joining at the gate is proof of a booking.','The second exception is inside the booking group.','Missing the train means missing the trip.'],1,
+     '第二句的 Of those who booked 先锁定订了座的人，Fay 是其中没乘火车的。Kim 到场不能证明她订了座。'):
+    pair(0,'反向限定','No one except the members who had finished both tasks could enter the last room. Lee finished both tasks but went home. Ali, who finished the first task, entered the last room.\nWhich detail follows from the rule?',
+     ['Lee broke the rule.','Ali finished the second task.','Everyone who finished both tasks entered.','Ali and Lee entered together.'],1,
+     ['Finishing the tasks requires a visit to the room.','The first task alone is enough for entry.','The rule sets a requirement for anyone who enters.'],2,
+     '能进房间的人必须完成两项，所以从 Ali 已进入可倒推出第二项已完成。满足条件的 Lee 可以选择离开。'),
+   b?fill(1,'变更基准','The bus was due at '+time(t)+'. A notice said it would arrive 30 minutes late. A second notice, sent 12 minutes later, said, “It will get here '+k+' minutes earlier than we said in our first notice.”\nAt '+time(t+5)+', how many minutes are left until the bus arrives? 只填数字。',25-k,
+     'earlier than 比较的是第一次通知的到达时间 '+time(t+30)+'。第二次改为 '+time(t+30-k)+'。发通知的间隔不计入，距 '+time(t+5)+' 还有 '+(25-k)+' 分钟。'):
+    fill(1,'比较两版','Our first plan was a 30-minute walk followed by a 20-minute boat ride. Although we set off '+k+' minutes earlier than planned, the walk took 8 minutes longer. We then waited '+(6+delta)+' minutes for the boat, which took only 18 minutes.\nHow many minutes passed from our actual start until we got off the boat? 只填数字。',62+delta,
+     '题目问实际用时，提前出发影响钟表时刻，不影响经过的时长。步行 38 分钟，等待 '+(6+delta)+' 分钟，乘船 18 分钟，共 '+(62+delta)+' 分钟。'),
+   b?fill(0,'交叉名单','All '+(k+9)+' members except three brought photos. All except four brought stories. Two brought neither a photo nor a story. Only those who brought both could enter the final round.\nHow many members met that requirement? 只填数字。',k+4,
+     '少照片 3 人，少故事 4 人，其中 2 人重复。不能进入的共有 3＋4−2＝5 人，可进入的有 '+(k+4)+' 人。'):
+    fill(0,'多层排除','All '+(k+7)+' runners except '+(2+delta)+' finished the race. Only finishers could get medals. Everyone who finished, except the three who had lost their cards, received one at the gate. Two of those three later found their cards and got medals.\nHow many runners had no medal at the end? 只填数字。',3+delta,
+     '先保留没跑完的 '+(2+delta)+' 人，再看跑完却遗失卡片的 3 人。后来其中 2 人补领，还缺 1 人，共 '+(3+delta)+' 人没有奖牌。'),
+   b?pair(1,'双重截止','The tour, which used to leave at 10:20, now starts 15 minutes earlier. All visitors except those with online tickets must arrive 20 minutes before it starts. Online ticket holders need to be there five minutes before it starts. Yun and Kai arrive at 9:53. Only Yun has an online ticket.\nWho arrives in time?',
+     ['Both of them.','Kai only.','Neither of them.','Yun only.'],3,
+     ['Apply the two arrival rules to the revised start.','Apply the same arrival rule to both visitors.','Keep the original deadline for paper tickets.'],0,
+     '新开团时间 10:05。Yun 持电子票，最晚 10:00 到。Kai 最晚 9:45 到。9:53 仅对 Yun 来得及。'):
+    pair(1,'变更与例外','Every workshop except the one on kites will begin 25 minutes later than planned. The kite and mask workshops were both due to start at 14:00. Each lasts 20 minutes. It takes 7 minutes to walk from one room to the other.\nIf Jo stays for the whole kite workshop and goes straight to the mask workshop, what happens?',
+     ['She is 2 minutes late.','She has 5 minutes to spare.','She is 7 minutes late.','She is 27 minutes late.'],0,
+     ['The same delay applies to both rooms.','Only the second start changes, and the walk takes time.','The second workshop starts when the first one ends.'],1,
+     '风筝课维持原时刻，14:20 下课。走到另一间教室是 14:27，面具课 14:25 已开始，迟 2 分钟。')
+  ]
+ }
+ if(c===2){
+  const x=n%8+3,m=x*10;
+  return [
+   b?fill(0,'反例定位','“没有一位上台的同学没带稿子。”小齐没上台也没带稿，小越上台脱稿演讲但口袋里有稿，小白拿着稿子没上台，小许上台时稿子还在书包里，书包放在教室。哪位同学足以推翻原句？填文中两字称呼。','小许','只看上台者。小越不用稿但随身带了稿，只有小许上台却没带稿。'):
+    fill(0,'反例定位','班报说“没有一个交了作品的同学没参加修改”。小青交了稿，又修改了两次。小宇只帮别人改了稿。小玉交了稿，所有修改都由同伴完成，她本人没参加。小言没交也没改。谁的经历足以推翻班报的说法？填文中两字称呼。','小玉','要同时满足交了稿、本人未参加修改。作品被改过，不能替代作者参加修改。'),
+   b?fill(1,'人数与人次','一周内'+m+'人进过书屋，每人进一次或两次。门禁共记下'+(m+x+7)+'人次。稿件说“超过一半的人进过两次”。核稿时应查明有多少人进过两次？只填数字。',x+7,'每人先占一次，余下的 '+(x+7)+' 人次来自第二次进门，故有 '+(x+7)+' 人进过两次。达不到半数。'):
+    fill(1,'还原样本','社团发出'+(m+20)+'份问卷，收回'+(m+5)+'份，其中5份无效。有效卷中恰有六成赞成周末开放。报道写“全部收卷中有六成赞成”。要改成准确人数，有多少份有效卷表示赞成？只填数字。',6*x,'有效卷有 '+m+' 份。六成以有效卷为基数，赞成为 '+m+'×60%＝'+6*x+' 份。'),
+   b?pair(0,'否定落点','“我不同意‘所有参赛稿都必须配图’这一要求，但支持所有入选稿配图。”下面哪句能准确转述？',
+     ['他反对参赛时给稿件配图。','他支持入选稿配图，并反对参赛时一律强制配图。','他主张所有参赛稿都不配图。','他认为入选稿可以一律不配图。'],1,
+     ['反对一项统一要求，等于禁止这一行为。','入选稿和参赛稿的范围完全相同。','要区分否定强制要求和否定配图行为。'],2,
+     '不同意的是“所有参赛稿都必须”这一强制要求。后半句还表达了对入选稿配图的支持。'):
+    pair(0,'双重否定','“并非所有读者都不喜欢这个结尾，但没有一位受访读者认为它毫无改进余地。”哪一项可以确定？',
+     ['所有受访读者都喜欢这个结尾。','至少一位受访读者不喜欢这个结尾。','有人喜欢这个结尾，且受访者中无人认为它不能再改。','喜欢这个结尾的读者都接受了采访。'],2,
+     ['前后两句的对象范围和否定落点要分别判断。','一句中的“并非所有”必定表示两种意见都有人持有。','认为可以改进就等于不喜欢。'],0,
+     '第一句排除“人人不喜欢”，第二句只说受访读者的改进意见。两句没有把喜欢与愿意修改对立起来。'),
+   b?pair(1,'同人追踪','上周调查的40名学生中18人愿意晨读。本周向另40名学生提问，24人愿意。编辑建议写“6名同学改变了看法”。怎样修改最严谨？',
+     ['有6名原本不愿意的学生现在愿意。','经过宣传，愿意晨读的人数提高了六成。','两周合计有24名学生愿意。','本周受访者中愿意的人数比上周受访者多6人。'],3,
+     ['两次人数相同就能逐一配对。','两批回答可以比较数量，不能追踪同个人。','两次回答的人数之差就是改变看法的人数。'],1,
+     '24−18＝6 是两批受访者中赞成人数的差。另40名学生没有上周记录，无法识别态度变化。'):
+    pair(1,'证据强度','校报称，开设故事角后，图书馆周均借阅量由300册增至360册。同一周，借阅期限也由14天缩短为7天。现有材料最能支持哪句？',
+     ['故事角让每人多借了两成书。','故事角开放后，周均借阅册数比原来多两成。','借阅人数增加了60人。','缩短借期是借阅增加的根本原因。'],1,
+     ['册数与人数可以互换。','两件事同周发生就可以判定各自作用。','统计对象是册数，同期还有别的变化。'],2,
+     '增加60册，以原300册为基数是两成。没有人数记录或排除借期变化的证据，不能推断人均值与单一原因。'),
+   b?fill(0,'至少与至多','“这'+x+'个小组，没有一组两次排练都缺席，但只来过一次的组不止一个。”按整组出席或缺席统计，最多能记录到多少组次出席？只填数字。',2*x-2,'每组至少到一次，且至少两组只到一次。让其余各组都到两次，就能达到 '+x+'×2−2＝'+(2*x-2)+' 组次。'):
+    fill(0,'条件下限','“这'+x+'支队伍，没有一支未提交海报，但并非每支都同时提交了海报和讲稿。”每队每种材料至多交一份。若要使收到的材料尽可能多，最多有多少份？只填数字。',2*x-1,'海报齐了，讲稿至少缺一份。可以恰好缺一份，所以最多 '+x+'＋'+(x-1)+'＝'+(2*x-1)+' 份。'),
+   b?fill(1,'检验大多数','校报拟写“超过半数社员已经看过展览”。共有'+m+'名社员，已确认'+(3*x)+'人看过，另有'+x+'人确认没看过。至少还要在未核实者中确认多少人看过才能刊出？只填数字。',2*x+1,'超过半数至少是 '+(m/2+1)+' 人，已有 '+3*x+' 人，差 '+(2*x+1)+' 人。'):
+    fill(1,'排除重复','问卷允许多选。本班'+m+'人中，'+(6*x)+'人选漫画，'+(5*x)+'人选科普，'+(2*x)+'人两项都选。有人说“每个人至少选了其中一项”。有多少人两项都没选？只填数字。',x,'两项合计要减去重复，至少选一项的有 '+(6*x)+'＋'+(5*x)+'−'+(2*x)+'＝'+(9*x)+' 人。余下 '+x+' 人是反例。'),
+   b?pair(0,'辅助否定','原稿“我们不能否认这次尝试并非毫无价值，但也不能说它解决了所有问题。”压缩后哪句保留了两层判断？',
+     ['尝试有价值，但不能断言问题已全部解决。','尝试毫无价值，问题也都未解决。','尝试价值很高，问题大半已解决。','尝试可能没有价值，但所有问题都解决了。'],0,
+     ['“不能说”可以删去而不改变判断。','先还原里层意思，再看外层是否认可它。','两个分句的否定词应合在一起计算。'],1,
+     '“并非毫无价值”表示有价值，“不能否认”认可这一点。后半句只限制能作出的判断，没有给出解决比例。'):
+    pair(0,'必要条件','评委说“凡是未经过两轮核实的报道，都不能刊发。经过两轮核实的，也未必都能刊发。”据此哪条推断最稳妥？',
+     ['未刊发的报道都没经过两轮核实。','所有核实两轮的报道都曾刊发。','每一篇核实两轮的报道都不会刊发。','能按规定刊发的报道至少经过两轮核实。'],3,
+     ['“未必都”表示“全都不”。','未出现结果就一定缺少指定条件。','某条件不可缺少，并不意味着有它就足够。'],2,
+     '没达到两轮就不能刊发，反推能刊发的一定达到两轮。反过来，核实两轮也可能因为别的原因未刊发。'),
+   b?pair(1,'分组比较','甲班10人中8人参加活动，乙班40人中20人参加。编辑把八成与五成取平均，写成“两班共有65%的同学参加”。应改为多少？',
+     ['56%。','65%。','60%。','70%。'],0,
+     ['两个班各占一半权重。','应让每名同学在合计中各占一份。','比较两班的参加人数差再除以总人数。'],1,
+     '共有28人参加，两班合计50人，28÷50＝56%。直接平均两个百分数，会把10人的小班与40人的大班看成一样大。'):
+    pair(1,'追问分母','去年全校500人，参与读书节的有300人。今年全校600人，参与者330人。以下标题中，哪条准确保留了数量和参与率两条信息？',
+     ['人数与参与率均提高一成','人数多30，参与率低了5个百分点','参与率提高5个百分点，人数多一成','人数少30，参与率也下降了'],1,
+     ['用今年总人数同时计算两年的比例。','人数变化与比例变化的方向总相同。','每年的比例必须使用同年的全校人数。'],2,
+     '人数增加30，参与率从300÷500＝60%降至330÷600＝55%，下降5个百分点。'),
+   b?cards(0,'分清主张','要依次反驳“带伞的都没带雨衣”和“没带伞的都没带雨衣”，各找一条能单独推翻它的记录。',['阿辉只带伞','小语带了伞和雨衣','小松两样都没带','阿宁只带雨衣'],[1,3],'两句的反例都须带雨衣，按带伞、没带伞区分。',3):
+    cards(0,'构造反例','要依次推翻“每名上台者都戴帽”和“没有一个戴帽的人没上台”，各找一条单独有效的记录。',['上台，没戴帽','没上台，没戴帽','戴帽，上台','戴帽，没上台'],[0,3],'前句找上台却没戴帽者。后句要求戴帽者都上台，反例是戴帽却没上台。',1),
+   b?fill(1,'证据下限','同一批'+m+'名学生匿名投票。首次有'+(2*x)+'人赞成，第二次有'+(8*x)+'人赞成，每人每次只投赞成或反对。无法配对时，仍能断定至少多少人由反对改为赞成？只填数字。',6*x,'即使首次赞成的人全部保持不变，第二次仍多出 '+(6*x)+' 人。若有人转向反对，反而还需要更多人改为赞成。'):
+    fill(1,'合并证据','同一个'+m+'人班级中，'+7*x+'人读过原著，'+6*x+'人看过改编剧。没有个人名单。校报要写“至少有若干人两者都接触过”，能保证的最大下限是多少人？只填数字。',3*x,'让两类尽量分开，合计仍比全班多 '+(7*x)+'＋'+(6*x)+'−'+m+'＝'+3*x+' 人。所有人都至少接触一项时正好达到这个下限。')
+  ]
+ }
+ if(c===6){
+  const span=n%4+1;
+  return [
+   b?cards(0,'世纪与年序','只选发生在20世纪、年份早于五四运动爆发的两项，按先后排好。',['戊戌变法','中华民国临时政府成立','新文化运动兴起','五四运动爆发'],[1,2],'20世纪从1901年算起。1898年在此前，1919年是排除的终点。保留1912年和1915年。',1):
+    cards(0,'截取年表','展柜只收戊戌变法当年至新文化运动兴起前一年的事件。选出入柜的两项，按时间从晚到早排列。',['新文化运动兴起','《马关条约》签订','武昌起义爆发','戊戌变法'],[2,3],'时间窗是1898年至1914年，含两端。倒序放入1911年武昌起义和1898年戊戌变法。',2),
+   b?cards(1,'主体与目的','研究五四运动中的上海工人，找出促使其行动的近因、其行动目的、其行动方式，按这三类排列。',['举行罢工','北京学生受到镇压','声援学生','巴黎和会上中国外交失败'],[1,2,0],'问题聚焦工人的声援。学生受镇压是更贴近这一行动的刺激，声援学生是目的，罢工是行动。外交失败是运动爆发的导火线。',4):
+    cards(1,'因果分类','为洋务运动写三栏说明，依次挑出当时困局、洋务派的意图、后来产生的客观影响。',['学习西方技术，创办近代企业','促进了中国民族资本主义的产生','清政府面临内忧外患','谋求自强、求富'],[2,3,1],'内忧外患说明处境，自强求富是主观意图。创办企业是手段，促进民族资本主义产生是客观影响。',0),
+   b?pair(0,'核对纪年','以1912年为民国元年。某展馆设“民国四年至民国八年”专柜，起止年份都计入。按事件发生或开始的年份，哪一组均能入柜？',
+     ['中华民国临时政府成立、五四运动爆发','新文化运动兴起、五四运动爆发','五四运动爆发、中共一大召开','武昌起义爆发、新文化运动兴起'],1,
+     ['元年是第一年，两端都按年份核对。','民国四年是从元年起再过四年。','“至”之前的年份只能取次年开始。'],0,
+     '1912＋4−1＝1915，1912＋8−1＝1919。新文化运动兴起和五四运动爆发恰好在两端。'):
+    pair(0,'错签辨识','近代史走廊按事件发生年份从早到晚排成“甲午中日战争爆发、武昌起义、戊戌变法、新文化运动兴起”。只换两张位置，怎样改才能使整条走廊都排对？',
+     ['第一、二张','第一、三张','第二、三张','第三、四张'],2,
+     ['首尾两件的间隔应与中间两件相同。','只有中间两件先后颠倒，且都在首尾两件之间。','变法和起义在同一年，要按月份排。'],1,
+     '四张分别在1894、1911、1898、1915年。1898年位于1894年之后、1911年之前，因此只要交换中间两张。'),
+   b?pair(1,'证据类型','某社团要检验“新文化运动中，一些读者通过刊物接触到民主、科学思想”。已经有刊物中宣传这些思想的文章，最值得再补哪件材料？',
+     ['同期学校里抄录的课程表','当年出版的刊物种类总表','刊物创办人的办刊计划','读者当时写给友人、讨论所读文章的信'],3,
+     ['作者的愿望足以证明每位读者都接受了它。','材料还缺接收信息一方的记录。','出版物越多就说明每篇文章的影响越大。'],1,
+     '刊文能证明公开宣传。要证明读者实际接触过文章，相关的读者来信更贴近问题，仍不应扩大到全体民众。'):
+    pair(1,'原因与发展','社团拟将“巴黎和会上中国外交失败，北京学生举行示威，上海工人罢工声援”分栏。哪种写法最适合“北京学生示威的直接诱因”一栏？',
+     ['学生希望维护国家权益','上海工人罢工的消息传开','巴黎和会上中国外交失败的消息传回','示威后运动逐渐扩大'],2,
+     ['应找这次行动发生前、促使其发生的具体事件。','应优先找行动者希望实现的目标。','应选运动扩大时最显著的变化。'],0,
+     '消息传回直接触发了这次示威。维护权益是愿望，工人声援及运动扩大在后，不能用来解释此前示威为何开始。'),
+   b?fill(0,'比例尺反推','展板上，武昌起义与五四运动爆发两点相距'+8*span+'厘米。年轴按公历年份等比例绘制，不计月日。要把中共一大也标上，从新文化运动兴起的刻度往后量几厘米？只填数字。',6*span,
+     '1911年到1919年相差8年，每年占'+span+'厘米。1915年至1921年相差6年，要量'+6*span+'厘米。'):
+    fill(0,'比例尺反推','一条等比例年轴上，甲午中日战争爆发到戊戌变法的距离为'+4*span+'厘米。沿用相同比例，从戊戌变法量到武昌起义，距离为多少厘米？按年份算，只填数字。',13*span,
+     '1894到1898相差4年，每年占'+span+'厘米。1898到1911相差13年，两点距离为'+13*span+'厘米。'),
+   b?cards(1,'辨认结果','围绕武昌起义，先选起义后各地的响应，再选革命给政治制度带来的变化。',['结束了我国两千多年的君主专制制度','革命党人希望推翻清朝统治','多省相继宣布独立','革命党人发动武昌起义'],[2,0],'响应指各省相继宣布独立，制度层面的结果是君主专制制度的终结。革命目的和起义本身均不符合。',2):
+    cards(1,'手段与影响','介绍新文化运动，依次选出传播途径、宣传的思想、产生的影响。',['推动思想解放','借助报刊发表文章','新文化运动兴起于1915年','提倡民主与科学'],[1,3,0],'发表文章是途径，民主与科学是内容，推动思想解放是影响。兴起年份只能帮助定位。',3),
+   b?pair(0,'同期与回忆','假设找到一本标有“民国六年”的校刊。已知民国元年为1912年，刊物未曾改版或补印。哪段编者按若声称写于出版当年，最值得怀疑？',
+     ['回顾武昌起义的影响','评论新文化运动兴起后的文章','追忆戊戌变法时期的改革主张','回顾五四运动爆发时的街头见闻'],3,
+     ['当年出版的材料只能谈当年发生的事。','稍后发生的事可以在当年的刊物中作为亲历往事。','先换算刊年，再核对被当作往事的事件是否已经发生。'],2,
+     '民国六年是1917年。前三件事已发生，而五四运动爆发在1919年，1917年的编者不可能把当时尚未发生的事作为回忆。'):
+    pair(0,'纪年纠错','展签草稿写道“民国元年为1912年。两年后的民国三年，新文化运动兴起。此后过了四年，五四运动爆发。”若保留最后一句，应怎样修订中间一句，才能使年份和间隔都正确？',
+     ['三年后的民国四年，新文化运动兴起。','四年后的民国四年，新文化运动兴起。','三年后的民国三年，新文化运动兴起。','两年后的民国四年，新文化运动兴起。'],0,
+     ['事件的年份一律从元年加上纪年数。','先从末件事倒推，再区分经过年数与纪年序数。','经过几年与民国第几年是同一个数。'],1,
+     '由1919倒推4年为1915，距1912相差3年。元年已经是第一年，1915是民国四年。'),
+   b?pair(1,'检验证据','材料甲记录某项变法诏令要求改革教育。材料乙是同年一所学校筹办新课程的计划。社团据此写下结论，保留哪一句最妥当？',
+     ['变法前各地已有相同课程。','中央提出改革要求，至少有一所学校筹划了新课程。','变法后全国学校都实施了新课程。','学校筹划新课程直接促成诏令颁布。'],1,
+     ['计划能证明筹备，不能单独证明落实程度与普及范围。','两份材料同年形成，第二份就一定由第一份引起。','地方计划比中央诏令更能证明全国成效。'],0,
+     '诏令体现政策意图，学校计划体现筹备。既没有实施结果，也没有其他学校的资料，两者的先后与因果也待核对。'):
+    pair(1,'多因辨析','校刊原稿称“1919年五四运动爆发，两年后中共一大召开，所以前者是后者的唯一原因”。只凭这两条年表记录，怎样改最严谨？',
+     ['改成后者是前者的原因。','保留唯一原因，因为年份相邻。','保留时间顺序，把两者的联系列为待研究问题。','删去时间关联，认定两者毫无联系。'],2,
+     ['间隔短就可以排除其他因素。','年份能说明先后，判断作用还需考察人物、组织和思想传播等材料。','不能由年表证明联系，就能由它排除联系。'],1,
+     '先后顺序成立。要解释前一事件如何影响后一事件，还要寻找具体过程的证据，更不能仅凭时间排除其他因素。'),
+   b?cards(0,'交叉编年','先选晚于戊戌变法、早于五四运动爆发的事件，再按年份由近及远排列。',['武昌起义爆发','戊戌变法','新文化运动兴起','中华民国临时政府成立'],[2,3,0],'严格排除1898年，留下1911、1912、1915年。由近及远先放1915，再放1912、1911。',5):
+    cards(0,'多重筛选','从下列事件中选出发生于20世纪、且不晚于民国八年的三件事，按时间从早到晚排列。民国元年为1912年。',['五四运动爆发','中共一大召开','武昌起义爆发','新文化运动兴起'],[2,3,0],'民国八年是1919年，包含这一年。1921年在界外，1911、1915、1919年依次入选。',0),
+   b?cards(1,'切换研究点','先找五四运动爆发的导火线，再找运动中后来成为另一群体声援对象的那次行动，最后找体现工人参与的事件。',['学生希望维护国家权益','上海工人罢工声援学生','北京学生举行示威','巴黎和会上中国外交失败的消息传回'],[3,2,1],'直接刺激是外交失败的消息。由此引出的学生示威，随后又成为工人声援的对象。维护权益属于行动目的。',1):
+    cards(1,'意图与成效','研究维新派在甲午战败后的行动。依次找出客观背景、主观目标、为实现目标而提出的具体措施。警惕把设想当作已实现的结果。',['希望挽救民族危亡','主张改革教育、发展农工商业','甲午战败使民族危机加深','设想中的富强局面'],[2,0,1],'危机加深构成背景。救亡是目标，改革主张是办法。设想中的局面不能用作已经取得成效的证据。',4)
+  ]
+ }
+ if(c===7){
+  const start=14*60+n%7*5,extra=5+n%9;
+  return [
+   b?fill(0,'追溯原帖','群里有四条“校车改线”的消息。小禾转自小麦，小麦转自小雨。小宁也转自小雨。小雨说自己把上周的通知当成了今天的。若要先找出本轮传播中误读日期的人，应联系谁？填两字称呼。','小雨','从两条转发链往前追，源头都指向小雨。要先核实她所依据的日期，再让各转发者同步更正。'):
+    fill(0,'独立来源','有六条“食堂搬迁”的消息。前三条截图都来自校报同一篇报道。第四条是负责人在广播里的答复，第五条逐字摘录这次答复，第六条是对第二张截图的转发。按可追溯到的原始发布记录去重后，还剩几条？只填数字。',2,'截图及其转发都归入校报报道，广播答复及其摘录归为另一条。只能算两条原始发布，不能当成六次独立核实。'),
+   b?fill(1,'按约到岗','替班规则要求先到岗完成'+extra+'分钟交接，再由负责人当场用3分钟核对。两步均在'+time(start)+'前或该时刻完成才算合规。替班人从家走到岗位需12分钟。若各环节紧接进行，最迟应在'+time(start)+'前几分钟从家出发？只填数字。',extra+15,'倒推完整流程，交接与核对不能重叠，还要预留步行时间。共需 '+extra+'＋3＋12＝'+(extra+15)+' 分钟。'):
+    fill(1,'计算期限','承诺书要求换岗申请最晚于开岗前20分钟获批。核对资料需'+extra+'分钟，核对后负责人还需5分钟审批。岗位在'+time(start)+'开放。若收到申请即连续办理，最迟要提前开岗多少分钟提交？只填数字。',extra+25,'20分钟限定的是获批时间。提交还要再提前核对和审批的用时，共 '+(extra+25)+' 分钟。'),
+   b?pair(0,'识别更正','校队周一的通知要求周四全员到东门。周三教练在原发布页更正“只有器材组改到西门，集合时间照旧”。群里随后出现一句“全体改西门”。你负责转发，发哪条最准确？',
+     ['周四全员到西门，时间照旧。','周四器材组到西门，其他队员到东门，时间照旧。','周四器材组到西门，其他队员不用去。','周四全员照旧到东门。'],1,
+     ['后发的群消息总能覆盖原页。','凡是更新通知，都意味着旧通知全部失效。','核实更正的发布者，并保留原通知中未变的安排。'],2,
+     '教练只更正了器材组地点，其余队员仍按东门安排执行。群消息把局部变化扩大到了全体。'):
+    pair(0,'辨别范围','校网周一发文“周三下午，北馆二楼阅览区暂停开放”。周二原页补充“二楼自习区不受影响”。小方想周三下午去北馆二楼自习。怎样回复更可靠？',
+     ['北馆当天全部关闭。','北馆二楼全部暂停开放。','按校网补充说明，自习区不受这次调整影响。','阅览区已恢复开放。'],2,
+     ['先核对原始通知，再分清场馆、楼层和功能区。','只要补充了消息，原定关闭就取消。','同一楼层的安排应该相同。'],0,
+     '补充只澄清了自习区，未撤销阅览区暂停开放的安排。二楼不能当作一个没有区别的整体。'),
+   b?pair(1,'责任边界','志愿组规定，临时调班要在周五中午12点前得到接班人同意和负责人确认，接班人须完成培训。小乔周四知道自己无法到岗。哪份记录足以证明调班合规？',
+     ['周四未培训的新同学同意，负责人当天确认。','周五11点已培训同学同意，组长要求等负责人下午回复。','周四已培训同学同意，负责人已读消息但未表态。','周四已培训同学同意，负责人周五11点明确确认。'],3,
+     ['已读通知可以替代确认。','要逐项核对人员资格、双方回应及最后完成的时间。','合规只看首次提出申请的时间。'],1,
+     '接班人要具备资格，还要有同意和明确确认，这些条件均须在限时前满足。申请时间或已读标记都不能代替审批。'):
+    pair(1,'补救责任','小安答应周四前把活动说明发给同伴。周三发现自己误发了旧版，新版还需组长核对。按约只有组长核对后才能对外使用。此时怎样尽量减少影响？',
+     ['立刻提醒同伴停用旧版，向组长说明情况并催核，核准后补发。','先把未核准的新版发出去，等组长回复后再决定是否修改。','等组长核准后再解释，让同伴先按旧版准备。','只向组长认错，把是否通知同伴交给其他人。'],0,
+     ['只要不迟交，核对可以放到使用之后。','承认错误就已经完成全部责任。','要同时防止错误继续扩散并遵守核对约定。'],2,
+     '眼下要制止旧版被继续使用，同时不能把未经核准的版本投入使用。主动协调和补发都属于补救。'),
+   b?cards(0,'核实与回应','小报要核查“周六整个公园关闭”。先选能核对本周具体安排的原始发布，再选与之相符的转述。',['上月公园官网发布过闭园公告','本周公园官网写明周六只有东桥检修封闭，其余区域照常开放','周六公园各入口一律封闭','周六东桥封闭，其他区域正常开放'],[1,3],'限定本周、发布主体和具体区域。上月公告不适用，本周检修范围仅东桥。',5):
+    cards(0,'筛选证据','核查“本周五食堂不供应晚餐”。先选能直接回答问题的本周原始发布，再选一条准确转述。',['周五食堂不供应早餐，晚餐正常','本周学校后勤处公告，周五仅停早餐，午晚餐照常','本月一张没有星期和餐次的停餐截图','周五仅供应午餐'],[1,0],'后勤处公告有对应日期和餐次。早餐停供不能扩大为晚餐停供。',2),
+   b?cards(1,'换岗顺序','按约，替班人到岗后必须先一起清点，再由组长核对签字，签字后原值班同学才可离岗。从“替班人已到岗”开始，按顺序填入三个合规动作。',['原值班同学离开岗位','组长核对并签字','双方当面清点','原值班同学先走，线上补签'],[2,1,0],'到岗后清点，清点后核对签字，签字后离岗。线上事后补签不满足约定。',3):
+    cards(1,'履约次序','活动资料误发，规则要求先通知接收人停止使用，再由指导员核定正确版本，最后向原接收人补发。依次找出三个合规动作。',['指导员审核并确认版本','将未审核稿发到所有班群','向原接收人发送核定稿','在原发布群提醒停用误发稿'],[3,0,2],'先止住错误使用，等核准后再定向补发，不能擅自扩大传播。',4),
+   b?pair(0,'多源核验','社团想确认“本学期每天延长开放一小时”。甲是学校本学期“周二试行延长一小时”的公告。乙是同学把甲改成“每天”的海报。丙、丁是对乙的转发。若暂时找不到别的材料，怎样写最合适？',
+     ['三条消息都说每天，应照发。','现有公告只确认周二试行，其他日子还要核实。','试行一定未落实，所以周二也没有延长。','周二会延长，其他日期肯定不会延长。'],1,
+     ['不同账号转发即可视作独立调查。','未公布某天安排就能证明当天没有活动。','要追溯共同出处，区分尚未证实与已经否定。'],2,
+     '乙改变了时段，丙、丁又来自乙。甲只能支持周二的试行安排，无法证实或排除其他日子也有延时。'):
+    pair(0,'条件性消息','周四校网写道“若周五上午仍下雨，八年级接力赛改至下周，决定于周五7点公布”。周四晚上正在下雨，一段转述删去了开头和末尾。此时怎样提醒同学？',
+     ['已确认全校运动会延期。','八年级接力赛一定按期进行。','已经下雨，接力赛肯定延期。','接力赛是否改期待周五7点确认，先保留两种准备。'],3,
+     ['要核实条件发生的时间、决定是否发布以及涉及的活动。','只要文字来自官网，中间的删节不会改变含义。','预告与决定具有同样的确定性。'],0,
+     '周四的天气不能替代周五上午的条件。通知尚未公布决定，且对象仅为八年级接力赛。'),
+   b?pair(1,'协同补位','小晴负责活动登记。约定离岗前，接班人必须到场并接收登记册，负责人须确认交接。负责人已同意换人，小何在路上，小晴要赶另一场活动。怎样处理能兼顾两边？',
+     ['先离开，把登记册放在门边。','请没参加登记工作的同学临时看着，事后再报。','通知另一场活动自己可能迟到，联系负责人协调，完成规定交接后再走。','只要负责人同意换人，就请小何到场后自行取册。'],2,
+     ['同意换人等于确认已经完成交接。','原承诺未完成时，应主动协调并确认具体职责已经接续。','承诺冲突时，后作的承诺自动优先。'],1,
+     '换人获同意与交接已完成是两件事。接班人未到、册子未接收，原岗位的责任还没有转移。'):
+    pair(1,'防止失约','小乐答应周五前完成字幕校对，组里又请他承担配音。估算后，他发现两项都接会导致原任务逾期。按约变更负责人要经组长确认，哪种回应更负责？',
+     ['先答应配音，周五再解释校对拖延。','向组长说明冲突，先保障校对，协助另找配音者并确认分工。','自行把校对交给同桌，把时间留给配音。','拒绝配音，并将校对任务暂停到组长重新安排。'],1,
+     ['越多承诺越能说明愿意承担责任。','只要有人愿意帮忙就完成了原承诺。','既要评估履行能力，也要尊重已有分工和变更程序。'],2,
+     '时间冲突已能预见，先沟通以防两项都落空。未经确认的转交并未解除原责任。'),
+   b?cards(0,'找出两处偏差','原公告“本月每周五午休，七年级合唱队在小礼堂排练”。先选只扩大人员范围的转述，再选只扩大时间范围的转述。',['本月每周五午休，七年级合唱队在大礼堂排练','本月每周五午休，七年级全体学生在小礼堂排练','本月每周五全天，七年级全体学生在小礼堂排练','本月每周五全天，七年级合唱队在小礼堂排练'],[1,3],'一次只改一个条件。全体学生扩大了对象，全天扩大了时间，同时改了两项的转述要排除。',4):
+    cards(0,'追踪失真','原帖“本周日，东馆三楼少儿区暂停借书，仍可还书”。先选只扩大地点范围的一条，再选只扩大业务范围的一条。',['本周日，东馆三楼少儿区暂停借还书','本周日，东馆所有区域暂停借还书','本周日，东馆所有区域暂停借书，仍可还书','本周末两天，东馆三楼少儿区暂停借书，仍可还书'],[2,0],'只改地点要保留可还书，只改业务要保留三楼少儿区。整馆停借还同时改动两处。',1),
+   b?fill(1,'并行审批','替班申请须经两位负责人分别确认。两人同时收到申请，甲要'+(extra+4)+'分钟，乙要'+extra+'分钟。两人都确认后才能开始6分钟交接，交接完成后还要2分钟登记。若最晚'+time(start)+'办完，至少提前多少分钟申请？只填数字。',extra+12,'两人同时开始，先要等较慢的甲用时'+(extra+4)+'分钟，之后再用6＋2分钟。不能把两人审批时间相加，也不能只等先完成的人。'):
+    fill(1,'核对两道期限','组长规定申请最晚在开岗前15分钟获批。审批要'+extra+'分钟。获批后还需14分钟领取器材、8分钟走到岗位，两步不能重叠，且必须准时到岗。最迟应提前开岗多少分钟提交申请？只填数字。',extra+22,'按书面期限获批还剩15分钟，但领取器材加步行共需22分钟。因此须在开岗前22分钟获批，再预留'+extra+'分钟审批。')
+  ]
+ }
+ throw Error('没有这门人文终卷')
+}
+
+// 终卷后半。题号交错覆盖两个知识点，所有材料和数据均为原创模拟。
+function stemDepth(c,version){
+ const odd=!!(version%2),n=Math.floor(version/2),r=n%5,s=Math.floor(n/5)%4;
+ const fill=(topic,skill,stem,answer,unit,why)=>({topic,skill,stem,answer:String(answer),unit,why});
+ const pair=(topic,skill,stem,opts,reasons,why)=>{
+  // 题稿把正确项写在最前面，出卷时两组分开换位。
+  function place(list,k){return {opts:list.slice(-k).concat(list.slice(0,-k)),key:k}}
+  const a=(version+stem.length)%4,b=(n+skill.length+why.length)%3;
+  return {topic,skill,stem,...place(opts,a),reason:place(reasons,b),why}
+ };
+ if(c===1){
+  const a=7+r,b=a+3,d=3+s,t=a+b,p=2*t-3,h=odd?2*a:2*a-1;
+  const m=odd?a+1:a+2,k=odd?d:-d,f=odd?'−':'+',g=odd?'+':'−';
+  const j=odd?d+2:d+1,u=odd?2*a+1:2*a-1;
+  // 三根木条中固定一根长 2d，另两根总长 2a 或 2a+1。
+  const total=2*a+Number(odd),lo=Math.floor((total-2*d)/2)+1,hi=Math.floor((total-1)/2);
+  const z=odd?b:a;
+  return [
+   odd?fill(0,'周长下限',`三角形支架的两条边长 ${a}、${b} 厘米，第三边是整数厘米。周长要求至少 ${t+d+6} 厘米，且第三边必须比短边 ${a} 厘米长。满足要求的最短第三边是几厘米？`,Math.max(d+6,a+1),'厘米',`第三边大于 3、小于 ${t}，还要大于 ${a}。由周长得第三边至少 ${d+6}，三项合起来最小是 ${Math.max(d+6,a+1)}。`):
+   fill(0,'周长上限',`一根最多可用 ${p} 厘米的铁丝，要剪成三段做三角形。已剪下 ${a}、${b} 厘米两段，余料可以不用完。第三段取整数厘米，最长能剪几厘米？`,t-3,'厘米',`第三边需大于 3 且小于 ${t}。余料只有 ${p}−${a}−${b}＝${t-3} 厘米，在范围内，可以用完。`),
+   fill(1,'漏掉的值',`给计算器输入任意实数 x，若分式 (x²−${d*d})/(x ${f} ${d}) 有意义，就显示它的值。哪一个整数永远不会显示？`,2*k,'',`分解平方差后，显示值为 x ${g} ${d}，但原分母要求 x≠${k}。只有输入 ${k} 才可能得到 ${2*k}，这个输出因此缺失。`),
+   pair(0,'等腰分类',`两根细棒分别长 ${a} 厘米和 ${h} 厘米，再配一根组成等腰三角形。可行的周长有哪些？单位为厘米。`,
+    odd?['只有 '+(a+2*h),'只有 '+(2*a+h),(2*a+h)+' 和 '+(a+2*h),'没有可行的周长']:[(2*a+h)+' 和 '+(a+2*h),'只有 '+(a+2*h),'没有可行的周长','只有 '+(2*a+h)],
+    ['分两种等腰情况，分别检验两短边的和是否严格大于长边','只要添的细棒与现有某一根等长，就能围成三角形','等腰三角形的底边必须短于每条腰'],
+    `添 ${a} 时，${a}＋${a}＝${2*a}${odd?'，与长边相等，只能拉直':'，大于长边，可围成周长 '+(2*a+h)+' 的三角形'}。添 ${h} 时能围成周长 ${a+2*h} 的三角形。`),
+   fill(1,'双重限制',`给整数 x 编号，从 −${a} 到 ${a}（含两端）。若 1/(x ${f} ${d}) 和 (x ${g} ${d})/(x²−${d*d}) 都有意义，才保留该编号。最后保留的${odd?'负整数':'非负整数'}有几个？`,odd?a-1:a,'个',`两个分母合起来排除 ${d} 和 −${d}。${odd?'负整数原有 '+a+' 个，排除 −'+d:'非负整数还包括 0，原有 '+(a+1)+' 个，排除 '+d}，剩 ${odd?a-1:a} 个。`),
+   fill(0,'筛选边长',`两边长为 ${a} 和 ${b} 厘米的三角形，第三边为整数厘米。若周长必须为${odd?'奇':'偶'}数厘米，且三边互不相等，第三边共有多少种取法？`,a-Number(!odd)-1,'种',`第三边从 4 到 ${t-1}，已知两边的和是奇数，第三边要取${odd?'偶':'奇'}数，共 ${a-Number(!odd)} 个。其中 ${a%2===Number(!odd)?a:b} 与已有边重复，还要减去 1 个。`),
+   pair(1,'零值辨析',`老师让大家找出使 (x²−${j*j})/[(x ${f} ${j})(x−${j+1})] 恰好为零的全部实数 x。哪张答卷正确？`,
+    ['只有 '+(odd?-j:j),'只有 '+(odd?j:-j),'只有 '+(j+1),'有 '+j+' 和 −'+j+' 两个'],
+    ['从分子为零得到候选，再排除会令原分母为零的数','只需检验原分子是否为零','遇到公因式，应优先保留能使公因式为零的数'],
+    `分子为零给出 ±${j}，分母排除 ${odd?j:-j} 和 ${j+1}，最后只剩 ${odd?-j:j}。`),
+   fill(0,'剪裁反推',`取长 ${total} 厘米的木条，全部截成两段不等长的整厘米木条。配上另一根 ${2*d} 厘米木条围三角形，两段对调只算一种。共有多少种截法？`,hi-lo+1,'种',`设较短段长 x，另一段长 ${total}−x。两段之和大于 ${2*d}，两段之差要小于 ${2*d}，即 ${total}−2x＜${2*d}。还要 2x＜${total}，故 x 从 ${lo} 到 ${hi}，共 ${hi-lo+1} 种。`),
+   fill(1,'参数反推',`分式 (x²−${m*m})/[(x−p)(x ${f} ${m+1})] 只有在 x＝${odd?m:-m} 时值为零。求参数 p。`,odd?-m:m,'',`分子给出 ±${m}。已知分母的第二个因式在这两处都不为零，只能靠 x−p 排除另一个根 ${odd?-m:m}。所以 p＝${odd?-m:m}，代回检查所需的根仍有效。`),
+   fill(0,'两框共边',`两个三角形共用长 x 厘米的一条边。第一框另两边是 ${a}、${b} 厘米，第二框另两边是 ${a}、${u} 厘米。要求 x 为整数，且${odd?'第一':'第二'}框周长${odd?'不超过 '+(2*t-2):'不小于 '+(a+u+a+2)} 厘米。x 有几种取法？`,(odd?t-2:t-1)-(a+2)+1,'种',`第一框要求 3＜x＜${t}，第二框要求 ${u-a}＜x＜${a+u}。再用周长约束得 x${odd?'≤'+(t-2):'≥'+(a+2)}。合起来 x 从 ${a+2} 到 ${odd?t-2:t-1}，含两端，共 ${(odd?t-2:t-1)-(a+2)+1} 种。`),
+   fill(1,'约分后验根',`有一组整数输入 x，范围 −${z}≤x≤${z}。机器对有意义的 (x²−${d*d})/(x ${f} ${d}) 记录一次结果。记录中有多少个结果${odd?'大于':'小于'} 0？`,z+d-1,'个',`约分后是 x ${g} ${d}。要满足正负条件，需 x${odd?'＞−':'＜'}${d}，范围内初选 ${z+d} 个。原式在 x＝${k} 无意义，还得再减 1 个，剩 ${z+d-1} 个。`)
+  ]
+ }
+ if(c===3){
+  const a=3+r,b=6+s,t=10+s+Number(odd),v=odd?15:20,D=80+10*r,L=10+s;
+  const T=odd?5:4,stop=2+s,h=25+r,z=odd?1:-1;
+  const speed=odd?12:6,secs=(odd?4:6)+r,vm=1+s,goal=6+r;
+  return [
+   fill(0,'停留计时',`巡检车匀速行驶 ${t} 秒，速度为 ${3.6*v} km/h，途中另停车 ${s+3} 秒，随后又以 ${v/5*3} m/s 行驶 ${t} 秒。从出发到终点，${odd?'扣除停车时间后':'连同停车时间在内'}的平均速度是多少米每秒？若除不尽，四舍五入到小数点后一位。`,+((t*v*8/5)/(2*t+(odd?0:s+3))).toFixed(1),'m/s',`第一段 ${v} m/s，两段总路程为 ${v*t+v/5*3*t} m。题目${odd?'扣除':'保留'}停车时间，分母为 ${2*t+(odd?0:s+3)} 秒，结果为 ${+((t*v*8/5)/(2*t+(odd?0:s+3))).toFixed(1)} m/s。`),
+   fill(1,'位移还原',`一光点与它在固定平面镜中的像起初相距 ${2*D} cm。光点先沿垂直镜面方向${odd?'远离':'靠近'}镜面 ${a} cm，接着沿平行镜面方向移动 ${L} cm。此时光点与像相距多少厘米？`,2*(D+z*a),'厘米',`光点原距镜面 ${D} cm，后来是 ${D+z*a} cm。平移不改变垂直距离；最后物像间距为 ${D+z*a}×2＝${2*(D+z*a)} cm。`),
+   pair(0,'过桥过程',`长 ${v*a} m 的列车以 ${v*3.6} km/h 匀速过桥。从车头上桥到${odd?'车尾离桥':'车头离桥'}共用 ${a+L} s。桥长是多少米？`,
+    [String((L+(odd?0:a))*v),String((L+(odd?a:0))*v),String((L+2*a)*v),String((L+a)*v*36/10)],
+    ['追踪同一个车头，按计时结束时车头所在位置核对多走的距离','只要出现车长，车头行程就要再加上整段车长才是桥长','车身各点速度相同，所以从车头上桥开始无论何时结束计时都不用考虑车长'],
+    `速度为 ${v} m/s，车头共走 ${(a+L)*v} m。结束时${odd?'车尾在桥末端，车头已多走一个车长，扣除 '+v*a+' m':'车头恰在桥末端，不扣车长'}，桥长 ${(L+(odd?0:a))*v} m。`),
+   pair(1,'跟踪镜像',`一光点在竖直平面镜前 ${D} cm，固定在桌上。把镜子沿法线向${odd?'光点移近':'后移远'} ${L} cm，镜面方向不变。相对桌面，像离原来的像多远？`,
+    [2*L+' cm',L+' cm','0 cm',2*(D-z*L)+' cm'],
+    ['必须把镜面位置的变化和像相对镜面的位移合起来','只要光点没动，像就固定在桌面的同一位置','镜面平移只改变镜子的位置，像到镜面的距离不变'],
+    `镜子移动了 ${L} cm，像相对镜面又向同一方向移动 ${L} cm。像相对桌面共移动 ${2*L} cm。题目没有问新的物像间距。`),
+   fill(0,'分段反推',`训练路线长 ${100*a} m。骑手要让全程平均速度恰好达到 18 km/h，前 ${(100-goal*8)*a} m 用了 ${10*a} s，中途另休息 ${2*a} s。余下路程必须匀速骑行，速度应是多少${odd?'千米每小时':'米每秒'}？`,odd?goal*36/10:goal,odd?'km/h':'m/s',`全程速度是 5 m/s，总时间 ${20*a} s；扣掉前段和休息还剩 ${8*a} s。余下 ${goal*8*a} m 除以该时间得 ${goal} m/s，即 ${goal*36/10} km/h。`),
+   fill(1,'分清测点',`甲、乙两个发光点在平面镜前同一条垂直镜面的直线上，甲在乙与镜面之间。甲和甲的像相距 ${2*h} cm，乙与甲的像相距 ${D} cm。求${odd?'乙与乙的像':'甲与乙两点'}的距离。`,odd?2*(D-h):D-2*h,'cm',`甲距镜面 ${h} cm，甲的像也距镜面 ${h} cm，所以乙距镜面 ${D}−${h}＝${D-h} cm。${odd?'乙与乙的像隔着两段这么长的距离':'甲、乙同侧，两者距镜面的距离相减'}，得到 ${odd?2*(D-h):D-2*h} cm。`),
+   fill(0,'追及停留',`在同一直跑道上，甲先以 3 m/s 匀速跑 ${t} 秒后，乙从同一起点出发，以 18 km/h 同向追赶。乙跑了 5 秒后停下 ${stop} 秒，再按原速度追赶，甲始终不停。乙从出发到追上甲共经过多少秒？`,(3*t+5*stop)/2,'秒',`乙跑动时每秒追近 2 m，前 5 秒只追了 10 m，没有赶上。设共经过 x 秒，乙实际跑了 x−${stop} 秒。由 5(x−${stop})＝3(x＋${t})，得 x＝${(3*t+5*stop)/2}。`),
+   fill(1,'反推镜速',`一小车向固定在移动支架上的平面镜行驶，两者只沿垂直镜面的直线运动。起初车头距镜面 ${D} cm。此后 ${T} s 内车头匀速前进 ${b*T} cm，结束时车头与其像相距 ${2*(D-(b+vm*z)*T)} cm。若镜子匀速平移，它的速度大小是多少厘米每秒？`,vm,'cm/s',`末距镜面 ${D-(b+vm*z)*T} cm，物镜距离共缩短 ${(b+vm*z)*T} cm。车单独可缩短 ${b*T} cm，所以镜子${odd?'迎向车':'背向车'}移动了 ${vm*T} cm，再除以 ${T} 秒得 ${vm} cm/s。`),
+   fill(0,'等距往返',`小船沿同一路线往返，两岸间距 ${speed*secs*t} m，去程速度 ${speed} m/s，返程速度 ${speed/2} m/s。在对岸停留 ${t} s。若按包含停留时间的往返平均速度行驶，一辆小车用 ${(3*secs+1)} s 可走多少米？`,2*speed*secs,'米',`去程 ${secs*t} s、返程 ${2*secs*t} s，合计含停留 ${(3*secs+1)*t} s，往返路程 ${2*speed*secs*t} m。小车用时恰为全程的 1/${t}，可走 ${2*speed*secs} m。`),
+   fill(1,'相对位置',`把一条标尺垂直于平面镜放置，刻度数向镜后方向增大。镜面最初对准 ${D} cm 刻度，发光点对准 ${h} cm 刻度。镜面向刻度增大的方向移动 ${L} cm，同时光点向刻度${odd?'增大':'减小'}的方向移动 ${a} cm。像最后对准几厘米刻度？`,2*(D+L)-(h+z*a),'厘米',`镜面末刻度为 ${D+L}，光点为 ${h+z*a}。镜面恰在物、像中点，像的刻度为 2×${D+L}−${h+z*a}＝${2*(D+L)-(h+z*a)}。`)
+  ]
+ }
+ if(c===4){
+  const w=odd?'大鱼':'鹰';
+  const web=odd?'藻类被水蚤和小虾吃，小鱼吃水蚤和小虾，大鱼吃小鱼和小虾。':'草被蝗虫和田鼠吃，青蛙吃蝗虫，蛇吃青蛙和田鼠，鹰吃蛇和田鼠。';
+  const fore=odd?'伸':'屈',back=odd?'屈':'伸',i=odd?'乙':'甲',j=odd?'甲':'乙';
+  const control=odd?'螺丝':'铆钉',line=odd?'蓝绳':'红绳',rod=odd?'木条':'硬纸条';
+  return [
+   fill(0,'追踪食源',`调查只记录了以下取食关系。${web}从生产者到${w}的完整食物链中，${odd?'不经过小虾':'经过田鼠'}的有几条？`,odd?1:2,'条',odd?'从藻类出发排除小虾，只剩藻类→水蚤→小鱼→大鱼。小虾直接或经小鱼到大鱼的两条都不能计。':'从草到田鼠后，可以直接到鹰，或先到蛇再到鹰。经蝗虫的那条没有田鼠。'),
+   pair(1,'运动传递',`两根${rod}用${control}相连。固定一根，另一根可绕连接处转动。${line}一端系在固定杆，另一端本应跨过连接处系在活动杆上。若把两头都系在固定杆上，收紧时哪项描述符合模型？`,
+    ['活动杆未被绳直接牵拉，不能靠这根绳实现原动作','绳变短，活动杆仍会绕连接点转动','固定杆改为动力，带动活动杆','连接点会主动缩短以补偿'],
+    ['提供牵引的结构还需与被牵动的部件相连','能转动的连接点本身能主动牵拉','只要有一个部件变短，就能使任意相邻部件转动'],
+    `${line}模拟提供动力的肌肉，${control}模拟关节。绳的牵拉没有传给另一根${rod}，即使连接点能转动也完不成动作。`),
+   pair(0,'重合食源',`${web}只依据记录，哪两种动物既有直接取食关系，又取食过同一种食物？`,
+    odd?['小鱼和大鱼','小虾和水蚤','水蚤和大鱼','水蚤和小鱼']:['蛇和鹰','田鼠和蝗虫','青蛙和鹰','蛇和青蛙'],
+    ['两者之间有箭头，且还存在同一生物分别指向两者','两者来自同一生产者的不同分支就足够','两者各有一个不同的捕食者就足够'],
+    odd?'大鱼吃小鱼，两者又都吃小虾。小虾和水蚤虽都吃藻类，却没有记录到彼此取食。':'鹰吃蛇，两者又都吃田鼠。田鼠和蝗虫虽都吃草，却没有记录到彼此取食。'),
+   fill(1,'识别方向',`模型只受两条拉索驱动。实验甲单独缩短时肘角从 140° 减到 80°，实验乙单独缩短时肘角从 80° 增到 140°。现在希望完成${fore}肘再${back}肘，第二步主要缩短的拉索是哪条？只填甲或乙。`,j,'',`角度减小是屈肘，增大是伸肘。先由${i}牵引完成${fore}肘，第二步要反向牵引，改用${j}。`),
+   fill(0,'纠正箭头',odd?'记录是藻类被虾吃，鱼吃虾，水鸟吃鱼也吃虾。海报画成了①虾→藻类，②虾→鱼，③水鸟→虾，④鱼→水鸟。只准把箭头反向，至少改几处才能完全符合记录？':'草被兔和鼠吃，狐吃兔和鼠，鹰也吃鼠。海报画成①草→兔，②鼠→草，③狐→兔，④鼠→狐，⑤鹰→鼠。只准把箭头反向，至少改几处才能完全符合记录？',odd?2:3,'处',odd?'改①为藻类→虾，改③为虾→水鸟。②和④已经从食物指向取食者。':'②应为草→鼠，③应为兔→狐，⑤应为鼠→鹰。①和④方向正确。'),
+   pair(1,'证据够吗',`一台模型臂由${line}牵拉。小组发现启动后活动杆没有转动，推测是${odd?'绳没有缩短':'转轴卡死'}。哪条补充记录能直接否定这个推测？`,
+    [odd?'录像中绳的标记间距由 10 cm 变为 8 cm，绳段始终拉直':'启动时用手轻推活动杆，活动杆能绕原轴自由转动','对照模型正常转动','活动杆前后的角度读数相同',odd?'转轴表面没有锈斑':'电源指示灯亮起'],
+    ['锁定被怀疑的部件，检查它在同一条件下的实际表现','另一台同款模型的结果可以直接移用','输出异常就能反推出唯一的故障部件'],
+    odd?'同一段绳在拉直时标记间距缩短，直接推翻了绳未缩短的推测。能否带动杆还受附着点、转轴等影响。':'启动时原轴仍可自由转动，不符合卡死的判断。通电或观察输出角度不能单独判定转轴是否正常。'),
+   fill(0,'比较两张网',odd?'调查甲有藻→虾、藻→水蚤、水蚤→小鱼、虾→小鱼、小鱼→水鸟。调查乙保留甲的全部关系，另发现虾→水鸟、藻→螺、螺→小鱼。从藻到水鸟的食物链增加几条？':'原有草→虫、草→鼠、虫→蛙、蛙→蛇、鼠→蛇、蛇→鹰、鼠→鹰。复核撤销了鼠→蛇，新增虫→鸟、鸟→鹰。仅计从草到鹰的完整食物链，复核后有几条？',odd?2:3,'条',odd?'原来两条，新增藻→虾→水鸟和藻→螺→小鱼→水鸟。这次问增量，不是合计的四条。':'草→虫→蛙→蛇→鹰，草→虫→鸟→鹰，草→鼠→鹰。走到鼠后不能再接蛇。'),
+   pair(1,'单变量检验',`四台机械臂除列出的条件外完全相同。记录依次为拉索缩短量、转轴状态、转角。甲为 1 cm、灵活、15°，乙为 2 cm、灵活、30°，丙为 2 cm、锁定、0°，丁为 3 cm、灵活、45°。要检验${odd?'拉索缩短量从 1 cm 变为 3 cm 对转角的影响':'相同牵拉下锁定转轴对转角的影响'}，应选哪两组？`,
+    [odd?'甲与丁':'乙与丙','甲与丙','丙与丁','乙与丁'],
+    [odd?'控制转轴状态，并严格比较指定的两档缩短量':'控制拉索缩短量，让两组的转轴状态不同','选转角相差最大的两组，就排除了其他因素','只要两组都产生转动，其他条件可以不同'],
+    odd?'甲、丁都能自由转动，拉索分别缩短 1 和 3 cm。乙、丁的起点为 2 cm，不是要求的起点。':'乙、丙拉索都缩短 2 cm，只有转轴状态改变，转角从 30° 降到 0°。'),
+   pair(0,'限定结论',`${web}记录中${odd?'小虾':'田鼠'}突然减少。假设取食关系不变，仅凭上述信息，哪一项可以确定？`,
+    odd?['大鱼仍有另一种记录在案的直接食物','大鱼数量一定减半','水蚤数量一定增加','小鱼失去了全部直接食物']:['蛇仍有另一种记录在案的直接食物','鹰数量一定减半','蝗虫数量一定增加','蛇失去了全部直接食物'],
+    ['食物网给出了食物来源，但没有给出摄食比例和数量变化幅度','某种食物减少时，所有相关动物的数量必定同比例减少','生产者相同就能推算出各消费者数量变化的大小'],
+    odd?'大鱼还能吃小鱼，小鱼也能吃水蚤。没有摄食比例、迁入迁出等资料，不能确定数量变化。':'蛇还可以吃青蛙，鹰还能吃蛇。不能仅从箭头推算个体数量或必然的变化趋势。'),
+   fill(1,'反推运动序列',`水平放置的关节模型没有重力干扰。绳甲每收紧一格，肘角减小 10°，绳乙每收紧一格，肘角增大 10°，另一绳同步放松。初始肘角 90°。先由${i}绳收紧 ${2+s} 格，再换另一绳收紧，最终肘角为 ${90+(odd?-1:1)*(10+r*10)}°。第二次收紧了几格？`,3+s+r,'格',`第一步后肘角为 ${90+(odd?1:-1)*(20+s*10)}°，第二步要往相反方向转 ${(3+s+r)*10}°。每格转 10°，共 ${3+s+r} 格。`)
+  ]
+ }
+ if(c===5){
+  const a=5+r,b=3+s,d=100*a,h=25+r,l=3+s,t=h+l;
+  const y=2+r,z=2+s,x=odd?1:-1,pop=100*y*(d+20*x*(4+y));
+  return [
+   fill(0,'合并统计',`相邻且不重叠的两区合并。甲区有 ${2*a} 万人，面积 200 平方千米。乙区有 ${(odd?3:6)*(a+2)} 万人，面积 ${odd?300:600} 平方千米。合并后的平均人口密度为多少人每平方千米？`,d+(odd?120:150),'人/平方千米',`人口合计 ${2*a+(odd?3:6)*(a+2)} 万人，面积合计 ${odd?500:800} 平方千米。先把万人换成人，再除以总面积得 ${d+(odd?120:150)}。两区面积不同，不能直接平均两个密度。`),
+   fill(1,'还原缺测值',`甲站最热、最冷月均温为 ${h}℃、−${l}℃。乙站气温年较差比甲站${odd?'小':'大'} ${b}℃，乙站最热月平均气温为 ${h-2}℃。乙站最冷月平均气温为多少摄氏度？`,h-2-(t-x*b),'℃',`甲站年较差是 ${t}℃，乙站是 ${t-x*b}℃。回推乙站最冷月均温，用 ${h-2}−${t-x*b} 得 ${h-2-(t-x*b)}℃。`),
+   pair(0,'变化率',`模拟区划调整。某区常住人口由 ${10*a} 万变为 ${(odd?12:11)*a} 万，面积由 1000 变为 ${odd?1100:1200} 平方千米。平均人口密度发生什么变化？`,
+    [odd?'上升':'下降','不变',odd?'下降':'上升','无法判断方向'],
+    ['比较人口和面积各自相对原值的变化比例','只比较两列增加的数值大小，不必考虑单位','两项指标一起增加时，商必定保持不变'],
+    `人口变为原来的 ${odd?'120%':'110%'}，面积变为原来的 ${odd?'110%':'120%'}，人口增长${odd?'快于':'慢于'}面积增长，人口密度${odd?'上升':'下降'}。`),
+   pair(1,'统计口径',`某站公布同一年记录。最高日气温 ${h+9}℃，最低日气温 −${l+5}℃。12 个月的平均气温中，最高为 ${h}℃，最低为 −${l}℃。另一站气温年较差为 ${t+(odd?2:-2)}℃。第一站的年较差比另一站怎样？`,
+    [odd?'小 2℃':'大 2℃',odd?'大 2℃':'小 2℃','大 '+(odd?12:16)+'℃','小 '+(odd?2*l+2:2*l-2)+'℃'],
+    ['两个站都要按最高和最低月平均气温之差比较','绝对极端日气温更能代表年较差','最冷月低于零度时，用最热月气温减去其绝对值'],
+    `第一站的年较差为 ${h}−（−${l}）＝${t}℃。与 ${t+(odd?2:-2)}℃ 比，第一站${odd?'小':'大'} 2℃。最高日和最低日的记录不能代替月均温。`),
+   fill(0,'迁移平衡',`甲镇面积 100 平方千米，有 ${a+2*z} 万人，乙镇面积 200 平方千米，有 ${2*a+z} 万人。只在两镇间迁移，其他条件不变。要使人口密度相等，应从甲镇迁出多少${odd?'万':''}人？`,z*(odd?1:10000),odd?'万人':'人',`总人口 ${3*a+3*z} 万，密度相等时人口按面积 1∶2 分。甲镇应有 ${a+z} 万，故迁出 ${z} 万，即 ${z*10000} 人。`),
+   fill(1,'改正异常值',`下列是某站从 1 月到 12 月的月均温记录，单位为℃。\n−${l}，−1，6，12，18，23，${h}，${h-1}，20，12，5，−2。\n复核发现${odd?'7 月应为 '+(h-3):'1 月应为 0'}℃。修正后的年较差是多少摄氏度？`,odd?h-1+l:h+2,'℃',odd?`7 月更正后，最高值改为 8 月的 ${h-1}℃；最低值仍为 −${l}℃，两者相减得 ${h-1+l}℃。`:`1 月更正后，12 月的 −2℃ 变为最低值，最高值仍为 ${h}℃，年较差为 ${h+2}℃。`),
+   fill(0,'剩余区域',`一座城市只有中心区和外围区两部分。全市面积 ${500*y} 平方千米，密度 ${d} 人/平方千米。中心区面积占全市${odd?'40%':'20%'}，密度比全市高 ${120*b} 人/平方千米。外围区密度是多少人每平方千米？`,d-b*(odd?80:30),'人/平方千米',`全市人口 ${500*y*d} 人，中心区人口 ${(odd?200:100)*y*(d+120*b)} 人。相减后除以外围区面积 ${(odd?300:400)*y} 平方千米，得 ${d-b*(odd?80:30)} 人/平方千米。`),
+   fill(1,'限定取值',`某站已有 11 个月的月均温数据，最高 ${h}℃，最低 −${l}℃。最后一个月的平均气温为整数摄氏度，且在 −${l+5}℃ 至 ${h+6}℃ 之间，包含端点。若全年的气温年较差恰好为 ${t+(odd?4:6)}℃，最后一月均温有几种可能？`,odd?2:1,'种',`现有年内温差为 ${t}℃，最后一月必须创造新的最高或最低月均温。候选温度为 ${h+(odd?4:6)}℃ 和 −${l+(odd?4:6)}℃。${odd?'两者都在给定范围内。':'后者低于下限，只有前者可取。'}`),
+   fill(0,'反推区划',`原区面积 400 平方千米，平均人口密度 ${d} 人/平方千米。并入邻区后，平均人口密度${odd?'上升':'下降'}了 ${20*y} 人/平方千米。邻区原有 ${pop/10000} 万人，无人口迁移且两区不重叠。邻区面积是多少平方千米？`,100*y,'平方千米',`合并后总人口 ${400*d+pop} 人，密度 ${d+20*y*x} 人/平方千米。总面积为 ${400*d+pop}÷${d+20*y*x}＝${400+100*y} 平方千米。扣除原区 400，余 ${100*y}。`),
+   fill(1,'跨年比较',`甲站去年最热月均温 ${h}℃，最冷月均温 −${l}℃。今年最热月均温比去年高 ${y}℃，最冷月均温比去年${odd?'低':'高'} ${z}℃。乙站今年最热月均温 ${h+1}℃、最冷月均温 −${l+2}℃。求今年甲站年较差减乙站年较差的结果，保留正负号的含义。`,y+x*z-3,'℃',`甲站今年最热月 ${h+y}℃、最冷月 ${-l-x*z}℃，年较差 ${t+y+x*z}℃。乙站为 ${t+3}℃。按甲减乙的顺序得 ${y+x*z-3}℃，不能一律取绝对值。`)
+  ]
+ }
+ throw Error('找不到该科的终卷题')
+}
+
 const SUBJECTS=['英语','数学','语文','物理','生物学','地理','历史','道德与法治'];
 const ALL_SUBJECTS=[...SUBJECTS,'化学'];
 const COURSE=SUBJECTS.flatMap(s=>[...LANGUAGE,...STEM,...SOCIAL].filter(c=>c.subject===s));
@@ -3652,7 +4303,7 @@ function home(){
   const rn=nbDueCount(),total=COURSE.reduce((sum,t,i)=>sum+bestStars(i),0);
   const title=ex>=0?'终局挑战':all?'卷轴集齐了':'今日挑战';
   const label=ex>=0?SUBJECTS[ex]+' · 星月试炼':all?'回看全科战报':lesson.subject+' · '+GATES[next];
-  const guide=ex>=0?(db.trials?.[ex]?.first?'原创阶段卷 · 重练不计奖':'原创阶段卷 · 10 题，首次交卷定红包'):all?'重温错题，练习卷可以反复挑战。':lesson.name+' · '+(lesson.review||'两关都拿三星，解锁阶段卷');
+  const guide=ex>=0?(db.trials?.[ex]?.first?'20 题进阶卷 · 重练不计奖':'20 题 · 单选、填答和推理，首卷定红包'):all?'重温错题，练习卷可以反复挑战。':lesson.name+' · '+(lesson.review||'两关都拿三星，解锁阶段卷');
   const action=ex>=0?'exOpen:'+ex:all?'go:history':'trGo:'+next;
   const call=ready>=0?'继续答卷':unlock>=0?'进入终局':all?'查看记录':st==='继续'?'继续挑战':st==='待补星'?'换题补星':'进入关卡';
   return `<div class="homeGrid hub">
@@ -4146,7 +4797,12 @@ function trialPool(c){
  }
  trialPools.set(c,pool);return pool
 }
-function paperItems(c,s){return s?.draw?s.draw.map(code=>trialPool(c).get(code)):EXAM_BANK[c]}
+function paperItems(c,s){
+ const base=s?.draw?s.draw.map(code=>trialPool(c).get(code)):EXAM_BANK[c];
+ if(s?.format!==2)return base;
+ const deep=([0,2,6,7].includes(c)?humanDepth:stemDepth)(c,s.version);
+ return base.concat(deep.map(q=>({...q,part:3})))
+}
 function focusStep(i,q,pick){
  const action=['判断谁例外','算出新时间','算出合适的边长','检查分子和分母','判断原意','核对材料范围','换算后作答','算出所问的距离','核对食物关系','判断部件作用','比较人口数据','算出年较差再比较','按年份筛选','对照材料作答','核对信息','对照约定作答'][i];
  return `<div class="focusFlow"><b>同一题 · ② 作答</b><span>已圈「${esc(q.focus[pick])}」</span>${btn('trRefocus','改圈','refocus')}</div><p class="trPrompt">${action}，提交后一起核对。</p>`
@@ -4891,7 +5547,7 @@ function newPatch(i,p,mode,k){
  const j=patchStep[k],bank=caseSet(i,j),skip=new Set();
  if(j===2)skip.add(gateItems(i,db.training[i])[2].stem);
  if(p.task)skip.add(currentCase(i,p.task).stem);
- const ex=db.trials?.[i>>1]?.last;
+ const ex=db.trials?.[i>>1]?.last||db.trials?.[i>>1]?.first;
  if(ex?.draw)for(const q of paperItems(i>>1,ex))skip.add(q.stem);
  let turn,q,left=bank.length;
  do{turn=p.turns[j]++;q=bank[turn%bank.length]}while(skip.has(q.stem)&&--left);
@@ -5414,28 +6070,21 @@ const EXAM_BANK = [
   ]
 ];
 
-// 第一幕的八份原创阶段卷。保存首卷答案，不维护会重复累加的红包余额。
-const PAYOUTS=[[60,3],[70,5],[80,10],[90,15],[100,50]];
-const EXAM_SIZE=10;
+// 新卷与旧版共用首卷记录，重练不另发红包。
+const EXAM_SIZE=Finals.size;
 let examView='write';
-function payout(score){
-  return PAYOUTS.reduce((amount,[cutoff,yuan])=>score>=cutoff?yuan:amount,0);
-}
-function scoreSheet(c,sheet){
-  return paperItems(c,sheet).reduce((sum,q,i)=>sum+Number(sheet.picks[i]===q.key)*10,0);
-}
-function completedCount(draft){return draft.picks.filter(k=>k!==-1).length}
+function scoreSheet(c,sheet){return Finals.score(sheet,paperItems(c,sheet))}
+function completedCount(draft){return Finals.count(draft)}
 function validateTrials(data){
   const t=data.trials;
   if(!t||typeof t!=='object'||Array.isArray(t))throw Error();
-  const valid=(c,s,draft=false)=>s&&validDraw(s,trialPool(c))&&Array.isArray(s.picks)&&s.picks.length===EXAM_SIZE&&
-    s.picks.every(x=>[0,1,2].includes(x)||(draft&&x===-1))&&
-    (draft?Number.isInteger(s.at)&&s.at>=0&&s.at<EXAM_SIZE:Number.isInteger(s.day));
+  const valid=(c,s,draft=false)=>Finals.valid(s,trialPool(c),()=>paperItems(c,s),draft)&&(draft||Number.isInteger(s.day));
   for(const [id,x] of Object.entries(t)){
     const c=Number(id);
     if(id!==String(c)||!SUBJECTS[c]||stageStars(c,data)!==6||!x||Array.isArray(x)||
       (!x.draft&&!x.first)||(x.draft!==undefined&&!valid(c,x.draft,true))||
-      (x.first!==undefined&&(!valid(c,x.first)||x.first.draw!==undefined))||(x.last!==undefined&&(!x.first||!valid(c,x.last))))throw Error();
+      (x.first!==undefined&&(!valid(c,x.first)||x.first.format!==2&&x.first.draw!==undefined))||
+      (x.last!==undefined&&(!x.first||!valid(c,x.last))))throw Error();
   }
 }
 // 恢复旧备份时，已保存的最高星和本机首卷优先，避免回档再次结算。
@@ -5457,24 +6106,26 @@ function preserveAchievements(incoming,local){
 }
 function examLabel(c){
   const x=db.trials?.[c];
-  if(x?.draft)return '续答 '+completedCount(x.draft)+' / 10';
+  if(x?.draft)return '续答 '+completedCount(x.draft)+' / 20';
   if(x?.first)return '首交 '+scoreSheet(c,x.first)+' 分';
   return stageStars(c)===6?'终局已解锁':stageStars(c)+' / 6 星';
 }
 function payoutBanner(c){
   const first=db.trials?.[c]?.first;
   const score=first?scoreSheet(c,first):null;
-  const label=first?'首交 '+score+' 分 · '+payout(score)+' 元':'低于 60 分得 0 元';
+  const award=first?camp.info('A'+c):null;
+  const label=first?(award.amount===50?'旧卷已兑 50 元':'首交 '+score+' 分 · '+award.amount+' 元'):'低于 60 分得 0 元';
   return `<section class="panel purse" aria-label="阶段卷红包规则">
     <div class="row"><h2><svg class="pixel" viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="#31203b" d="M3 1h10v1h1v12h-1v1H3v-1H2V2h1z"/><path fill="#d43b41" d="M3 2h10v12H3z"/><path fill="#ff7253" d="M3 2h10v2h-2v1H9v1H7V5H5V4H3z"/><path fill="#a11c49" d="M3 4h2v1H3zm2 1h6v1H5zm6-1h2v1h-2zM3 13h10v1H3z"/><path fill="#ffe875" d="M7 5h2v1h1v2H9v1H7V8H6V6h1z"/><path fill="#ffba49" d="M5 11h6v1H5z"/></svg>拼豆红包</h2>${c===undefined?btn('wallet','红包册 '+icon('next',14),'link walletLink'):'<b>'+label+'</b>'}</div>
-    <div class="cashSteps">${PAYOUTS.map(([n,y])=>`<span class="${score!==null&&y===payout(score)?'earned':''}"><b>${n} 分</b><strong>${y}<em> 元</em></strong></span>`).join('')}</div>
+    <div class="cashSteps">${PAYOUTS.map(([n,y])=>`<span class="${y===award?.amount?'earned':''}"><b>${n} 分</b><strong>${y}<em> 元</em></strong></span>`).join('')}</div>
     <small>满星拼好封面，首卷满 60 分领一次。<br>重练不加奖，家长兑现。</small>
   </section>`;
 }
 function examDoor(c){
   const n=stageStars(c),locked=n!==6,x=db.trials?.[c];
-  const desc=locked?'两关均需三星，还差 '+(6-n)+' 星':x?.draft?'继续答卷 · 已答 '+completedCount(x.draft)+' / 10':x?.first?'查看战报 · 首交 '+scoreSheet(c,x.first)+' 分':'已解锁 · 10 题，每题 10 分';
-  return btn('exOpen:'+c,mini('cat')+`<span class="grow"><strong>终局 · 星月试炼</strong><small>原创阶段卷</small><b>${desc}</b></span>`+icon(locked?'lock':'next'),'panel gate examDoor',locked?'disabled':'');
+  const desc=locked?'两关均需三星，还差 '+(6-n)+' 星':x?.draft?'继续答卷 · 已答 '+completedCount(x.draft)+' / 20':x?.first?'查看战报 · 首交 '+scoreSheet(c,x.first)+' 分':'已解锁 · 20 题，满分 100 分';
+  return btn('exOpen:'+c,mini('cat')+`<span class="grow"><strong>终局 · 星月试炼</strong><small>单选 · 独立填答 · 选依据</small><b>${desc}</b></span>`+icon(locked?'lock':'next'),'panel gate examDoor',locked?'disabled':'')+
+    (x?.first&&!x.draft?btn('upgrade:A'+c,'挑战 20 题进阶卷 · 不重复计奖','medium'):'');
 }
 function examHistory(){
   const courses=SUBJECTS.map((s,c)=>c).filter(c=>db.trials?.[c]);
@@ -5483,7 +6134,7 @@ function examHistory(){
     <small>每科仅首次交卷计入红包。家长手动兑现，游戏不付款。</small>
     ${courses.map(c=>{
       const x=db.trials[c],score=x.first?scoreSheet(c,x.first):null;
-      return btn('exOpen:'+c,`<b>${SUBJECTS[c]}</b><span class="grow">${x.first?'首交 '+score+' 分 · '+payout(score)+' 元':'首次答卷'}${x.draft?' · 续答 '+completedCount(x.draft)+'/10':''}</span>`+icon('next',16),'exLog');
+      return btn('exOpen:'+c,`<b>${SUBJECTS[c]}</b><span class="grow">${x.first?'首交 '+score+' 分 · '+camp.info('A'+c).amount+' 元':'首次答卷'}${x.draft?' · 续答 '+completedCount(x.draft)+'/20':''}</span>`+icon('next',16),'exLog');
     }).join('')}</section>`;
 }
 function examBar(c,label){
@@ -5494,25 +6145,9 @@ function trial(){
   if(stageStars(c)!==6||!x)return subject();
   const d=x.draft;
   if(!d||examView==='savedFirst'||examView==='last'&&x.last)return examResult(c,x);
-  const n=completedCount(d),index=d.at,q=paperItems(c,d)[index],check=examView==='check';
-  const header=examBar(c,'已答 '+n+' / 10');
-  const progress=`<div class="exIntro"><b>原创阶段卷 · ${x.first?'重练':'首次挑战'}</b><span>每题 10 分</span></div>`;
-  const notice=x.first?'本次是重练，首卷成绩和红包保持不变。':'首次交卷即定档，交卷后才能查看解析。';
-  const grid=`<div class="exGrid">${d.picks.map((pick,i)=>btn('exJump:'+i,`${i+1}<b>${answerLetter(d,i,pick)}</b>`,(pick>=0?'answered ':'')+(!check&&index===i?'current':''),`aria-label="第${i+1}题，${pick<0?'未答':answerLetter(d,i,pick)}"`)).join('')}</div>`;
-  if(check)return `${header}${progress}<article class="panel trainer examSheet">
-    <h2>${n===EXAM_SIZE?'最后核对一次':'还有 '+(EXAM_SIZE-n)+' 题没答'}</h2>
-    <p>点题号返回修改。<br>${notice}</p>${grid}
-    ${n<EXAM_SIZE?btn('exJump:'+d.picks.indexOf(-1),'补答第 '+(d.picks.indexOf(-1)+1)+' 题','medium'):''}
-    ${btn('exSubmit',x.first?'确认提交重练':'确认交卷，结算首卷','big',n===EXAM_SIZE?'':'disabled')}
-    ${btn('exJump:'+index,'继续检查','link')}
-  </article>`;
-  return `${header}${progress}<article class="panel trainer examSheet">
-    <div class="row"><h2>第 ${index+1} 题</h2>${btn('exCheck','核对答题卡 '+icon('next',15),'link')}</div>
-    <p class="stem">${esc(q.stem)}</p>
-    <div class="choices">${choiceOrder(d,index).map((k,pos)=>btn('exPick:'+index+'-'+k,`<i>${ABC[pos]}</i><span>${esc(q.opts[k])}</span>`,'trChoice '+(d.picks[index]===k?'chosen':''),`aria-pressed="${d.picks[index]===k}"`)).join('')}</div>
-    <div class="exMove">${btn('exPrev:'+index,'上一题','medium',index===0?'disabled':'')}${btn(index===EXAM_SIZE-1?'exCheck':'exNext:'+index,(index===EXAM_SIZE-1?'去核卷':'下一题')+icon('arrow',17),'big')}</div>
-    ${grid}<small>点题号可回改，圆点表示未答。${notice}</small>
-  </article>`;
+  const header=examBar(c,'<span data-done>已答 '+completedCount(d)+' / 20</span>');
+  const progress='<div class="exIntro"><b>'+(x.first?'进阶练习 · 不计奖':'首卷 · 交卷定红包')+'</b><span>后 10 题占 68 分</span></div>';
+  return header+progress+'<article class="panel trainer examSheet">'+Finals.body(d,paperItems(c,d)[d.at],examView==='check',!!x.first,false)+'</article>';
 }
 // 与卷中题序对应。选同一关最接近的基础判断、条件应用或独立换题。
 function examPatchPart(c,index){
@@ -5530,13 +6165,16 @@ function examPatchPart(c,index){
 function examResult(c,x){
   const first=scoreSheet(c,x.first),practice=!!x.last&&!['savedFirst','first'].includes(examView);
   const sheet=practice?x.last:x.first,score=scoreSheet(c,sheet);
-  const items=paperItems(c,sheet),miss=items.map((q,i)=>sheet.picks[i]!==q.key);
+  const items=paperItems(c,sheet),miss=items.map((q,i)=>!Finals.right(sheet,q,i));
+  const amount=camp.info('A'+c).amount;
   const reviewOrder=items.map((q,i)=>i).sort((a,b)=>Number(miss[b])-Number(miss[a]));
   return `${examBar(c,'终局战报')}
     <section class="panel exWin">
-      <div class="row">${mini('cat')}<div class="grow"><small>${practice?'最近重练':'首次交卷'} · ${dueNameExact(sheet.day)}</small><h1>${score} 分</h1></div><div><small>首卷红包</small><b>${payout(first)} 元</b></div></div>
-      <p>首卷 ${first} 分。${payout(first)?'红包由家长手动兑现。':'未达到 60 分。'}重练不再计奖。</p>
-      ${[0,1].map(k=>`<div class="row exTopic"><span>${COURSE[c*2+k].name}${reviewTag(COURSE[c*2+k])}</span><b>${items.filter((q,i)=>q.topic===k&&!miss[i]).length} / 5</b></div>`).join('')}
+      <div class="row">${mini('cat')}<div class="grow"><small>${practice?'最近重练':'首次交卷'} · ${dueNameExact(sheet.day)}</small><h1>${score} 分</h1></div><div><small>首卷红包</small><b>${amount} 元</b></div></div>
+      <p>首卷 ${first} 分。${amount===50?'已按旧规则兑现。':amount?'红包由家长手动兑现。':'未达到 60 分。'}重练不再计奖。</p>
+      ${Finals.breakdown(sheet,items)}
+      ${x.draft?'':btn('exRetry','挑战 20 题进阶卷 · 不重复计奖','medium')}
+      ${[0,1].map(k=>`<div class="row exTopic"><span>${COURSE[c*2+k].name}${reviewTag(COURSE[c*2+k])}</span><b>${items.filter((q,i)=>q.topic===k&&!miss[i]).length} / ${items.filter(q=>q.topic===k).length}</b></div>`).join('')}
       ${[0,1].filter(k=>items.some((q,i)=>miss[i]&&q.topic===k)).map(k=>{
         const i=c*2+k;
         const index=items.findIndex((q,n)=>miss[n]&&q.topic===k),part=items[index].part??examPatchPart(c,index);
@@ -5546,61 +6184,63 @@ function examResult(c,x){
       ${x.draft?btn('exOpen:'+c,'继续未交的重练卷','medium'):x.last?btn(practice?'exFirst':'exLast',practice?'回看首卷':'回看最近一次重练','link'):''}
     </section>
     ${c===0?btn('go:reading',icon('read',18)+'英语阅读 · 长句进阶与整篇模拟 '+icon('next',15),'medium mint'):''}
-    <section class="panel trainer exReview"><h2>${score===100?'全对！回看解法':'再看这 '+(10-score/10)+' 道错题'}</h2>
+    <section class="panel trainer exReview"><h2>${score===100?'全对！回看解法':'再看这 '+miss.filter(Boolean).length+' 道错题'}</h2>
     <small>原创阶段卷 · 展开题目看解析</small>
     ${reviewOrder.map(i=>{const q=items[i];return `<details ${miss[i]?'open':''}>
       <summary><b class="${miss[i]?'missed':''}">${miss[i]?'错题':'答对'}</b>第 ${i+1} 题 · ${COURSE[c*2+q.topic].name}</summary>
-      <p class="stem">${esc(q.stem)}</p>
-      ${choiceOrder(sheet,i).map((k,pos)=>`<div class="exReviewOption ${k===q.key?'right':sheet.picks[i]===k?'wrong':''}">${ABC[pos]}　${esc(q.opts[k])}${sheet.picks[i]===k?' · 你的选择':''}${q.key===k?' ✓':''}</div>`).join('')}
-      <p><b>答案 ${answerLetter(sheet,i,q.key)}　</b>${esc(q.why)}</p>
+      ${Finals.explain(sheet,q,i)}
       ${miss[i]?btn('trExam:'+(2*c+q.topic)+'-'+(q.part??examPatchPart(c,i)),'换题练这个知识点','medium'):''}
     </details>`}).join('')}
-    ${x.draft?'':btn('exRetry','换一份卷 · 不计奖','medium')}${btn('go:subject','回到选关','link')}
+    ${x.draft?'':btn('exRetry','再换一卷 · 不计奖','medium')}${btn('go:subject','回到选关','link')}
     </section>`;
 }
 function newSheet(c,previous){
- const s={picks:Array(EXAM_SIZE).fill(-1),at:0,order:newOrder(10)};
- if(previous)s.draw=nextDraw(trialPool(c),[0,1],previous);
- return s
+ const seen=new Set();
+ for(const i of [2*c,2*c+1]){
+   const r=db.training[i];
+   for(const q of gateItems(i,r))seen.add(q.stem);
+   if(r?.patch?.task)seen.add(currentCase(i,r.patch.task).stem)
+ }
+ return Finals.make(trialPool(c),[0,1],previous,seen)
 }
 function examAct(a,v){
-  if(a==='exOpen'){
+  if(a==='exOpen'||a==='exUpgrade'){
     const c=Number(v);
     if(!SUBJECTS[c]||stageStars(c)!==6)return;
     courseID=c;examView='write';
     db.trials??={};
-    if(!db.trials[c]){db.trials[c]={draft:newSheet()};save()}
+    const x=db.trials[c]??={};
+    if(x.draft&&x.draft.format!==2){x.draft=Finals.extend(x.draft,x.last||x.first);save()}
+    if(!x.draft&&(!x.first||a==='exUpgrade')){x.draft=newSheet(c,x.last||x.first);save()}
     return go('trial');
   }
   const c=courseID,x=db.trials?.[c];
   if(screenName!=='trial'||!x||stageStars(c)!==6)return;
   const d=x.draft;
+  if((a==='exFirst'||a==='exLast')&&x.last){examView=a==='exFirst'?'savedFirst':'last';return go('trial')}
   if(!d){
-    if(a==='exRetry'&&x.first){x.draft=newSheet(c,x.last||x.first);examView='write';save()}
-    else if((a==='exFirst'||a==='exLast')&&x.last)examView=a==='exFirst'?'first':'last';
-    else return;
-    return go('trial');
+    if(a==='exRetry'&&x.first)return examAct('exUpgrade',c);
+    return
   }
   if(a==='exCheck'&&examView==='write'){examView='check';return go('trial')}
   if(a==='exSubmit'){
     if(examView!=='check'||completedCount(d)!==EXAM_SIZE)return;
-    // 单次替换草稿和成绩。后续重复事件没有草稿，不会进入结算。
-    const sheet={picks:d.picks.slice(),day:dateCode(),submitted:Date.now(),...(d.draw?{draw:d.draw}:{}),...(d.order?{order:d.order}:{})};
+    const sheet={...d,day:dateCode(),submitted:Date.now()};
     db.trials[c]=x.first?{first:x.first,last:sheet}:{first:sheet};
     examView='result';save();return go('trial');
   }
   if(a==='exJump'&&Number.isInteger(Number(v))&&Number(v)>=0&&Number(v)<EXAM_SIZE){
     d.at=Number(v);examView='write';
   }else if(examView==='write'){
-    if(a==='exPick'){
+    if(a==='exPick'||a==='exBasis'){
       const [at,k]=String(v).split('-').map(Number);
-      if(at!==d.at||![0,1,2].includes(k))return;
-      d.picks[at]=k;
+      if(!Finals.pick(d,at,paperItems(c,d)[d.at],k,a==='exBasis'))return;
+      save();Finals.update(app,d);return
     }else if(a==='exNext'&&Number(v)===d.at&&d.at<EXAM_SIZE-1)d.at++;
     else if(a==='exPrev'&&Number(v)===d.at&&d.at>0)d.at--;
     else return;
   }else return;
-  save();go('trial',a==='exPick');
+  save();go('trial');
 }
 
 const toPoints=x=>Number(x.toFixed(1));
@@ -6427,6 +7067,14 @@ function academyTotals(){
     finished:stages.filter(r=>r.status==='closed').length,full:stages.filter(r=>r.status!=='working').length}
 }
 function academyAct(a,v){
+ if(a==='upgrade'){
+   const stage=camp.stats().find(r=>r.id===v);
+   if(stage?.status==='closed'){
+     if(stage.core)examAct('exUpgrade',+v.slice(1));
+     else {academyNav='home';go('camp');camp.open(a,v)}
+   }
+   return true
+ }
  if(a==='trSubject'&&(+v===3||+v===8)){a='science';v=+v===3?'P':'C'}
  if(!['wallet','labPlan','science','lab','reviewLab','cover','recordStage','recordLast','paper'].includes(a))return false;
  academyNav=['wallet','cover'].includes(a)?'album':a.startsWith('record')?'history':'home';
@@ -6459,7 +7107,7 @@ function missionCard({title,label,guide,action,call,ex}){
  const next=camp.nextLevel(recent)||(!recent.startsWith('a')&&camp.nextLevel(camp.current()));
  if(pending&&(ex<0||(!db.trials?.[ex]?.draft&&pending.draft))){
    title='终局挑战';label=pending.subject+' · '+pending.stage;
-   guide=pending.status==='closed'?'练习卷 · 保留首卷成绩':'原创阶段卷 · 10 题，首次交卷定红包';
+   guide=pending.status==='closed'?'进阶练习 · 保留首卷成绩':'20 题 · 单选、填答和推理，首卷定红包';
    action='paper:'+pending.id;call=pending.draft?'继续答卷':'进入终局'
  }else if(ex<0&&!pending&&(review||next||stages.slice(0,8).every(r=>r.status==='closed')&&finished<stages.length)){
    const id=review||next||camp.nextLevel(labStages.find(r=>r.status==='working')?.ids[0]);
@@ -6469,6 +7117,12 @@ function missionCard({title,label,guide,action,call,ex}){
     guide=review?'换一道题，看看还能不能找准条件。':r.stage+' · 集齐 '+r.total+' 星开卷，已拿 '+r.earned+' 星';
     action=(review?'reviewLab:':'lab:')+id;call=review?'马上回想':'继续闯关'
    }
+ }
+ const upgrade=stages.find(r=>r.upgrade&&!r.draft);
+ if(upgrade&&finished===17&&!stages.some(r=>r.draft)){
+   title='进阶挑战';label=upgrade.core?upgrade.stage:upgrade.subject+' · '+upgrade.stage;
+   guide='20 题新卷 · 后 10 题占 68 分，保留首卷红包';
+   action='upgrade:'+upgrade.id;call='挑战进阶卷'
  }
  return `<section class="panel launch"><div class="row"><h2>${title}</h2><small>首卷 ${finished} / 17</small></div><strong class="questTitle">${label}</strong><div class="guide">${guide}</div>${btn(action,call+' '+icon('arrow',21),'big')}</section>`
 }
@@ -6490,7 +7144,7 @@ function combinedRecords(){
   const route=r.core?'trSubject:'+r.id.slice(1):'lab:'+camp.nextLevel(r.ids[0]);
   const record=r.status==='closed';
   const pay=r.amount?r.amount+' 元'+(r.noted?' 已兑':''):'纪念';
-  return btn(record?'recordStage:'+r.id:r.status==='ready'?'paper:'+r.id:route,`<span class="grow">${main}</span><small>${record?r.mark+' 分 · '+pay:flag}</small>`+icon('next',15),'exLog')
+  return btn(r.draft?'paper:'+r.id:record?'recordStage:'+r.id:r.status==='ready'?'paper:'+r.id:route,`<span class="grow">${main}${r.advanced!==null?'<small>最近进阶 '+r.advanced+' 分</small>':''}</span><small>${r.draft?'续答':record?'首卷 '+r.mark+' 分 · '+pay:flag}</small>`+icon('next',15),'exLog')
  }).join('')}</section>`
 }
 function bootAcademy(){
@@ -6551,6 +7205,358 @@ function nextDraw(pool,groups,last){
   if(left)throw Error('阶段题库缺题 '+id)
  });
  return mixList(chosen)
+}
+
+;
+// 两个年级共用。旧卷按 10 × 10 回读；新卷保留抽题编号、变式种子和选项排列。
+const PAYOUTS=[[60,3],[70,5],[80,10],[90,15],[100,20]];
+function payout(n){return PAYOUTS.reduce((amt,[line,yuan])=>n>=line?yuan:amt,0)}
+const Finals=(()=>{
+ const phases=[['探路',4,2],['辨线索',6,4],['破局',6,6],['登顶',4,8]];
+ const points=phases.flatMap(([,n,w])=>Array(n).fill(w));
+ const size=points.length;
+ const band=i=>i<4?0:i<10?1:i<16?2:3;
+ const num=(n,end)=>Number.isInteger(n)&&n>=0&&n<end;
+ const html=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+ const norm=v=>String(v).normalize('NFKC').toLowerCase().trim().replace(/[−﹣–]/g,'-').replace(/\s+/g,' ').replace(/。$/,'');
+ const decimal=/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/;
+ function matches(q,v){
+   if(typeof v!=='string'||!v.trim())return false;
+   const input=norm(v),unit=norm(q.unit||'');
+   const plain=unit&&input.endsWith(unit)?input.slice(0,-unit.length).trim():input;
+   return [q.answer,...(q.accepts||[])].some(a=>{
+     const key=norm(a);
+     if(key===plain||key===input)return true;
+     if(!decimal.test(key))return false;
+     if(decimal.test(plain))return Number(plain)===Number(key);
+     const parts=plain.split('/').map(t=>t.trim());
+     return parts.length===2&&parts.every(t=>decimal.test(t))&&Number(parts[1])!==0&&Number(parts[0])/Number(parts[1])===Number(key)
+   })
+ }
+ function right(s,q,i){
+   if(q.answer!==undefined)return matches(q,s.picks[i]);
+   return s.picks[i]===q.key&&(!q.reason||s.basis[i-10]===q.reason.key)
+ }
+ function score(s,items){return items.reduce((n,q,i)=>n+(right(s,q,i)?s.format===2?points[i]:10:0),0)}
+ function filled(s,i){
+   const k=s.picks[i];
+   if(typeof k==='string')return !!norm(k)&&!/^[-+.]+$/.test(norm(k));
+   return k!==-1&&(i<10||s.basis[i-10]!==-1)
+ }
+ const count=s=>s.picks.reduce((n,_,i)=>n+Number(filled(s,i)),0);
+ // 避免连着两份遇到同题。优先换情境，其次换参数；每个层级覆盖所有小关。
+ function draw(pool,groups,previous,seen){
+   const chosen=[],used=new Set(),skills=new Set();
+   const old=new Set((previous?.draw||[]).map(k=>pool.get(k)?.stem));
+   const all=mixList([...pool]);
+   const shape=q=>q.skill||q.stem.replace(/\d+(\.\d+)?/g,'#');
+   for(let j=0;j<10;j++){
+     const group=groups[j%groups.length];
+     let best,rank=Infinity;
+     for(const pair of all){
+       const q=pair[1];
+       if(q.group!==group||used.has(q.stem))continue;
+       const basic=q.part!==undefined?q.part===0:q.step===1;
+       const r=100*Number(old.has(q.stem))+20*Number(seen.has(q.stem))+8*Number(basic!==(j<4))+
+         4*Number(skills.has(shape(q)))+Number(!q.skill);
+       if(r<rank){rank=r;best=pair}
+     }
+     if(!best)throw Error('阶段题库不足 '+group);
+     chosen.push(best[0]);used.add(best[1].stem);skills.add(shape(best[1]))
+   }
+   return chosen
+ }
+ function extend(s,previous){
+   const version=previous?.format===2?(previous.version+1)%10000:Math.floor(Math.random()*10000);
+   return {...s,format:2,version,picks:s.picks.concat(Array(10).fill(-1)),basis:Array(10).fill(-1),
+     extraOrder:Array.from({length:10},()=>mixList([0,1,2,3])),reasonOrder:newOrder(10)}
+ }
+ function make(pool,groups,previous,seen){
+   const aim=mixList(groups);
+   return extend({at:0,picks:Array(10).fill(-1),draw:draw(pool,aim,previous,seen),order:newOrder(10)},previous)
+ }
+ function valid(s,pool,items,draft){
+   if(!s||!Array.isArray(s.picks)||!validDraw(s,pool))return false;
+   const modern=s.format===2,n=modern?size:10;
+   if(s.picks.length!==n||(!modern&&s.format!==undefined)||(draft&&!num(s.at,n)))return false;
+   if(modern&&(!num(s.version,10000)||!Array.isArray(s.basis)||s.basis.length!==10||
+      !s.reasonOrder||!validOrder(s.reasonOrder,10)||!Array.isArray(s.extraOrder)||s.extraOrder.length!==10||
+      !s.extraOrder.every(o=>Array.isArray(o)&&o.length===4&&new Set(o).size===4&&o.every(k=>num(k,4)))))return false;
+   const all=items();
+   return all.length===n&&s.picks.every((v,i)=>{
+     const q=all[i];
+     if(!q)return false;
+     if(i<10)return num(v,3)||draft&&v===-1;
+     const r=s.basis[i-10];
+     if(q.answer!==undefined)return r===-1&&(draft&&v===-1||typeof v==='string'&&v.length<=64&&(draft||filled(s,i)));
+     return (num(v,4)||draft&&v===-1)&&(draft&&r===-1||v!==-1&&num(r,3))
+   })
+ }
+ const order=(s,i)=>i<10?choiceOrder(s,i):s.extraOrder[i-10];
+ const reasons=(s,i)=>optionOrders[s.reasonOrder[i-10]];
+ function symbol(s,i){
+   if(!filled(s,i))return typeof s.picks[i]==='number'&&s.picks[i]!==-1?'半':'·';
+   if(typeof s.picks[i]==='string')return '填';
+   return 'ABCD'[order(s,i).indexOf(s.picks[i])]
+ }
+ function pick(s,i,q,k,basis=false){
+   if(i!==s.at||!q.opts||!num(k,basis?3:q.opts.length))return false;
+   if(basis){
+     if(!q.reason||s.picks[i]===-1)return false;
+     s.basis[i-10]=k
+   }else{
+     if(q.reason&&s.picks[i]!==k)s.basis[i-10]=-1;
+     s.picks[i]=k
+   }
+   return true
+ }
+ // 选择时只更新按钮状态，保留滚动位置、输入法和正在使用的草稿纸。
+ function update(root,s){
+   const i=s.at,box=root.querySelector('.fPaper');
+   if(!box)return;
+   for(const b of box.querySelectorAll('[data-opt]')){
+     const on=Number(b.dataset.opt)===(b.dataset.step==='2'?s.basis[i-10]:s.picks[i]);
+     b.classList.toggle('chosen',on);b.classList.toggle('sel',on);b.setAttribute('aria-pressed',String(on))
+   }
+   const r=box.querySelector('.fWhy');
+   if(r)r.hidden=s.picks[i]===-1;
+   const b=box.querySelector('[data-slot="'+i+'"]');
+   b.classList.toggle('picked',filled(s,i));b.classList.toggle('answered',filled(s,i));
+   b.querySelector('b').textContent=symbol(s,i);
+   b.setAttribute('aria-label',label(s,i));
+   const line=root.querySelector('[data-done]');
+   if(line)line.textContent='已答 '+count(s)+' / '+size;
+   box.querySelector('[data-index="'+i+'"]').classList.toggle('done',filled(s,i));
+   box.querySelector('.fNext').textContent=nextCaption(s)
+ }
+ function bind(root,getDraft,save){
+   root.addEventListener('click',e=>{
+     if(!e.target.matches('button[data-sign]'))return;
+     const input=e.target.parentElement.querySelector('input[data-entry]');
+     if(!input||!getDraft())return;
+     const raw=norm(input.value);
+     input.value=raw.startsWith('-')?raw.slice(1):'-'+raw.replace(/^\+/,'');
+     input.dispatchEvent(new Event('input',{bubbles:true}));
+     input.focus()
+   });
+   root.addEventListener('input',e=>{
+     const input=e.target;
+     if(!input.matches('input[data-entry]'))return;
+     const s=getDraft(),i=+input.dataset.entry;
+     if(!s||i<10||s.at!==i)return;
+     const val=input.value.slice(0,64);
+     s.picks[i]=norm(val)?val:-1;save();update(root,s)
+   })
+ }
+ const label=(s,i)=>'第'+(i+1)+'题，'+(filled(s,i)?'已答 '+symbol(s,i):symbol(s,i)==='半'?'待选依据':'未答');
+ const nextCaption=s=>s.at===size-1?'检查答卷':!filled(s,s.at)?'先跳过 →':'下一题 →';
+ function body(s,q,check,retry,lab){
+   const i=s.at,n=count(s),part=band(i),w=points[i],current=s.picks[i];
+   const attr=(outer,inner)=>lab?'data-act="'+inner+'"':'data-a="'+outer+'"';
+   const jump=k=>attr('exJump:'+k,'jump:'+k);
+   const review=attr('exCheck','review');
+   const grid='<div class="fGrid '+(lab?'examGrid':'exGrid')+'">'+s.picks.map((v,k)=>
+    '<button '+jump(k)+' data-slot="'+k+'" class="'+(filled(s,k)?'picked answered ':'')+(!check&&i===k?'current on':'')+'" aria-label="'+label(s,k)+'">'+(k+1)+'<b>'+symbol(s,k)+'</b></button>').join('')+'</div>';
+   const notice=retry?'这次练习不重复计奖。':'首卷按最终成绩定红包，交卷后看解析。';
+   if(check){
+     const empty=s.picks.findIndex((v,k)=>!filled(s,k));
+     return '<section class="fPaper"><h2>'+(empty<0?'最后核对一次':'还有 '+(size-n)+' 题未完成')+'</h2><p class="fNote">点题号可回改。圆点为未答，“半”表示还差依据。'+notice+'</p>'+grid+
+       (empty<0?'':'<button class="fMain" '+jump(empty)+'>补答第 '+(empty+1)+' 题</button>')+
+       '<button class="fMain" '+attr('exSubmit','finish')+(empty<0?'':' disabled')+'>'+(retry?'提交进阶练习':'确认交卷，结算首卷')+'</button><button class="fBack" '+jump(i)+'>继续检查</button></section>'
+   }
+   const type=q.reason?'结论＋依据':q.opts?'单选':'独立填答';
+   const choices=(item,seq,step)=>'<div class="fChoices">'+seq.map((k,j)=>{
+     const on=(step===2?s.basis[i-10]:current)===k;
+     return '<button '+attr((step===2?'exBasis:':'exPick:')+i+'-'+k,(step===2?'basis:':'choose:')+k)+' data-opt="'+k+'" data-step="'+step+'" class="fOption '+(lab?'opt':'trChoice')+(on?' sel chosen':'')+'" aria-pressed="'+on+'"><i>'+(step===2?j+1:'ABCD'[j])+'</i><span>'+html(item.opts[k])+'</span></button>'
+   }).join('')+'</div>';
+   const head='<div class="fHead"><strong>第 '+(i+1)+' 题 <small>/ 20</small></strong><button '+review+'>核对答题卡 ›</button></div>'+
+     '<div class="fTrack">'+s.picks.map((v,k)=>'<i data-index="'+k+'" class="'+(filled(s,k)?'done ':'')+(k===i?'now':'')+'"></i>').join('')+'</div>'+
+     '<div class="fMeta"><b>'+phases[part][0]+' · '+w+' 分</b> '+type+(q.reason?' · 两步都对得分':'')+'</div>';
+   const ask='<p class="fStem stem instructions">'+html(q.stem)+'</p>';
+   const numeric=q.answer!==undefined&&decimal.test(norm(q.answer));
+   const answer=q.opts?(q.reason?'<div class="fStep">① 先选结论</div>':'')+choices(q,order(s,i),1)+
+     (q.reason?'<div class="fWhy" '+(current===-1?'hidden':'')+'><div class="fStep">② 再选依据</div>'+choices(q.reason,reasons(s,i),2)+'</div>':''):
+     '<div class="fEntry"><input type="text" inputmode="'+(numeric?'decimal':'text')+'" data-entry="'+i+'" maxlength="64" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="第'+(i+1)+'题答案" placeholder="'+(q.unit?'只填数值':'在这里填答案')+'" value="'+(current===-1?'':html(current))+'"><b>'+html(q.unit||'')+'</b>'+(numeric?'<button type="button" data-sign aria-label="切换正负号">＋/−</button>':'')+'</div>';
+   const nav='<div class="fNav"><button '+(lab?jump(i-1):'data-a="exPrev:'+i+'"')+(i===0?' disabled':'')+'>上一题</button><button class="fNext" '+(i===size-1?review:lab?jump(i+1):'data-a="exNext:'+i+'"')+'>'+nextCaption(s)+'</button></div>';
+   return '<section class="fPaper">'+head+ask+answer+nav+(lab?'<div id="scratch"></div>':'')+grid+
+    '<p class="fNote">点题号可回改。圆点为未答，“半”表示还差依据。'+notice+'</p></section>'
+ }
+ function breakdown(s,items){
+   if(s.format!==2)return '<p class="fNote">旧版 10 题卷 · 原成绩保留</p>';
+   const marks=phases.map(([title,n,w],k)=>{
+     const got=items.reduce((total,q,i)=>total+(band(i)===k&&right(s,q,i)?w:0),0);
+     return '<div><span>'+title+'</span><strong>'+got+' / '+(w*n)+'</strong></div>'
+   });
+   const missed=items.filter((q,i)=>!right(s,q,i)&&q.reason&&q.key===s.picks[i]).length;
+   return '<div class="fMarks">'+marks.join('')+'</div>'+(missed?'<p class="fNote">有 '+missed+' 题结论对了，依据还要再看。展开错题，找出漏掉的条件。</p>':'')
+ }
+ function explain(s,q,i){
+   const given=s.picks[i];
+   const choice=(group,k,seq,abc)=>abc[seq.indexOf(k)]+'　'+html(group.opts[k]);
+   let detail;
+   if(!q.opts){
+     detail='<p>你的填答　'+html(given)+'</p><p>参考答案　'+html(q.answer)+' '+html(q.unit||'')+'</p>'
+   }else{
+     detail=order(s,i).map(k=>'<div class="exReviewOption '+(k===q.key?'right':k===given?'wrong':'')+'">'+choice(q,k,order(s,i),'ABCD')+(k===given?' · 你的选择':'')+(k===q.key?' ✓':'')+'</div>').join('');
+     if(q.reason){
+       const key=q.reason.key,r=s.basis[i-10],show=k=>choice(q.reason,k,reasons(s,i),'123');
+       detail+='<p><b>'+(given===q.key?'结论正确':'结论有误')+' · '+(key===r?'依据正确':'依据有误')+'</b></p><p>你的依据　'+show(r)+'</p>'+(key===r?'':'<p>正确依据　'+show(key)+'</p>')
+     }
+   }
+   return '<div class="fReview"><p class="fNote">'+(s.format===2?phases[band(i)][0]+' · '+points[i]+' 分':'10 分')+(q.skill?' · '+html(q.skill):'')+'</p><p class="fStem stem">'+html(q.stem)+'</p>'+detail+'<p class="fAnalysis"><b>解析　</b>'+html(q.why)+'</p></div>'
+ }
+ return {make,extend,valid,right,score,body,count,pick,update,bind,explain,breakdown,points,size}
+})();
+
+;
+function labDepth(id,version){
+  // 按章组织的新卷后十题。版本奇偶改变任务，数值联动，保留原版本即可复原答卷。
+  const b=version%2, n=2+version*3%7, m=3+(version*2+Math.floor(version/7))%5;
+  const f=x=>+x.toFixed(6), items=[];
+  function fill(id,skill,stem,answer,unit,why){
+    items.push({id,skill,stem,answer:String(f(answer)),unit,why});
+  }
+  function pair(id,skill,stem,choices,reasons,why){
+    // 题内正确项按原稿首项录入。两组选项分别洗牌，同一张卷重开时顺序固定。
+    let seed=(Math.imul(version+7,2654435761)^Math.imul(Number(id.slice(1))+id.charCodeAt(0)*100+items.length*1000,2246822519))>>>0;
+    function arrange(opts){
+      const correct=opts[0];
+      for(let j=opts.length-1;j>0;j--){
+        seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+        const k=Math.floor(seed/4294967296*(j+1));
+        [opts[j],opts[k]]=[opts[k],opts[j]];
+      }
+      return {opts,key:opts.indexOf(correct)};
+    }
+    items.push({id,skill,stem,why,...arrange(choices),reason:arrange(reasons)});
+  }
+  switch(id){
+    case 'P1':{
+      const t=b?40:30;
+      fill('p13','温差与质量',`${b?'暖手袋':'冷却槽'}中有 ${n*200} g 水，从 15℃ 升到 ${15+t}℃。水的比热容为 4200 J/(kg·℃)。水吸收多少千焦？`,.84*n*t,'kJ',`质量为 ${f(.2*n)} kg，升温 ${t}℃。4200×${f(.2*n)}×${t} 得焦耳数，还要除以 1000。`);
+      fill('p14','反推损耗',`${b?'船用':'车用'}热机的有用功为 ${n*(b?4:3)} kJ，效率 ${b?40:30}%。未变成有用功的能量中，${n*2} kJ 被冷却液带走，其余各项合计多少千焦？`,n*(b?4:5),'kJ',`总输入为有用功除以效率，即 ${10*n} kJ，再扣有用功和冷却液带走的能量。`);
+      pair('p13','比热辨析',`相同质量的两种液体各吸热 ${n} kJ，均无物态变化。甲从 16℃ 升到 ${b?36:26}℃，乙从 28℃ 升到 ${b?38:48}℃。甲的比热容是乙的几倍？`,[b?'0.5':'2',b?'2':'0.5','1','无法判断'],['此时比热容与温升成反比','同质量同吸热时，比热容与温升成正比','此时末温之比等于比热容之比'],`甲、乙温升依次为 ${b?20:10}℃、${b?10:20}℃。用乙的温升除以甲的温升。`);
+      fill('p14','能量分流',`一台热机每轮输入 ${n*100} J，${b?35:45}% 随废气损失，其余能量有 ${b?20:40}% 被摩擦消耗。剩下全部做有用功。${m} 轮共做多少有用功？`,n*m*(b?52:33),'J',`第二个百分数只针对余量。每轮有用功为 ${n*100}×${b?'65%×80%':'55%×60%'} J，再乘轮数。`);
+      fill('p13','反推比热',`模型中，${n} kg 的${b?'冷却液':'储热液'}从 ${b?55:70}℃ 降到 35℃，放热 ${n*(b?20:35)*(m+22)/10} kJ。其比热容是多少 J/(kg·℃)？`,100*(m+22),'J/(kg·℃)',`放热换成焦耳再除以 ${n} kg 和 ${b?20:35}℃ 的温差。`);
+      pair('p14','效率比较',`甲机输入 ${10*n} kJ，损耗 ${6*n} kJ。乙机输入 ${20*n} kJ，做有用功 ${n*(b?7:9)} kJ。哪台效率高，高多少个百分点？`,[b?'甲高 5':'乙高 5',b?'乙高 5':'甲高 5','乙高 10','二者相同'],['先统一为有用功占各自总输入的比例','直接比较输出之差与较小输入的比值','比较两台热机每轮做的有用功大小即可'],`甲效率 40%，乙效率 ${b?35:45}%，差为 5 个百分点。`);
+      fill('p13','混合热平衡',`${b?'储热罐':'保温桶'}中有 ${n} kg、${b?80:65}℃ 的水，再加 20℃ 的水，最终均为 35℃。忽略容器吸热与散热。加了多少千克冷水？`,n*(b?3:2),'kg',`热水降温 ${b?45:30}℃，冷水升温 15℃。两边比热容相同，质量与各自温度变化量的乘积相等。`);
+      fill('p14','余热回收',`${b?'船舶':'机车'}热机输入 ${n*1000} kJ，热机效率 ${b?30:40}%。其全部损失能量中有 ${b?60:70}% 用于加热 ${n*2} kg 水。水初温 ${m*3}℃，比热容 4.2 kJ/(kg·℃)，末温多少摄氏度？`,50+m*3,'℃',`回收 ${n*1000}×${b?'70%×60%':'60%×70%'}＝${420*n} kJ。除以水的质量和比热容得温升 50℃，再加初温。`);
+      pair('p13','实验归因',`同功率热源工作 ${n} 分钟。等质量甲、乙液体分别升温 ${b?15:10}℃ 和 ${b?10:15}℃，无物态变化。除容器和液体吸热外，能量只用于向外散热。记录显示${b?'甲容器向外散热明显更多':'乙容器向外散热明显更多'}。容器自身吸热相同。能否判定哪种比热容更大？`,[b?'乙更大':'甲更大',b?'甲更大':'乙更大','两者相同','一定无法比较'],['实际吸热更少却升温更多，单位温升所需热量更少','两相同热源加热相同时间，液体吸热量就相同','只要有热损耗，所有定性比较都无效'],`${b?'甲':'乙'}吸热更少且温升更大。由 c＝Q/(mΔt)，其比热容一定更小。`);
+      fill('p14','等功节能',`同一种燃料，${b?'抽水':'牵引'}任务不变。热机效率从 ${b?32:24}% 提高到 ${b?40:30}%，原来需 ${n*10} kg 燃料，均完全燃烧。完成 ${m} 次相同任务可省多少千克？`,2*n*m,'kg',`做相同有用功，耗量与效率成反比。每次新耗量为 ${n*10}×${b?'32/40':'24/30'}＝${8*n} kg，节省量再乘 ${m}。`);
+      break;
+    }
+    case 'P2':{
+      const u=b?12:6;
+      fill('p15','支路分配',`模拟${b?'天桥':'展厅'}有三条并联支路，干路 ${n*100+350} mA。甲为 0.15 A，乙比甲多 ${n*50} mA。丙电流是多少毫安？`,50*n+50,'mA',`甲为 150 mA，乙为 ${150+50*n} mA。从干路读数扣去这两项。`);
+      fill('p16','串联分压',`${(b?4:3)*m} V 稳压源接两个串联电阻。甲为 ${n*10} Ω，乙为 ${n*(b?30:20)} Ω。甲两端是多少伏？`,m,'V',`电流相等，甲分得电压比例为 ${b?'1/4':'1/3'}。`);
+      pair('p17','变量控制',`探究${b?'电压对电流':'电阻对电流'}的影响，四次记录如下（电压 V，电阻 Ω）：甲 (2,${n*5})、乙 (4,${n*5})、丙 (2,${n*10})、丁 (6,${n*15})。以甲为起点该选哪组？`,[b?'甲乙':'甲丙',b?'甲丙':'甲乙','甲丁','乙丙'],['只改变研究量','只要两组电流不相同','保持电压与电阻的比值不变'],`以甲为起点，需保持${b?'电阻':'电压'}相同，并让${b?'电压':'电阻'}变化。`);
+      fill('p17','电阻测量',`未知定值电阻与 ${n*10} Ω 电阻串联在 ${u} V 电源上。已知电阻两端读数为 ${b?3:2} V。未知电阻是多少欧？`,n*(b?30:20),'Ω',`未知部分分得 ${b?9:4} V。串联电流相同，电阻之比等于电压之比。`);
+      fill('p15','反推支路',`${b?'灯带':'指示器'}由 ${m} 条完全相同的支路并联，稳压供电。断开其中 ${b?2:1} 条后干路电流减小了 ${n*(b?100:50)} mA。断开前干路电流是多少毫安？`,n*50*m,'mA',`每条电流均为 ${50*n} mA，原来共有 ${m} 条。`);
+      pair('p16','断路定位',`模拟电路只有甲乙两个电阻串联，电源 ${u} V。恰有一个电阻断路或短路，电流表读 0，理想电压表测${b?'乙':'甲'}两端读 ${u} V。最符合的是？`,[b?'乙断路':'甲断路',b?'甲断路':'乙断路','甲短路','乙短路'],['无电流时完好电阻两端电压为零','电阻短路后串联回路各处电流都变为零','断路元件两端一定没有电压'],`电流为零表明断路。${b?'乙':'甲'}两端电压等于电源电压，断点就在其内部。`);
+      fill('p17','限流边界',`${u} V 恒压源串联 ${n*5} Ω 定值电阻与可调电阻。电路允许的最大电流为 ${b?200:100} mA，可调范围 0～100 Ω。可调电阻至少应为多少欧？`,60-n*5,'Ω',`用 ${u} V 除以 ${b?0.2:0.1} A，最小总电阻为 60 Ω，扣去固定部分。`);
+      fill('p16','换挡反推',`稳压源串联两只定值电阻，甲为 ${10*n} Ω，乙未知。模型中旁路${b?'甲':'乙'}后电流变为原来的 ${b?3:4} 倍。乙的阻值是多少欧？`,b?5*n:30*n,'Ω',`新总电阻为原来的 ${b?'1/3':'1/4'}。${b?'只剩乙，故甲是乙的 2 倍':'只剩甲，故乙是甲的 3 倍'}。`);
+      pair('p17','数据判读',`某元件测得三组（电压 V，电流 mA）：(1,${10*n})、(2,${20*n})、(3,${(b?24:36)*n})。若数据准确，第三次的电阻相对第一次如何？`,[b?'增大 25%':'减小约 16.7%',b?'减小 20%':'增大 20%','保持不变','增大 200%'],['对比两次的电压与电流之比','将电流的增长比例当作电阻的增长比例','前两点成正比，第三点也必须成正比'],`电压变为 3 倍，电流变为 ${b?2.4:3.6} 倍，电阻变为 ${b?'1.25':'5/6'} 倍。`);
+      fill('p15','混联分析',`${m*2} V 恒压源并接两条支路。甲由 ${n} Ω 与 ${10-n} Ω 两电阻串联，乙仅一只电阻。干路电流为 ${200*m+(b?400:200)} mA，求乙阻值。`,m*(b?5:10),'Ω',`甲合计 10 Ω，电流 ${m/5} A。乙电流为干路减甲，等于 ${b?0.4:0.2} A，用 ${2*m} V 除以它。`);
+      break;
+    }
+    case 'P3':{
+      const w=b?120:180;
+      fill('p18','分段用电',`投影仪工作功率 ${w} W，待机 6 W。一天工作 ${n} h，待机 ${m*60} min，其他时间断电。当天用电多少瓦时？`,w*n+6*m,'W·h',`先把待机时间换成 ${m} h，分两段求功率乘时间再相加。`);
+      fill('p18','实际功率',`标有“12 V ${m*36} W”的电阻模型接到 ${b?6:8} V 恒压源，阻值不变。实际功率为多少瓦？`,m*(b?9:16),'W',`电阻不变，功率与电压平方成正比。额定功率乘 (${b?6:8}/12)²。`);
+      pair('p19','停电范围',`虚拟配电图中，总路分成甲乙两线。甲再并接 A、B，乙接 C。恰有一处断路，日志显示${b?'仅 C 亮':'仅 B 不亮'}。断点在哪里？`,[b?'甲线分流前':'B 的独立支路',b?'B 的独立支路':'甲线分流前','总路','乙线'],['断点应截断所有熄灯支路，又不影响亮灯路径','只检查熄灯数量，无需看共用线','一条支路断开会使其余支路电流都为零'],`追踪每盏灯到电源的完整路径，${b?'A、B 都经过甲线，C 不经过':'A 亮，排除甲线分流前的断点'}。`);
+      fill('p18','电表反推',`虚拟电表每千瓦时闪 ${b?3000:2400} 次，仅一台设备工作 ${m} 分钟，闪 ${n*m*(b?5:4)} 次。设备平均功率是多少瓦？`,n*100,'W',`闪数除以每千瓦时闪数得到电能，再除以 ${m}/60 小时，最后将千瓦换成瓦。`);
+      fill('p19','容量约束',`夜市模型总功率上限 ${w*n+790} W，已有固定负荷 750 W。额外每盏灯耗 ${w} W，同时开灯最多几盏？`,n,'盏',`剩余 ${w*n+40} W，除以 ${w}，不足一盏的部分舍去。`);
+      pair('p18','串联灯泡',`两盏定阻模拟灯的额定电压均为 12 V，甲额定 ${b?6:12} W，乙额定 ${b?12:6} W。串联接在 12 V 上，哪盏实际功率大？`,[b?'甲是乙的两倍':'乙是甲的两倍',b?'乙是甲的两倍':'甲是乙的两倍','两者相等','无法判定'],['由额定值算电阻，再比 I²R','按额定功率之比直接分配串联功率','串联电流相同，所以各灯功率相同'],`6 W 灯电阻 24 Ω，12 W 灯电阻 12 Ω。串联时前者实际功率是后者的两倍。`);
+      fill('p18','保温占比',`模拟恒温箱${b?'加热':'制冷'}时功率 ${w} W，保持时功率 20 W。连续 ${n} h 共耗电 ${n*(w+60)/4} W·h。大功率模式共工作多少分钟？`,15*n,'min',`设大功率时间为 x h，则 ${w}x＋20(${n}－x)＝${n*(w+60)/4}。求出 x 后乘 60。`);
+      fill('p19','分区预算',`模型展馆 A 区最多 ${w*n+20} W，B 区最多 ${m*w} W。全馆上限 ${w*(n+m-1)+15} W。仅布置每盏 ${w} W 的灯，B 区需开满，A 区最多开几盏？`,n-1,'盏',`B 先占 ${m*w} W，剩余 ${w*(n-1)+15} W，比 A 区自身上限更紧。`);
+      pair('p19','故障排查',`模拟电网有三条并联支路，各自功率为 300、500、${b?400:600} W，总保护在超过 1000 W 时动作。三路单开都正常，全开后保护动作。若只断开功率最小的一路再运行，按此规则会怎样？`,[b?'余下两路正常':'仍会触发总保护',b?'仍会触发总保护':'余下两路正常','仅功率最大的一路停电','仅功率较小的一路停电'],['比较余下合计功率与限额','每路低于限额就一定能同时工作','总保护只会切断耗电最大的一路'],`余下总功率 ${b?900:1100} W，${b?'小于':'超过'} 1000 W。`);
+      fill('p18','节能回本',`展板原灯 ${w} W，新灯 ${w-60} W，每天点亮 ${n} h，电费 0.5 元/(kW·h)。换灯多花 ${n*m*3} 元。仅考虑电费，至少几天可省回差价？`,100*m,'天',`每天省 0.06×${n} kW·h，乘单价得到每日节省额。用差价除以每日节省额。`);
+      break;
+    }
+    case 'P4':{
+      const d=b?4:2;
+      fill('p21','消除延迟',`测距信标从发出到收到应答共 ${n*2+d} 微秒，其中${b?'目标处理':'仪器记录'}延迟 ${d} 微秒。电磁波每微秒传播 300 m。单程距离多少米？`,n*300,'m',`扣除延迟后是双程 ${n*2} 微秒。单程用时乘 300。`);
+      fill('p22','供电缺口',`小岛每天用电 ${n*10} kW·h。${b?'光伏':'风机'}等效满功率 ${d} h，功率 ${n} kW，每日另有 ${m} kW·h 水电。每天还缺多少千瓦时？`,n*(10-d)-m,'kW·h',`先算发电 ${n*d}＋${m}，再用总需求减供应。`);
+      pair('p20','选择对照',`同一铁芯的电磁铁记录（匝数，电流 A）：甲(50,1)、乙(100,1)、丙(100,2)、丁(150,3)。要考察${b?'电流':'匝数'}的影响，应比较哪两组？`,[b?'乙丙':'甲乙',b?'甲乙':'乙丙','甲丙','甲丁'],['除研究量外，另一项数值应相同','两项差别都大时现象最明显','只需匝数与电流之比相等'],`此题需固定${b?'匝数':'电流'}，只改变${b?'电流':'匝数'}。`);
+      fill('p21','距离变化',`两次雷达回波的往返时间从 ${10+n*d} 微秒变为 10 微秒，两次定位相隔 ${m} 秒。目标沿直线匀速靠近，波速 300 m/微秒。共靠近多少米？`,150*n*d,'m',`求的是距离变化。往返时差 ${n*d} 微秒，乘波速再除以 2，不必除以定位间隔。`);
+      fill('p22','储能效率',`每晚需供电 ${n*(b?8:9)} kW·h，白天还需 ${m} kW·h。仅夜用部分经过储能装置，充放电合计效率 ${b?80:90}%。白天最少需发多少千瓦时？`,10*n+m,'kW·h',`夜间需求除以效率得到需储入的电能，再加白天直供。`);
+      pair('p20','归因边界',`相同铁芯两次试验，匝数由 100 增到 200，电流由 1 A 变为 ${b?2:0.8} A，吸起同种铁钉由 ${n} 枚增至 ${n+3} 枚。仅凭此记录，哪项最严谨？`,['无法单独量出匝数的贡献','匝数翻倍使吸力恰好翻倍','电流的影响可以忽略不计','更换铁芯一定能重复结果'],['同时改变两个变量，且钉数只是观察指标','吸起钉数只与匝数有关','钉数差可直接当作磁力差，单位为牛'],`两项条件都变化了。要单独比较匝数，需保持电流等其他条件相同。`);
+      fill('p21','回波测速',`移动信标沿直线远离基站。每次应答均有 ${d} 微秒固定延迟。两次定位相隔 30 秒，总用时从 ${d+10} 微秒变为 ${d+10+2*n} 微秒。波速 300 m/微秒。平均远离速度为多少米每秒？`,10*n,'m/s',`两次延迟抵消，单程距离增加 ${n*300} m，除以 30 s。`);
+      fill('p22','供需配平',`${b?'风机':'光伏板'}每台每天发 ${d+1} kW·h，其中 1 kW·h 供自身系统。外部需电 ${n*d+1} kW·h，另需留出 ${d} kW·h 备用。最少要几台？`,n+2,'台',`每台净供 ${d} kW·h。需求加备用后为 ${n*d+1+d} kW·h，除不尽应向上取整。`);
+      pair('p22','时段约束',`无储能、无外来电。白天需求 ${n*10}，夜间需求 ${n*5}，发电量白天 ${n*(b?12:9)}，夜间 ${n*(b?4:7)}（单位均为 kW·h）。按时段结算，哪个时段缺电？`,[b?'仅夜间':'仅白天',b?'仅白天':'仅夜间','都不缺','都缺'],['分时比较，盈余无法跨时段使用','只看全天发电总量与需求总量','一个时段不足会让另一个时段也不足'],`白天余量 ${n*(b?2:-1)}，夜间余量 ${n*(b?-1:2)} kW·h。负值对应缺电。`);
+      fill('p21','校准测距',`雷达测已知距离 ${n*150} m 的标靶，往返读数为 ${n+d} 微秒。测另一标靶读数为 ${d+3*m} 微秒。两次有相同固定读数偏差，波速 300 m/微秒。第二标靶距雷达多少米？`,450*m,'m',`已知标靶真实往返用时 ${n} 微秒，仪器多计 ${d} 微秒。第二次先校正，再乘 300 并折半。`);
+      break;
+    }
+    case 'C1':{
+      const a=b?12:13;
+      fill('c2','体积守恒',`空气样本 ${n*500} mL，氧气约占体积的 21%。虚拟分离器移走原有氧气的 ${b?60:80}%，其他气体不变。回到原温度、原压强时，混合气体还剩多少毫升？`,n*(b?437:416),'mL',`氧气原有 ${105*n} mL，只扣去它的 ${b?60:80}%，而非样本总体积的这一比例。`);
+      fill('c3','电子计数',`${n} 个同种${b?'镁':'铝'}原子，每个有 ${a} 个质子。它们各失去 ${a-10} 个电子后形成离子。再加上 ${m} 个未变化的同种原子，这些离子和原子共含几个电子？`,10*n+m*a,'个',`中性原子各有 ${a} 个电子，阳离子各剩 10 个，分两类相加。`);
+      pair('c1','区分证据',b?'记录甲显示液体表面冒出气泡。记录乙显示从该密闭体系中检出原有物质以外的新物质。哪项能单独作为化学变化的证据？':'记录甲显示密闭容器中检出了反应前没有的新物质。记录乙显示另一份样品由透明变浑浊。哪项能单独作为化学变化的证据？',[b?'只有乙':'只有甲',b?'只有甲':'只有乙','两项都能','两项都不能'],['要排除状态变化或原有物质析出等可能','只要出现肉眼可见的现象就有新物质','密闭体系总质量不变，不能发生化学变化'],b?'气泡也可能来自溶解气体逸出。乙直接证实出现了新物质。':'原有物质析出也能使液体浑浊。甲明确证实有新物质生成。');
+      fill('c3','电荷平衡',`某离子模型仅含 ${n*(b?3:2)} 个带 ${b?2:3} 个单位正电荷的阳离子和若干带 ${b?3:2} 个单位负电荷的阴离子。若总电荷为零，阴离子共几个？`,n*(b?2:3),'个',`阳离子合计带 ${6*n} 个单位正电荷，除以每个阴离子所带的负电荷数。`);
+      fill('c2','混合气体',`同温同压下，把 ${100*n} mL 干燥空气与 ${b?60:40} mL ${b?'纯氧气':'纯氮气'}混合，体积可相加。空气中氧气约占 21%、氮气约占 78%（按体积）。混合后${b?'氧气':'氮气'}约有多少毫升？`,b?21*n+60:78*n+40,'mL',`先求空气样本中的${b?'氧气':'氮气'}体积，再加单独补入的气体体积。`);
+      pair('c3','粒子归类',`三张粒子卡依次标注（质子数，电子数）：甲(${a},${a})、乙(${a},10)、丙(10,10)。${b?'与甲属于同一种元素且带电的粒子':'与乙电子数相同但不属于同种元素的粒子'}是哪一个？`,[b?'乙':'丙',b?'丙':'甲',b?'乙和丙':'甲和丙','不存在'],['按质子数判元素，再看电荷','电子数相同就一定属于同种元素','离子与对应原子属于不同元素'],`甲乙同元素，乙带正电；乙丙的电子数相等，丙属另一元素。`);
+      fill('c2','反推样本',`某干燥空气样本中，氧气约占体积的 21%。模型${b?'分离出':'固定了'}其中 ${b?80:60}% 的氧气，其他成分不变。相同温压下气体总体积减少 ${n*(b?84:63)} mL。原样本约多少毫升？`,500*n,'mL',`减少量先除以 ${b?80:60}% 得到原有氧气体积，再除以 21% 还原空气体积。`);
+      fill('c3','元素反推',`一批单原子离子共 ${n+m} 个，所含电子总数为 ${10*(n+m)}，所有离子相同且每个带 ${b?'2 个单位负':'3 个单位正'}电荷。对应的中性原子每个有几个电子？`,b?8:13,'个',`每个离子有 10 个电子。${b?'得 2 个电子成为阴离子，原来有 8 个':'失 3 个电子成为阳离子，原来有 13 个'}。`);
+      pair('c1','检验因果',`密闭透明箱内放有${b?'潮湿织物':'一小杯水'}。降温后箱壁出现水珠，总质量不变。单凭这些证据，能否认定发生了化学变化？`,['不能确定，原有水蒸气也可能凝结','能，水珠必为新物质','一定只有化学变化，因总质量不变','可排除所有化学变化'],['水珠可能有多种成因，质量不变也不能单独定性','气液状态不同就代表物质种类不同','密闭体系中只有物理变化才质量不变'],`原有水蒸气遇冷可变成水珠。密闭体系只要无物质进出，质量不变也不能单独说明有无化学变化。`);
+      fill('c2','恢复比例',`同温同压模拟舱原有 ${n*1000} mL 空气，氧气占体积 21%。分离出 ${79*n} mL 纯氧气。现只补入氧气体积分数为 ${b?60.5:52.6}% 的混合气，体积可相加。要使${b?'舱内':'新混合气体中'}氧气恢复至 21%，需补入多少毫升？`,b?158*n:197.5*n,'mL',`分离后，剩余氧气比剩余体积的 21% 少 ${79*n}×79% mL。每补 1 mL 混合气，只能补回 ${b?'0.605－0.21':'0.526－0.21'} mL 的缺口。两者相除。`);
+      break;
+    }
+    case 'C2':{
+      const h=b?2:1;
+      fill('c4','粒子计数',`模型中有 ${n} 个${b?'过氧化氢分子 H₂O₂':'水分子 H₂O'}和 ${m} 个氧分子 O₂。氧原子数与氢原子数相差多少（填非负数）？`,Math.abs(n*h+2*m-2*n),'个',`氧原子为 ${n}×${h}＋${m}×2，氢原子为 ${n}×2，求两个总数的差值大小。`);
+      fill('c5','方程计量',`虚拟模型给出反应比例 ${b?'2H₂O₂ → 2H₂O＋O₂':'2H₂O → 2H₂＋O₂'}。原有反应物 ${4*n+2*m} 个分子，反应后还剩 ${2*m} 个未分解。生成的两种产物共有多少个分子？`,6*n,'个',`实际分解 ${4*n} 个分子。每 2 个反应物分子产生 3 个产物分子，不能把剩余反应物也算入。`);
+      pair('c4','组成推断',`纯水分解，收集到两种单质气体。相同温压下氢气和氧气体积比为 2∶1。若氢气量为 ${2*n} mL，哪项对${b?'分解前的纯水':'这两种产物'}的描述正确？`,b?['只含氢、氧两种元素','含有游离氢气和氧气','氢、氧元素质量比为 2∶1','由氢分子和氧分子组成']:[`氧气体积为 ${n} mL`,`氧气体积为 ${4*n} mL`,'氢、氧气质量比为 2∶1','两种气体的分子相同'],b?['分子重组，元素种类不变','元素和对应的单质是同一概念','气体的体积比直接等于元素质量比']:['体积比不能替代质量比','所有气体等体积时必定等质量','氢气、氧气都由相同的两种原子组成'],b?'产物中的氢、氧元素都来自水，水分子并非氢分子和氧分子的混合。':`体积按 2∶1 分配，氧气为 ${n} mL。质量比还受密度影响。`);
+      fill('c5','扣除余量',`密闭容器反应前只有甲 ${8*n} g 和乙 ${7*n} g，生成丙和丁。结束后剩余${b?'甲':'乙'} ${2*n} g，另一反应物耗尽，丙 ${m+n} g。丁是多少克？`,12*n-m,'g',`反应前共 ${15*n} g，减去剩余反应物 ${2*n} g 和丙 ${m+n} g，得到丁。`);
+      fill('c4','元素质量',`一份样品含 ${n*18} g 水，其他物质${b?'不含氧':'不含氢'}。相对原子质量 H＝1、O＝16。样品中${b?'氧':'氢'}元素比 ${n} g 多多少克？`,n*(b?15:1),'g',`水中${b?'氧':'氢'}的质量分数为 ${b?16:2}/18。由水的质量算出该元素质量，再按题意减 ${n} g。`);
+      pair('c5','守恒检验',`模型中 ${b?'2X → 2H₂O＋O₂':'X＋2O₂ → CO₂＋2H₂O'}，箭头两侧已配平。X 的化学式是什么？`,b?['H₂O₂','H₂O','H₄O₄','HO₂']:['CH₄','CH₂','C₂H₄','CH₄O₂'],['逐种数原子，先扣除已知项，再考虑未知项系数','只要求反应前后总分子数相等','只要元素种类相同即可任选下标'],b?'右侧共有 4 个氢原子、4 个氧原子，由 2 个 X 分子提供，每个各含 2 个。':'右侧 1 个碳、4 个氢、4 个氧；氧已全部由 2O₂ 提供。');
+      fill('c5','过量判断',`虚拟分子卡按 2H₂＋O₂ → 2H₂O 配对，允许的组合全部完成。现有 ${2*n+(b?0:4)} 个 H₂ 和 ${n+(b?3:0)} 个 O₂。最终水分子与剩余气体分子共多少个？`,2*n+(b?3:4),'个',`可配 ${n} 组，生成 ${2*n} 个水分子，剩余 ${b?'3 个氧分子':'4 个氢分子'}，一起计数。`);
+      fill('c4','反推组成',`只有 H₂O 和 ${b?'H₂O₂':'O₂'} 两种分子的模型，共计 ${n+m} 个分子，含 ${n+2*m} 个氧原子。模型里有多少个水分子？`,n,'个',`若全是 H₂O，就有 ${n+m} 个氧原子。实际多 ${m} 个，故有 ${m} 个双氧原子的分子，再用总数减去。`);
+      pair('c5','守恒边界',`模拟反应器含有不挥发液体和固体，反应生成气体。记录显示${b?'开口容器及内容物减轻 2 g，只有产物气体能逸出':'密闭容器总质量不变，容器内原固体少了 2 g'}。据此能确定哪一项？`,b?['逸出了 2 g 气体','一共生成气体恰好 2 g','有 2 g 原子消失','没有气体留在体系中']:['只称固体不能代表整个体系','气体必为 2 g','密闭容器内无法发生反应','质量不变说明没有生成气体'],['称量边界决定计入哪些物质','生成物质量必等于某一种反应物减少量','只有能直接看见的物质才计入总质量'],b?'减轻量只对应逸出部分，可能还有气体留在容器中。':'固体减少也可能有一部分转入液相。总质量未变，无法仅由固体减少量算出气体质量。');
+      fill('c5','纯度反推',`某混合物中仅 X 能分解。每 ${b?34:18} g X 完全分解生成 16 g 氧气，其他产物均留在容器内。取 ${500*n} g 样品，所有 X 完全分解，氧气全部逸出，质量减轻 ${n*m*16} g。原样品中 X 占百分之几？`,(b?6.8:3.6)*m,'%',`逸出氧气为 ${n*m*16} g，对应 X 为 ${n*m*(b?34:18)} g。再除以原样品总质量，化成百分数。`);
+      break;
+    }
+    case 'C3':{
+      const change=m*10;
+      fill('c6','数氧原子',`两盒分子卡片，甲有 ${n+m} 个 ${b?'CO':'CO₂'}，乙有 ${n} 个 ${b?'CO₂':'CO'}。将甲盒取走 ${m} 个分子后，两盒还剩多少个氧原子？`,3*n,'个',`余下两盒各 ${n} 个分子。CO 每个含 1 个氧原子，CO₂ 每个含 2 个，按下标计数。`);
+      fill('c7','有效供能',`虚拟能源账单中，每千克燃料可释放 ${b?30:20} MJ，系统有 ${b?40:25}% 的能量未被利用。使用 ${n} kg 燃料，能提供多少兆焦有效能量？`,n*(b?18:15),'MJ',`总放热量为 ${n*(b?30:20)} MJ，乘以 ${b?60:75}% 的有效比例。`);
+      pair('c7','控制变量',`同一种材料的虚拟档案：甲有氧、低于着火点；乙有氧、达到着火点；丙无氧、达到着火点；丁无氧、低于着火点。只有乙出现燃烧。以乙为参照，探究${b?'氧气':'温度'}条件应选哪组？`,[b?'丙':'甲',b?'甲':'丙','丁','甲和丁一起'],['保留其余条件，仅改变研究因素','凡未燃烧的样本都能同时作为对照','温度和氧气必须同时改变才看得出影响'],`乙与${b?'丙温度情况一致，仅氧气条件不同':'甲氧气情况一致，仅温度条件不同'}。丁改变了两个条件。`);
+      fill('c6','组成反推',`一组 CO 和 CO₂ 模型含 ${n+m} 个碳原子、${n+2*m} 个氧原子。其中 ${b?'CO':'CO₂'} 分子${b?'有多少个':'共有多少个原子（计碳和氧）'}？`,b?n:3*m,'个',`每个分子含 1 个碳原子，若全为 CO 则氧原子只有 ${n+m} 个。多出的 ${m} 个氧原子对应 ${m} 个 CO₂ 分子。${b?'剩余为 CO。':'每个 CO₂ 含 3 个原子。'}`);
+      fill('c6','元素质量',`某批 ${b?'CO':'CO₂'} 的质量为 ${n*(b?28:44)} g，另一批纯碳样品为 ${m} g。两批共含多少克碳元素？相对原子质量 C＝12，O＝16。`,12*n+m,'g',`氧化物中碳的质量分数为 12/${b?28:44}，换算出 ${12*n} g 碳，再加纯碳样品。`);
+      pair('c6','辨别结构',b?'甲、乙两种纯净物分别是金刚石和石墨。若各取相同质量，关于碳原子和性质的判断哪项成立？':'两盒模型分别装同样多个 CO 和 CO₂ 分子。关于组成和性质，哪项能确定？',b?['含碳原子数相同，性质可不同','含碳原子数不同，性质相同','结构相同，硬度相同','元素种类不同，性质不同']:['碳原子数相同，但性质可不同','含氧原子数相同','组成元素不同','每个分子中原子总数相同'],b?['元素种类与原子排列方式是不同信息','同种元素只能形成一种单质','物质的硬度只由取样质量决定']:['比较下标可知分子构成，组成元素相同不保证性质相同','相同的元素种类决定相同的性质','分子总数相同意味着各类原子数均相同'],b?'金刚石和石墨都是碳单质，原子排列不同导致硬度等性质有差异。':'CO、CO₂ 每个分子均含 1 个碳原子，含氧原子数不同，属于不同物质。');
+      fill('c7','比较排放',`按相同有效供热量比较两方案。甲每 ${b?5:4} MJ 有效热量排放 ${b?2:3} kg 二氧化碳，乙每 20 MJ 有效热量排放 ${b?6:12} kg。按实际需求 ${n*20} MJ 计，选排放较少者可少排多少千克？`,n*(b?2:3),'kg',`统一到每 20 MJ，甲排 ${b?8:15} kg，乙排 ${b?6:12} kg，相差 ${b?2:3} kg，乘需求组数。`);
+      fill('c6','反推转化',`模型中原有 ${n*10} 个 ${b?'CO':'CO₂'} 分子，部分变为 ${b?'CO₂':'CO'}，含碳分子总数不变。只统计含碳分子，最终氧原子有 ${n*(b?10+m:20-m)} 个。转化的分子占原来百分之几？`,change,'%',`原有 ${n*(b?10:20)} 个氧原子，每转化一个分子，氧原子${b?'增加':'减少'} 1 个。氧原子变化量除以原分子数即可。`);
+      pair('c7','证据边界',`虚拟材料对照表：甲有氧且达到着火点，已燃烧；乙${b?'无氧且低于着火点':'无氧且温度记录缺失'}，未燃烧。两者为同种材料。仅凭这两条记录，能否把差异单独归因于氧气？`,['不能，需要补充匹配温度的对照','能，材料相同就足够','不能，已证明只与温度有关','能，已排除温度影响'],['同种材料也需核对其余关键条件','只要现象不同，所有变量都有独立证据','只要同种材料，温度就完全相同'],`乙${b?'与甲温度条件不同':'的温度条件未知'}，不能排除温度因素，还需比较温度条件相同的记录。`);
+      fill('c6','碳量守恒',`资料中纯碳样品全部变为 CO 和 CO₂，两种产物质量分别是 ${28*n} g 和 ${44*m} g。相对原子质量 C＝12，O＝16。${b?'原样品中碳的质量':'生成物中的氧元素总质量'}是多少克？`,b?12*(n+m):16*n+32*m,'g',`CO 中碳为 ${12*n} g，氧为 ${16*n} g；CO₂ 中碳为 ${12*m} g，氧为 ${32*m} g。${b?'反应前后碳元素质量不变。':'题目问氧元素，分别换算再相加。'}`);
+      break;
+    }
+    case 'C4':{
+      fill('c9','未溶固体',`模拟账本：${n*80} g 水中加入 ${n*25} g 盐，${b?'过滤后得到':'容器底部剩余'} ${n*5} g 未溶盐，忽略损失。所得溶液还需加入多少克水才能稀释至 ${b?8:10}%？先除去未溶盐。`,n*(b?150:100),'g',`已溶盐 ${n*20} g，溶液原重 ${n*100} g。用溶质质量除以目标质量分数得到终重，减去原溶液质量。`);
+      fill('c8','净增质量',`虚拟锈蚀样本原重 ${n*100} g，仅与环境中的氧和水结合。最终干燥称量时留在基片上的样本重 ${n*100+m} g，另收集全部脱落锈层 ${b?3:4} g。样本共从环境中保留了多少克物质？`,m+(b?3:4),'g',`将脱落部分加回才能与原重比较。总末重减原重即为净增加量。`);
+      pair('c8','匹配对照',`铁片档案按是否接触氧气、水分类。甲两者都有，乙有氧无水，丙有水无氧，丁两者都无；温度、时间、表面积相同。只有甲明显锈蚀。考察${b?'水':'氧气'}的作用，应优先比较哪两组？`,[b?'甲乙':'甲丙',b?'甲丙':'甲乙','甲丁','乙丙'],['只改变待考察因素','优先选两个都不生锈的样本','同时去掉两个因素就能拆分各自效果'],`要观察${b?'水':'氧气'}的影响，应让两片都接触${b?'氧气':'水'}，再比较有无该因素。`);
+      fill('c9','蒸发浓缩',`${n*100} g、${b?12:15}% 的盐溶液仅失去水，浓度变为 ${b?20:25}%，全程无晶体析出。若原样品先均分两份，只让其中一份达到目标浓度，需要蒸发多少克水？`,n*20,'g',`一份为 ${50*n} g，含盐 ${n*(b?6:7.5)} g。浓缩后重 ${30*n} g，差值为失去的水。`);
+      fill('c9','混合浓度',`两份同种盐溶液，甲 ${n*100} g、${b?m+4:m}%，乙 ${n*50} g、${b?m+16:m+9}%。混合无析出，所得质量分数为百分之几？`,(b?m+8:m+3),'%',`先分别算盐的质量，共 ${n*(b?m+8:m+3)*1.5} g，再除以合计 ${150*n} g，不能直接平均百分数。`);
+      pair('c8','证据审查',`两块材质相同的铁片，甲涂层完好、乙未涂层。${b?'甲在干燥箱，乙在潮湿箱':'两片同处潮湿箱，甲观察一天，乙观察七天'}。仅乙出现可见锈斑。仅凭此记录能否确定涂层的独立作用？`,['不能，还需要一组可比数据','能，说明有涂层就永不生锈','能，已排除全部其他因素','不能，已证明涂层无效'],['除有无涂层外，还有可能改变结果的条件','样本材料相同就能把差异全部归给涂层','只看终点有没有锈就可以排除其他变量'],`除涂层外，${b?'湿度':'观察时长'}也不同。应在相同环境下同时开始、等时比较。`);
+      fill('c9','降温析晶',`某盐在高、低温度下溶解度分别为 ${b?50:40}、${b?20:15} g（每 100 g 水）。现有高温饱和溶液 ${n*(b?150:140)} g，降到低温，水不损失。平衡后析出多少克不含结晶水的固体？`,n*(b?30:25),'g',`高温饱和溶液中有 ${n*100} g 水。每 100 g 水少溶 ${b?30:25} g 盐，乘 ${n}。`);
+      fill('c8','校正损失',`同面积铁片甲、乙各重 100 g。虚拟老化后，甲基片及附着物 ${100+n} g，另有 ${m} g 锈层脱落；乙基片及附着物 ${100+n+m-(b?1:2)} g，另有 ${m+(b?1:2)} g 锈层脱落。已收集全部碎屑。两组净增质量相差多少克？`,m,'g',`两片原重相同，直接比较补回碎屑后的终重。甲重 ${100+n+m} g，乙重 ${100+n+2*m} g。`);
+      pair('c9','稀释纠错',`原计划用 ${n*10} g 盐配成 10% 溶液，实际却${b?`加入 ${n*100} g 水`:`只加入 ${n*70} g 水`}，全部溶解。要保持盐量不变并纠正浓度，应怎样做？`,[b?`去掉 ${n*10} g 纯水`:`补入 ${n*20} g 水`,b?`补入 ${n*10} g 水`:`去掉 ${n*20} g 纯水`,'倒掉一半溶液','无需调整'],['目标总质量由溶质质量除以目标质量分数得到','目标质量分数的分母是水的质量','均匀溶液倒掉一半后浓度减半'],`目标总质量 ${n*100} g，其中水应为 ${90*n} g。与实际水量比较即可。`);
+      fill('c9','两次置换',`烧杯内有 ${100*n} g、${4*m}% 盐溶液。每次取走 ${n*(b?20:25)} g 均匀溶液，补入等质量的水，混匀。连续两次后，质量分数为百分之几？`,4*m*(b?0.64:0.5625),'%',`每次盐只剩原来的 ${b?80:75}%，总质量恢复。原浓度连续乘两次 ${b?'0.8':'0.75'}。`);
+      break;
+    }
+    case 'C5':{
+      fill('c11','净回收率',`回收站收回 ${n*100} kg 塑料，其中 ${b?20:25}% 不合格。剩余材料加工时再损失 ${b?25:20}%。若要交付 ${n*(b?84:92)} kg 成品，至少补入多少千克无损耗新料？`,n*(b?24:32),'kg',`两步保留比例相乘为 60%，再用订单量减去 ${n*60} kg 合格成品。`);
+      fill('c10','筛选样本',`常温下，记录甲、乙、丙三批水样的 pH 分别为 ${b?'6、7、9':'8、5、7'}，体积分别为 ${n*10}、${m*10}、${n*m*10} mL。不混合样品，只合计所有${b?'非碱性':'非酸性'}样品的体积。结果多少毫升？`,10*(b?n+m:n+n*m),'mL',`“非”包括中性样品。筛选 pH ${b?'小于或等于':'大于或等于'} 7 的各批再求和。`);
+      pair('c10','判定范围',`颜色记录丢失，只剩常温 pH 数据：甲 ${b?9:6}，乙 7，丙 ${b?4:10}。仅依据这些数据，哪项结论成立？`,[b?'甲呈碱性，丙呈酸性':'甲呈酸性，丙呈碱性',b?'甲必含氢氧化钠':'甲必为稀盐酸','乙必为纯水','混合三者一定呈中性'],['pH 能定酸碱性，不能定成分','pH 为 7 代表溶液中没有溶质','酸性与碱性样品等体积混合必呈中性'],`常温下以 7 为界，乙中性。相同 pH 可对应多种成分。`);
+      fill('c11','单次消耗',`方案甲每件消耗 ${n*60} g 材料，可以使用 ${b?12:15} 次；方案乙每件消耗 ${n*3} g 材料，使用一次。恰好完成 ${b?60:75} 次服务，两方案耗材相差多少克？`,n*(b?120:75),'g',`甲需要 5 件，乙需要 ${b?60:75} 件。分别算总消耗，较大者减去较小者。`);
+      fill('c10','反应余量',`数字模型中，酸液每份提供 ${b?2:3} 格酸性单位，碱液每份恰可抵消 ${b?3:2} 格。取 ${n*(b?3:2)} 份酸液和 ${n*(b?2:3)-n+1} 份碱液。要恰好抵消，还差多少格碱性单位？`,(n-1)*(b?3:2),'格',`酸性单位共 ${6*n} 格，碱性单位为 ${6*n-(n-1)*(b?3:2)} 格；求差，注意问题的单位是格。`);
+      pair('c11','统一口径',`甲组回收 ${n*80} kg，投放 ${n*100} kg；乙组回收 ${n*(b?150:180)} kg，投放 ${n*200} kg。甲、乙的合格率相同且大于 0。按“合格回收量÷投放量”评比，哪组更高？`,[b?'甲':'乙',b?'乙':'甲','相同','因合格率未知无法比较'],['同乘正数不改变大小关系','绝对回收量越大，回收率一定越高','合格率相同就说明投放量相同'],`甲的原始回收率为 80%，乙为 ${b?75:90}%。再乘以相同的合格率即可。`);
+      fill('c10','区间判断',`常温模拟测量中，每个 pH 读数与真值相差不超过 ${b?0.3:0.4}。记录为 ${b?'6.5、6.7、6.9、7.3、7.8、8.1':'5.7、6.1、6.5、6.8、7.4、7.6'}。至少有几份能确定呈${b?'碱':'酸'}性？`,b?2:3,'份',`要保证${b?'碱':'酸'}性，最${b?'小':'大'}可能值也须严格${b?'大于':'小于'} 7。符合的读数为 ${b?'7.8、8.1':'5.7、6.1、6.5'}。`);
+      fill('c11','盈亏临界',`可重复使用的杯子制造消耗 ${n*90} g 新料，每用一次还消耗 ${b?2:3} g 配件；一次性杯每次消耗 ${b?12:18} g 新料。假设杯子足够耐用，配件全用新料。至少使用多少次，前者累计用料才严格少于后者？`,(b?9:6)*n+1,'次',`每次净省 ${b?10:15} g。制造投入相当于 ${n*(b?9:6)} 次的节省额，相等还不够，须再多一次。`);
+      pair('c10','反驳推断',`甲乙两杯等体积溶液，常温 pH 分别为 ${b?'3 和 11':'5 和 9'}，成分未知。有人把两个 pH 的算术平均数当成混合后的 pH。如何评价？`,['证据不足，不能直接取平均','一定正确，因体积相同','一定大于 7，因碱性一杯读数更大','一定小于 7，因酸性一杯离零更近'],['pH 不能直接当作可抵消的酸碱总量，仍需成分等信息','不同溶液的 pH 可以像质量一样直接相加','等体积混合后，pH 总是更靠近较小的读数'],`两读数关于 7 对称，也不能保证两杯溶液恰好完全中和。`);
+      fill('c11','两轮循环',`首轮投放 ${n*100} kg 材料。每轮使用后收回 ${b?80:75}%，收回部分的 ${b?75:80}% 可制成下一轮材料。不补新料，第二轮仅使用第一轮可再生的部分。两次回收加工后，距离恢复到首轮投放量还差多少千克？`,64*n,'kg',`每轮实际保留 60%，两轮后保留 36%，缺口是原量的 64%，不能把两轮回收量相加。`);
+      break;
+    }
+  }
+  return items;
 }
 
 ;
@@ -8719,14 +9725,17 @@ function labPool(id){
  drillSets.set(id,pool);return pool
 }
 function labItems(id,sheet){
- if(!sheet.draw)return TEST[id];
- const pool=labPool(id);
- return sheet.draw.map(code=>pool.get(code))
+ const base=sheet.draw?sheet.draw.map(code=>labPool(id).get(code)):TEST[id];
+ return sheet.format===2?base.concat(labDepth(id,sheet.version)):base
 }
 function labSheet(id){
- const sheet={picks:Array(10).fill(-1),at:0,order:newOrder(10)};
- if(state.first[id])sheet.draw=nextDraw(labPool(id),part(id).ids,state.last[id]);
- return sheet
+ const groups=part(id).ids,seen=new Set();
+ for(const k of groups){
+   const set=labChoices(k,2);
+   seen.add(set[(state.try3[k]||0)%set.length].stem);
+   for(const q of QUIZ[k])seen.add(q.stem)
+ }
+ return Finals.make(labPool(id),groups,state.last[id]||state.first[id],seen)
 }
 function labChoices(id,step){
  return step===1?[...PATCH[id][0],...extraLab[id][0]]:[...QUIZ[id].slice(1),...PATCH[id][1],...extraLab[id][1]]
@@ -8892,7 +9901,9 @@ function envelope(a){
  const lit=Math.floor(size*earned/total);
  const first=a.core?linked.sheet(a)?.first:state.first[a.id];
  const status=earned<total?'working':first?'closed':'ready';
- const mark=status==='closed'?(a.core?linked.mark(a,first):score(a.id,first)):null,amount=mark===null?null:money(mark);
+ const mark=status==='closed'?(a.core?linked.mark(a,first):score(a.id,first)):null;
+ const legacy=mark===100&&first.format!==2&&state.receipts[a.id]&&state.legacyPaid[a.id];
+ const amount=mark===null?null:legacy?50:money(mark);
  const noted=amount>0&&state.receipts?.[a.id]===true;
  return {id:a.id,earned,total,lit,size,amount,mark,status,noted,name,grid}
 }
@@ -8947,7 +9958,8 @@ function receipt(id,confirming=false){
 function noteReceipt(id,yes){
  const a=part(id);
  if(!a||!envelope(a).amount)return;
- if(yes)state.receipts[id]=true;else delete state.receipts[id];
+ if(yes)state.receipts[id]=true;
+ else {delete state.receipts[id];delete state.legacyPaid[id]}
  save();receipt(id)
 }
 function shelf(){
@@ -8967,11 +9979,11 @@ const linked=typeof coreRelay==='object'?coreRelay:null;
 const allArcs=linked?[...linked.arcs,...ARCS]:ARCS;
 const root=document.querySelector('#root'),mast=document.querySelector('#mast');
 const text=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const money=n=>n===100?50:n>=90?15:n>=80?10:n>=70?5:n>=60?3:0;
+const money=payout;
 const subj=id=>id.startsWith('A')&&linked?linked.subjects[+id.slice(1)]:id.toUpperCase().startsWith('P')?'物理':'化学';
 const part=id=>allArcs.find(x=>x.ids.includes(id)||x.id===id);
 const dayNumber=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000)};
-const blank=()=>({edition:2,receipts:{},recall:{},subject:'P',opened:{P:'P2',C:'C2'},stars:{},seeds:{},try3:{},repair:{},first:{},draft:{},last:{},current:''});
+const blank=()=>({edition:2,rule:2,legacyPaid:{},receipts:{},recall:{},subject:'P',opened:{P:'P2',C:'C2'},stars:{},seeds:{},try3:{},repair:{},first:{},draft:{},last:{},current:''});
 function read(snapshot){
  try{
  const data=snapshot===undefined?JSON.parse(localStorage.getItem(KEY)):snapshot;
@@ -8990,10 +10002,11 @@ function read(snapshot){
  if(ids.some(k=>result.stars[k]!==3))continue;
  for(const kind of ['first','draft','last']){
  const obj=data[kind]?.[id];
- if(!Array.isArray(obj?.picks)||obj.picks.length!==10||obj.picks.some(p=>![0,1,2].includes(p)&&!(kind==='draft'&&p===-1)))continue;
- if(kind==='last'&&!result.first[id])continue;
- if(!validDraw(obj,labPool(id))||(obj.draw&&!result.first[id]))continue;
- const copy=result[kind][id]={picks:obj.picks.slice(),at:Number.isInteger(obj.at)&&obj.at>=0&&obj.at<10?obj.at:0};
+ if(!obj||kind==='last'&&!result.first[id])continue;
+ if(!Finals.valid(obj,labPool(id),()=>labItems(id,obj),kind==='draft')||
+    (obj.draw&&obj.format!==2&&!result.first[id]))continue;
+ const copy=result[kind][id]={picks:obj.picks.slice(),at:Number.isInteger(obj.at)&&obj.at>=0&&obj.at<obj.picks.length?obj.at:0};
+ if(obj.format===2)Object.assign(copy,{format:2,version:obj.version,basis:obj.basis.slice(),extraOrder:obj.extraOrder.map(o=>o.slice()),reasonOrder:obj.reasonOrder.slice()});
  if(obj.draw)copy.draw=obj.draw.slice();
  if(obj.order)copy.order=obj.order.slice();
  if(Number.isSafeInteger(obj.submitted)&&obj.submitted>0)copy.submitted=obj.submitted;
@@ -9010,6 +10023,8 @@ function read(snapshot){
   result.repair[id]={...(Number.isSafeInteger(r.submitted)?{submitted:r.submitted}:{}),...(r.legacy===true||data.edition!==2?{legacy:true}:{}),lab:r.lab,focus:r.focus,challenge:r.challenge,slot:r.slot,...(validOrder(r.order,1)&&r.order?{order:r.order}: {})};
  }
  if(linked)for(const a of linked.arcs)if(data.receipts?.[a.id]===true)result.receipts[a.id]=true;
+ // 新规则只影响未兑换的记录。旧版已实际确认的满分金额按当时规则显示。
+ for(const id of Object.keys(result.receipts))if(data.rule!==2||data.legacyPaid?.[id]===true)result.legacyPaid[id]=true;
  return result
  }catch(_){return blank()}
 }
@@ -9086,7 +10101,8 @@ const hasRepair=id=>!!repairLabel(id);
 const challenges=id=>labChoices(id,2);
 function advanceChallenge(id,fromPaper=false){
  const n=state.try3[id]||0,set=challenges(id),size=set.length,a=part(id),r=repairFor(id);
- const blocked=new Set(state.last[a.id]?.draw?labItems(a.id,state.last[a.id]).map(q=>q.stem):[]);
+ const old=state.last[a.id]||state.first[a.id];
+ const blocked=new Set(old?.draw?labItems(a.id,old).map(q=>q.stem):[]);
  let jump=fromPaper&&n===0?2:1;
  while(jump<size-1&&blocked.has(set[(n+jump)%size].stem))jump++;
  if(r.legacy&&(n+jump)%size===n%3)jump++;
@@ -9198,7 +10214,7 @@ function pad(el,hint){
  cv.onpointerup=cv.onpointercancel=cv.onlostpointercapture=()=>writing=false;
  el.querySelector('button').onclick=()=>c.clearRect(0,0,cv.width,cv.height)
 }
-function score(id,sheet){return labItems(id,sheet).reduce((n,q,i)=>n+10*(q.key===sheet.picks[i]),0)}
+function score(id,sheet){return Finals.score(sheet,labItems(id,sheet))}
 function openTest(id){
  let a=part(id);
  if(!a||!full(a))return;
@@ -9207,35 +10223,34 @@ function openTest(id){
  if(state.draft[id])return exam(id);
  if(state.first[id])return report(id);
  frame(`${intro(subj(id)+' · 全三星',a.name+'试炼')+wrapCard(a,'beforeExam')+rewards()}<div class="box"><h2>这次要完成的任务</h2><p class="note">${a.goal}</p>
- <p class="paperline">原创阶段卷 · 10 道单选题，每题 10 分。交卷前可修改、可暂停，交卷后显示讲解。首次交卷决定这张拼豆红包的金额。</p><div class="buttons">${btn('start:'+id,'启封试卷')}</div></div>`)
+ <p class="paperline">20 题 · 前 10 题单选占 32 分，后 10 题独立填答和推理占 68 分。结论和依据都对才得分。交卷前可修改、可暂停，交卷后显示讲解。首次交卷决定这张拼豆红包的金额。</p><div class="buttons">${btn('start:'+id,'启封试卷')}</div></div>`)
 }
 function exam(id,check=false){
  const d=state.draft[id],a=part(id);
  if(!d||!full(a))return;
- let n=d.picks.filter(k=>k!==-1).length,q=labItems(id,d)[d.at],retry=!!state.first[id];
+ if(d.format!==2){state.draft[id]=Finals.extend(d,state.last[id]||state.first[id]);save();return exam(id,check)}
+ const n=Finals.count(d),q=labItems(id,d)[d.at],retry=!!state.first[id];
  active={exam:id,check,at:d.at};
- const grid=`<div class="examGrid">${d.picks.map((v,i)=>btn('jump:'+i,(i+1)+'　'+answerLetter(d,i,v),(v!==-1?'picked ':'')+(!check&&i===d.at?'on':''))).join('')}</div>`;
- const body=check?`<h2>${n===10?'最后核对一次':'还有 '+(10-n)+' 题未答'}</h2><p class="soft">点击题号回改。${retry?'本次为重练，红包档位不变。':'交卷后按本次成绩确定「'+PRIMES[id][0]+'」红包的金额。'}</p>${grid}
- ${n<10?btn('jump:'+d.picks.indexOf(-1),'回到未答题'):btn('finish',retry?'提交重练':'确认交卷 · 揭晓红包')+btn('jump:'+d.at,'返回检查','flat')}`:
- `<div class="line"><b>第 ${d.at+1} 题 / 10</b><button data-act="review">核对答题卡 ›</button></div><p class="instructions" style="margin-top:12px">${text(q.stem)}</p>${options(q,d.picks[d.at],'choose',choiceOrder(d,d.at))}
- <div class="buttons">${btn('jump:'+(d.at-1),'上一题','outline',d.at===0)+btn(d.at===9?'review':'jump:'+(d.at+1),d.at===9?'检查答卷':'下一题')}</div><div id="scratch"></div>${grid}`;
- frame(`${intro('原创阶段卷 · '+(retry?'重练不计奖':'首次挑战'),a.name,'已答 '+n+' / 10')}<div class="box">${body}</div>${btn('home','保存进度，稍后再做','flat')}`);
+ const body=Finals.body(d,q,check,retry,true);
+ frame(`${intro('20 题 · '+(retry?'进阶练习，不计奖':'首卷定红包'),a.name,'<span data-done>已答 '+n+' / 20</span>')}<div class="box">${body}</div>${btn('home','保存进度，稍后再做','flat')}`);
  if(!check)pad(root.querySelector('#scratch'),'把条件、单位或推理依据写下来。')
 }
 function report(id,recent=false){
  if(part(id)?.core)return linked.result(part(id),recent);
  const a=part(id),first=state.first[id];if(!first)return home();
  const s=recent&&state.last[id]||first;const n=score(id,s),firstMark=score(id,first);
- const items=labItems(id,s).map((q,i)=>({q,i,right:q.key===s.picks[i]})).sort((a,b)=>Number(a.right)-Number(b.right));
+ const items=labItems(id,s).map((q,i)=>({q,i,right:Finals.right(s,q,i)})).sort((a,b)=>Number(a.right)-Number(b.right));
  const missed=[...new Set(items.filter(x=>!x.right).map(x=>x.q.id))];
- const details=items.map(({q,i,right})=>`<details class="review" ${right?'':'open'}><summary class="${right?'success':'warn'}">${right?'✓':'×'}　第 ${i+1} 题 · ${META[q.id][0]}</summary><p>${text(q.stem)}</p><p>你的答案　${text(q.opts[s.picks[i]])}</p>${right?'':'<p><b>参考答案　'+text(q.opts[q.key])+'</b></p>'}<p class="correct">${text(q.why)}</p></details>`).join('');
+ const details=items.map(({q,i,right})=>`<details class="review" ${right?'':'open'}><summary class="${right?'success':'warn'}">${right?'✓':'×'}　第 ${i+1} 题 · ${META[q.id][0]}</summary>${Finals.explain(s,q,i)}</details>`).join('');
  frame(`${intro(subj(id)+' · 阶段战报',a.name)}<div class="box result finalCard"><div class="line"><h1>${n} 分</h1><b class="stepCash">${recent?'重练 · 金额不变':'终局首卷'}</b></div>
+ ${Finals.breakdown(s,labItems(id,s))}
+ ${state.draft[id]?btn('test:'+id,'继续未交的进阶卷','outline'):btn('retry:'+id,'挑战 20 题进阶卷 · 不重复计奖','outline')}
  ${wrapCard(a,'resultCover')}
  ${money(firstMark)?btn('receipt:'+id,envelope(a).noted?'查看兑现记录':'出示拼豆红包','main'):''}
  ${btn('chart:'+id,'查看「'+PRIMES[id][0]+'」封面图纸','flat')}
  ${state.last[id]?btn('score:'+id+':'+(recent?'first':'last'),recent?'查看首次答卷':'查看最近重练','flat'):''}</div>
  <div class="box"><h2>${missed.length?'错题换练 · 每章一道':'全对 · 已点亮这片街区'}</h2>${missed.map(k=>btn('vary:'+k+':'+(recent?'last':'first'),META[k][0]+' · 换题练习 ›','rowgrade')).join('')}
- <div class="divider"></div>${details}<div class="buttons">${btn('retry:'+id,'换一份卷 · 不计奖','outline')}</div></div>`)
+ <div class="divider"></div>${details}<div class="buttons">${btn('retry:'+id,state.draft[id]?'继续未交的进阶卷':'再换一卷 · 不计奖','outline')}</div></div>`)
 }
 function reports(){
  frame(`${intro('九年级 · 本机记录','试炼战报')+rewards()}<div class="box"><p class="soft">每张红包只看首卷。重练保留最近一次成绩。兑现标记仅在当前浏览器有效。</p>
@@ -9249,13 +10264,14 @@ function plan(){
  <div class="buttons noPrint">${btn('level:'+id,'进入本关','main')}</div></article>`
  }).join('')}</div>`;
  frame(`<div class="box"><div class="line"><h1>九年级理化 · 编排表</h1>${btn('home','回到地图','pill')}</div>
- <p class="note">可从任意章节起步。每关先做一个模型任务，再读条件、做变式。答错可重练。每阶段全三星后开启 10 题原创卷，适合检查当前所练内容，不能据此推算中考分数。</p>
+ <p class="note">可从任意章节起步。每关先做一个模型任务，再读条件、做变式。答错可重练。每阶段全三星后开启 20 题原创卷，适合检查当前所练内容，不能据此推算中考分数。</p>
  <p class="note">建议每次只开一关。先猜结果，再动手，最后手写一行依据。拿到三星后，首页会在到期时提醒回想。每次答对后，间隔依次为 1、3、7、14 天，答错后次日再练。每颗新星点亮一块拼豆红包封面。拼完整后开启终局，首卷按最高达标档向家长领一次。无需拼实物。化学绪论并入第一关，先区分观察与解释。</p>
  <details><summary>教材范围和来源</summary><p class="note">按国家平台人教版 2022 年版课标修订教材的目录编排。括号内的数字为本地试读张数与平台标注总页数。列出的课题供查漏，每关只选取其中一项重点做模型。广州卷仅作关联提示，部分来自题面预览，并未照搬原题。</p>
  ${SOURCES.map(b=>`<p><a href="${b.url}" target="_blank" rel="noreferrer noopener">${b.title}（${b.localPages}/${b.totalPages}）↗</a></p>`).join('')}</details>
  <div class="buttons noPrint">${btn('scroll:pp','物理','outline')+btn('scroll:cc','化学','outline')+btn('print','打印','outline')}</div></div>
  <h2 class="outlineHead" id="pp">物理 · 全一册</h2>${ARCS.slice(0,4).map(block).join('')}<h2 class="outlineHead" id="cc">化学 · 上下册</h2>${ARCS.slice(4).map(block).join('')}`,false)
 }
+Finals.bind(root,()=>active?.exam&&!active.check&&state.draft[active.exam],save);
 document.addEventListener('click',e=>{
  let el=e.target.closest('button[data-act]');if(!el||el.disabled||!el.isConnected)return;
  const [act,k,z]=el.dataset.act.split(':');let t=active;
@@ -9299,15 +10315,15 @@ document.addEventListener('click',e=>{
  if(!t?.exam||!state.draft[t.exam])return;
  const id=t.exam,s=state.draft[id];
  if(act==='review')return exam(id,true);
- if(act==='jump'&&+k>=0&&+k<10){s.at=+k;save();return exam(id)}
- if(act==='choose'&&!t.check&&s.at===t.at){
-  s.picks[s.at]=+k;save();
-  root.querySelectorAll('.opt').forEach(b=>{const on=b===el;b.setAttribute('aria-pressed',on);b.classList.toggle('sel',on)});
-  let b=root.querySelector('.examGrid .on');b.classList.add('picked');b.textContent=(s.at+1)+'　'+answerLetter(s,s.at,+k);
-  root.querySelector('.intro').lastChild.textContent='已答 '+s.picks.filter(v=>v!==-1).length+' / 10';return
+ if(act==='jump'&&Number.isInteger(+k)&&+k>=0&&+k<Finals.size){s.at=+k;save();return exam(id)}
+ if((act==='choose'||act==='basis')&&!t.check&&s.at===t.at){
+  if(Finals.pick(s,t.at,labItems(id,s)[t.at],+k,act==='basis')){save();Finals.update(root,s)}
+  return
  }
- if(act==='finish'&&t.check&&s.picks.every(v=>[0,1,2].includes(v))&&full(part(id))){
-  const again=!!state.first[id];s.submitted=Date.now();state[again?'last':'first'][id]=s;labItems(id,s).forEach((q,i)=>{if(q.key!==s.picks[i])revise(q.id,true)});delete state.draft[id];active=null;save();return report(id,again)
+ if(act==='finish'&&t.check&&Finals.count(s)===Finals.size&&full(part(id))){
+  const again=!!state.first[id];s.submitted=Date.now();state[again?'last':'first'][id]=s;
+  labItems(id,s).forEach((q,i)=>{if(!Finals.right(s,q,i))revise(q.id,true)});
+  delete state.draft[id];active=null;save();return report(id,again)
  }
 });
 if(!linked){
@@ -9319,11 +10335,11 @@ if(!linked){
 function stageMap(sub){
  return ARCS.filter(a=>a.id[0]===sub).map(a=>{
   let show=state.opened[sub]===a.id;const n=sum(a),total=a.ids.length*3;
-  const label=state.draft[a.id]?'继续答卷':state.first[a.id]?'战报 · '+score(a.id,state.first[a.id])+' 分':full(a)?'开启试炼':'还差 '+(total-n)+' 星';
+  const label=state.draft[a.id]?'继续答卷':state.first[a.id]?'战报 · '+score(a.id,state.first[a.id])+' 分':full(a)?'开启 20 题试炼':'还差 '+(total-n)+' 星';
   const first=a.ids[0],last=a.ids.at(-1);
   return `<section class="stage ${sub==='C'?'chem':''}" id="s${a.id}"><button class="openStage" data-act="fold:${a.id}" aria-expanded="${show}"><span class="num">0${a.id.slice(1)}</span><div class="grow"><h2>${a.name}</h2><small>${sub==='P'?'第 '+first.slice(1)+'–'+last.slice(1)+' 章':'第 '+first.slice(1)+'–'+last.slice(1)+' 单元'} · ${a.story}</small></div><span>${n}/${total} ★<br><em>${show?'−':'＋'}</em></span></button>
   ${show?`<div class="ins">${wrapCard(a)}${a.ids.map(k=>btn('level:'+k,`<span class="code">${k.slice(1).padStart(2,'0')}</span><div class="grow">${META[k][0]}<small>${repairLabel(k)||META[k][1]}</small></div>${stars(count(k))}<b>›</b>`,'lesson')).join('')}
-  ${btn('test:'+a.id,`<span>终局 · ${a.name}</span><span>${label}</span>`,'gate',!full(a))}${full(a)?btn('chart:'+a.id,envelope(a).amount>0?(envelope(a).noted?'查看已兑现的红包':'查看我的红包'):'查看封面图纸','flat'):''}</div>`:''}</section>`
+  ${btn('test:'+a.id,`<span>终局 · ${a.name}</span><span>${label}</span>`,'gate',!full(a))}${state.first[a.id]&&!state.draft[a.id]?btn('retry:'+a.id,'挑战 20 题进阶卷 · 不重复计奖','outline'):''}${full(a)?btn('chart:'+a.id,envelope(a).amount>0?(envelope(a).noted?'查看已兑现的红包':'查看我的红包'):'查看封面图纸','flat'):''}</div>`:''}</section>`
  }).join('');
 }
 
@@ -9346,6 +10362,10 @@ function stageMap(sub){
    for(const field of ['draft','last'])target[field]={...prior[field],...target[field]};
    Object.assign(target.first,prior.first);
    Object.assign(target.receipts,prior.receipts);
+   for(const id of Object.keys(prior.receipts)){
+     if(prior.legacyPaid[id])target.legacyPaid[id]=true;
+     else delete target.legacyPaid[id]
+   }
  }
  function validate(data){
    const dict=x=>x&&typeof x==='object'&&!Array.isArray(x);
@@ -9412,6 +10432,10 @@ function stageMap(sub){
    if(mode==='cover')return diagram(id);
    if(mode==='recordStage'||mode==='recordLast'){if(id[0]!=='A'){state.subject=id[0];state.opened[id[0]]=id}return report(id,mode==='recordLast')}
    if(mode==='paper')return openTest(id);
+   if(mode==='upgrade'&&state.first[id]){
+     state.subject=id[0];state.opened[id[0]]=id;
+     state.draft[id]??=labSheet(id);save();return exam(id)
+   }
    if(mode==='lab'||mode==='reviewLab'){
      return mode==='reviewLab'?practiceChallenge(id):openLevel(id)
    }
@@ -9419,8 +10443,14 @@ function stageMap(sub){
    save();labMap()
  }
  function stats(){
-  return allArcs.map(a=>({...envelope(a),stage:a.name,subject:subj(a.id),ids:a.ids,core:a.core,
-     draft:!!(a.core?linked.sheet(a)?.draft:state.draft[a.id])}))
+  return allArcs.map(a=>{
+    const source=a.core?linked.sheet(a):null;
+    const first=a.core?source?.first:state.first[a.id],last=a.core?source?.last:state.last[a.id];
+    return {...envelope(a),stage:a.name,subject:subj(a.id),ids:a.ids,core:a.core,
+      upgrade:!!first&&first.format!==2&&last?.format!==2,
+      advanced:last?.format===2?(a.core?linked.mark(a,last):score(a.id,last)):null,
+      draft:!!(a.core?source?.draft:state.draft[a.id])}
+  })
  }
  function labLog(){
   return Object.keys(META).filter(id=>state.repair[id]?.submitted).map(id=>({id,submitted:state.repair[id].submitted,title:META[id][0],stars:count(id)}))
@@ -9557,6 +10587,7 @@ function start(keys,extra=false){
   begin(keys,extra);go('play');
 }
 function advance(){save();go(db.run?'play':'result')}
+Finals.bind(app,()=>screenName==='trial'&&examView==='write'&&db.trials?.[courseID]?.draft,save);
 app.addEventListener('click',e=>{
   const b=e.target.closest('button[data-a]');if(!b||b.disabled||!app.contains(b))return;
   const [a,value]=b.dataset.a.split(':');
@@ -9590,7 +10621,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':afb351f8b28903b3';
+    const cacheName = 'neko-beads:' + scope + ':21447187623f0806';
     const ready = !!(await caches.match(scope, {cacheName})) &&
                   !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
