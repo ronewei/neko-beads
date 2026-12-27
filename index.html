@@ -1080,6 +1080,59 @@ nav button{padding:0 12px}
 .nsCelebrate{margin-top:14px;border-radius:18px;padding:6px 12px;background:linear-gradient(120deg,var(--ns),#fff1bc);font-weight:850;display:flex;align-items:center;gap:10px}.nsCelebrate .nsPic{width:64px}
 
 
+.ctPorts{grid-column:1/-1;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ctPorts .nsDoor{grid-column:auto;gap:5px;padding:7px 8px;min-height:68px;font-size:17px}
+.ctDoor{background:linear-gradient(116deg,#ffe8a6,#ffb18d);color:#282037}
+.ctWrap .heading h1{font-size:clamp(21px,6.2vw,28px)}
+.ctSky,.ctRoom,.ctLegend,.ctDistrict,.ctLine{border:var(--edge);border-radius:21px;box-shadow:0 4px var(--ink);overflow:hidden}
+.ctSky,.ctRoom{background:#211c3a}
+.ctImage,.ctRoom{position:relative;line-height:0}
+.ctImage svg,.ctRoom svg{display:block;width:100%;height:auto}
+.ctLegend{padding:14px 16px;background:linear-gradient(155deg,#362d5b,#211c3a);color:#fff9ec;line-height:1.5}
+.ctSky .ctLegend{border:0;box-shadow:none;border-radius:0;padding-top:8px}
+.ctLegend b{color:#ffda83;font-size:17px}
+.ctLegend p{font-size:14px;margin:5px 0 0}
+.ctWrap .ctLegend small{color:#c2efea}
+.ctNav,.ctDecor{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.ctNav button{flex:auto}
+.ctNav .nsChip{font-size:14px;min-height:44px}
+.ctLine{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;padding:13px 14px;background:#fffefa;line-height:1.4;margin:2px 0}
+.ctLine small{font-size:13px;font-weight:630;display:block;line-height:1.45;color:var(--muted)}
+.ctLine.ctGold{background:linear-gradient(110deg,#ffdf85,#fff4c8)}
+.ctLine.ctLit{background:linear-gradient(110deg,#bff5dc,#fffbe6)}
+.ctDistricts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 8px}
+.ctDistrict{background:#fffdf8;flex-direction:column;padding:10px 1px 9px;gap:6px;border-radius:17px;font-size:clamp(12px,3.6vw,16px);letter-spacing:-.4px}
+.ctDistrict small{font-size:clamp(10px,2.9vw,13px);margin-top:0}
+.ctGlyph{background:var(--ct);border:2px solid var(--ink);border-radius:16px 16px 18px 8px;display:inline-grid;place-items:center;width:40px;height:40px;font-size:22px;box-shadow:inset 0 -4px #1b143022;flex:none}
+.mode0 .ctGlyph{filter:grayscale(.55);opacity:.78}
+.mode2{background:linear-gradient(160deg,var(--ct),#fff4d9)}
+.mode2 .ctGlyph{background:#fff9ce;box-shadow:0 0 0 4px #fff4}
+.ctTitle{font-size:20px;margin:7px 0 0}
+.ctIntroTitle{display:flex;align-items:center;gap:12px;line-height:1.55}
+.ctIntroTitle svg{flex:none}
+.ctIntro .ctLine{margin-top:10px}
+.ctReward,.ctClues{background:#efeaff;padding:13px 14px;margin:12px 0 0;border-radius:16px;line-height:1.5}
+.ctReward{background:#fff0be}.ctReward p{margin-bottom:0}
+.ctWrap .medium{width:100%;margin-top:12px}
+.ctKicker{font-size:14px;font-weight:750;background:var(--ct);padding:8px 10px;border-radius:13px}
+.ctClues{font-size:14px}.ctClues ul{list-style:none;margin:4px 0 0;padding:0}.ctClues li{margin:4px 0;line-height:1.5}
+.ctClues strong,.ctMemo strong{color:#6756aa}
+.ctPartner{position:absolute;bottom:4%;left:10%;width:24%}
+.ctDecor{margin:8px 0 16px;display:grid;grid-template-columns:1fr 1fr}
+.ctDecor button{display:flex;flex-direction:column;gap:0}
+.ctDecor small{font-size:11px;opacity:.8}
+.ctMemo{padding:12px 12px 4px;font-size:14px;line-height:1.65}
+.ctMemo summary{font-weight:750;cursor:pointer}.ctMemo p{margin:6px 0}
+.ngPanel .ctLine{margin:8px 0 12px}
+@media(max-width:600px){
+.ctPorts .nsDoor{padding:4px 3px;gap:1px;font-size:15px;letter-spacing:-.3px}
+.ctPorts .nsDoor>svg:last-child{display:none}
+.ctPorts .nsPic,.ctPorts .ctDoor>svg:first-child{width:clamp(32px,10vw,49px)}
+.ctPorts .nsDoor small{font-size:clamp(10px,2.85vw,13px);letter-spacing:-.35px;line-height:1.4}
+.ctPorts .ctDoor{padding-left:6px;gap:4px}
+}
+@media(max-width:350px){.ctDistricts{gap:10px 6px}.ctDistrict{border-width:2px}.ctPorts{gap:6px}.ctPorts .nsDoor{font-size:14px;border-radius:16px}}
+
 </style>
 <template id="cnSkin"><style>:host{
  --ink:#29233e;--sea:#16665d;--mint:#67e1c1;--yellow:#ffd051;--cream:#fff9eb;--peach:#ff8b6a;
@@ -1410,7 +1463,7 @@ main{padding:0!important;width:100%;margin:0}
 #root .shelf small{overflow-wrap:anywhere}
 </style><div id="notice"></div><header class="mast" id="mast" hidden></header><main id="root"></main></template>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:12e539f83a411bd1 -->
+<!-- neko-shell:3dea3cf0edfc3851 -->
 </head>
 <body>
 <div id="app"></div>
@@ -5515,7 +5568,7 @@ function home(){
     ${payoutBanner()}
     ${Growth.door()}
     ${subjectGrid()}
-    ${Seals.door()}
+    <div class="ctPorts">${Seals.door()}${Town.door()}</div>
     ${missionCard({title,label,guide,action,call,ex})}${patchDoor()}
     <section class="miniDoors">${readingDoor()}${btn('go:notebook',mini('star')+`<div class="grow"><strong>错题本</strong><small>${rn?'有 '+rn+' 道到期，先在纸上重做':'快答自动收录 · 原卷手动记'}</small></div>`+icon('next'),'panel door')}</section>
     ${db.run||due().length?btn('go:dictation',icon('pen')+(db.run?'继续上次默写':'英语到期复习 '+due().length+' 词')+icon('next',16),'medium wordDue'):''}
@@ -7312,6 +7365,7 @@ function validateTrials(data){
 }
 // 恢复旧备份时，已保存的最高星和本机首卷优先，避免回档再次结算。
 function preserveAchievements(incoming,local){
+  if(local.town)Town.merge(incoming,local);
   if(local.seals)Seals.merge(incoming,local);
   if(local.growth)Growth.merge(incoming,local);
   for(const [i,r] of Object.entries(local.training||{})){
@@ -7778,7 +7832,7 @@ const Growth=(()=>{
   Seals.door()+'<div class="ngTiles ngStart">'+btn('spSelect','百忍试炼','big')+btn('go:notebook','换题解封','medium')+'</div>'+
   '<section class="panel ngPanel"><div class="row"><h2>修行足迹</h2><small>最长连击 '+d.peak+'</small></div><div class="ngBadges">'+badges.map(([t,a,b])=>'<div class="'+(b?'lit':'')+'">'+icon(b?'trophy':'lock',20)+'<b>'+t+'</b><small>'+a+'</small></div>').join('')+'</div></section>'+
   '<section class="panel ngPanel"><h2>晋升之路</h2><div class="ngRanks">'+stages.map((name,j)=>'<span class="'+(s.level>=Math.max(1,j*10)?'lit':'')+'">'+name+'<small>Lv.'+Math.max(1,j*10)+'</small></span>').join('')+'</div>'+
-  '<details><summary>经验从哪里来？</summary><p>百忍独答首对，按难度加 2 / 4 / 6 点。每组新的 20 题完成且有作答，加 15 点。小关首通加 20 点，三星再加 15 点。每个错点首次通过复测加 20 点，首次独立完成迁移加 25 点。阶段卷核定后加 60 点，达到 95 分再加 40 点。</p><p>忍术三步首对依次加 2、4、6 点，首次解封加 20 点，独立觉醒加 25 点。同一成绩不重复计入。经验只用于成长，不影响分数、红包或实际掌握程度。昵称和游戏进度只在本机保存。</p></details></section>')
+  Town.rankDoor()+'<details><summary>经验从哪里来？</summary><p>百忍独答首对，按难度加 2 / 4 / 6 点。每组新的 20 题完成且有作答，加 15 点。小关首通加 20 点，三星再加 15 点。每个错点首次通过复测加 20 点，首次独立完成迁移加 25 点。阶段卷核定后加 60 点，达到 95 分再加 40 点。</p><p>忍术三步首对依次加 2、4、6 点，首次解封加 20 点，独立觉醒加 25 点。同一成绩不重复计入。经验只用于成长，不影响分数、红包或实际掌握程度。昵称和游戏进度只在本机保存。</p></details></section>')
  }
  function act(a,v){
   if(a==='ngEdit')custom={...data().profile};
@@ -9254,42 +9308,42 @@ const NinRetryC={
  7:[
   [
    "“她是我的姐姐，也是高年级的学姐。”同一人为什么有两种称呼？|所处的社会关系不同|她的家庭住址不同|她的个人品格不同|在家庭中按亲属关系称呼，在学校按就学关系称呼。两种身份可以同时存在。",
-   "校刊征集主动帮助他人的亲社会行为。哪张照片与主题最贴切？|为新生指引校内路线|对照地图找自己的教室|独自练习校园定向越野|帮助新生主动适应校园环境，体现关心和服务他人。独自练习主要解决个人需要。",
+   "小岚说“只要做好自己的事，就已经主动帮助了别人”。哪项能最直接体现主动服务他人？|给新生制作校园路线图|给自己画上学的路线图|查看班级活动的通知单|帮助新生适应校园环境直接回应了他人需要。为自己准备材料和查看通知不一定提供帮助。",
    "同学们在车站发现外地游客常把出口认错。哪种做法能让一次观察变成有依据的公共建议？|记录误走位置并建议增设指引|按自己走过的路线绘制纪念册|根据一次误走判定所有标识无效|把问题定位到容易混淆的地点，再提出具体改进办法，便于管理方核实。"
   ],
   [
    "小文被推选为班级体育委员，要负责组织课间操。这项责任最直接来自哪里？|所担任的班级职务|本人平时跑步的爱好|学校操场的大小|不同角色有对应职责。题目问的是组织课间操的责任来源，不是个人兴趣。",
    "答应照管班级植物的同学临时请假。以下哪一行为最能说明已经落实了交接？|确认接手人和浇水时间|在群里说有人帮忙就好|等回校后再询问当天情况|交接要明确由谁在何时做什么，只有请求而没有确认仍可能遗漏。",
-   "研学成果展需要一张照片说明路线。有一段路禁止拍照。哪种材料既能说明路线又遵守要求？|标注路线的公开导览图|禁拍区域内录制的视频截图|在禁拍区域拍摄后裁掉背景的照片|应尊重禁拍边界。采用允许公开使用的图示，仍能准确说明行程。"
+   "研学成果展要求介绍一段禁止拍摄的路线。下列材料中，哪种既能展示路线，又符合禁拍要求？|获准使用的景区导览图|禁拍区内的录像截图|拍摄后处理过的现场照片|禁拍限制包括现场拍摄行为。使用允许展示的导览图能在不违反规定的前提下完成任务。"
   ],
   [
    "两名同学按同样的条件报名，最后一人入选。仅凭结果不同，能否判定报名机会不公平？|不能，要看报名和选拔过程|能，只要入选结果不同就不公平|能，所有报名者都应当入选|机会公平要看资格要求和过程是否公正，不能仅根据入选结果判断。",
-   "评委在看到作品后，为熟悉的参赛者临时增加加分项。主要破坏了哪项要求？|按统一标准评比|参赛作品各有特色|获奖者人数要相同|临时增设只针对熟人的条件，削弱了事先公布的标准及程序公平。",
+   "评委看到作品后，临时给熟悉的参赛者增设加分项。主要违反哪项要求？|所有人适用同一评分标准|参赛作品应有个人特色|不同年级获奖人数相同|临时增设只针对熟人的条件，削弱了事先公布的标准及程序公平。",
    "辩论赛统一按内容和表达评分，一名选手听力有困难。哪种安排有助于消除参与障碍，又保持原有评分标准？|同步提供题目的文字版|赛后直接给他增加分数|只要求他回答一半的问题|文字版帮助选手获取相同信息，评分要求不变。加分或减少任务改变了评价条件。"
   ],
   [
    "群里一条通知有学校标志，却没有时间。怎样先确认它今天是否仍有效？|查学校原通知的日期|看转发者是不是学长|看这条消息有多少点赞|校徽不能证明时效。应回到原始发布渠道核对时间和适用范围。",
-   "同学同意分享手工作品照片，作品旁却拍进了写有家庭住址的快递单。发布前怎样处理更妥当？|裁掉快递单再分享|只遮姓名保留详细地址|降低清晰度但仍能读出地址|授权分享的是作品，快递单上的私人地址不应随图公开。",
-   "网帖说“今早操场封闭”，配图却是上学期运动会时拍的。要判断今天能不能进操场，还缺什么？|校方当天的开放安排|上学期运动会的项目表|这张图第一次上传者的昵称|旧图不足以证明今天的开放状态，也不能据此直接断定操场开放。需要同时期、同地点的可靠信息。"
+   "已获准分享社团表演视频，背景里却清楚录下两位观众谈论家庭地址的声音。应怎样处理？|去除私聊声后再发布|画面打码但保留原声|改掉视频文件名再发|分享表演不包括公开旁人的住址。隐私也可能存在于声音中，只处理画面不够。",
+   "群里说“图书馆今天闭馆”，附件却是去年的检修公告。哪条补充信息能直接核实今天的情况？|图书馆今天的开放公告|去年检修时的现场照片|这张旧图最早的转发时间|旧公告不能证明当下是否闭馆。应向图书馆核对今天是否开放。"
   ],
   [
-   "活动入口设有单向通道，最直接要解决哪种问题？|相向人流互相阻挡|同学们到场时间不同|参加活动的人数不齐|让人流按同一方向通行，能减少迎面冲突，维护进出秩序。",
-   "路口行人信号灯变红，四周无人提醒，小语仍停下等候。主要体现什么？|自觉遵守规则|完全依赖别人提醒|当场改变交通规则|缺少外部监督时仍按规则行动，体现自律。",
+   "活动入口设有单向通道，最直接要解决哪种问题？|进出人流相向冲撞|到场时间各不相同|参加活动人数不齐|让人流按同一方向通行，可以减少迎面冲突，维护进出秩序。",
+   "路口行人信号灯变红，四周无人提醒，小语仍停下等候。主要体现什么？|无人监督仍然自律|依靠他人现场提醒|自己制定通行规则|缺少外部监督时仍按规则行动，体现自律。",
    "学校规定运动器材只能在周五借还，新课表却把体育课调到周二。班委想推动调整。哪组步骤合理？|记录需求，按程序提议修订|自行宣布新规，事后再说明|收集支持票，立即代替校规|先找出规则与现实不适应的具体情况，再通过有权限的渠道提出调整建议。"
   ],
   [
-   "小亮答应借出相机，后来发现相机已损坏。哪种处理更符合诚信？|及时告知，协商替代办法|等到借用当天再看对方是否询问|隐瞒故障，交给对方自行发现|发现无法履行约定就先如实说明，给对方留下调整安排的时间。",
+   "小亮答应借出相机，后来发现相机已损坏。怎样做能减少失约对同学的影响？|尽快说明故障并商量替代办法|等到借用当天再看对方是否询问|隐瞒故障，交给对方自行发现|发现无法履行约定就先如实说明，给对方留下调整安排的时间。",
    "讨论时同学说出你不同意的观点。哪一种回应表明尊重和保留不同意见可以同时做到？|听完理由，再说明分歧|为了表示尊重就假装赞成|先替对方下结论再发言|尊重对方的表达机会，不等于必须接受对方的观点。",
-   "小组报告把采访人写成记录人，记录人写成采访人。两位同学都参与了任务，该怎么做？|对照原始记录更正分工|名字都出现了就不用修改|把两人的名字改成组长姓名|真实署名既包括人员，也包括实际贡献。按记录核对并更正能兼顾诚信与尊重。"
+   "小组把采访人写成记录人，记录人写成采访人。两人都参与了任务，该怎么做？|对照原始记录更正分工|保留署名不再核查|统一改写成组长个人完成|准确记录人员和实际贡献，既能尊重组员也能维护诚信。"
   ],
   [
    "班级制作“我国根本法”专题书签。哪个标题合适？|《中华人民共和国宪法》|《中华人民共和国民法典》|《中华人民共和国教育法》|宪法规定国家生活中的根本问题，是我国的根本法。其他法律规定特定领域的事项。",
    "一张机构卡正面写“人民检察院”。背面应标明它是哪一类国家机关？|法律监督机关|国家审判机关|国家行政机关|人民检察院是国家的法律监督机关。审判机关是人民法院，行政机关是人民政府。",
-   "工作人员把国务院贴在“最高国家权力机关”栏，把全国人大贴在“最高国家行政机关”栏。怎样修正？|两张卡片互换|只保留国务院原位|两张卡片都不必移动|全国人民代表大会是最高国家权力机关，国务院是最高国家行政机关。两张卡的职能刚好对调。"
+   "工作人员把国务院贴在“最高国家权力机关”栏，把全国人大贴在“最高国家行政机关”栏。怎样修正？|互换两张卡片的位置|只改国务院这张卡片|保留两张卡片的原位|全国人民代表大会是最高国家权力机关，国务院是最高国家行政机关，两张卡的职能刚好对调。"
   ],
   [
-   "同学想在自习室练习演讲，其他人需要安静。哪种方案同时保留双方的正常需求？|改去空闲的演讲练习室|在原座位继续用扩音设备|要求旁边同学都戴上耳塞|可选择不妨碍他人的场所实现自己的需求，不能只把影响转给他人。",
-   "“受教育是我的权利，因此我不需要履行学习义务。”哪句话能直接纠正这个推断？|受教育兼具权利和义务|个人爱好要得到充分尊重|不同学科所用学习方法不同|受教育同时是公民的权利和义务，不能由享有权利推导出可以不尽义务。",
+   "学生在楼道练球影响邻居进出。怎样既保留自己锻炼的机会，又不妨碍通行？|转到开放的球场练习|在楼道挂上练球告示|等有人来时再暂时停球|练球要选择合适地点，告示不能替代通行空间。换到开放球场更能兼顾双方需求。",
+   "“受教育是我的权利，因此我不需要履行学习义务。”哪句话能直接纠正这个推断？|受教育既是权利也是义务|个人兴趣应当得到尊重|不同学科的学习方法不同|受教育同时是公民的权利和义务，不能由享有权利推导出可以不尽义务。",
    "购物页面承诺发两支笔，包裹里只有一支。要证明“少发了一支”，已有订单数量截图，最有用的补充材料是什么？|能对应本单的完整开箱记录|其他买家对笔颜色的评价|同类商品的历史售价变化图|订单说明应发数量，还需证明实际收到数量，并确认材料对应同一笔交易。"
   ],
   [
@@ -9966,7 +10020,7 @@ const Seals=(()=>{
    if(x.mini?.done&&x.mini.picks.every(v=>v===0))practice(s,Sprint.lookup(s,x.mini.base))
   });d.imported=true;save()
  }
- let i=1,j=0,view='hub',focus=-1,zoom=1,sz=10,awaitCN=false;
+ let fromTown=false,i=1,j=0,view='hub',focus=-1,zoom=1,sz=10,awaitCN=false;
  const chip=(s,txt,on=false,disabled=false)=>btn(s,txt,'nsChip'+(on?' on':''),disabled?'disabled':'');
  const tag=x=>'<span class="nsTag">'+x+'</span>';
  const art=(s,n=stage(s))=>'<span class="nsPic">'+CompanionArt.icon(s,n)+'</span>';
@@ -9983,7 +10037,7 @@ const Seals=(()=>{
  const maxSize=()=>awake(i)>=3?4:Math.max(0,stage(i)-1);
  function team(){
   const t=stage(i),next=['答对第一题，让我加入小队','试试另一种思路，解锁 18 格','解封一项忍术，解锁 28 格','独立觉醒一招，解锁 40 格','觉醒三招，解锁 58 格'];
-  return header(sub[i]+' · '+marks[i]+'印','nsHome')+'<section class="nsHero"'+skin(i)+'>'+art(i)+'<div><h2>'+names[i]+'　'+tag(labels[t])+'</h2><small>'+(awake(i)>=3?'五张拼豆图纸已齐':next[t])+'</small><div class="nsBtns">'+chip('nsWear',data().ally===i?'已同行':'带上它',data().ally===i,!t)+chip('nsArt','看图纸',false,!t)+'</div></div></section><div class="nsList">'+ranks(i).map((r,x)=>{
+  return header(sub[i]+' · '+marks[i]+'印',fromTown?'ctReturn':'nsHome')+'<section class="nsHero"'+skin(i)+'>'+art(i)+'<div><h2>'+names[i]+'　'+tag(labels[t])+'</h2><small>'+(awake(i)>=3?'五张拼豆图纸已齐':next[t])+'</small><div class="nsBtns">'+chip('nsWear',data().ally===i?'已同行':'带上它',data().ally===i,!t)+chip('nsArt','看图纸',false,!t)+'</div></div></section><div class="nsList">'+ranks(i).map((r,x)=>{
    const u=state(i*9+x),progress=u.card&&u.card.pick<0?'续答':labels[r];
    const [title,desc]=row(i,x);return btn('nsDetail:'+x,'<span class="nsSig">'+marks[i]+'</span><span class="grow">'+title+'<small>'+desc+'</small></span>'+tag(progress)+icon('next',14),'nsItem l'+r,skin(i))
   }).join('')+'</div>'
@@ -10029,7 +10083,7 @@ const Seals=(()=>{
  function page(){migrate();return '<div class="nsWrap">'+({hub,team,detail,paper})[view]()+'</div>'}
  function act(a,v){
   let stay=false;
-  if(a==='nsHome')view='hub';
+  if(a==='nsHome'){view='hub';fromTown=false}
   if(a==='nsTeam'){
    i=+v;view='team';
    if(i===2&&cnProbeStatus()!=='done'){awaitCN=true;return go('cnCheck')}
@@ -10061,7 +10115,691 @@ const Seals=(()=>{
   if(old){const p=document.querySelector('.nsSheet');if(p){p.scrollLeft=x;p.scrollTop=y}}
  }
  function returnCN(){if(!awaitCN)return false;awaitCN=false;go('seals');return true}
- return {valid,merge,hit,practice,hint,rank,ranks,stage,awake,names,marks,sub,sidekick,door,page,act,returnCN}
+ return {visit(s){fromTown=true;act('nsTeam',s)},valid,merge,hit,practice,hint,rank,ranks,stage,awake,names,marks,sub,sidekick,door,page,act,returnCN}
+})();
+
+// 千灯城与窗边小屋。所有画面共用九区色板，每幅 SVG 的渐变、裁切均有独立编号。
+const CityArt=(()=>{
+ const ink='#211c42',paper='#fff4ce',sun='#ffca62',apricot='#ff8356',rose='#fc7893';
+ const accents=['#fa8fa3','#ffab55','#6ae2fd','#b9a3ff','#ff6647','#7ce9a2','#4de5d6','#ffcf57','#acf7ff'];
+ const labels=['墨隐书院','千机城','风语港','雷鸣工坊','赤焰炼金塔','万灵森林','星罗群岛','时砂遗迹','明镜天城'];
+ const count=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+ const val=(a,i,max=2)=>Math.max(0,Math.min(max,a?.[i]|0));
+ const p=(d,fill='none',w=0,stroke=ink)=>`<path d="${d}" fill="${fill}"${w?' stroke="'+stroke+'" stroke-width="'+w+'"':''}/>`;
+ const l=(d,c=ink,w=1.6)=>p(d,'none',w,c);
+ const c=(x,y,r,f,w=0,s=ink)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"${w?' stroke="'+s+'" stroke-width="'+w+'"':''}/>`;
+ const box=(x,y,w,h,f,rad=0,sw=0,stroke=ink)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rad}" fill="${f}"${sw?' stroke="'+stroke+'" stroke-width="'+sw+'"':''}/>`;
+ const group=(x,y,body,s=1,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${body}</g>`;
+ const fade=(a,body)=>`<g opacity="${a}">${body}</g>`;
+ const star=(x,y,s,f=paper)=>group(x,y,p('M0-6Q1-1 5 0Q1 1 0 6Q-1 1-5 0Q-1-1 0-6',f),s);
+ const cloud=(x,y,s,f)=>group(x,y,p('M-36 1Q-37-3-28-3H-17Q-16-8-11-8Q-9-8-8-7Q-1-20 6-13Q11-11 12-6Q22-10 24-2H34Q39-2 36 1Z',f)+box(-16,4,25,1.7,f,1),s);
+ const gradient=(id,stops,radial=false)=>{
+  const kind=radial?'radialGradient':'linearGradient',dir=radial?'':' x1="0" y1="0" x2="0" y2="1"';
+  return `<${kind} id="${id}"${dir}>${stops.map(([v,f,a=1])=>`<stop offset="${v}%" stop-color="${f}" stop-opacity="${a}"/>`).join('')}</${kind}>`;
+ };
+ let seq=0;
+ function sheet(h,label,build){
+  const key='ctown'+(++seq)+'_',ref=k=>'url(#'+key+k+')',defs=[];
+  const colors=(name,v,radial)=>{defs.push(gradient(key+name,v,radial));return ref(name)};
+  const body=build(colors,(name,d)=>{defs.push('<clipPath id="'+key+name+'">'+d+'</clipPath>');return ref(name)});
+  return `<svg viewBox="0 0 396 ${h}" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${label}" stroke-linejoin="round" stroke-linecap="round"><defs>${defs.join('')}</defs>${body}</svg>`;
+ }
+ const sparkles=(w,h,n)=>count(n,j=>{
+  const x=(j*127+j*j*3+23)%w,y=(j*j*17+11*j+8)%h;
+  return j%9===0?star(x,y,.5):c(x,y,j%3===0?1:.65,paper);
+ });
+ const mountains=(w,h,n,f)=>p('M-4 '+h+count(n,j=>`l${w/(n*2)} -${j*29%31+9}l${w/(n*2)} ${j*29%31+9}`)+`V${h+90}H-4Z`,f);
+ const lamp=(x,y,s,col)=>group(x,y,
+   box(-4,-6,8,12,col,3.6,1.3)+p('M-3-6H3L2-8H-2ZM-3 6H3V8H-3Z',ink)+l('M-1.5-3V2',paper,1.5)+l('M0 8V11',col,1.3),s);
+ const leaf=(x,y,r,color)=>group(x,y,p('M0 0Q-8-15 2-20Q10-8 0 0Z',color,1.5),1,r);
+ // 地标以浮岛表面中心为原点。部分复明先亮窗和引导灯，完全复明再染亮屋顶、边缘和晶体。
+ function landmark(i,t){
+  const lit=t>0,full=t===2,col=accents[i],coat=full?col:lit?'#7675aa':'#555678',trim=full?sun:lit?col:'#9894b0',wall=full?'#f9d8b1':lit?'#aea1be':'#787494',light=lit?paper:'#323453',shadow=lit?'#4f406b':'#393459',dark='#302953';
+  const win=(x,y,w,h)=>box(x,y,w,h,light,1,1.4);
+  const roof=(x,y,w)=>group(x,y,p('M-29 1Q-11-2 0-13Q11-2 29 1L25 5H-25Z',coat,2.2)+l('M-24 1Q-4 4 24 1',trim,1.6)+l('M0-13V-17',trim,2.1),w/58);
+  const tower=(x,y,n,w)=>group(x,y,count(n,k=>group(0,-k*15,box(-17,-16,34,16,wall,1,2)+count(3,j=>win(-12+j*9,-11,6,10))+roof(0,-18,48-k*3))),w);
+  const tree=(x,y,s)=>group(x,y,box(-2,-16,4,16,shadow,1,1.6)+p('M-11-6L-6-15H-9L0-33L9-15H6L11-6Z',coat,2.1)+l('M-4-12L1-20',trim,1.6),s);
+  const gear=(x,y,s)=>group(x,y,count(8,k=>group(0,0,box(-4,-22,8,10,coat,1,1.9),1,k*45))+c(0,0,16,coat,2)+c(0,0,10,shadow,1.8)+count(4,k=>group(0,0,l('M0 0V-10',trim,2.6),1,90*k))+c(0,0,4,light,1.5),s);
+  const water=(x,y)=>group(x,y,p('M-8-3L-6 21L-3 14L0 28L3 17L5 22L9-3Z',coat)+l('M-3-2L-2 12M4-1L3 10',light,1.2));
+  const palm=(x,y,s)=>group(x,y,l('M0 0Q-5-15 1-25',ink,6)+l('M0 0Q-5-15 1-25',wall,3)+p('M0-23Q-15-27-14-14Q-9-20-3-20Q-7-17-5-11L1-19Q10-17 14-11Q16-21 5-24L14-25Q8-32 2-26Q-5-34-13-27Z',coat,2),s);
+  const stone=full?'#ffa951':lit?'#9974a4':'#666082';
+  switch(i){
+   case 0:return tree(-31,-4,.7)+tree(31,-5,.84)+tower(0,0,2,1.05)
+      +box(-9,-19,18,8,shadow,1,1.5)+l('M-5-15H5',trim,2)
+      +lamp(-22,-9,.72,lit?rose:wall)+lamp(22,-9,.72,lit?rose:wall);
+   case 1:return box(-27,-24,54,24,wall,2,2.3)+box(-24,-25,12,25,shadow,1,2)
+      +box(10,-29,13,28,shadow,1,2)+gear(-6,-28,1)+gear(17,-14,.65)
+      +count(3,j=>win(-26+j*9,-9,6,8))+l('M-31 0H29',trim,2.2);
+   case 2:return water(13,8)+p('M-35-13H31L21-1H-24Z',shadow,2.5)
+      +l('M-6-13V-52',ink,3)+p('M-6-51L11-47L-6-43Z',trim,1.5)
+      +p('M-3-42Q18-37 24-17H-3ZM-10-36L-30-17H-10Z',wall,2)
+      +p('M-1-32Q10-30 19-24L17-27Q12-33-1-36M-12-26L-18-27L-22-23L-12-22Z',coat)
+      +count(4,j=>c(-17+j*10,-8,2,light))+l('M-33 2Q-27-1-21 2T-9 2T3 2T15 2T27 2',trim,2);
+   case 3:return box(-23,-37,11,29,shadow,1,2)+box(-26,-40,17,6,coat,1.3,2)+box(13,-46,10,41,wall,1,2)
+      +count(3,j=>box(10,-45+j*6,16,3,trim,1,1.1))+c(18,-51,5,light,2)
+      +p('M-31 0V-21L-10-32V-22L8-32V-21L28-28V0Z',coat,2.3)
+      +win(-25,-12,10,9)+win(12,-14,10,11)+p('M1-25L-11-10H-5L-8 0L6-16H0L5-25Z',full?sun:light,1.7);
+   case 4:return tower(22,0,1,.8)+p('M-27-1Q-32-3-27-12L-12-34V-46H2V-34L17-11Q22-1 13-1Z',wall,2.5)
+      +box(-16,-47,22,6,shadow,1,2)+p('M-21-17Q-10-22-3-18Q6-15 9-18L16-7Q17-3 10-3H-22Q-28-3-26-8Z',coat)
+      +c(-14,-10,3.4,light)+c(1,-12,2,light)+c(-4,-26,2.2,coat)+c(-6,-53,3,trim,1.4)+c(1,-61,2.2,light,1.3);
+   case 5:return tree(-26,-2,.94)+tree(25,-2,.93)+p('M-14 0Q-5-12-12-32H8Q4-13 17 0Z',wall,2.5)
+      +p('M-6 0V-7A6 6 0 0 1 6-7V0Z',light,1.8)
+      +p('M-16-17C-34-18-34-39-18-40C-16-62 14-63 17-42C34-40 34-19 19-19Q15-12 4-17Q-6-10-16-17Z',coat,2.7)
+      +l('M-17-47Q-13-53-5-53M-25-33Q-23-37-18-36',trim,2.8)+c(0,-30,7,shadow,2)+c(0,-30,4.8,light)+l('M0-34V-26M-4-30H4',ink,1.4)
+      +count(4,j=>c([-16,-10,12,20][j],[-28,-43,-39,-30][j],2,trim));
+   case 6:return water(-14,7)+p('M-35 0L-16-16L0-10L14-23L32-2Z',stone,2.1)
+      +p('M-31-1Q-21-13-9-3Q-4-21 16-7Q29-14 33-1Z',coat,1.7)
+      +p('M-8-7L-4-39H7L11-7Z',wall,2.3)+p('M-5-27H8L9-20H-6Z',coat)
+      +box(-6,-45,15,10,light,1.3,2)+p('M-10-45L1-55L12-45Z',coat,2.1)+p('M-9-36H12V-32H-9Z',shadow,1.5)
+      +palm(23,-4,.82)+palm(-20,-5,.78)+star(-21,-37,.8,trim);
+   case 7:return p('M-36-1L-17-35L4-1Z',wall,2.4)+p('M-17-35L4-1H-11Z',stone)
+      +p('M-12-1L9-46L34-1Z',coat,2.5)+p('M9-46L34-1H14Z',stone)
+      +p('M-1-1V-13H7V-1Z',shadow,1.5)
+      +l('M-4-17H23M4-32H16',trim,1.9)
+      +box(-25,-27,20,4,shadow,1.1,1.6)+box(-25,-5,20,4,shadow,1.1,1.6)
+      +p('M-23-23H-7L-14-14L-7-5H-23L-16-14Z',light,2)+p('M-21-7L-15-12L-9-7Z',coat);
+   case 8:return c(0,-34,28,shadow,3)+c(0,-34,24,coat,2)+c(0,-34,18,light,1.8)
+      +p('M-14-30Q-10-49 10-46L-11-25Z',coat)
+      +tower(-27,-2,1,.76)+tower(27,-2,1,.76)+tower(0,0,1,1.04)+star(0,-36,1.3,trim);
+  }
+ }
+
+ const halo=(colors,name,hue)=>colors(name,[[0,hue,.95],[40,hue,.34],[100,hue,0]],true);
+ const moon=(x,y,r,glow)=>c(x,y,r*1.95,glow)+c(x,y,r,paper)+c(x-r*.42,y-r*.42,r*.17,'#ffe2b0')+c(x-r*.69,y-r*.1,r*.09,'#ffe2b0');
+ function beast(){
+  const limb='#2f2456',edge='#9061b4';
+  return group(198,47,p('M-21 1Q-49-26-60-15Q-58-9-49-8Q-79-13-88-30Q-93-7-63-3Q-75 2-88-1Q-75 12-50 5Q-34 18-16 13M21 1Q55-23 65-8Q88-1 91-22Q98-3 78 2Q84 5 90 3Q81 11 55 7Q43 17 16 15',limb,1.8,edge)
+   +p('M-33 11Q-40 2-26-17Q-34-24-30-40Q-20-29-11-28Q-3-31 10-28Q22-31 29-40Q33-24 26-17Q39-1 30 12L0 34Z',limb,2.6,edge)
+   +p('M-26-31L-16-25L-23-21ZM26-31L16-25L23-21Z','#bb79b1')
+   +p('M-22-15L-5-8Q-19 1-22-15M22-15L5-8Q19 1 22-15',rose,2,'#ec679a')
+   +l('M-18-12L-11-9M18-12L11-9',paper,1.9)
+   +p('M-8-1Q0 2 8-1L5 6L2 2H-2L-5 6Z',paper)+star(0,-21,.87,'#c99afa')
+   +count(2,k=>group(k?40:-40,11,p('M-10 0Q-10-17 4-13Q14-11 12 1Q2 7-10 0Z',limb,1.5,edge)+count(3,j=>p('M'+(j*6-8)+' 0l2 6 2-6Z','#e9bcff')))));
+ }
+ const burst=(x,y,r,f)=>group(x,y,count(12,j=>group(0,0,l('M0-8V-20',j%2?paper:f,1.7)+c(0,-25,1.55,f),1-(j%2)*.28,j*30))+star(0,0,1.45),r);
+ function map(lights,win=false){
+  const lv=labels.map((_,i)=>win?2:val(lights,i)),sum=lv.reduce((a,b)=>a+b,0);
+  return sheet(276,'千灯城，'+(win?'九区重明，噬忆兽消散':labels.map((k,i)=>k+['待点亮','已修行','复明'][lv[i]]).join('，')),(colors)=>{
+   const sky=colors('sky',[[0,win?'#312a87':'#1a163f'],[52,win?'#ae65af':'#504283'],[100,win?'#ffa364':'#c080a1']]);
+   const glow=halo(colors,'glow',sun),mist=halo(colors,'mist','#a4d8ff'),dusk=halo(colors,'dusk','#e198ed');
+   const xy=[[48,78],[96,155],[348,78],[300,155],[47,236],[146,228],[250,228],[349,236],[198,122]];
+   const night=box(0,0,396,276,sky)+sparkles(396,208,100)+fade(.15+sum/42,c(196,230,238,dusk))
+     +moon(198,48,43,glow)
+     +mountains(415,206,8,'#635383')+mountains(414,235,11,'#4b4270')
+     +fade(.38,cloud(47,121,2,'#c6b8fb')+cloud(363,116,1.75,'#c6b8fb')+cloud(192,177,1.8,'#e1a1bc')+cloud(112,251,1.4,paper)+cloud(275,250,1.65,paper))
+     +(win?burst(108,36,1.2,rose)+burst(291,40,1.24,sun)+burst(25,21,.67,accents[2])+burst(365,21,.8,accents[5])
+     +count(13,j=>lamp(20+((j*73)%364),92+(j*43%159),.39+(j%4)*.11,j%2?apricot:sun)):fade(1-sum/50,beast()));
+   const links=[[0,8],[8,2],[0,1],[2,3],[8,1],[8,3],[1,4],[3,7],[1,5],[3,6],[5,6],[4,5],[6,7],[5,8],[8,6]];
+   const roads=links.map(([a,b])=>{
+    const [x,y]=xy[a],[u,v]=xy[b],h=(x+u)/2,k=(y+v)/2+33,both=lv[a]&&lv[b],curve='M'+x+' '+y+'Q'+h+' '+k+' '+u+' '+v;
+    return l(curve,ink,5)+l(curve,both?sun:'#8379a0',1.8)+l('M'+h+' '+(k-17)+'v8',ink,1.2)+lamp(h,k-8,.56,both?apricot:'#685481');
+   }).join('');
+   function island(i){
+    const t=lv[i],hue=accents[i],lit=t>0,full=t===2,trim=full?hue:lit?sun:'#8376a5';
+    const aura=full?halo(colors,'a'+i,hue):glow;
+    const land=p('M-42 1L-32 16L-19 19L-10 29L-5 24L4 34L15 22L24 22L41 3Z','#302651',2)
+     +p('M-40 3L-25 8L-21 18L-31 14ZM-22 10L-9 13L-10 26ZM-6 13H15L5 31ZM18 12L35 8L24 20L16 21Z',lit?'#67467b':'#48406d')
+     +p('M-42 1Q-34-14 0-12Q37-12 42 1Q29 15 0 13Q-34 13-42 1Z',full?'#76658e':'#574875',2.5)
+     +l('M-39 2Q-13 17 24 8L38 3',trim,2.3)
+     +p('M-32 0Q-18-9 0-8Q27-8 32 0Q7 10-32 0Z',full?hue:lit?'#c49a91':'#877f9c')
+     +p('M0 9L6 16L0 23L-6 16Z',trim,1.6)+c(0,16,1.9,lit?paper:'#4b4866');
+    const lanterns=count(2,j=>{
+     const x=j?31:-31;
+     return l('M'+x+' 6v8',ink,1.5)+(lit?c(x,15,11,glow):'')+lamp(x,15,.57,full?apricot:lit?sun:'#786489');
+    });
+    return '<g><title>'+labels[i]+'</title>'+group(...xy[i],
+     (lit?fade(full?.95:.5,c(0,-19,full?64:48,aura)):'')+land+landmark(i,t)+lanterns
+      +(full?star(-27,-44,.91)+star(33,-31,.71,hue)+star(21,-55,.69)+c(0,15,11,aura)+star(0,16,.9)
+       :lit?c(0,15,9,glow):''))+'</g>';
+   }
+   return night+roads+[0,2,8,1,3,5,6,4,7].map(island).join('')+fade(.56,cloud(0,271,1.1,'#aaa4d9')+cloud(395,271,1.3,'#aaa4d9')+cloud(193,272,1.33,'#baa6dd'))
+    +(win?fade(.24,c(198,89,68,mist))+star(198,86,1.67):'');
+  });
+ }
+
+ function landscape(kind,colors,clip,glow){
+  const cut=clip('view',c(101,87,64,'white'));
+  const scene=colors('scene',[[0,['#282366','#1e4546','#21225f','#904589'][kind]],[100,['#cb95cb','#9cdd9c','#55c1de','#ffcb73'][kind]]]);
+  const bamboo=(x,y,s,r)=>group(x,y,p('M-4 0V-145H3V0','#256062',2)+count(5,j=>box(-5,-j*30-10,10,3,'#97d398',1,1.3))
+    +count(3,j=>group(0,-29-j*35,l('M0 0Q20-13 31-9',ink,1.8)+leaf(7,-4,43,'#62b87e')+leaf(15,-8,87,'#86c084')+leaf(23,-9,125,'#2e8781'))),s,r);
+  const pagoda=(x,y,s)=>group(x,y,box(-9,-31,18,32,'#5d3b67')+count(3,k=>group(0,-10*k,p('M-17-11Q-5-13 0-20Q5-13 17-11L10-8H-10Z','#43385f')+box(-5,-8,10,5,sun,1),1-.09*k)));
+  const views=[
+   moon(115,60,19,glow)+cloud(75,67,.74,'#9484cd')+mountains(206,118,5,'#65538e')+mountains(207,141,7,'#43365b')+pagoda(68,128,.93),
+   moon(109,71,14,glow)+mountains(201,109,6,'#317874')+p('M20 119Q80 94 175 107V160H20','#558e78')+p('M121 105Q61 114 121 122Q144 125 54 151H120Q165 127 126 118Q72 114 126 105','#edcc8a')
+   +bamboo(75,144,1,-6)+bamboo(34,131,.86,13)+bamboo(148,146,1,6)+count(10,k=>c(54+k*10,78+(k*37)%47,1.7,paper)),
+   count(3,k=>group(70+k*28,70-k*8,l('M0 0L34-32','#aaa6fc',2)+star(0,0,.95)))
+    +box(30,100,150,56,'#3a84b8')+count(10,j=>l('M'+(45+j*23%108)+' '+(105+j*17%33)+'h11','#90dafa',1.5))
+    +p('M32 116L63 101L83 111L97 99L129 132Z','#474474')+box(66,80,10,27,paper,1,2)+box(64,79,14,6,sun,1,2)+p('M62 79L71 71L80 79',apricot,1.7)
+    +p('M117 114H149L143 121H123ZM131 89L118 111H131ZM134 93L146 111H134Z',paper,1.4),
+   moon(102,84,24,glow)+cloud(62,61,.65,'#fec896')+cloud(142,87,.81,'#f8ab8a')+mountains(220,131,6,'#ad5d80')+pagoda(77,120,.93)+pagoda(101,125,.68)+pagoda(137,127,1.25)+cloud(95,131,1.67,'#ffc58e')+cloud(141,114,.83,paper)
+  ];
+  return c(101,87,71,'#723f51',3)+c(101,87,67,'#e99363',1.8)
+   +'<g clip-path="'+cut+'">'+box(30,15,145,145,scene)+sparkles(175,112,57)+views[kind]
+   +l('M58 30V140M144 30V140M30 85H59M144 85H180','#51304d',4)+'</g>'+c(101,87,64,'none',3);
+ }
+ function fixture(kind,glow){
+  const options=[
+   box(-18,-19,36,41,'#ff7658',14,2.5)+box(-10,-18,20,38,'#ffc25e',10)+l('M-15-10H15M-15 12H15','#ba444c',1.7)+box(-9,-23,18,5,'#643553',1,2)+box(-9,20,18,5,'#643553',1,2)+star(0,0,1.3),
+   p('M-9-17L-9-10Q-19-6-18 11Q-17 20-10 21H10Q23 18 17 1Q17-6 10-10V-17Z','#63bcb4',2.4)
+    +box(-13,-22,26,9,'#a76857',2,2)+l('M-10-5Q-15 2-13 8',paper,2.6)+count(5,j=>star([4,-3,7,1,-8][j],[2,7,13,-6,15][j],.67,'#f8ff93')),
+   p('M6-22A23 23 0 1 0 20 13Q-13 18 6-22Z',sun,2.4)+star(12,-7,1.95)+c(-9,-2,2.2,paper)+star(1,14,.68),
+   l('M0-30L-22 1M0-30L22 1',ink,1.6)+p('M0 19Q-17-4 0-22Q17-4 0 19Z',paper,2)
+    +p('M0 20Q-17 17-17-10Q0-5 0 20Q0-5 17-10Q17 17 0 20Z',rose,2)
+    +p('M0 21Q-20 22-24 1Q-6 5 0 21Q6 5 24 1Q20 22 0 21Z','#f2af88',2)+star(0,5,.84)
+  ];
+  return group(211,65,c(0,5,71,glow)+l('M0-66V-20M0 18V37',ink,2.4)+options[kind]+p('M0 30L-4 42H4Z',apricot,1.7)+c(0,30,3.2,sun,1.5));
+ }
+ function collection(kind,glow){
+  const book=(x,y,r,f)=>group(x,y,box(-6,-34,12,34,f,1.4,2)+box(-4,-31,8,11,paper,1,1.5)+l('M-4-5H4',sun,1.8),1,r);
+  const gem=(x,y,s,f,r)=>group(x,y,p('M-10 0L-12-30L0-42L12-30L9 0Z',f,2.2)+p('M-12-30L0-24L4 0H-10Z','#fff5',1.4)+l('M-5-30L1-35',paper,2.6),s,r);
+  const options=[
+   box(-38,-45,9,46,'#723949',2,2)+box(28,-45,9,46,'#723949',2,2)+book(-22,0,0,'#7a7bd7')+book(-9,0,0,'#62b4af')+book(5,0,-2,rose)+book(17,0,6,sun)
+    +box(-43,-49,86,8,'#b9614c',2,2)+p('M-30-50L-25-63H-19L-13-50H-15L-18-54H-24L-27-50Z',sun,1.5)+box(-42,-4,84,6,'#c67252',1.6,2),
+   l('M-36 0V-57H26',ink,4)+l('M-34-55H22','#c46741',1.2)
+    +l('M-18-55V-19',ink,1.3)+p('M-29-30Q-27-52-18-50Q-8-50-7-30Z','#7ae3df',2)
+    +box(-22,-25,8,18,apricot,1,1.6)+star(-18,-38,.74)
+    +count(5,j=>leaf(17,-16,-82+j*39,j%2?'#3e9086':'#77c880'))+p('M-1-17H35L30 0H5Z','#e4b780',2)+box(-3,-20,40,6,'#ff8b67',1,2),
+   c(0,-29,25,'#41417a',2.8)+c(0,-29,20,'#6355b7',1.7)+star(-7,-38,.68)+star(7,-23,1.36)+star(4,-40,.41)
+    +group(0,-29,'<ellipse rx="36" ry="11" fill="none" stroke="'+sun+'" stroke-width="3"/>',1,-30)+l('M-14-53L13-5',sun,2.4)+c(20,-52,5,apricot,1.5)+box(-18,-6,36,8,'#d99665',3,2),
+   c(0,-25,48,glow)+gem(0,-4,1.38,'#72d4e5',0)+gem(-8,-4,.92,'#c576f5',-36)+gem(9,-4,1.03,'#ff8d9f',32)
+    +box(-35,-8,70,9,'#693450',2,2)+box(-29,-12,58,6,sun,1,2)+star(14,-48,1.02)+star(-26,-38,.87)
+  ];
+  return group(299,145,options[kind]);
+ }
+ function room(lights,decor){
+  return sheet(223,'千灯城小屋',(colors,clip)=>{
+   const glow=halo(colors,'gold',sun),wall=colors('wall',[[0,'#643459'],[72,'#bb705a'],[100,'#763c53']]),floor=colors('floor',[[0,'#b16c59'],[100,'#62364e']]);
+   const board=(x,y,w,h)=>box(x,y,w,h,'#713549',1.5,2.4)+l('M'+(x+3)+' '+(y+3)+'h'+(w-6),'#c87352',1.8);
+   const stage=box(0,0,396,163,wall)+count(8,j=>l('M'+(j*56+13)+' 0V161','#78374b',2))
+    +board(9,0,11,164)+board(182,0,11,164)+board(376,0,11,164)+board(-3,145,402,15)
+    +box(0,160,396,63,floor)+count(10,j=>l('M'+(16+j*40)+' 160l'+(11*j-50)+' 64','#603047',2))
+    +l('M0 176H396M0 198H396','#603047',2)
+    +group(99,189,'<ellipse rx="86" ry="25" fill="#553659" stroke="'+ink+'" stroke-width="2.7"/><ellipse rx="78" ry="20" fill="#655097" stroke="#de966f" stroke-width="2.3"/>'
+      +count(6,k=>star(-53+k*21,14-Math.abs(k-2.5)*1.6,.47,sun)));
+   const badges=l('M220 14Q300 69 377 14',ink,2.4)+count(9,k=>{
+    const x=235+k*16,y=49-(k-4)*(k-4)*1.08,t=val(lights,k),col=accents[k];
+    return group(x,y,l('M0-10V-5',ink,1.8)+(t?c(0,0,12,glow):'')+p('M0-7L6 0L0 8L-6 0Z',t===2?col:t?sun:'#663759',1.6)+star(0,0,.66,t?paper:'#a36777'));
+   });
+   const desk=board(218,146,154,14)+board(226,159,12,32)+board(348,159,12,32)+board(237,159,112,9)+box(275,159,37,6,'#43254c',1,1.6)+c(293,162,2,sun)
+    +group(239,138,box(-9,-8,18,16,'#f2b68e',4,1.9)+l('M10-5Q20-4 10 4',ink,2.2)+l('M-4-12Q0-15-3-20M4-13Q8-16 5-20',paper,1.4)+p('M-4 0H4V3H-4Z','#ac4040'));
+   return stage+landscape(val(decor,0,3),colors,clip,glow)+badges+fixture(val(decor,1,3),glow)+board(-2,-2,400,15)+desk+collection(val(decor,2,3),glow);
+  });
+ }
+ return {map,room};
+})();
+
+// 每次只展示一条独立线索。不同场景检验同一条推理，答案顺序交由城内界面打乱。
+const CityLamps=[
+ {
+  name:'墨隐书院',
+  story:'噬忆兽舔掉了书院牌匾上的墨。守卷人还记得半句口令，却拿不准它许谁进门。',
+  lit:'第一滴墨落回纸面，屋檐下的灯一盏接一盏亮起来。守卷人把圈住范围的红笔送给了你。',
+  puzzles:[
+   '碑文写着“入阁者无一未交腰牌”。墨团没交腰牌，风铃交了。只据碑文和这两条记录，能断定什么？|墨团没有入阁|风铃已经入阁|两者都没入阁|入阁一定交过腰牌，没交就不能入阁。交了腰牌的人却未必已经进去。',
+   '卷宗写着“并非每位抄书人都亲眼见过噬忆兽”。三条旁批中，哪条一定成立？|至少一位抄书人没见过|只有一位抄书人没见过|所有抄书人都没见过|否定“每位都见过”，只需存在一个没见过的人。到底有几人没见过，原句没有说明。',
+   '“凡修好残页的学徒，都能领取一盏墨灯。”小禾没领灯。哪条补充信息能证明她没修好残页？|有资格的人全都领了灯|每人只能领取一盏墨灯|领灯的人全都修好了残页|“能领”不等于“已领”。加上有资格者全部领取，才可由未领取反推没修好。',
+   '书签写着“获准借卷的三人中，没有一人不识古字”。能保留原意的改写是？|获准借卷的三人全都识古字|全院只有这三个人认得古字|认识古字的人全部获准借卷|先圈定获准借卷的三人，再消去双重否定。其他人认不认识古字，书签没说。'
+  ]
+ },
+ {
+  name:'千机城',
+  story:'噬忆兽咬穿了齿轮账簿。匠人照两张残单备料，每次都多出一把零件。你发现了两枚相同的印章。',
+  lit:'你把重叠的账页对齐，齿轮终于咬合。匠人把两张半透明的残单装进灯罩，交叠处亮成一颗星。',
+  puzzles:[
+   '守塔队有9人，按到岗先后排列。前5人共带34枚齿轮，后5人共带30枚，9人一共带56枚。第5人带了几枚？|8枚|4枚|12枚|前5人与后5人都算了第5人。两组共数64枚，比实际多8枚，正是他带的数量。',
+   '修灯名单中，会装轴的有16人，会接链的有13人。全队25人中有3人两项都不会。两项都会的有几人？|7人|4人|10人|至少会一项的有22人。两张名单合计29人次，重复出现的7人两项都会。',
+   '铜轮组6匠，人均修8盏灯。银轮组4匠，人均修9盏。两组有2名共同成员，他们的成果被重复计入，合并去重后共70盏。这两人平均各修几盏？|7盏|14盏|8盏|两组合计48+36=84盏，重复计入14盏，分到2名共同成员，平均每人7盏。',
+   '两排小灯交叉成十字，交点共用1盏。横排7盏平均每盏用6颗豆，两排共用75颗，交点那盏用9颗。竖排6盏平均每盏用几颗？|7颗|4颗|5.5颗|从75颗中扣除横排42颗，再加回交点9颗就是整条竖排的42颗，除以6得7。'
+  ]
+ },
+ {
+  name:'风语港',
+  story:'噬忆兽吞掉了领航员的记忆。码头还挂着英文告示，装有风灯的船却迟迟不敢出港。',
+  lit:'你听懂了风铃发出的信号，装着新灯的船驶入港湾。领航员在航海册上圈出了那句改变计划的小字。',
+  puzzles:[
+   'The boat that usually leaves at 9:20 will leave 15 minutes earlier today. Passengers must arrive at least 10 minutes before it leaves. 今天最晚几点到码头？|8:55|9:05|9:25|出发提前15分钟，改为9:05。at least 10 minutes before 要求至少再早10分钟到达。',
+   'Visitors may enter the tower after sunset only if they carry a blue pass. Before sunset, no pass is needed. The last boat arrives just after sunset. 三人同乘末班船，谁符合入塔条件？|A guest with a blue pass.|A guest with a red pass.|A guest without a pass.|末班船在日落后抵达，按日落后的规则判断。only if 后面是必须满足的条件。',
+   'The lantern shop is closed on Mondays. On all other days it opens at 9, except that on Sundays it opens one hour later. Which visit is too early on an opening day?|Sunday at 9:30.|Tuesday at 9:30.|Saturday at 10:00.|周日例外，要到10点才开门。题目问营业日哪次去得太早，周日9:30符合。',
+   'Even if the wind stops, the ferry will not leave until the keeper checks the lights. The wind stopped at 6:00. The check ended at 6:18. 仅按这条规则，哪项推断成立？|It could leave at 6:20.|It had to leave at 6:00.|It could leave at 6:10.|even if 表示即使风停，仍要等检查完成。6:18以后才允许开船，规则没有指定实际出发时刻。'
+  ]
+ },
+ {
+  name:'雷鸣工坊',
+  story:'噬忆兽偷走了钟摆的节拍。工坊里时亮时暗，雷爪只记得电池里还剩多少电能。',
+  lit:'你把断电的间隔也标在钟盘上。钟摆重新摆动，工坊按约定的节奏，把一束束光送上城墙。',
+  puzzles:[
+   '信号灯每30秒循环一次，亮10秒时功率6 W，熄灭时不耗电。从一个周期起点开始，整整3分钟消耗多少电能？|360 J|1080 J|180 J|3分钟是180秒，含6个周期，共亮60秒。用电能等于6 W乘60秒。',
+   '守夜灯每分钟点亮一段时间，亮时功率12 W，熄灭时功率为0。一整分钟的平均功率为3 W。它每分钟熄灭多少秒？|45秒|15秒|40秒|每分钟用电180 J，实际亮灯时间为180÷12=15秒，题目问熄灭时间。',
+   '工坊要比较两套灯的耗电。每个60秒周期内甲用8 W亮15秒，其余时间断电。乙用4 W亮20秒，其余时间保持1.5 W待机。一个周期谁耗电多，多多少？|乙多20 J|甲多40 J|乙多60 J|甲耗电120 J，乙工作耗电80 J、待机耗电60 J。两者相差20 J。',
+   '一块电池可供540 J电能。灯从点亮开始，每次用9 W亮8秒，再熄灭12秒，熄灭时不耗电。忽略其他损耗，最多能完整点亮几次？|7次|3次|8次|一次完整点亮需要9×8=72 J。540÷72=7.5，只够完成7次，第8次亮不满8秒。'
+  ]
+ },
+ {
+  name:'赤焰炼金塔',
+  story:'噬忆兽抹去了调色师的配方。桌上只剩几瓶贴着质量分数的糖水，透过它们才能看清塔顶的灯纹。',
+  lit:'你对准了量杯刻度旁的暗纹，赤焰灯投下一地星点。调色师把糖的质量和糖水的质量分写在了两栏。',
+  puzzles:[
+   '从200 g、12%的均匀糖水中取出50 g，往取出的部分加25 g水。新糖水的质量分数是多少？|8%|6%|9%|取出的50 g糖水含糖6 g。加水后总质量75 g，糖不变，6÷75=8%。',
+   '塔顶要用150 g、10%的糖水。只有25%的糖水和纯水，配制时应称取多少克纯水？|90 g|60 g|135 g|目标含糖15 g，需要原糖水15÷25%=60 g，其余90 g是要加的纯水。',
+   '调色师把60 g、5%的糖水和40 g、20%的糖水全部混合，再蒸掉12 g水，没有糖析出或损失。最后的质量分数是多少？|12.5%|11%|15%|两份糖分别为3 g和8 g。蒸发后总质量88 g，11÷88=12.5%。',
+   '灯槽里有100 g、20%的均匀糖水。舀走一部分后，加等质量的水补回100 g，糖的质量分数变为14%。舀走多少克原糖水？|30 g|6 g|70 g|糖从20 g变成14 g，舀走了6 g糖。原糖水含糖20%，所以舀走6÷20%=30 g。'
+  ]
+ },
+ {
+  name:'万灵森林',
+  story:'噬忆兽藏起了树屋的日照记录。芽芽抱着一册氧气读数，想知道白天的叶子究竟制造了多少氧气。',
+  lit:'林间的萤灯次第亮起。芽芽在记录册上补回两支箭头，一支写着光合作用，一支写着呼吸作用。',
+  puzzles:[
+   '只装绿色植物和空气的密闭瓶，暗处每小时氧气减少3个单位，光下每小时净增加5个单位。若呼吸速率相同，光下每小时实际制造多少氧气？|8个单位|5个单位|2个单位|光照下呼吸仍消耗3个单位，净增加量加回消耗量，才是光合作用产生的氧气量。',
+   '密闭树箱中只有一株绿苗。光照1小时制造9个单位氧气，箱中氧气却只增加5个单位。呼吸速率不变，转入黑暗2小时后，氧气比转暗时减少多少？|8个单位|10个单位|18个单位|每小时呼吸消耗9−5=4个单位。暗处不进行光合作用，两小时共消耗8个单位。',
+   '两瓶只有绿植和空气。光下每小时甲瓶氧气净增6，乙瓶净增8。暗处每小时甲减少5，乙减少2。各瓶呼吸速率不随光照改变，哪瓶每小时实际产氧更多？|甲多1个单位|乙多2个单位|甲多3个单位|甲实际产生6+5=11，乙产生8+2=10。净增加量较大，不代表实际制造的量更大。',
+   '密闭林箱只放一盆绿植。灯亮时，光合作用每小时制造6个单位氧气，呼吸始终每小时消耗2个单位。一天开灯几小时，箱中氧气一天的总量变化才为零？|8小时|12小时|6小时|全天呼吸消耗24×2=48个单位。只有亮灯时产氧，因此开灯48÷6=8小时就能抵消。'
+  ]
+ },
+ {
+  name:'星罗群岛',
+  story:'噬忆兽撕掉了海图上的航程标签。云游把两张比例尺不同的图摊在甲板上，等你选一条点灯航线。',
+  lit:'所有岛灯都照在同一片海上。云游把两张图折进一个防水袋，袋口绣着一把小尺。',
+  puzzles:[
+   '灯船从甲岛到乙岛。图上直线长3厘米，比例尺1∶200000。绕礁后实际航程比直线多一半，船要走几千米？|9千米|6千米|12千米|图上1厘米代表2千米，直线长6千米。绕行多一半即多3千米。',
+   '同一段航程在甲图长6厘米，甲图比例尺1∶100000。在乙图只长2厘米，乙图比例尺是多少？|1∶300000|1∶200000|1∶50000|甲图对应实地6千米，即600000厘米。乙图2厘米代表同一距离，比例尺为1∶300000。',
+   '两条直航线，北线在1∶50000图上长8厘米，南线在1∶200000图上长2.5厘米。灯船按每小时10千米匀速行驶，哪条更快，快几分钟？|北线快6分钟|南线快6分钟|北线快10分钟|北线4千米，南线5千米。相差1千米，按给定速度相差0.1小时，即6分钟。',
+   '海图原比例尺1∶400000，长和宽都缩印为原来的一半。缩印图上两座灯塔相距1.5厘米，实际直线距离是多少？|12千米|6千米|3千米|缩印图上的1.5厘米对应原图3厘米。原图每厘米代表4千米，所以实地为12千米。'
+  ]
+ },
+ {
+  name:'时砂遗迹',
+  story:'噬忆兽让旧相册里的照片和题注错了位。时光发现有些字是后人补写的，邀你一起给遗迹重新定年。',
+  lit:'时砂重新向下流动。时光把亲历者留下的文字与后来补写的注释分开收好，给没有答案的地方留了空白。',
+  puzzles:[
+   '一张题为“清末交通”的展板要求材料产生在1900年以后、中华民国成立以前。哪份资料的时间和主题都符合？|1909年铁路通车报道|1898年铁路施工图|1910年学校课程表|中华民国成立于1912年。1909年的铁路报道同时符合时间和交通主题，另两份各缺一个条件。',
+   '相册题注写着“1918年，纪念五四运动一周年”。若保留纪念内容，应先核对哪一年拍的底片？|1920年|1919年|1917年|五四运动爆发于1919年，一周年应在1920年。后写的题注有误，需用底片记录核实。',
+   '城报说老桥1922年开工，回忆录说1925年才通车。只根据这两条材料，哪条整理意见最稳妥？|区分开工与通车，另查工程档案|用年代较早的报道排除回忆录|把1922年直接登记为通车时间|开工和通车是不同节点，两条记录可以同时成立。工程档案能帮助核对这两个日期。',
+   '展签说“拍摄这张合影时，抗战已胜利，新中国尚未成立”。三份相册的拍摄日期都可信，哪一份可能收录原照？|1947年春的纪念册|1945年春的纪念册|1949年冬的纪念册|抗战胜利在1945年，春天尚未胜利。新中国于1949年10月成立，1949年冬已经超过界限。'
+  ]
+ },
+ {
+  name:'明镜天城',
+  story:'噬忆兽偷走了议事厅里的半本记录。明镜能看见留下的票数，却听不清没被写进册子的声音。',
+  lit:'最后一面镜子映出整座广场。居民把不同的意见挂成风铃，风一吹，每一种声音都能被听见。',
+  puzzles:[
+   '城里要改夜市营业时间。120份问卷中有84份赞成延长，但问卷只发给了夜市摊主。哪句能直接写进公报？|答卷中七成赞成延长|全城七成居民赞成延长|附近住户多数赞成延长|84除以120得七成。样本只包括答卷的摊主，不能扩大为全城居民或附近住户。',
+   '议事厅收到80张“同意改道”的票。有人早晚各投一次，所以不能直接写成80人同意。要核实支持人数，应先做什么？|按投票人核对重复票|按时间段分别统计票数|按收票员分组重新计数|同一人可能跨时段、跨收票员重复投票，统计人数要先在合适的保密条件下去重。',
+   '灯会结束后，志愿者只访问留到最后的观众，几乎人人满意。哪种补充做法最能了解中途离场者为何离开？|回访提前离场的观众|请原受访者再填一次问卷|把末场问卷扩大到所有座位|中途离场者没有进入样本。直接补访这部分人，才能了解他们离开的真实原因。',
+   '东街40人中30人赞成修桥，西街10人中2人赞成。每人仅答一次。若只报告这50份答卷，哪项准确？|合计64%赞成|合计47.5%赞成|两街都过半赞成|共32人赞成，32除以50为64%。两街人数不同，不能直接平均75%与20%，西街更未过半。'
+  ]
+ }
+];
+
+// 依次为下忍、中忍、上忍、影卫、九印之影。各分支都有完整条件，不依赖上一次抽到的谜面。
+const CityRanks=[
+ {
+  name:'檐下听铃',
+  story:'下忍试。第一枚铃铛就在屋檐下。听清守门人最后补充的条件，再去取它。',
+  lit:'铃铛轻响，守门人交给你下忍的绳结。你已经学会，动身之前先看清任务要找什么。',
+  puzzles:[
+   '守门人说“取编号不小于6，又不到10的偶数铃，别碰刻着月牙的”。6号有月牙，其他都没有。该取哪个？|8号|6号|10号|先取6至9之间的偶数6和8，再排除月牙铃6号。',
+   '只收写有红字或蓝字的木牌，破损的不要。青石桌上有一块破损红字牌、一块完整蓝字牌和一块完整黑字牌。哪块合格？|蓝字牌|红字牌|黑字牌|颜色满足其一即可，完整却是必须满足的条件。红牌受损，黑牌颜色不符。',
+   '铃阵在第二声后开放，第四声响起时立即关闭。每分钟整响一次，第一声是8:00。哪一时刻可以进阵？|8:02:30|8:00:30|8:03:30|第二声是8:01，第四声是8:03。只有8:02:30在开放区间内。'
+  ]
+ },
+ {
+  name:'双影换岗',
+  story:'中忍试。两名巡夜人留下一对口信。值班表被风吹走，得从两句话里找出能同时成立的安排。',
+  lit:'屋脊上两道影子准时交接。你的中忍披巾多了一道双线纹，提醒你把两条线索合起来看。',
+  puzzles:[
+   '甲、乙、丙三人各守一座不同的塔。甲不守东塔，乙守北塔，丙不守西塔。谁守东塔？|丙|甲|乙|乙占了北塔。甲在东西两塔中只能守西塔，东塔便留给丙。',
+   '风铃、雷爪、芽芽依次跑过终点，没有并列。芽芽说“我不是第一”，雷爪说“我在风铃前面”。两句都真，谁一定第一？|雷爪|风铃|芽芽|风铃排在雷爪后面，不能第一。芽芽也不是第一，只剩雷爪。',
+   '三个信封中只有一个装钥匙。甲说“钥匙在红封”，乙说“钥匙不在蓝封”。两人恰好一人说对。钥匙在哪？|白封|红封|蓝封|若在红封则两句都真，在蓝封则都假。白封让甲错乙对，正好满足。'
+  ]
+ },
+ {
+  name:'逆风送信',
+  story:'上忍试。风把最新的船期压在旧告示上。你得把消息送到，还要把等候和绕行算进去。',
+  lit:'最后一封信落在约好的窗口。风从上忍护腕穿过，吹动你亲手写下的路线图。',
+  puzzles:[
+   '渡船原定16:30开，现提前10分钟。登船口在开船前5分钟关闭。从驿站跑到码头需12分钟，途中交信另需4分钟。15:58出发，能否在关闭前到？|能，早到1分钟|能，早到6分钟|不能，晚到3分钟|新船期16:20，登船口16:15关闭。跑步与交信共16分钟，16:14到，早1分钟。',
+   '车站每12分钟一班车，首班7:00。你7:08到站，乘车18分钟，下车后走7分钟。会面8:00开始，要求至少提前20分钟到。最早能比要求的抵达时刻早多少？|3分钟|7分钟|15分钟|要求7:40前或正好到。先等到7:12，再加25分钟，7:37抵达，比要求早3分钟。',
+   '山路在1∶50000的图上长6厘米。信使每小时走6千米，沿途另停8分钟取印。城门17:00关闭。若要在关门前整整5分钟到，几点出发？|16:17|16:25|16:27|实地3千米，步行30分钟，连取印共38分钟。从16:55倒推38分钟即16:17。'
+  ]
+ },
+ {
+  name:'暗街辨迹',
+  story:'影卫试。噬忆兽在战报上留下了漂亮的数字。你必须判断数字的分母、样本和证据是否经得起推敲。',
+  lit:'你在战报边写下“还缺哪条证据”。影卫灯从背后亮起，墙上那些被遮住的条件也有了轮廓。',
+  puzzles:[
+   '试灯前抽40盏，坏8盏；改工艺后抽100盏，坏15盏。批次也换了。哪句既算对又不夸大原因？|样本故障率降5个百分点，原因待查|坏灯多了7盏，新工艺一定更差|故障率下降了5%，全靠新工艺|两次故障率为20%与15%，相差5个百分点。批次同时改变，不能把变化全部归给工艺。',
+   '两组各走同样的路。甲8人中6人按时到，乙12人中9人按时到。甲用旧地图，乙用新地图。哪句报告最可靠？|样本按时率相同，地图效果待核实|乙到达的人数更多，新地图有效|甲迟到的总人数更少，旧地图有效|两组按时率同为75%。比较人数时不能忽略总人数，也不能据此认定哪张图更有效。',
+   '清淤前，巡队在上游每升水测到泥沙8克。清淤后，在下游每升测到6克。队员说“清淤让这里的含沙量下降25%”。最需要先核查什么？|两次采样地点和水情是否可比|两次泥沙量是否恰好相差2克|前一次的8克能否换算成毫克|用8克作基数，差值确实占25%。但地点变了，还要核实水情，不能把断面差直接当成治理效果。'
+  ]
+ },
+ {
+  name:'九印归一',
+  story:'九印之影试。最后一扇门有两道锁。你要在有限的时间和物资里找到同时满足两道约束的办法。',
+  lit:'九枚印记在你脚下汇成一条光路。千灯城记住的，是你每次发现不对、停下来换个办法的那一刻。',
+  puzzles:[
+   '塔顶须连续点亮9分钟。电池可供3600 J，须留至少10%备用。灯牌写着“Use the brightest lamp that fits the budget.” 同款灯功率越大越亮。可选5 W、6 W、7 W，装哪盏？|6 W|5 W|7 W|可用能量3600×90%=3240 J，9分钟为540秒。功率上限6 W，英文要求在预算内选最亮的，取等号。',
+   '两条航线画在1∶200000的海图上。甲长3厘米，限速每小时12千米，另等船8分钟。乙长4厘米，限速每小时16千米，另等船4分钟。双方都按限速走，18:00出发，18:38前必须到，恰好18:38不算。哪条可用？|仅乙|仅甲|两条均可|甲乙实地分别为6、8千米，各行驶30分钟。加等候后甲18:38、乙18:34到，严格早于截止时刻的只有乙。',
+   '守城队有80 g、15%的均匀糖水。只可先舀掉部分糖水，再补纯水至100 g。要求糖的质量分数不超过9%，纯水最多用41 g。哪个操作可行？|舀走20 g，再加40 g水|舀走22 g，再加42 g水|舀走18 g，再加38 g水|目标允许最多9 g糖。原有12 g糖，至少舀走3÷15%=20 g糖水。加水上限又要求最多舀走21 g，只有20 g满足两项。'
+  ]
+ }
+];
+
+// 千灯城的纸上推演。关内只传递玩家已解出的线索，最后一步合并使用。
+// 城市编号按地图顺序排列，与百忍试炼的科目编号不同。
+const CityQuests=[
+ {
+  title:'雷雨中的断桥',
+  story:'雷声过后，云桥在沙盘里断成三截。只有纸忍猫能穿过模型。听清守桥人的话，把落脚处的灯点亮。',
+  need:[1,3,0],
+  win:'断桥合拢。灯下藏着一枚铜哨，刻着“听第二声”。',
+  versions:[
+   {
+    intro:'桥影一闪即逝。让纸忍猫匀速穿过桥面，恰在抵达时点亮对岸的灯。',
+    steps:[
+     {s:0,q:'守桥人说：“从第一声起计时。不要一听见第二声就动，再等两秒才出发。”两声哨响相隔3秒。第几秒出发？',a:['第5秒','第2秒','第3秒'],why:'等待的起点是第二声。第一声后3秒听见第二声，再等2秒。',clue:'第一声后第5秒出发'},
+     {s:1,q:'5块纸板首尾铺成一条直桥，每块长8格。每两块相邻的纸板只重叠1格，没有其他重叠。桥面从头到尾几格？',a:['36格','35格','40格'],why:'5块之间有4处接缝，重复的4格只计一次，5×8－4＝36。',clue:'桥面全长36格'},
+     {s:3,q:'试跑记录在第2秒和第6秒分别显示位置7格、23格。猫沿直线匀速前进，正式过桥也用这个速度。每秒走几格？',a:['4格','8格','6格'],why:'位置相差16格，经过4秒，速度为16÷4＝4格每秒。',clue:'纸忍猫每秒走4格'},
+     {s:-1,q:'计时盘从第一声哨响起只走一次。对岸灯只能闪一瞬，定在第几秒能照到刚好跑完桥面的猫？',a:['第14秒','第12秒','第15秒'],why:'过桥用36÷4＝9秒，出发前还经过了5秒。应在第14秒点灯。',clue:'落点灯在第14秒亮起'}
+    ]
+   },
+   {
+    intro:'模型桥下出现一座镜厅。把贴纸放在纸猫与它的镜像之间，让两边恰好各留一格。',
+    steps:[
+     {s:0,q:'说明写着“每颗星贴占一格。除两端各空一格外，中间不留缝。”贴满整段时，空格合计占多少？',a:['2格','1格','0格'],why:'“各”把要求分给两端，左右各空1格。',clue:'整段两端合计空2格'},
+     {s:1,q:'猫到一面竖直平面镜的垂直距离为x格。另一枚标记在同侧、离镜比猫远4格。两个距离之和是20格，x是多少？',a:['8格','10格','12格'],why:'x＋(x＋4)＝20，两个距离分别是8格和12格，猫对应较短的一个。',clue:'猫起初距镜8格'},
+     {s:3,q:'纸猫不动，平面镜沿垂直镜面的方向远离它3格。镜像相对起初的位置移动几格？',a:['远离猫6格','远离猫3格','靠近猫6格'],why:'镜面远离3格，像到镜面的距离也增加3格。像相对猫共向远处移动6格。',clue:'镜像在原处基础上远离猫6格'},
+     {s:-1,q:'把镜子移动后的猫和像之间的整段距离投到纸带上。按要求贴满这段，需要几颗星贴？',a:['20颗','17颗','22颗'],why:'原本物像间隔8×2＝16格，镜像再远离6格。新间隔22格，扣除两端的2格，需20颗。',clue:'20颗星贴映亮了桥底'}
+    ]
+   },
+   {
+    intro:'云桥的两翼要一起显形。先查清演出规则，再决定一整场最多能放几段桥影。',
+    steps:[
+     {s:0,q:'“开场和谢幕共留6秒，余下时间只播完整桥影，片段间无间隔。”总时长1分钟。桥影能用多少时间？',a:['54秒','48秒','60秒'],why:'“共”指开场和谢幕合在一起占6秒，只需扣一次。',clue:'可播桥影54秒，不播残段'},
+     {s:1,q:'每段桥影先后演两幕。第二幕比第一幕长2秒，第一幕长度的3倍恰好等于第二幕加4秒。每段共几秒？',a:['8秒','6秒','10秒'],why:'第一幕为x秒，则3x＝x＋2＋4，x＝3。两幕为3秒和5秒。',clue:'一段完整桥影用8秒'},
+     {s:3,q:'模型灯匀速耗能，亮12秒消耗36焦耳；投影盘只给桥影分配135焦耳。保持相同功率，灯最多亮多久？',a:['45秒','48秒','36秒'],why:'功率为36÷12＝3瓦，即每秒消耗3焦耳。135÷3＝45秒。',clue:'灯的供能只够投影45秒'},
+     {s:-1,q:'桥影从可播时间的起点连续播放，灯只在播放时亮。要播最多的完整片段，可播时间里会剩下多少秒没有桥影？',a:['14秒','6秒','5秒'],why:'54秒的窗口还受供能限制，最多连续亮45秒，只够5段，共40秒。窗口空余54－40＝14秒。5秒是灯还能亮的时长。',clue:'5段桥影放完，窗口剩14秒'}
+    ]
+   }
+  ]
+ },
+ {
+  title:'暗河的回信',
+  story:'桥那头的暗河不传声音，只传光。河狸邮差送来一封英文信，信纸上的水纹藏着点灯的规矩。',
+  need:[2,4,5],
+  win:'河水倒映出一行银字。邮差把写着“只算合格项”的鱼纹信封交给了你。',
+  versions:[
+   {
+    intro:'信封里有一张虚拟花园图。查一查幼苗的名牌是否够用。',
+    steps:[
+     {s:2,q:'“Of the twelve trays we sent you, the four that carry a red cross are for display only. Count all the remaining trays.” 依照来信，应该把几盘幼苗列入统计？',a:['8盘','4盘','12盘'],why:'the four 指带红叉的4盘，只供展示。all the remaining trays 指剩下的全部托盘。12－4＝8。',clue:'共统计8盘，红叉盘不计'},
+     {s:4,q:'虚拟工坊有160 g、质量分数15%的发光糖水。糖全部变成星点，不计损失。每0.5 g糖能画一个名牌，共能画几个？',a:['48个','24个','32个'],why:'糖有160×15%＝24 g。每半克一个，24÷0.5＝48。',clue:'星点最多画48个名牌'},
+     {s:5,q:'每个可统计的托盘里都有10粒种子，记录显示每盘均有30%未萌发。每盘实际长出了几株幼苗？',a:['7株','3株','10株'],why:'30%是未萌发的比例。萌发率为70%，每盘10×70%＝7株。',clue:'每盘有7株幼苗'},
+     {s:-1,q:'给所有计入的幼苗每株挂一个名牌。用完现有星点后，还缺几个名牌？',a:['8个','0个','32个'],why:'8盘共有8×7＝56株，现有名牌只能覆盖48株，还差8个。',clue:'回信画上8颗空星'}
+    ]
+   },
+   {
+    intro:'夜船要把晶片送到岸边的三层食物链灯塔。每单位能量都由一枚晶片代表，只做图上推演。',
+    steps:[
+     {s:2,q:'“The boat that arrived before noon left six boxes. Leave one sealed for the museum and open the rest.” 能打开几个箱子？',a:['5箱','1箱','6箱'],why:'leave one sealed 指留一箱不拆。the rest 指剩下的5箱。',clue:'可用5箱晶片原料'},
+     {s:4,q:'每箱屏幕都显示“水200 g，已溶入X 90 g”。降温后每100 g水最多溶25 g X，水量不变。每克析出的无水X记作一枚晶片。每箱得多少枚？',a:['40枚','50枚','65枚'],why:'200 g水最终能留下50 g溶解的X，析出90－50＝40 g。',clue:'每个可用箱提供40枚晶片'},
+     {s:5,q:'灯塔模拟“水草→小鱼→大鱼”。第一级向第二级传递15%的能量，第二级再向第三级传递20%。起点能量有多少到达塔顶？',a:['3%','35%','5%'],why:'第二级只接到起点能量的15%，第三级再取这部分的20%。15%×20%＝3%。',clue:'塔顶获得起点能量的3%'},
+     {s:-1,q:'把所有可用晶片放入灯塔底层，每枚代表1个能量单位。塔顶每收到2个单位点亮一盏灯，最多能亮几盏？',a:['3盏','6盏','4盏'],why:'底层有5×40＝200个能量单位。塔顶收到200×3%＝6个单位，够点亮6÷2＝3盏灯。',clue:'塔顶3盏灯发出回信'}
+    ]
+   },
+   {
+    intro:'河狸邮差在等一张银叶明信片。银粉盒空了，只留下配方标签。用开园时段积下的星光换取新银粉，看看能盖几枚章。',
+    steps:[
+     {s:2,q:'“The garden opens at nine in the morning and closes at six in the evening. It stays lit except for the first hour after noon.” 开园时段里，一共照明几小时？',a:['8小时','9小时','7小时'],why:'从上午9时到下午6时共9小时。except for 排除正午后的第一个小时，剩8小时。',clue:'开园共9小时，其中光照8小时'},
+     {s:4,q:'配方标签写着“样品满盒重120 g，空盒重20 g。样品墨液混合均匀，含银粉6 g”。按这份配方，每枚印章用10 g墨液，要消耗多少银粉？',a:['0.6 g','0.5 g','6 g'],why:'样品中墨液实际质量100 g，其中银粉占6%。每次消耗10×6%＝0.6 g。',clue:'每枚印章消耗0.6 g银粉'},
+     {s:5,q:'花园里的银叶在光下每小时制造4单位有机物，光下与暗处每小时都靠呼吸消耗1单位。每个光照小时能净存多少？',a:['3单位','4单位','5单位'],why:'制造量还没扣掉呼吸消耗，净存4－1＝3单位。',clue:'每个光照小时净存3单位，暗处每小时耗1单位'},
+     {s:-1,q:'只用开园时段净存的有机物兑换银粉，每净存1单位可换0.1 g。按配方盖完尽可能多的整枚印章后，还剩多少银粉？',a:['0.5 g','0 g','0.2 g'],why:'光照时净存8×3＝24单位，暗处再消耗1单位，剩23单位，换得2.3 g。盖3枚用1.8 g，余0.5 g。',clue:'银叶印章余下半克星光'}
+    ]
+   }
+  ]
+ },
+
+ {
+  title:'失落的街名',
+  story:'噬忆兽吞掉了街牌上的字。街角还有旧地图、几册年鉴和一群愿意讲故事的居民。把有根据的名字送回去。',
+  need:[6,7,8],
+  win:'字迹从石板上浮起，拼成一方旧街印。印背写着“先核实，再挂牌”。',
+  versions:[
+   {
+    intro:'老邮路从钟楼沿直街通向码头。邮局按每20米一个路段编档，第1段从钟楼起步。找到能在地图上正式署名的路段数。',
+    steps:[
+     {s:6,q:'比例尺1∶5000的旧地图上，钟楼到码头长4厘米。这条街在城中有多少个20米的路段？',a:['10段','100段','20段'],why:'图上1厘米代表50米，4厘米表示200米。每段20米，共10段。',clue:'整条邮路有10段'},
+     {s:7,q:'年鉴从民国元年起，每年向码头新铺一段。民国元年为1912年。1915年底以前铺好的一共几段？',a:['4段','3段','5段'],why:'1912年已铺第一段。数1912、1913、1914、1915，共4个年份。',clue:'1915年底已有4段老路'},
+     {s:8,q:'后铺的路段中，有2段只有匿名留言提供街名，另1段有老街图和门牌簿相互印证。公示前须核实来源，这三段中有几段应暂缓署名？',a:['2段','1段','3段'],why:'匿名留言可作寻访线索，仍需核查。已有两种资料吻合的那一段有依据。',clue:'后铺的路段中有2段须暂缓署名'},
+     {s:-1,q:'这次只给1915年以后新铺、且已核实名字的路段挂牌。除已知存疑处外，其余名字均已核实。要做几块牌？',a:['4块','6块','8块'],why:'10段中先去掉1915年底前的4段，后铺6段里还有2段待核实，剩4段。',clue:'4块新牌指向旧邮局'}
+    ]
+   },
+   {
+    intro:'山城书阁用三枚拨盘管理档案，分别标着藏柜、页码和印本。旧街名藏在一份可以公开展出的印本里。',
+    steps:[
+     {s:6,q:'石阶图的等高距是20米。由海拔100米的泉眼向上，第一条等高线为120米，书阁就在第三条等高线上。书阁海拔多少？',a:['160米','140米','60米'],why:'向上依次为120、140、160米。60米只是相对高度。',clue:'到海拔160米的书阁取卷'},
+     {s:7,q:'要复原清代街名。卷中甲页为当时官署登记的街道簿，乙页为百年后绘制的戏剧布景图。哪份能更直接反映当时登记的街名？',a:['甲页','乙页','两页都不能'],why:'同时期的登记簿直接记载街名。后来的艺术创作还可能加入想象。',clue:'取同时期街道簿的甲页'},
+     {s:8,q:'书阁允许展出街道簿，但新整理稿边上还有志愿者私人电话，未获公开同意。怎样兼顾展览和隐私？',a:['遮去私人号码再展示','征集更多号码一同展示','连同号码照原稿展示'],why:'街名核查用不到私人电话，处理掉无关的私人信息仍能完整展示街名。',clue:'选隐去私人号码的展签'},
+     {s:-1,q:'书阁按海拔每20米编一柜，0米为0号。第一盘拨到柜号，第二盘甲页拨1、乙页拨2，第三盘原稿拨0、隐号本拨2。取出适合公展的史料，三盘之和应是多少？',a:['11','12','9'],why:'160÷20＝8，第一盘拨8。同期街道簿在甲页，第二盘拨1。公展要隐去电话，第三盘拨2。合计8＋1＋2＝11。',clue:'拨盘对齐，印本露出“书阁巷”'}
+    ]
+   },
+   {
+    intro:'织坊巷要重画街名墙。馆员把它做成一串年份方砖，每个历史节点都要配上居民共同选出的图案。',
+    steps:[
+     {s:6,q:'两片街区人口密度不同。甲有居民1200人，面积3平方千米；乙有900人，面积1.5平方千米。密度较高的一片，每平方千米住几人？',a:['600人','400人','900人'],why:'甲为1200÷3＝400，乙为900÷1.5＝600。要比较单位面积人数。',clue:'高密度街区每平方千米600人'},
+     {s:7,q:'旧街年表列出开埠1843年、织坊建成1898年、改作学堂1901年、迁址1912年。馆员只收录20世纪的前20年发生的事，可选几项？',a:['2项','3项','1项'],why:'20世纪的前20年是1901至1920年，选学堂和迁址两项。1898年还在19世纪。',clue:'共选2个历史节点'},
+     {s:8,q:'按街坊议事约定，每个图案须获超过半数有效票方可入选。20张有效票可多选，梭子得11票、棉线10票、木窗14票。几个图案能入选？',a:['2个','3个','1个'],why:'半数为10，超过半数至少要11票。棉线刚好一半，梭子和木窗通过。',clue:'每个历史节点都用2个入选图案'},
+     {s:-1,q:'在两片街区中密度较高的那片取0.5平方千米作样区，按该区平均密度估算。样区每满100人做一组墙砖。每组每个节点的每个入选图案各占一砖，要几砖？',a:['12砖','24砖','6砖'],why:'样区估计600×0.5＝300人，对应3组。每组2个节点，各2个图案，3×2×2＝12砖。',clue:'12块方砖拼出织坊巷'}
+    ]
+   }
+  ]
+ },
+ {
+  title:'九印归灯',
+  story:'噬忆兽把千灯城最后一盏灯藏进了钟楼。铜哨、鱼纹信封和旧街印都在你手里。让三件信物一起开口，九印就能回到城心。',
+  need:[0,1,2,3,4,5,6,7,8],
+  win:'灯芯里钻出一只打着嗝的小兽。它吐出最后一个街名，九区的灯一盏接一盏亮起。忍猫在城门留下一枚小小的爪印。',
+  versions:[
+   {
+    intro:'钟楼的纸桥只容一辆邮车。铜哨决定发车时刻，信封和街印决定投信数量。投信机每投完两封都得看一次冷却灯。',
+    steps:[
+     {s:0,q:'“第一声只报时，第二声落下，等候才开始。等足4秒，方可发车。”第一声记作0秒，第二声记作第5秒。邮车何时出发？',a:['第9秒','第4秒','第5秒'],why:'“才”限定开始等待的时间，由第5秒再等4秒。',clue:'从第9秒发车'},
+     {s:3,q:'邮车在模型上匀速行驶，车头走6格用2秒。若要从桥头到桥尾共走24格，车头需走几秒？',a:['8秒','12秒','4秒'],why:'每秒走3格，24÷3＝8秒。这里量的是车头的移动。',clue:'车头走完全桥需8秒'},
+     {s:2,q:'鱼纹信封写着“Of the eleven letters on the cart, three are blank. Keep only those that carry a message.” 初选几封？',a:['8封','3封','11封'],why:'those 指信件，only those that carry a message 只留下有内容的信。11－3＝8。',clue:'信封初选8封有内容的信'},
+     {s:8,q:'旧街印要求消息能核实。初选信中，2封转发同一则无出处的传闻，1封消息已由市志和原档互证。其余均已查实。要扣下几封？',a:['2封','1封','3封'],why:'同一传闻转发两次仍无可靠来源。已经核实的消息可以采用。',clue:'初选后再扣下2封'},
+     {s:-1,q:'车头到桥尾立即开始投信。每封用2秒，每投完2封要冷却1秒才能继续。最后一封投完即亮灯，不再冷却。从第一声哨响算，灯在第几秒亮？',a:['第31秒','第32秒','第36秒'],why:'第9秒发车，8秒后抵达。合格信有8－2＝6封，分成3组，只有组与组之间要冷却。共9＋8＋6×2＋2＝31秒。',clue:'钟楼在第31秒应声亮起'}
+    ]
+   },
+   {
+    intro:'钟楼化作旋转邮局。看地图找街道，按旧街印查卷号，照鱼纹信封分星砂。第二声铜哨一响，每户要为钟楼留一份星光。',
+    steps:[
+     {s:6,q:'地图上方为北。从纸桥尽头先向上走3格，再向左走3格到投递点。第二声哨响，站牌提示“每户留2克给钟楼”。投递点在桥尽头的哪个方向？',a:['西北','东北','西南'],why:'上方为北，左方为西。先向北再向西，终点在起点西北方。',clue:'查西北街。第二声哨响后，每户留2克给钟楼'},
+     {s:7,q:'旧街印只认辛亥革命发生那一年的簿册。索引写着“1910年卷1，1911年卷2，1912年卷3”。该查哪一卷？',a:['卷2','卷1','卷3'],why:'辛亥革命发生在1911年，1912年是中华民国成立之年。',clue:'查卷2标出的地址数'},
+     {s:2,q:'“Keep the bags marked with a moon, except the one that has a hole.” 共有7袋月纹砂，其中1袋破损，另有2袋完好的星纹砂。能用几袋？',a:['6袋','8袋','7袋'],why:'先限月纹袋，再按except排除破损的1袋。星纹袋无论好坏都不计。',clue:'按信封只取6袋月纹砂'},
+     {s:4,q:'虚拟月纹砂每袋含40克混合物，其中发光物与其他物质质量比3∶5。每袋能得到多少克发光物？',a:['15克','24克','25克'],why:'两部分共8份，发光物占3份。40×3÷8＝15克。',clue:'每袋提供15克发光物'},
+     {s:-1,q:'街簿按卷1、卷2、卷3登记户数。西北街为6、5、9户，东北街为3、9、6户，西南街为5、6、3户。将合格砂中的发光物均分给指定街卷的住户。按第二声哨响的要求留出钟楼份额后，每户还剩几克？',a:['16克','13克','22克'],why:'西北街卷2共5户，6袋共6×15＝90克发光物，每户分90÷5＝18克。每户留2克给钟楼后还剩16克。',clue:'每户还剩16克星光，钟楼收到10克'}
+    ]
+   },
+   {
+    intro:'钟楼里长出一棵影子树。暗河花园给它供光，纸桥投下树影，旧街印把影子送往各家窗台。',
+    steps:[
+     {s:0,q:'铜哨的第二声在14时响起。桥令写着“从此刻起直到19时，除中间休息的一小时外，花园一直开灯”。这段时间共开灯多久？',a:['4小时','5小时','3小时'],why:'14时至19时一共5小时，“除”字扣掉1小时的休息时间。',clue:'光照4小时，黑暗1小时'},
+     {s:5,q:'每株开灯2小时共净积累10单位有机物，关灯半小时消耗1单位。呼吸速率不变，每株每个光照小时实际制造多少？',a:['7单位','5单位','3单位'],why:'光下每小时净存10÷2＝5，呼吸每小时消耗1÷0.5＝2。实际制造5＋2＝7单位。',clue:'每株光下每小时制造7单位，呼吸每小时耗2单位'},
+     {s:1,q:'纸桥两侧一共有16株。左侧比右侧多4株。鱼纹信封只把右侧植株列为合格项，可计入多少株？',a:['6株','10株','8株'],why:'设右侧有x株，左侧x＋4株。2x＋4＝16，右侧6株。',clue:'鱼纹信封认可右侧6株'},
+     {s:8,q:'街印登记了12条点灯申请。甲户共提交了3条，其余9条分别来自另外9户。按每户一份的约定，应分给多少户？',a:['10户','9户','12户'],why:'甲户的3条合并算1户，另外9条算9户。共1＋9＝10户。',clue:'核实后由10户均分'},
+     {s:-1,q:'只取这段时间合格植株净积累的有机物，每单位兑换一颗光豆。各户平分整颗光豆，余数留给影子树。每户几颗，树上剩几颗？',a:['每户10颗，剩8颗','每户12颗，剩0颗','每户16颗，剩8颗'],why:'每株制造7×4＝28单位，5小时呼吸消耗10单位，净存18。6株共108颗，平分给10户，每户10颗，余8颗。',clue:'8颗光豆照亮影子树'}
+    ]
+   }
+  ]
+ }
+];
+
+// 千灯城 · 原卷、百忍、经验和红包均不在这里结算。
+const Town=(()=>{
+ const subjects=[2,1,0,3,8,4,5,6,7],posts=['下忍','中忍','上忍','影卫','九印之影'],ink=['#ffc5c8','#ffcf94','#b4e2ff','#c9b7ff','#ff9f88','#afe6ab','#7fe7d9','#ffda7a','#a9c7ff'];
+ const designs=[['月下远山','竹影小径','流星海港','拂晓云城'],['纸灯笼','萤火瓶','星月吊灯','莲花灯'],['木架书卷','风铃盆栽','星象仪','宝石塔']];
+ let view='map',n=0,probe=false;
+ const num=(z,lo,hi)=>Number.isSafeInteger(z)&&z>=lo&&z<=hi;
+ const blank=()=>({v:1,jobs:{},decor:[0,0,0],guest:-1,decorAt:0}),data=()=>db.town??=blank();
+ const cross=k=>k>=9&&k<=12,task=k=>k<9?CityLamps[k]:k<13?CityQuests[k-9]:CityRanks[k-13],name=k=>cross(k)?task(k).title:task(k).name;
+ const variants=k=>cross(k)?task(k).versions:task(k).puzzles;
+ const unlocked=k=>!!data().jobs[k]?.done,howMany=(a,b)=>Array.from({length:b-a},(_,j)=>unlocked(j+a)?1:0).reduce((a,b)=>a+b,0);
+ const marks=z=>Seals.marks[subjects[z]],sub=z=>Seals.sub[subjects[z]],stage=z=>Seals.stage(subjects[z]);
+ const lights=()=>subjects.map((s,k)=>unlocked(k)?2:stage(k)>0?1:0);
+ const qualified=k=>k<9?stage(k)>=3:cross(k)?task(k).need.every(z=>unlocked(z))&&(k<12||[9,10,11].every(unlocked)):Growth.status().level>=(k-12)*10&&(k===13||unlocked(k-1));
+ const emblem=z=>'<b class="ctGlyph" style="--ct:'+ink[z]+'">'+marks(z)+'</b>';
+ const line=(a,t,d,cl='',off=false)=>btn(a,'<span class="grow">'+esc(t)+'<small>'+esc(d)+'</small></span>'+icon(off?'lock':'next',16),'ctLine '+cl,off?'disabled':'');
+ const back=(t,a='ctMap')=>'<div class="row heading">'+btn(a,icon('back'),'square','aria-label="返回"')+'<h1>'+esc(t)+'</h1></div>';
+ function valid(v){
+  if(!v||v.v!==1||!Array.isArray(v.decor)||v.decor.length!==3||!v.decor.every(x=>num(x,0,3))||!num(v.guest,-1,8)||!v.jobs||typeof v.jobs!=='object'||Array.isArray(v.jobs))return false;
+  if(!num(v.decorAt,0,8640000000000000)||v.decor.some((x,h)=>x!==0&&!v.jobs[(x-1)*3+h]?.done))return false;
+  return Object.entries(v.jobs).every(([key,r])=>{
+   const k=+key;if(k>13&&!v.jobs[k-1]?.done||String(k)!==key||!num(k,0,17)||!r||!num(r.alt,0,variants(k).length-1)||!num(r.miss,0,999999)||!num(r.pick,-1,2)||!num(r.done,0,8640000000000000)||typeof r.order!=='string'||r.order.split('').sort().join('')!=='012')return false;
+   const len=cross(k)?variants(k)[r.alt].steps.length:1;
+   return num(r.p,0,len-1)&&!!r.done===(r.p===len-1&&r.pick===0)&&Array.isArray(r.faults)&&r.faults.every(f=>num(f,-1,8))&&(!r.done||!cross(k)||task(k).need.every(h=>v.jobs[h]?.done)&&(k!==12||[9,10,11].every(h=>v.jobs[h]?.done)))
+  })
+ }
+ function merge(a,b){
+  if(!valid(b.town))return;
+  if(!a.town){a.town=JSON.parse(JSON.stringify(b.town));return}
+  for(const [k,u] of Object.entries(b.town.jobs)){
+   const t=a.town.jobs[k];const advanced=t&&!u.done&&!t.done&&(u.miss>t.miss||u.miss===t.miss&&(u.p>t.p||u.p===t.p&&u.pick>=0&&t.pick<0));
+   if(!t||advanced||u.done&&(!t.done||t.done>u.done))a.town.jobs[k]=JSON.parse(JSON.stringify(u))
+  }
+  const t=a.town,u=b.town;
+  if(u.decorAt>t.decorAt){t.decor=u.decor.slice();t.guest=u.guest;t.decorAt=u.decorAt}
+ }
+ function recent(add){for(const [k,r] of Object.entries(data().jobs))if(r.done)add({submitted:r.done},name(+k),+k<9?'区域复明':+k<13?'合印完成':'晋升印章','ctIndex:'+k)}
+ const logDoor=()=>Object.keys(data().jobs).length?line('ctReport','千灯城战报',howMany(0,9)+' 区复明 · '+howMany(9,13)+' 次合印 · '+howMany(13,18)+' 枚晋升印章'):'';
+ const rankDoor=()=>line('ctBadges','晋升委托',howMany(13,18)+' / 5 枚印章 · 每十级开放一项');
+ const lantern='<svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><g stroke="#241f43" stroke-width="3" stroke-linejoin="round"><path d="M21 9h22v41H21zM32 4v54M26 60l6-6 6 6" fill="#ffc345"/><rect x="10" y="13" width="44" height="33" rx="14" fill="#ff786b"/><ellipse cx="32" cy="30" rx="13" ry="17" fill="#ffca68"/><path fill="#fff6aa" d="m32 18 3 8 7 4-7 3-3 8-3-8-7-3 7-4Z" stroke="none"/></g></svg>';
+ function door(){return btn('ctOpen',lantern+'<span class="grow">千灯城<small>'+howMany(0,9)+' / 9 区 · '+(unlocked(12)?'全城复明':'跨科冒险')+'</small></span>'+icon('next',16),'nsDoor ctDoor')}
+ const progress=k=>{const r=data().jobs[k];return !r?'':r.done?'已完成':r.pick>0?'换题再试':r.pick===0?'已获线索':'继续'};
+ function reason(k){
+  if(unlocked(k))return k<9?'已复明':k<13?'回看战报':'印章已获';
+  if(k<9)return qualified(k)?'挑战灯谜':stage(k)?'修行中':'去修行';
+  if(cross(k)){
+   if(k===12&&!qualified(k))return '先完成三次合印';
+   const lack=task(k).need.filter(z=>!unlocked(z));
+   return lack.length?'还需'+lack.map(z=>marks(z)+'印').join('、'):(progress(k)||'合印挑战')
+  }
+  if(k>13&&!unlocked(k-1))return '先拿到'+posts[k-14]+'印章';
+  return qualified(k)?'可挑战':'Lv.'+(k-12)*10+' 开放'
+ }
+ function map(){
+  const win=unlocked(12),cnt=howMany(0,9),lit=lights();
+  const work=Object.keys(data().jobs).map(Number).find(k=>!unlocked(k)&&qualified(k));
+  const next=work??[12,9,10,11,0,1,2,3,4,5,6,7,8].find(k=>!unlocked(k)&&qualified(k))??lit.indexOf(1);
+  const route=next<0?0:next;
+  return back('千灯城','go:home')+'<section class="ctSky"><div class="ctImage">'+CityArt.map(lit,win)+'</div><div class="ctLegend"><b>'+(win?'万家灯火，记忆归城':cnt+' / 9 区复明　·　'+howMany(9,13)+' / 4 合印')+'</b><p>'+(win?'噬忆兽散成点点星火。城里重新有人讲起你一路找回的故事。':'噬忆兽偷走了灯里的记忆。任选一区，精通一招，再解开灯谜。每集齐一组印，就能合力修复一段故事。')+'</p></div></section>'+
+   '<div class="ctNav">'+btn('ctRoom','我的家园','nsChip')+btn('ctBadges','晋升委托','nsChip')+btn('ctReport','战报','nsChip')+'</div>'+
+   (win?line('ctReport','查看全城战报','九印归灯 · 复盘跨科线索','ctGold'):line('ctIndex:'+route,(work!=null?'继续 · ':next<0?'从这里开始 · ':'推荐 · ')+name(route),reason(route),'ctGold'))+
+   '<div class="ctDistricts">'+CityLamps.map((a,z)=>btn('ctIndex:'+z,emblem(z)+'<b>'+a.name+'</b><small>'+sub(z)+' · '+reason(z)+'</small>','ctDistrict mode'+lit[z],skin(z))).join('')+'</div>'+
+   '<h2 class="ctTitle">合印篇</h2>'+CityQuests.map((q,h)=>line('ctIndex:'+(h+9),q.title,reason(h+9),unlocked(h+9)?'ctLit':'')).join('')
+ }
+ const skin=z=>'style="--ct:'+ink[z]+'"';
+ function message(k){
+  const x=task(k);if(k<9)return '精通一项'+sub(k)+'忍术，可点亮'+marks(k)+'印。';
+  if(cross(k))return k===12?'三组线索都找回来，才能打开城心。':x.need.map(z=>name(z)+' · '+marks(z)).join('　');
+  return 'Lv.'+(k-12)*10+' 级委托 · '+posts[k-13]+'印章'
+ }
+ function open(k){
+  n=k;view='detail';
+  if(k===0&&qualified(k)&&!unlocked(k)&&cnProbeStatus()!=='done'){probe=true;return go('cnCheck')}
+  go('town')
+ }
+ function intro(){
+  const a=task(n),r=data().jobs[n],done=unlocked(n),can=qualified(n),z=n<9?n:0;
+  const picks=n===12?[9,10,11]:cross(n)?a.need:[];
+  const route=n<9?btn('ctVisit:'+n,'去修行 · '+sub(n)+'忍术','big'):n>=13?line(n>13&&!unlocked(n-1)?'ctIndex:'+(n-1):'go:growth',reason(n),'等级按成长经验计算，晋升任务可补做'):picks.filter(h=>!unlocked(h)).map(h=>line('ctIndex:'+h,name(h),reason(h))).join('');
+  const head=n<9?emblem(z):lantern;
+  return back(name(n),n>12?'ctBadges':'ctMap')+'<section class="nsLesson ctIntro" '+skin(z)+'><div class="ctIntroTitle">'+head+'<b>'+message(n)+'</b></div><p>'+esc(a.story)+'</p>'+
+   (done?ending(r):!can?route:'<small>'+(cross(n)?'收集各科线索，再一次做出决定。':'答错可立即换题，已经获得的能力保留。')+'</small>'+btn('ctJob',r?'继续任务':n<9?'解开灯谜':n<13?'开始合印':'接受委托','big'))+'</section>'
+ }
+ function ending(r){
+  const t=task(n);
+  const award=n<9?'找回'+marks(n)+'印 · 家园得到「'+designs[n%3][1+Math.floor(n/3)]+'」':n<13?n===12?'九印归灯 · 终章完成':'合印成功':posts[n-13]+'印章已收下';
+  const unlockedChapter=n<9?CityQuests.findIndex(x=>x.need.includes(n)&&x.need.length===3):-1;
+  const next=unlockedChapter>=0?9+unlockedChapter:n>=9&&n<=11?12:null;
+  return '<div class="ctReward"><strong>'+award+'</strong><p>'+esc(cross(n)?t.win:t.lit)+'</p></div>'+
+   (n===12?btn('ctReport','看终章战报','big'):next!=null&&qualified(next)&&!unlocked(next)?btn('ctIndex:'+next,'进入 · '+name(next),'big'):btn(n>=13?'ctBadges':'ctMap',n>=13?'回晋升委托':'回千灯城','big'))+
+   (n<9?btn('ctRoom','去布置家园','medium'):'')
+ }
+ function challenges(k,r){
+  if(cross(k))return variants(k)[r.alt].steps;
+  const [q,a,b,c,why]=variants(k)[r.alt].split('|');return [{s:k<9?k:-1,q,a:[a,b,c],why}]
+ }
+ function nextOrder(prev=''){
+  const choices=['012','021','102','120','201','210'].filter(s=>s.indexOf('0')!==prev.indexOf('0'));return choices[Math.floor(Math.random()*choices.length)]
+ }
+ function job(){
+  const r=data().jobs[n],steps=challenges(n,r),card=steps[r.p],picked=r.pick>=0,ok=r.pick===0,has=cross(n);
+  const files=has?steps.slice(0,r.p).map((s,j)=>'<li><strong>'+sub(s.s)+'</strong> '+esc(s.clue)+'</li>').join(''):'';
+  return back(name(n),n>12?'ctBadges':'ctMap')+'<article class="nsLesson" '+skin(card.s>=0?card.s:1)+'><div class="ctKicker">'+(card.s<0?has?'合印决策':'晋升考验':sub(card.s)+' · '+marks(card.s)+'印')+'　'+(r.p+1)+' / '+steps.length+'　'+(r.miss?'重试 '+r.miss:'不限时')+'</div>'+
+   (has?'<p class="ctIntroText">'+esc(variants(n)[r.alt].intro)+'</p>':'')+
+   (files?'<div class="ctClues"><b>随身线索</b><ul>'+files+'</ul></div>':'')+
+   '<h3>'+esc(card.q)+'</h3><div class="nsOpts">'+[...r.order].map((v,h)=>btn('ctSolve:'+v,'<b>'+'ABC'[h]+'</b>'+esc(card.a[v]),'nsOpt'+(picked?(v==='0'?' ok':+v===r.pick?' bad':''):''),picked?'disabled':'')).join('')+'</div>'+
+   (picked?'<div class="nsExplain"><b>'+(ok?(r.done?'任务完成':'获得线索'):'再核对这一步')+'</b><p>'+esc(card.why)+'</p>'+(ok&&card.clue?'<strong>'+esc(card.clue)+'</strong>':'')+'</div>'+
+   (r.done?ending(r):btn('ctContinue',ok?'带上线索继续':has?'换一案 · 重新取线索':'换个谜面再试','big')):'')+'</article>'
+ }
+ function room(){
+  const d=data(),s=d.guest>=0?d.guest:db.seals?.ally??-1,g=s>=0&&Seals.stage(s)?'<div class="ctPartner">'+CompanionArt.icon(s,Seals.stage(s))+'</div>':'';
+  return back('我的家园')+'<div class="ctRoom">'+CityArt.room(lights(),d.decor)+g+'</div><section class="nsLesson">'+designs.map((a,h)=>'<b>'+['窗景','灯具','书桌'][h]+'</b><div class="ctDecor">'+a.map((t,z)=>{
+   const k=(z-1)*3+h,can=z===0||unlocked(k);
+   return btn(can?'ctDecor:'+h+'_'+z:'ctIndex:'+k,t+(can?'':'<small>'+marks(k)+'印解锁</small>'),'nsChip'+(d.decor[h]===z?' on':''))}).join('')+'</div>').join('')+'<b>来家里做客</b><div class="ctNav">'+btn('ctGuest:-1','随行伙伴','nsChip'+(d.guest<0?' on':''))+subjects.filter(i=>Seals.stage(i)>0).map(i=>btn('ctGuest:'+i,Seals.names[i],'nsChip'+(i===d.guest?' on':''))).join('')+'</div></section>'
+ }
+ function badges(){
+  return back('晋升委托')+'<section class="ctLegend"><b>'+Growth.status().rank+'　Lv.'+Growth.status().level+'</b><p>每十级开放一次委托。依次完成可获得专属印章，不影响原有等级和红包。</p></section>'+CityRanks.map((x,h)=>line('ctIndex:'+(13+h),posts[h]+' · '+x.name,reason(h+13),unlocked(13+h)?'ctLit':'')).join('')
+ }
+ function report(){
+  const d=data(),rows=Object.keys(d.jobs).map(Number).sort((k,l)=>d.jobs[l].done-d.jobs[k].done),miss=rows.reduce((a,k)=>a+d.jobs[k].miss,0);
+  return back('千灯城战报')+'<section class="ctLegend"><b>'+(unlocked(12)?'九印归灯 · 全城复明':'找回的记忆')+'</b><p>'+howMany(0,9)+' / 9 区　'+howMany(9,13)+' / 4 合印　'+howMany(13,18)+' / 5 印章</p><small>累计失误 '+miss+' 次 · 独立觉醒 '+subjects.reduce((x,s)=>x+Seals.awake(s),0)+' 招</small></section>'+
+   (rows.length?rows.map(k=>{
+    const r=d.jobs[k],faults=[...new Set(r.faults.map(z=>z<0?'综合判断':sub(z)))].join('、');
+    const log=r.done&&cross(k)?'<details class="ctMemo"><summary>回看合印线索</summary>'+challenges(k,r).map(x=>'<p><strong>'+(x.s<0?'决策':sub(x.s))+'</strong> '+esc(x.clue||x.why)+'</p>').join('')+'</details>':'';
+    return '<section>'+line('ctIndex:'+k,name(k),progress(k)+' · '+(r.miss?faults+'失误 '+r.miss+' 次':r.done?'首轮通过':'已留进度'),r.done?'ctLit':'')+log+'</section>'
+   }).join(''):line('ctMap','先找回一枚印','任选一区，精通一招后解灯谜'))
+ }
+ function page(){return '<div class="nsWrap ctWrap">'+({map,detail:intro,job,room,badges,report})[view]()+'</div>'}
+ function act(a,v){
+  const d=data();let r=d.jobs[n];
+  if(a==='ctOpen'||a==='ctMap')view='map';
+  if(a==='ctIndex'&&num(+v,0,17))return open(+v);
+  if(a==='ctReturn')view='detail';
+  if(a==='ctVisit'&&num(+v,0,8)){n=+v;return Seals.visit(subjects[n])}
+  if(a==='ctJob'){
+   if(!qualified(n)||r?.done)return;
+   if(!r)d.jobs[n]={alt:Math.floor(Math.random()*variants(n).length),miss:0,p:0,pick:-1,done:0,order:nextOrder(),faults:[]};
+   view='job';save()
+  }
+  if(a==='ctSolve'){
+   if(view!=='job'||!r||r.done||r.pick!==-1||!num(+v,0,2)||!qualified(n))return;
+   const steps=challenges(n,r);r.pick=+v;
+   if(r.pick!==0){r.miss++;if(!r.faults.includes(steps[r.p].s))r.faults.push(steps[r.p].s)}
+   else if(r.p===steps.length-1)r.done=Date.now();
+   save()
+  }
+  if(a==='ctContinue'){
+   if(view!=='job'||!r||r.done||r.pick<0)return;
+   if(r.pick===0)r.p++;
+   else{
+    // 不同案件的数值、取证对象有别，新案不能自动赠送上一案答过的线索。
+    r.alt=(r.alt+1)%variants(n).length;r.p=0
+   }
+   r.pick=-1;r.order=nextOrder(r.order);save()
+  }
+  if(a==='ctBadges')view='badges';
+  if(a==='ctRoom')view='room';
+  if(a==='ctReport')view='report';
+  if(a==='ctDecor'){
+   const [h,z]=v.split('_').map(Number);if(!num(h,0,2)||!num(z,0,3)||z&&!unlocked((z-1)*3+h))return;
+   d.decor[h]=z;d.decorAt=Date.now();save()
+  }
+  if(a==='ctGuest'&&(+v===-1||num(+v,0,8)&&Seals.stage(+v)>0)){d.guest=+v;d.decorAt=Date.now();save()}
+  go('town',a==='ctDecor'||a==='ctGuest')
+ }
+ function returnCN(){if(!probe)return false;probe=false;go('town');return true}
+ return {valid,merge,door,page,act,qualified,lights,returnCN,logDoor,recent,rankDoor}
 })();
 
 const STORE='ninjaneko.words.v1';
@@ -10074,6 +10812,7 @@ function dueName(day){
 }
 const WRE=/^[a-z]{2,15}$/;
 function parseSave(v){
+  if(v.town!==undefined&&!Town.valid(v.town))throw Error("千灯城记录不完整");
   if(v.seals!==undefined&&!Seals.valid(v.seals))throw Error("忍术记录不完整");
   if(v.growth!==undefined&&!Growth.valid(v.growth))throw Error('成长记录不完整');
   if(v.reads!==undefined)validateReads(v.reads);
@@ -10301,6 +11040,7 @@ function recentTasks(){
     if(!Number.isInteger(day))return;
     list.push({day,ms,title,result,action})
   };
+  Town.recent(add);
   Sprint.snapshot().forEach((x,i)=>{if(x.last)add(x.last,ALL_SUBJECTS[i]+' · 百忍试炼',x.last.score+' 分','spReport:'+i)});
   for(const r of papers)add(r,r.title,(r.key==='first'?'首卷':'换卷')+' '+r.score+' 分',(r.key==='first'?'recordStage:':'recordLast:')+r.id);
   COURSE.forEach((t,i)=>{
@@ -10329,7 +11069,7 @@ function recentTasks(){
 function records(){
   const keys=Object.keys(db.stats),bad=mistakes(),t=dateCode(),tom=keys.filter(k=>db.stats[k].due===t+1);
   return `${heading('学习记录','',btn('go:backup','备份进度','small'))}
-  ${Sprint.ledgerDoor()}${recentTasks()}<div id="offlineReady" class="hint left" ${offlineReady?"":"hidden"}>游戏已缓存，可离线练习。电子教材需联网。</div>
+  ${Sprint.ledgerDoor()}${recentTasks()}${Town.logDoor()}<div id="offlineReady" class="hint left" ${offlineReady?"":"hidden"}>游戏已缓存，可离线练习。电子教材需联网。</div>
   ${marksDoor()}${combinedRecords()}${trainingSummary()}${readSummary(true)}
   <div class="panel">
     <h2>英语默写</h2><div class="metrics">${[[keys.length,'练过的词'],[due().length,'今天待复习'],[tom.length,'明天到期']].map(([a,b])=>`<div><b>${a}</b><small>${b}</small></div>`).join('')}</div>
@@ -10345,7 +11085,7 @@ function records(){
 function dueNameExact(d){let date=new Date(d*86400000);return `${date.getUTCMonth()+1} 月 ${date.getUTCDate()} 日`}
 function backup(){
   return `${heading('备份进度','history')}<div class="panel">
-  <h2>存一份到自己的设备</h2><p class="sub">包含本机忍猫装扮、成长经验、九印修行和伙伴、百忍试炼、错题复习和周奖励、九科星星、答卷文字、批改进度、红包记录、原卷错题、阅读与默写进度和图纸。纸上原稿请单独保管。换设备或网址前先下载一份，请勿公开分享。</p>
+  <h2>存一份到自己的设备</h2><p class="sub">包含本机忍猫装扮、成长经验、九印修行、伙伴、千灯城和家园、百忍试炼、错题复习和周奖励、九科星星、答卷文字、批改进度、红包记录、原卷错题、阅读与默写进度和图纸。纸上原稿请单独保管。换设备或网址前先下载一份，请勿公开分享。</p>
   ${btn('export','下载进度文件','big')}
   <hr><h2>恢复进度</h2><p class="sub">从之前保存的 JSON 文件恢复。确认前不会替换当前记录。</p>
   <input id="file" type="file" accept=".json,application/json" aria-label="选择备份文件">
@@ -20591,7 +21331,7 @@ function audioBtn(k,txt='听发音'){return btn('sound:'+k,icon('sound')+txt,'sm
 icons.read='M3 4h12v7M3 4v16h9M6 8h6M6 12h3M18 18l4 4m-2-7a4 4 0 1 1-8 0 4 4 0 0 1 8 0';
 const groups=[['home','today','全科'],['reading','read','阅读'],['dictation','pen','默写'],['album','art','拼豆'],['history','stats','记录']];
 function chrome(){
-  let current=({camp:academyNav,subject:'home',list:'dictation',detail:'dictation',custom:'dictation',pic:'album',marks:'history',notebook:'history',backup:'history',report:'reading',reread:'reading'})[screenName]||screenName;
+  let current=({town:'home',growth:'home',seals:'home',camp:academyNav,subject:'home',list:'dictation',detail:'dictation',custom:'dictation',pic:'album',marks:'history',notebook:'history',backup:'history',report:'reading',reread:'reading'})[screenName]||screenName;
   return `<header><div class="bar">${btn('go:home',mini('cat','logo')+'忍猫行动','brand')}
     <nav>${groups.map(([id,ic,label])=>btn('go:'+id,icon(ic,21)+label,id===current?'sel':'',id===current?'aria-current="page"':'')).join('')}</nav>
     ${btn('go:books',icon('book',17)+'教材书架','small shelf')}</div></header>`;
@@ -20652,7 +21392,7 @@ function go(name,stay=false){
     app.innerHTML='<div id="cnBox"></div>';
     startCnProbe(app.firstElementChild,()=>{
       if(location.hash==='#cn-check')try{window.history.replaceState(null,'',location.pathname+location.search)}catch{}
-      courseID=2;if(Seals.returnCN())return;go('subject');
+      courseID=2;if(Town.returnCN()||Seals.returnCN())return;go('subject');
     });
     return;
   }
@@ -20663,7 +21403,7 @@ function go(name,stay=false){
     return;
   }
   const game=['play','result','reader','drill','trial'].includes(name);
-  const body=({home,seals:Seals.page,growth:Growth.page,dictation,subject,drill,trial,marks,editSheet,notebook,list,detail,custom,books,album,pic,history:records,backup,play:round,result,reading:readingHall,reader:readSession,report:readReport,reread:readReview})[name]();
+  const body=({home,town:Town.page,seals:Seals.page,growth:Growth.page,dictation,subject,drill,trial,marks,editSheet,notebook,list,detail,custom,books,album,pic,history:records,backup,play:round,result,reading:readingHall,reader:readSession,report:readReport,reread:readReview})[name]();
   app.innerHTML=(game?'':chrome())+`<main class="${name==='reader'?'readPage':['trial','drill'].includes(name)?'normal drillPage':game?'game':['home','dictation'].includes(name)?'wide':'normal'}">${!canSave?'<div class="warning">当前窗口无法保存进度，请在离开前备份。</div>':''}${body}</main>`;
   document.querySelectorAll('[data-pixel]').forEach(c=>pixel(c,pattern(c.dataset.pixel).rows));
   if($('#sky'))nightScene($('#sky'));
@@ -20691,6 +21431,7 @@ Finals.bind(app,()=>screenName==='trial'&&examView==='write'&&db.trials?.[course
 app.addEventListener('click',e=>{
   const b=e.target.closest('button[data-a]');if(!b||b.disabled||!app.contains(b))return;
   const [a,value]=b.dataset.a.split(':');
+  if(a.startsWith('ct'))return Town.act(a,value);
   if(a.startsWith('ns'))return Seals.act(a,value);
   if(a.startsWith('ng'))return Growth.act(a,value);
   if(a==='sprint'||a==='spBook'||a==='spReport')return Sprint.open(+value,a==='spBook'?'book':a==='spReport'?'report':'lobby',screenName);
@@ -20727,7 +21468,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':12e539f83a411bd1';
+    const cacheName = 'neko-beads:' + scope + ':3dea3cf0edfc3851';
     const ready = !!(await caches.match(scope, {cacheName})) &&
                   !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
