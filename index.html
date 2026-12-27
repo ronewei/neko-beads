@@ -1032,6 +1032,31 @@ nav button{padding:0 12px}
  .spStage .spHint p{margin:1px 0}.spStage .spGems i{aspect-ratio:auto;height:24px;border-radius:10px}
 }
 
+.ngDoor,.ngSheet,.ngBadge{border:var(--edge);border-radius:19px;overflow:hidden;background:#272242;color:#fff;box-shadow:0 4px 0 #32213d}
+.ngDoor{display:flex;text-align:left;gap:10px;align-items:center;padding:5px 12px 4px 5px;min-width:0;background:linear-gradient(112deg,#322255,#322656 55%,#41356d)}
+.ngDoor strong,.ngMeta{display:inline-block;font-size:14px;overflow-wrap:anywhere}
+.ngDoor strong{max-width:8em;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;vertical-align:middle}
+.ngMeta{font-weight:900;background:#ffd568;color:#291f45;border-radius:7px;padding:3px 6px;margin-right:5px;font-size:12px}
+.ngInfo{display:block;font-weight:800;font-size:13px;text-align:right;white-space:nowrap}.ngInfo svg{vertical-align:middle}.ngInfo small{display:block;font-size:11px;color:#d1c8ee;margin-top:3px}
+.ngCat{display:block;flex:none;width:60px;aspect-ratio:1}.ngCat svg{display:block;width:100%;height:100%}
+.ngTrack{height:8px;display:block;margin-top:6px;background:#16142d;border-radius:8px;overflow:hidden}.ngTrack i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#41c7bf,#97ffd8)}
+.ngSheet{margin-bottom:16px}.ngDusk{position:relative;isolation:isolate;display:flex;align-items:center;min-height:192px;background:radial-gradient(#ffedbf 1px,transparent 1.2px) 6px 7px/48px 48px,linear-gradient(#352769,#75448a 55%,#ea8871)}
+.ngMoon,.ngHill{position:absolute;z-index:-1;inset:0}
+.ngMoon{width:40%;left:8%;aspect-ratio:1;top:11%;background:#ffe6aa;border-radius:50%;box-shadow:0 0 45px #ffb175a8}
+.ngHill{top:43%;background:linear-gradient(#533471,#30204f);clip-path:polygon(0 53%,14% 9%,31% 54%,42% 28%,67% 78%,76% 51%,88% 70%,100% 25%,100% 100%,0 100%)}
+.ngDusk .ngCat{width:56%;max-width:285px}.ngId{width:44%;text-shadow:0 2px 3px #281733;padding:12px 10px 12px 0;font-size:13px;font-weight:800}.ngId .ngMeta{text-shadow:none;font-size:14px}.ngId h2{font-size:clamp(23px,6vw,30px);margin:10px 0;color:#fff;overflow-wrap:anywhere}
+.ngBar{padding:12px 17px 15px;background:#262044;color:#fff;font-size:14px}.ngBar small{color:#dcd6f8;display:block;margin-top:7px}.ngBar .ngTrack{height:11px}
+.ngPanel{margin:16px 0;padding:16px}.ngPanel h2{font-size:18px}.ngName{display:block;width:100%;border:1.5px solid #352450;border-radius:11px;margin:6px 0 12px;font:inherit;padding:9px}
+.ngTiles,.ngPick,.ngToggle,.ngBadge{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.ngToggle{margin:12px 0;min-height:40px}.ngTile,.ngStart button{flex:auto;min-height:44px;margin:0}.ngTile{padding:7px 8px;border:1.5px solid #342952;border-radius:12px;font-size:13px;font-weight:800;background:white}.ngTiles{margin:12px 0}
+.ngTile.on,.ngRanks .lit{background:#86efd0;color:#212044}.ngTile:disabled{background:#edeaf2;color:#655f75;border-color:#ddd9e6}
+.ngPick{gap:0;flex-wrap:nowrap}.ngPick b{min-width:36px;font-size:13px}.ngPaint{flex:1;min-width:0;min-height:44px;display:grid;place-items:center;background:none;border:0;padding:0}.ngPaint i{display:grid;place-items:center;width:26px;aspect-ratio:1;border:1.5px solid #262044;border-radius:100%;font-style:normal;color:white;text-shadow:0 1px 3px #222}.ngPaint.on i{box-shadow:0 0 0 2px #fff,0 0 0 4px #262044}
+.ngBadges,.ngRanks{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:12px}.ngBadges div,.ngRanks span{display:grid;justify-items:center;align-content:center;gap:4px;padding:9px 2px;background:#f3f0f8;border-radius:12px;color:#635d76;font-size:13px;text-align:center}.ngBadges small,.ngRanks small{font-size:11px;line-height:1.4}.ngBadges .lit{background:#fff0b5;color:#583124}.ngPanel details{margin-top:15px;font-size:14px;line-height:1.65}.ngBadge{padding:10px 15px;justify-content:space-between}
+@media(min-width:801px){.ngDoor{grid-column:2;grid-row:3;align-self:start}}
+@media(max-width:359px){.ngDoor{gap:6px}.ngDoor .ngCat{width:46px}.ngDoor strong{font-size:12px}.ngMeta{font-size:11px}}
+.spRoot.ngReduced *{animation:none!important;transition:none!important}
+.ngPanel .ngToggle input{width:20px;height:20px;flex:none;margin:0}.ngStart{flex-wrap:nowrap}.ngStart button{width:50%;font-size:16px}
+
+
 </style>
 <template id="cnSkin"><style>:host{
  --ink:#29233e;--sea:#16665d;--mint:#67e1c1;--yellow:#ffd051;--cream:#fff9eb;--peach:#ff8b6a;
@@ -1362,7 +1387,7 @@ main{padding:0!important;width:100%;margin:0}
 #root .shelf small{overflow-wrap:anywhere}
 </style><div id="notice"></div><header class="mast" id="mast" hidden></header><main id="root"></main></template>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:415bf354d7efe38c -->
+<!-- neko-shell:a7fd077b9ed29c6f -->
 </head>
 <body>
 <div id="app"></div>
@@ -5465,6 +5490,7 @@ function home(){
       <div class="heroText"><div class="badge"><i></i><span id="cacheState" aria-live="polite">${offlineReady?"九科 · 可离线玩":"九科 · 37 关"}</span></div>
       <h1>忍猫行动</h1><div class="heroActions">${btn('spSelect','ϟ 百忍试炼','spQuick')}${btn('go:marks',icon('stats',16)+'看卷面','glass','aria-label="目标 95 · 看卷面"')}</div></div><i class="flare"></i></section>
     ${payoutBanner()}
+    ${Growth.door()}
     ${subjectGrid()}
     ${missionCard({title,label,guide,action,call,ex})}${patchDoor()}
     <section class="miniDoors">${readingDoor()}${btn('go:notebook',mini('star')+`<div class="grow"><strong>错题本</strong><small>${rn?'有 '+rn+' 道到期，先在纸上重做':'快答自动收录 · 原卷手动记'}</small></div>`+icon('next'),'panel door')}</section>
@@ -7262,6 +7288,7 @@ function validateTrials(data){
 }
 // 恢复旧备份时，已保存的最高星和本机首卷优先，避免回档再次结算。
 function preserveAchievements(incoming,local){
+  if(local.growth)Growth.merge(incoming,local);
   for(const [i,r] of Object.entries(local.training||{})){
     const best=bestStars(i,local);
     if(best>bestStars(i,incoming)){
@@ -7603,6 +7630,147 @@ function notebookAction(a,v,b){
   save();go('notebook');if(canSave)notify(msg);
 }
 
+// 九印觉醒 · 本机成长账。只读取答题证据，绝不回写判分、计时或奖励。
+const Growth=(()=>{
+ const stages=['学徒','下忍','中忍','上忍','影卫','九印之影'],cost=[80,120,180,250,350];
+ const colors={fur:['#F5B056','#FCF2D4','#8E9AC1','#704B56','#FDBBB2','#64C5BA'],eyes:['#22ADC0','#D77C25','#816AE9','#50A267','#DA6574','#498AE3'],scarf:['#E94653','#14A799','#6351D7','#F89D28','#2676C8','#BE407A']};
+ const persona=['热血','高冷','呆萌','捣蛋'],styles=['见习装','疾风装','墨影装','赤焰装','星辉装'],unlock=[1,3,10,20,35];
+ const scenes=['月夜屋顶','竹林小径','悬崖栈道','雷雨古城','浮空神殿'],beasts=['山林猛虎','暗影狼','飞鹰','机械巨兽','噬忆兽'];
+ const blank=()=>({v:1,profile:{name:'小岚',fur:0,eyes:0,scarf:0,persona:0,style:0,reduced:false},events:{},peak:0,upTo:1});
+ let model=null,memo,custom=null;
+ const valid=v=>{
+  if(v===undefined)return true;
+  if(!v||v.v!==1||!v.profile||typeof v.profile.name!=='string'||[...v.profile.name].length>10||typeof v.profile.reduced!=='boolean'||!Number.isInteger(v.peak)||v.peak<0||v.peak>100||!(v.upTo>=1&&v.upTo<=50)||!v.events||typeof v.events!=='object'||Array.isArray(v.events))return false;
+  for(const [f,a] of Object.entries({...colors,persona,style:styles}))if(!Number.isInteger(v.profile[f])||!a[v.profile[f]])return false;
+  return Object.entries(v.events).every(([k,n])=>/^(hit|pass|full|seal|move|exam|ace|lap)_[a-z0-9_]+$/i.test(k)&&[2,4,6,15,20,25,40,60].includes(n))
+ };
+ function merge(a,b){
+  if(!b.growth||!valid(b.growth))return;
+  if(!a.growth){a.growth=JSON.parse(JSON.stringify(b.growth));return}
+  Object.assign(a.growth.events,b.growth.events);
+  for(const k of ['peak','upTo'])a.growth[k]=Math.max(a.growth[k],b.growth[k]);
+  memo=null
+ }
+ function data(){
+  const v=db.growth??=blank();
+  if(model!==v){model=v;memo=null}
+  return v
+ }
+ function levelFor(xp){
+  let level=1,remain=xp;
+  while(level<50&&remain>=cost[Math.floor(level/10)]){remain-=cost[Math.floor(level/10)];level++}
+  const tier=Math.floor(level/10),need=cost[tier]||0;
+  return {level,rank:stages[tier],remain,need,pct:need?Math.floor(100*remain/need):100,xp}
+ }
+ function status(){
+  const d=data();if(!memo)memo=levelFor(Object.values(d.events).reduce((a,b)=>a+b,0));return memo
+ }
+ function look(p=data().profile){
+  const {level}=status();
+  return {level,fur:colors.fur[p.fur],eyes:colors.eyes[p.eyes],scarf:colors.scarf[p.scarf],style:unlock[p.style]<=level?p.style:0,persona:persona[p.persona],reduced:p.reduced||matchMedia('(prefers-reduced-motion: reduce)').matches}
+ }
+ function award(key,n){
+  const v=data();if(Object.hasOwn(v.events,key))return 0;
+  v.events[key]=n;memo=null;return n
+ }
+ const points=l=>l<3?2:l<5?4:6;
+ function sprint(i,q,answer,r){
+  const j=r.log.length,d=data(),chain=chainOf(r);
+  let n=0;if(chain>d.peak){d.peak=chain}
+  if(answer===0)n+=award('hit_'+i+'_'+q.k,points(q.l));
+  if(j%20===0&&r.log.slice(-20).some(v=>v[0]>=0)){
+   // A checkpoint needs a fresh set of questions. Revisiting a receipt never grants it again.
+   const stamp=r.deck.slice(j-20,j).slice().sort().join('_');
+   n+=award('lap_'+i+'_'+stamp,15)
+  }
+  if(n||chain===d.peak)save();
+  return n
+ }
+ function chainOf(r){let n=0;for(let j=r.log.length-1;j>=0&&r.log[j][0]===0;j--)n++;return n}
+ function practice(i,m){
+  if(!m.done)return 0;
+  const k=i+'_'+m.g;let earned=0;
+  if(m.picks[2]===0)earned+=award('move_'+k,25);
+  if(m.picks.every(v=>v===0))earned+=award('seal_'+k,20);
+  if(earned)save();return earned
+ }
+ function sync(){
+  const g=data();let n=0;
+  COURSE.forEach((_,j)=>{
+   const t=db.training?.[j];
+   if(settled(t)||bestStars(j)===3)n+=award('pass_a'+j,20);
+   if(bestStars(j)===3)n+=award('full_a'+j,15)
+  });
+  const lab=camp.snapshot();
+  for(const [k,v] of Object.entries(lab.stars||{}))if(v===3&&/^[pc][0-9]+$/.test(k)){
+   n+=award('pass_'+k,20)+award('full_'+k,15)
+  }
+  for(const p of camp.paperLog()){
+   if(p.key==='first')n+=award('exam_'+p.id,60);
+   if(p.score>=95)n+=award('ace_'+p.id,40)
+  }
+  // Migrate only the evidence actually in the old save. Never reconstruct unknown answers from a total.
+  if(!g.imported){
+   Sprint.snapshot().forEach((x,i)=>{
+    for(const r of [x.last,x.run])if(r){
+     r.log.forEach(([v],j)=>{
+      if(v===0)n+=award('hit_'+i+'_'+r.deck[j],points(1+Math.floor(j/20)));
+      if(j%20===19&&r.log.slice(j-19,j+1).some(a=>a[0]>=0))n+=award('lap_'+i+'_'+r.deck.slice(j-19,j+1).sort().join('_'),15)
+     });
+     g.peak=Math.max(g.peak,r.log.reduce(([a,b],[v])=>{const x=v===0?a+1:0;return [x,Math.max(x,b)]},[0,0])[1])
+    }
+    for(const [k,v] of Object.entries(x.learn))if(v.step===3&&v.recent.length>=3){
+     n+=award('seal_'+i+'_'+k,20)+award('move_'+i+'_'+k,25)
+    }
+   });
+   g.imported=true
+  }
+  if(n)save();return n
+ }
+ function portrait(p){return '<span class="ngCat">'+nekoPortrait(look(p))+'</span>'}
+ const meter=s=>'<span class="ngTrack"><i style="width:'+s.pct+'%"></i></span>';
+ const progress=s=>s.need?s.remain+' / '+s.need+' 经验':'满级 · '+s.xp+' 经验';
+ function door(){
+  sync();const s=status(),g=data(),p=g.profile;
+  return btn('go:growth',portrait(p)+'<span class="grow"><span class="ngMeta">Lv.'+s.level+'　'+s.rank+'</span><strong>'+esc(p.name)+'</strong>'+meter(s)+'</span><span class="ngInfo">'+(g.upTo<s.level?'晋升啦！':'成长 · 换装')+icon('next',15)+'<small>'+progress(s)+'</small></span>','ngDoor')
+ }
+ function page(){
+  sync();const d=data(),s=status(),p=custom||d.profile,ls=look(p);
+  const count=k=>Object.keys(d.events).filter(x=>x.startsWith(k+'_')).length;
+  const badges=[['初露锋芒','首次独立答对',count('hit')>0],['九尾星光','连对 10 题',d.peak>=10],['疾风一瞬','连续答对 20 题',d.peak>=20],['破障者','首次全对复测',count('seal')>0],['灯火相传','首次拿满三星',count('full')>0],['卷上留名','阶段卷达到 95 分',count('ace')>0]];
+  const outfit=styles.map((a,j)=>btn('ngStyle:'+j,(unlock[j]>s.level?'Lv.'+unlock[j]+' · ':'')+a,'ngTile'+(p.style===j?' on':''),unlock[j]>s.level?'disabled':'')).join('');
+  const palette=(f,label)=>'<div class="ngPick"><b>'+label+'</b>'+colors[f].map((c,j)=>btn('ngShade:'+f+'_'+j,'<i style="background:'+c+'">'+(p[f]===j?'✓':'')+'</i>','ngPaint'+(p[f]===j?' on':''),'aria-label="'+label+' '+(j+1)+'" aria-pressed="'+(p[f]===j)+'"')).join('')+'</div>';
+  return heading('我的忍猫','home',btn(custom?'ngCancel':'ngEdit',custom?'取消':'换装','small mint'))+
+  '<section class="ngSheet '+(ls.reduced?'ngStill':'')+'"><div class="ngDusk"><div class="ngMoon"></div><div class="ngHill"></div>'+portrait(p)+
+  '<div class="ngId"><span class="ngMeta">Lv.'+s.level+'　'+s.rank+'</span><h2>'+esc(p.name)+'</h2><span>'+ls.persona+' · '+styles[ls.style]+'</span></div></div>'+
+  '<div class="ngBar"><div class="row"><b>修行经验</b><b>'+progress(s)+'</b></div>'+meter(s)+'<small>'+(s.need?'离下一等级还差 '+(s.need-s.remain)+' 点 · ':'')+'累计 '+s.xp+' 点</small></div></section>'+
+  (custom?'<section class="panel ngPanel"><label>忍猫昵称<input class="ngName" id="ngName" value="'+esc(p.name)+'" maxlength="10" placeholder="给忍猫起个名字" autocomplete="off"></label>'+
+  palette('fur','毛色')+palette('eyes','眼睛')+palette('scarf','围巾')+
+  '<div class="ngTiles">'+persona.map((a,j)=>btn('ngPersona:'+j,a,'ngTile'+(p.persona===j?' on':''))).join('')+'</div><h2>衣橱</h2><div class="ngTiles">'+outfit+'</div>'+
+  '<label class="ngToggle"><input type="checkbox" id="ngMotion" '+(p.reduced?'checked':'')+'> 减少动画与闪光</label>'+
+  btn('ngSave','保存装扮','big')+'</section>':
+  (d.upTo<s.level?'<section class="ngBadge"><b>升到 Lv.'+s.level+' 了！</b> '+esc(styles.filter((_,j)=>unlock[j]>d.upTo&&unlock[j]<=s.level).join('、'))+' '+btn('ngAck','收下','small mint')+'</section>':'')+
+  '<div class="ngTiles ngStart">'+btn('spSelect','百忍试炼','big')+btn('go:notebook','换题解封','medium')+'</div>'+
+  '<section class="panel ngPanel"><div class="row"><h2>修行足迹</h2><small>最长连击 '+d.peak+'</small></div><div class="ngBadges">'+badges.map(([t,a,b])=>'<div class="'+(b?'lit':'')+'">'+icon(b?'trophy':'lock',20)+'<b>'+t+'</b><small>'+a+'</small></div>').join('')+'</div></section>'+
+  '<section class="panel ngPanel"><h2>晋升之路</h2><div class="ngRanks">'+stages.map((name,j)=>'<span class="'+(s.level>=Math.max(1,j*10)?'lit':'')+'">'+name+'<small>Lv.'+Math.max(1,j*10)+'</small></span>').join('')+'</div>'+
+  '<details><summary>经验从哪里来？</summary><p>百忍独答首对，按难度加 2 / 4 / 6 点。每组新的 20 题完成且有作答，加 15 点。小关首通加 20 点，三星再加 15 点。每个错点首次通过复测加 20 点，首次独立完成迁移加 25 点。阶段卷核定后加 60 点，达到 95 分再加 40 点。</p><p>同一成绩不重复计入。经验只用于成长，不影响分数、红包或实际掌握程度。昵称和游戏进度只在本机保存。</p></details></section>')
+ }
+ function act(a,v){
+  if(a==='ngEdit')custom={...data().profile};
+  if(a==='ngCancel')custom=null;
+  if(a==='ngAck'){data().upTo=status().level;save()}
+  if(custom){
+   if($('#ngName')){custom.name=$('#ngName').value.slice(0,10);custom.reduced=$('#ngMotion').checked}
+   if(a==='ngShade'){const [f,j]=v.split('_');if(colors[f]?.[+j])custom[f]=+j}
+   if(a==='ngPersona'&&persona[+v])custom.persona=+v;
+   if(a==='ngStyle'&&unlock[+v]<=status().level)custom.style=+v;
+   if(a==='ngSave'){custom.name=custom.name.trim()||'小岚';data().profile={...custom};custom=null;save();notify('装扮已保存')}
+  }
+  go('growth',!['ngSave','ngCancel'].includes(a))
+ }
+ return {door,page,act,look,valid,merge,status,sync,scenes,beasts,sprint,practice,levelFor,close(){custom=null}}
+})();
+
 const STORE='ninjaneko.words.v1';
 const FIRST={version:1,active:'u1', design:'cat', added:[], stats:{}, won:{}, log:[], run:null};
 let canSave=true,savedRaw=null;
@@ -7613,6 +7781,7 @@ function dueName(day){
 }
 const WRE=/^[a-z]{2,15}$/;
 function parseSave(v){
+  if(v.growth!==undefined&&!Growth.valid(v.growth))throw Error('成长记录不完整');
   if(v.reads!==undefined)validateReads(v.reads);
   if(v.notes!==undefined)validateNotebook(v.notes);
   if(v.training!==undefined)validateTraining(v.training);
@@ -7882,7 +8051,7 @@ function records(){
 function dueNameExact(d){let date=new Date(d*86400000);return `${date.getUTCMonth()+1} 月 ${date.getUTCDate()} 日`}
 function backup(){
   return `${heading('备份进度','history')}<div class="panel">
-  <h2>存一份到自己的设备</h2><p class="sub">包含百忍试炼、错题复习和周奖励、九科星星、答卷文字、批改进度、红包记录、原卷错题、阅读与默写进度和图纸。纸上原稿请单独保管。换设备或网址前先下载一份，请勿公开分享。</p>
+  <h2>存一份到自己的设备</h2><p class="sub">包含本机忍猫装扮和成长经验、百忍试炼、错题复习和周奖励、九科星星、答卷文字、批改进度、红包记录、原卷错题、阅读与默写进度和图纸。纸上原稿请单独保管。换设备或网址前先下载一份，请勿公开分享。</p>
   ${btn('export','下载进度文件','big')}
   <hr><h2>恢复进度</h2><p class="sub">从之前保存的 JSON 文件恢复。确认前不会替换当前记录。</p>
   <input id="file" type="file" accept=".json,application/json" aria-label="选择备份文件">
@@ -7915,6 +8084,7 @@ function extraAction(a,v){
   }
   if(a==='image')makeChart();
   if(a==='export'){
+    Growth.sync();
     const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify({...db,science:camp.snapshot(),sprint:Sprint.snapshot()})],{type:'application/json'}));
     link.download='忍猫进度-'+new Date(dateCode()*86400000).toISOString().slice(0,10)+'.json';
     document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000)
@@ -16871,86 +17041,284 @@ function sprintBio(id,put){
  }
 }
 
-// 低分辨率逐帧绘制，三层视差、踏步和围巾按时钟驱动。
+// 336×98 的跑道与答题时钟分离。追兵前爪靠近提示紧迫，答题时长只由试炼决定。
 function chasePaint(canvas,progress,kind,level,remaining,pace){
- const c=canvas.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;
- const night=['#282057','#203362','#323055','#42265d','#23204f'][level]||'#282057';
- const end=['#fc9264','#44cdcc','#fab361','#fc826f','#ad78ed'][level]||'#fc9264';
+ const c=canvas.getContext('2d');
+ if(!c)return;
+ const look=(typeof Growth!=='undefined'&&typeof Growth.look==='function'&&Growth.look())||{};
+ const still=!!look.reduced||matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const stage=Math.max(0,Math.min(4,level|0)),chain=Math.max(0,pace|0);
+ const names=['月夜屋顶 · 猛虎','竹林小径 · 暗影狼','悬崖栈道 · 飞鹰','雷雨古城 · 机械巨兽','浮空神殿 · 噬忆兽'];
+ const label=names[stage]+'追逐忍猫'+(chain?'，连对'+chain+'题':'');
+ if(canvas.getAttribute('aria-label')!==label)canvas.setAttribute('aria-label',label);
+ const caught=kind==='caught',safe=kind==='safe',preview=kind==='preview';
+ const fast=remaining<.2&&!preview&&!safe&&!caught,blink=fast&&!still;
+ const time=still||caught?0:performance.now()*.001;
+ const u=time*(blink?14:10),step=Math.sin(u),hop=still||caught?0:Math.abs(Math.cos(u));
+ const ink='#15132e',gold='#ffca4b',white='#fff4cf',water='#57eed8';
+ const [night,haze,end,ridge,mid,ground,light]=[
+  ['#191745','#6a467e','#ff9a72','#69426c','#42305d','#42355d','#ffb36e'],
+  ['#103441','#1a8179','#b7ed98','#347b6d','#164a53','#164451','#bbf078'],
+  ['#4d4984','#fb8766','#ffde93','#ba6266','#744663','#513452','#ffcb79'],
+  ['#101f47','#37568e','#64bfdb','#3d5880','#233858','#233452','#76e7ff'],
+  ['#27175c','#9d57cf','#fdbfff','#864eba','#573484','#513571','#ffc1fa']
+ ][stage];
+ const tone=look.fur||'#635489',eyes=look.eyes||gold,scarf=look.scarf||'#ff5e46';
+ const outfit=look.style|0,rank=[10,20,30,40,50].filter(v=>look.level>=v).length;
+ const boost=[3,5,10,15,20].filter(v=>chain>=v).length;
+ const aura=['',water,'#9cff7e',gold,'#ff99cb','#fffac1'][boost];
  const box=(x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))};
  function line(x,y,a,b,n,col){c.strokeStyle=col;c.lineWidth=n;c.lineCap='square';c.beginPath();c.moveTo(Math.round(x),Math.round(y));c.lineTo(Math.round(a),Math.round(b));c.stroke()}
- const path=(points,n,col)=>{for(let j=1;j<points.length;j++)line(...points[j-1],...points[j],n,col)};
- const kite=(x,y,r,col)=>{for(let k=-r;k<=r;k++)box(x-r+Math.abs(k),y+k,(r-Math.abs(k))*2+1,1,col)};
- const sprite=(x,y,rows,p)=>rows.forEach((r,j)=>{for(let i=0;i<r.length;i++)if(p[r[i]])box(x+i,y+j,1,1,p[r[i]])});
- const ink='#15142d',water='#52dfcd',gold='#ffcc42',white='#fff2c4';
- const time=still?0:performance.now()*.001,stamp=kind==='caught'?0:time,fast=remaining<.2;
- const u=stamp*(fast?14:10),step=Math.sin(u),hop=Math.abs(Math.cos(u));
- const sky=c.createLinearGradient(0,0,0,83);sky.addColorStop(0,night);sky.addColorStop(.92,end);c.fillStyle=sky;c.fillRect(0,0,336,98);
- for(let k=0;k<26;k++)box((11+k*67)%336,(k*k*7+5)%43,1,1,white);
- for(let y=-16;y<=16;y++){const m=Math.floor(Math.sqrt(256-y*y));box(242-m,26+y,m*2,1,white)}
- for(let i=0;i<5;i++){const x=350-((stamp*5+i*83)%443);box(x,32+(i*17)%21,39,2,'#fff4ce88');box(x+17,30+(i*17)%21,30,1,'#fff4ce88')}
+ function path(p,n,col){for(let j=1;j<p.length;j++)line(...p[j-1],...p[j],n,col)}
+ function limb(p,n,col){path(p,n+3,ink);path(p,n,col)}
+ function kite(x,y,r,col){for(let k=-r;k<=r;k++)box(x-r+Math.abs(k),y+k,(r-Math.abs(k))*2+1,1,col)}
+ function orb(x,y,r,col){for(let k=-r;k<=r;k++){const v=Math.floor(Math.sqrt(r*r-k*k));box(x-v,y+k,2*v+1,1,col)}}
+ function sprite(x,y,rows,p,scale=1){rows.forEach((r,j)=>{for(let i=0;i<r.length;i++)if(p[r[i]])box(x+i*scale,y+j*scale,scale,scale,p[r[i]])})}
+ function repeat(n,period,speed,paint){
+  for(let j=0;j<n;j++)paint(Math.round(336+period/2-(time*speed+j*period)%(n*period)),j)
+ }
+ const sky=c.createLinearGradient(0,0,0,82);sky.addColorStop(0,night);sky.addColorStop(.61,haze);sky.addColorStop(1,end);
+ c.fillStyle=sky;c.fillRect(0,0,336,98);
+ if(stage!==1&&stage!==3){
+  for(let k=0;k<32;k++)box((11+k*67)%336,(k*k*7+5)%43,1,1,stage===2?'#ffc371aa':white);
+  const x=[137,0,79,0,156][stage],y=[22,0,30,0,24][stage];
+  orb(x,y,23,'#ffecb41c');orb(x,y,18,'#fff3db26');orb(x,y,14,white);
+  if(stage===4){orb(x+4,y-2,12,'#7641ad');path([[x-16,y+8],[x-8,y+8],[x+17,y-6]],1,'#f2a7fe')}
+ }
+ // 各层独立平移，离答题区最远的横云比屋脊慢。
+ repeat(6,78,6,(x,j)=>{const y=19+j*13%23;box(x-23,y,35,2,'#fff2d745');box(x-14,y-2,11,2,'#fff2d745');box(x+13,y+3,14,1,'#fff2d788')});
  for(let n=0;n<2;n++){
-  c.fillStyle=n?'#493667':'#625684';c.beginPath();c.moveTo(0,84);
-  for(let k=0;k<=336;k+=2){const v=k+stamp*(9+n*9);c.lineTo(k,Math.round(59+n*11+9*Math.sin(v/27)+5*Math.cos(v/11)+3*Math.sin(v/7)))}c.lineTo(336,84);c.fill()
+  c.fillStyle=n?mid:ridge;c.beginPath();c.moveTo(0,84);
+  for(let k=0;k<=336;k+=3){
+   const v=k+time*(9+n*10),m=stage===2?1.65:1;
+   c.lineTo(k,Math.round(56+n*14+m*(8*Math.sin(v/27)+6*Math.cos(v/11)+4*Math.sin(v/7))))
+  }c.lineTo(336,84);c.fill()
  }
- // 远处的屋脊、纸灯和竹林
- for(let n=0;n<4;n++){
-  const x=380-((stamp*28+n*121)%484),y=36+(n%2)*11;
-  for(let k=0;k<3;k++){
-   const w=8+k*4,h=y+9*k;box(x-w,h+5,2*w,10,'#302552');
-   for(let a=-1;a<=1;a++)box(x+a*5-1,h+6,2,3,a===0?'#ffdc69':'#ff9763');
-   for(let a=0;a<6;a++)box(x-a*3-k*4,h+a,1+6*a+k*8,1,'#221d41');
-   box(x-w-8,h+3,4,2,'#221d41');box(x+w+4,h+3,4,2,'#221d41')
-  }box(x-1,y-6,2,9,'#221d41')
+ function roof(x,y,w,col,trim){
+  for(let j=0;j<5;j++)box(x-w-j*3,y+j,2*w+j*6+1,1,col);
+  for(const d of [-1,1]){box(x+d*(w+11)-2,y+2,5,3,col);box(x+d*(w+14)-1,y,2,3,col)}
+  box(x-w-11,y+5,2*w+23,1,trim)
  }
- for(let j=0;j<6;j++){const x=359-((stamp*57+j*67)%402);box(x,60,3,27,'#292248');for(let k=0;k<3;k++)path([[x-8,51+k*7],[x,62+k*5],[x+7,55+k*7]],3,'#292248')}
- box(0,80,336,18,ink);box(0,80,336,2,'#ffae6a');box(0,83,336,4,'#754e63');
- for(let i=0;i<18;i++){const x=349-((stamp*125+i*21)%378);box(x,82,2,6,ink);box(x+4,90+(i*3)%5,10,2,'#413556')}
- const caught=kind==='caught',safe=kind==='safe',preview=kind==='preview';
- const runner=caught?229:safe?284:Math.round(201+53*progress);
- const gap=caught?24:safe?220:preview?150:Math.max(38,Math.min(206,41+remaining*109+pace*82));
- const tiger=runner-gap;
- // 逐帧绘制追逐者。前后脚错开落地，尾巴以腰为旋转中心。
- c.save();c.translate(tiger,Math.round(59-hop*3));
- const shadow='#6b3342',fur='#ff9032';
- for(let j=0;j<4;j++){
-  const front=j%2,dx=front?11:-15,s=Math.sin(u+(front?1.1:3.7)+(j>1?Math.PI:0));
-  const foot=dx+10*s,fy=20+hop*3-Math.max(0,Math.cos(u+(front?1.1:3.7)+(j>1?Math.PI:0)))*7;
-  const leg=[[dx,5],[dx+(front?-4:6)+s*5,12],[foot,fy-2],[foot+4,fy-2]];
-  path(leg,7,ink);path(leg,4,j<2?shadow:fur);box(foot+1,fy-3,5,2,white)
+ if(stage===0){
+  repeat(5,110,25,(x,j)=>{
+   const y=20+(j*13)%27;
+   box(x-1,y-7,2,9,ink);box(x-2,y-4,4,1,light);
+   for(let i=0;i<3;i++){
+    const h=y+11*i,w=4+i*3;
+    box(x-w-4,h+4,w*2+9,13,mid);
+    for(let a=-1;a<=1;a++)box(x+a*6-1,h+6,3,4,a===0?gold:'#fb9073');
+    roof(x,h,w,ink,'#bd647c')
+   }
+  });
+  repeat(7,61,48,(x,j)=>{box(x,58,2,22,ink);line(x,58,x+61,58,1,ink);box(x-1,56,4,3,mid);box(x+9,59,1,6,ink);orb(x+9,67,4,'#f76d5e');box(x+8,64,2,6,gold);box(x+8,71,2,4,ink)})
+ }else if(stage===1){
+  for(let layer=0;layer<2;layer++)repeat(layer?8:14,layer?52:30,layer?43:17,(x,j)=>{
+   const col=layer?'#143d46':'#226358',rim=layer?'#309472':'#3c9173',w=layer?6:4;
+   x+=j%3*4;const dx=j%2?8:-6;
+   line(x,81,x+dx,0,w,col);line(x+2,81,x+dx+2,0,1,rim);
+   for(let i=0;i<4;i++){
+    const y=9+i*19+(j*7)%11,b=x+dx*(80-y)/80;
+    box(b-w/2-1,y,w+2,2,col);box(b-w/2,y-1,w,1,rim);
+    if(i<2){const d=i%2?1:-1;
+     line(b,y,b+13*d,y-8,2,col);
+     for(let k=0;k<3;k++)line(b+9*d,y-5,b+(14+k*3)*d,y-12+5*k,2,col)
+    }
+   }
+  });
+  for(let n=0;n<12;n++){const x=340-((time*31+n*97)%353),y=(time*19+n*23)%79;line(x,y,x+3,y-1,1,n%2?'#dafa7b':'#43c37a')}
+ }else if(stage===2){
+  repeat(5,96,27,(x,j)=>{
+   const y=25+11*(j%4),w=11+j%3*3;
+   box(x-w,y+6,2*w,64,mid);box(x-w+4,y,2*w-7,14,mid);
+   box(x-w,y+5,2*w-4,2,'#ef926f');box(x-w+4,y+7,5,42,'#a15b67');
+   for(let i=0;i<3;i++)box(x+i*5,y+16+i*9,2,30,ground)
+  });
+  repeat(8,59,51,(x,j)=>{box(x-2,62,5,19,ground);box(x-3,63,7,2,light);path([[x,66],[x+17,71],[x+42,71],[x+59,66]],2,ground)});
+  for(let j=0;j<4;j++){
+   const x=318-((time*14+j*17)%336),y=12+j*6%11;
+   path([[x-4,y-1],[x,y+2],[x+4,y-1]],1,ink)
+  }
+ }else if(stage===3){
+  // 固定亮度的闪电。避免在紧迫计时时闪烁。
+  const x=168+Math.sin(time*.32)*38;
+  path([[x,0],[x-10,18],[x,16],[x-13,37],[x+5,13],[x-5,15],[x+6,0]],2,'#9edafa');
+  repeat(6,79,28,(x,j)=>{
+   const y=24+j%4*8;
+   box(x-19,y+12,38,52,mid);box(x-16,y+5,32,12,mid);roof(x,y,7,ink,'#6688ad');
+   for(let a=-1;a<=1;a++)box(x+a*8-2,y+10,4,7,j%2?light:gold);
+   box(x-20,y+20,40,3,ink);box(x-11,y+27,22,28,ink);
+   box(x-5,y-10,2,11,ink);box(x-3,y-9,9,4,'#f45870')
+  });
+  for(let j=0;j<66;j++){const x=(j*41+420-(time*95)%420)%420-20,y=(j*71+time*160)%99;line(x,y,x-3,y+5,1,'#c1ecff75')}
+ }else{
+  repeat(5,103,20,(x,j)=>{
+   const y=25+j%3*12+Math.sin(time*2+j)*3;
+   box(x-22,y+11,44,5,mid);box(x-22,y+11,44,2,light);
+   for(let i=0;i<5;i++)box(x-17+i*3,y+16+i*3,34-i*6,4,mid);
+   for(const d of [-1,1]){box(x+d*12-2,y-3,4,15,light);box(x+d*12-4,y-4,8,4,mid)}
+   roof(x,y-10,8,'#533069','#ffd17e');kite(x,y+4,4,gold);
+   box(x-1,y-19,2,10,mid);kite(x,y-20,2,light)
+  });
+  repeat(8,53,39,(x,j)=>{const y=15+(j*31)%49+Math.sin(time*1.8+j)*4;kite(x,y,3,'#ffdaff');kite(x,y,1,white)})
  }
- const tail=[[-17,2],[-28,-1],[-32,-10+step*4],[-41,-12+step*6],[-44,-8+step*6]];
- path(tail,6,ink);path(tail,3,fur);
- box(-24,-6,42,16,ink);box(-21,-8,38,19,ink);box(-21,-5,38,13,fur);box(-15,6,26,3,white);
- for(let j=0;j<4;j++){const x=-19+j*8;box(x,-6,5,3,ink);box(x+2,-3,3,j%2?4:7,ink)}
- box(7,-12,25,20,ink);box(9,-17,6,7,ink);box(23,-17,6,7,ink);
- box(9,-10,21,15,fur);box(14,-12,13,3,fur);box(11,-14,3,5,'#ffad75');
- box(12,-8,6,3,ink);box(16,-5,5,3,ink);box(20,-8,11,6,ink);
- box(22,-6,7,3,fast||caught?'#ff493d':gold);box(25,-6,3,2,white);
- box(19,0,16,8,ink);box(18,-1,14,4,white);box(29,-1,5,2,ink);
- box(23,3,2,4,white);box(29,3,2,3,white);box(22,8,10,2,white);
+ box(0,80,336,18,ink);box(0,80,336,2,light);box(0,82,336,4,ground);
+ repeat(20,20,125,(x,j)=>{
+  if(stage===0){box(x,82,4,11,ground);box(x-2,83,3,10,ink);box(x,83,2,7,'#7f6588');box(x+6,88,12,2,mid);box(x,93,20,1,mid)}
+  if(stage===1){box(x,82,20,4,'#477653');box(x,87,9,2,ridge);box(x+8,92+j%3,7,1,mid);if(j%3===0)path([[x-2,81],[x,83],[x+4,79]],1,light)}
+  if(stage===2){box(x,82,18,5,'#af654f');box(x+4,84,10,1,light);if(j%3===1)box(x,88,6,10,ground)}
+  if(stage===3){box(x,82,18,5,mid);box(x+5,89,19,5,ground);box(x+7,87,6,1,'#426085')}
+  if(stage===4){box(x,82,18,6,mid);kite(x+9,86,3,j%3?light:gold);box(x+8,91,3,5,ground)}
+ });
+ const runner=caught?226:safe?283:Math.round(202+52*progress);
+ const gap=caught?29:safe?205:preview?137:Math.round(47+remaining*96);
+ const beast=runner-gap;
+ box(runner-17,79,29,2,'#13102fad');box(beast-21,79,44,2,'#13102fad');
+ // 鹰的翼骨先抬起再带动羽尖，后翼缩短以体现侧向飞行。
+ c.save();
+ if(stage===2){
+  const lift=Math.sin(u*.52),wing=Math.cos(u*.52);
+  c.translate(beast,Math.round(caught?61:47-lift*5));
+  function flap(back){
+   const at=back?7:0,y=(back?-5:1)+lift*21;
+   const outline=[[6,0],[-5+at,y*.6-4],[-29+at,y-5+wing*4]];
+   path(outline,13,ink);path(outline,9,back?'#6c4561':'#be674c');
+   for(let i=0;i<5;i++){
+    const x=-9-i*4+at,base=y*(.7+i*.06)+wing*3;
+    const p=[[x,base-3],[x-12-i*2,base+7-3*i+wing*5]];
+    path(p,6,ink);path(p,3,back?mid:i<2?'#77395b':'#9d4953')
+   }
+  }
+  flap(true);limb([[-8,1],[-29,1],[-39,4]],5,'#793b57');limb([[-9,2],[-28,5],[-34,9]],4,'#c67451');
+  for(let i=0;i<2;i++){
+   const x=-4+i*10;limb([[x,5],[x+5,12],[x+11,10]],3,gold);box(x+12,10,2,4,ink)
+  }
+  orb(1,0,11,ink);box(-14,-7,35,15,ink);box(-10,-5,25,11,'#8e4652');
+  flap(false);
+  sprite(7,-14,['...KKKKKKKK...','..KWWWWWWWKK..','.KWWKKWWWWWK..','KWWWWKKKKKKKK.','.KWWWKYYKKGGK.','KWWWWKKKKGGGGK','.KWWWWWWKKKKGK','KWWWWWWK...KK.','..KWWKK.......','...KK.........'],{K:ink,W:white,Y:'#ff4f4d',G:gold},2)
+ }else if(stage===4){
+  c.translate(beast,Math.round(caught?56:50+Math.sin(u*.38)*4));
+  for(let j=0;j<4;j++){
+   const x=-16-j*8,y=-18+j*10,t=Math.sin(u*.7+j*2)*6;
+   limb([[0,0],[x+9,y+t],[x-5,y-6],[x-15,y-3+t]],6,j%2?'#7d3ba3':'#a844bd');
+   kite(x-18,y-4+t,3,'#ff7bf1')
+  }
+  orb(2,0,24,'#f482ff56');orb(2,0,21,ink);orb(2,0,18,'#411958');
+  for(const d of [-1,1]){
+   limb([[d*11,-10],[d*15,-23],[d*21,-28]],5,'#a04fc0');
+   kite(d*21,-28,3,'#ff97f9');
+   const dy=d*(3+Math.sin(u*.5)*4);
+   limb([[d*7,6],[d*13,15+dy],[d*20,10+dy]],6,'#6933a1');
+   for(let j=0;j<3;j++)box(d*20+j*3,8+j+dy,2,6,white)
+  }
+  sprite(-9,-15,['..PP.....PP...','.PLPP...PPLP..','PPLLLP.PLLLPP.','PWWLLLLLLLWWP.','PPPWWLLLWWPPP.','.KKKPPPPPKKK..','.KKYKKKKKYKK..','.PKKKYKYKKKP..','..PLPKKKPLP...','...KKKKKKK....','..PKWKWKWKP...','..PKWKKKWKP...','...PKRKRKP....','....PPPPP.....'],{K:ink,P:'#a455d1',W:white,L:'#f59bfa',Y:'#51fff6',R:'#ff7084'},2);
+  kite(4,-6,3,white);kite(4,-6,2,'#ff427c');
+ }else{
+  c.translate(beast,Math.round(59-hop*3));
+  const wolf=stage===1,mech=stage===3;
+  const fur=wolf?'#6654a0':mech?'#8299b6':'#ff9733',shade=wolf?'#39294f':mech?'#43577c':'#a84936';
+  const tip=wolf?'#98d9ff':mech?'#fc7045':white;
+  // 前后腿错帧，落地阶段前爪从前向后扫，腾空阶段收腿。
+  for(let j=0;j<4;j++){
+   const front=j%2,dx=front?10:-14,t=u+(front?1.1:3.7)+(j>1?Math.PI:0),s=Math.sin(t);
+   const foot=dx+10*s,fy=20+hop*3-Math.max(0,Math.cos(t))*7,kx=dx+(front?-4:6)+s*5;
+   const leg=[[dx,5],[kx,11],[foot,fy-2],[foot+4,fy-2]];
+   limb(leg,mech?6:4,j<2?shade:fur);box(foot+1,fy-3,5,2,tip);
+   if(mech){box(kx-3,8,6,6,ink);box(kx-1,10,3,2,light)}
+  }
+  if(wolf){
+   limb([[-14,2],[-27,-2],[-36,-9+step*4],[-44,-8+step*6]],7,fur);box(-45,-9+step*6,6,5,tip)
+  }else if(mech){
+   for(let j=0;j<2;j++){const y=-7+j*10;box(-31,y,14,9,ink);box(-28,y+2,8,5,shade);box(-31,y+2,3,5,light);
+    box(-37,y+3,6,3,light);box(-46+step*4,y+4,9,1,white)}
+  }else limb([[-17,2],[-28,-1],[-32,-10+step*4],[-41,-12+step*6],[-44,-8+step*6]],3,fur);
+  box(-23,-6,41,16,ink);box(-20,-9,37,20,ink);box(-20,-6,37,14,fur);box(-14,6,23,3,tip);
+  if(mech){
+   box(-20,-13,27,7,ink);box(-17,-12,21,3,shade);
+   for(let i=0;i<3;i++){const x=-19+i*8;box(x,-6,6,10,ink);box(x,-6,5,7,shade);box(x+1,-3,3,2,light)}
+   sprite(3,-17,['..KKK...KKK.....','.KTTK..KTTK.....','.KSSKKKKSSKKKK..','KKGGGGGGGGGGGKK.','KGWWWWWWWWWWGKK.','KGGGGGGGGGGGGGK.','KSSKKKKKKKKKKKK.','KSSSKTRRRRRTTKK.','KSSSSKKKKKKKKK..','KGSSGGGGGGGGGKKK','KGGGKKKKKKKKGGGK','.KKGKWKWKWKWKKK.','..KKKKTKTKTKKK..','...KSSSSSSSSSK..','....KKKKKKKKK...'],{K:ink,G:fur,S:shade,W:white,T:tip,R:'#ffdb68'},2)
+  }else if(wolf){
+   for(let j=0;j<4;j++)line(-16+6*j,-5,-20+6*j,-9,3,ink);
+   sprite(2,-22,['..K......K.......','..KK.....KK......','..KPK...KPPK.....','.KKPPKKKKPPK.....','KKSSSSSSSSSK.....','.KGGGGGGGGGGK....','KKGSSGGGGGGGK....','.KGGKKKGGKKKK....','KSSGGGKKKKYYKKKK.','.KSSSGGGKKKKWWKKK','..KSSSWGWWWWWWKK.','..KSSSWWKKKKKKK..','...KSSSWKW..KW...','....KSSSKKKKKK...','.....KSSGGGGGK...','......KKKKKKK....'],{K:ink,P:'#d56997',S:shade,G:fur,W:tip,Y:fast?'#fe784d':'#f9ff77'},2)
+  }else{
+   for(let j=0;j<4;j++){const x=-19+j*7;box(x,-6,5,3,ink);box(x+2,-3,3,j%2?4:7,ink)}
+   sprite(4,-18,['..KKK....KKK....','.KPPK...KPPK....','.KGGKKKKKGGK....','KKGGGKKGGGGKK...','KGGGGGKGGGGGK...','KGGKKGGGKKKKK...','KGWWKKGGKYYWK...','KGGGGKKGKKKKKKK.','KWWGGGGWWWWWWKKK','.KWWGGWWWWWWKKK.','..KKKKKKKKKKKK..','...KGGKWKKKWK...','....KKKWKKKWK...','......KWWWWWK...','.......KKKKK....'],{K:ink,P:'#ffd971',G:fur,W:white,Y:fast||caught?'#ff493d':gold},2)
+  }
+ }
  c.restore();
- c.save();c.translate(runner,Math.round(caught?61:53-hop*3));
+ // 连击层只改变造型、拖尾和粒子，不改猫与追兵的距离。
+ if(boost&&!caught){
+  for(let i=0;i<2+boost;i++){
+   const t=(time*2+i*.35)%1,x=runner-14-t*(14+boost*5),y=67-i*4+Math.sin(i+u*.7)*2;
+   box(x,y,7+i*2,1,aura)
+  }
+  if(boost>=2){
+   orb(runner+1,55,18+boost,'#fff9c22a');
+   for(let i=0;i<3;i++){const x=runner-25-i*6,y=38+i*11+4*Math.cos(time*4+i);kite(x,y,2,aura)}
+  }
+  if(boost>=3){
+   for(let j=0;j<2;j++){
+    const z=runner-15-j*6,y=70-j*4;
+    path([[z,y],[z-12,y-6],[z-9,y-7],[z-26,y-12+step*2]],2,aura)
+   }
+  }
+  if(boost>=4){
+   for(let j=0;j<5;j++){
+    const x=runner-12,y=58+j*2;
+    limb([[x,y],[x-16,y-j],[x-31+j*4,y-19+4*j+step*3]],2,j%2?white:aura)
+   }
+  }
+  if(boost>=5){
+   for(let j=0;j<8;j++){
+    const m=j*.785+time*2;
+    kite(runner+2+Math.cos(m)*25,52+Math.sin(m)*24,2,j%2?gold:white)
+   }
+  }
+ }
+ c.save();c.translate(runner,Math.round(caught?60:53-hop*3));
  if(caught)c.rotate(-.26);
+ // 性格只影响表情和臂摆，眼、毛色和领巾均来自玩家外观。
+ const lively=look.persona==='热血'||look.persona==='捣蛋',swing=lively?3:1;
  for(let j=0;j<2;j++){
   const s=step*(j?-1:1),y=25+hop*3-Math.max(0,Math.cos(u)*(j?-1:1))*9;
-  let leg=[[-3,9],[-3+s*9,16-4*s],[-6+s*12,y-2],[-3+s*12,y-2]];
-  path(leg,7,ink);path(leg,4,j?'#393553':'#63548b');box(-7+s*12,y-6,5,2,white);
-  path([[0,-1],[s*9,3],[s*12,2-s*6]],6,ink);
-  box(s*12-2,-s*6,5,5,white)
+  const leg=[[-3,9],[-3+s*9,16-4*s],[-6+s*12,y-2],[-3+s*12,y-2]];
+  limb(leg,4,j?'#393553':'#63548b');box(-7+s*12,y-6,5,2,white);
+  limb([[0,-1],[s*9,3],[s*12,2-s*(5+swing)]],4,j?'#534569':tone);
+  box(s*12-2,-s*(5+swing),5,5,white)
  }
- box(-8,-3,15,15,ink);box(-6,-1,10,8,'#484268');box(-8,7,14,3,water);
- const scarf=[[1,-2],[-14,-6],[-21,-3+step*2],[-32,-8+step*4],[-39,-5+step*3]];
- path(scarf,6,ink);path(scarf,3,'#ff5c46');
- const face=['..KK........KK..','..KPK......KPK..','..KPPKKKKKKPPK..','..KKKGGGGGGKKK..','.KKKKKKWWWWKKKK.','.KTTTTKWYYWKTTK.','.KTTTTKWWWWKTTK.','.KKKKKKKKKKKKKK.','.KGKKKKKKKKKKKK.','.KKKKKWWWKKWWWK.','.KKKKKYYYKKYYYK.','.KGKKKKKKPPKKGK.','..KKKKKKKKKKKK..','...RRRRRRRRRR...'];
- c.save();c.translate(-10,-24);c.scale(1.7,1.7);sprite(0,0,face,{K:ink,T:water,G:'#534e77',P:'#f584a9',W:white,Y:gold,R:'#ff5c46'});c.restore();
+ box(-8,-3,15,15,ink);box(-6,-1,10,8,'#484268');box(-8,7,14,3,rank>=2?gold:water);
+ if(rank>=1){box(-6,0,8,1,light);box(-3,1,2,6,gold)}
+ if(rank>=3)limb([[-6,1],[-12,5],[-18,2+step*3]],3,scarf);
+ const length=35+rank*2;
+ const ribbon=[[1,-2],[-14,-6],[-21,-3+step*2],[-30,-8+step*4],[-length,-5+step*3]];
+ limb(ribbon,3,scarf);
+ if(rank>=2||outfit===2)box(-length,-7+step*3,3,4,gold);
+ if(outfit===1||rank>=3){limb([[-7,8],[-16,-17]],2,'#daecff');box(-19,-14,9,2,gold)}
+ const headband=[water,gold,'#ea85ea','#64b6ff','#c9f25a'][outfit]||water;
+ const face=['.KK..........KK.','.KPK........KPK.','.KPPKKKKKKKKPPK.','.KFFFGGGGGGFFFK.','KTTTTTKWWWKTTTTK','KTTTTTKWYWKTTTTK','KGGGGGKWWWKGGGGK','KFFFFFFFFFFFFFFK','KFFKKKKFFFKKKKFK','KFFKWWKFFFKWWKFK','KGFKYYKFPFKYYKFK','.KFKKKKFFFKKKKK.','..KKFFFFFFFFKK..','...KRRRRRRRRK...','....KKKKKKKK....'];
+ sprite(-13,-30,face,{K:ink,F:tone,T:headband,G:'#534e77',P:'#ff90a7',W:white,Y:eyes,R:scarf},2);
+ if(caught){for(const x of [-4,10]){box(x-2,-12,4,5,ink);box(x-2,-10,4,1,white)}}
+ else if(look.persona==='高冷'||look.persona==='热血'){box(-5,-12,5,2,ink);box(9,-12,4,2,ink)}
+ else if(look.persona==='呆萌'){box(-9,-8,3,2,'#ff7d96');box(14,-8,3,2,'#ff7d96')}
+ else if(look.persona==='捣蛋'&&Math.sin(u*.32)>.86){box(-6,-12,5,5,ink);box(-6,-10,5,1,white)}
+ if(rank>=4||outfit===3)for(const d of [-1,1]){const x=3+d*12;box(x-1,-27,2,5,gold);kite(x,-28,2,white)}
+ if(rank>=5||outfit===4){kite(3,-32,4,ink);kite(3,-32,3,gold);kite(3,-32,1,white)}
  c.restore();
- if(!caught)for(let j=0;j<9;j++){
-  const p=(time*2+j/9)%1,x=(j%2?tiger:runner)-14-32*p;
-  box(x,78-p*(8+j%4),4-3*p,2,j%2?gold:white)
+ if(!caught&&!still)for(let j=0;j<9;j++){
+  const p=(time*2+j/9)%1,x=(j%2?beast:runner)-14-32*p;
+  box(x,78-p*(8+j%4)-(j%2&&stage===2?21:0),4-3*p,2,j%2?light:aura||white)
  }
- if(fast&&!caught&&!safe){c.fillStyle='#ed423323';c.fillRect(0,0,336,98)}
- if(!preview&&!caught&&!safe)for(let j=0;j<3;j++)kite(291+j*13,52+Math.sin(stamp*4+j)*4,4,gold);
- if(caught){for(let j=0;j<4;j++)kite(runner+12+j*9,35+Math.sin(j*2)*6,3,white)}
+ if(fast)box(0,0,336,98,'#ed423323');
+ if(!preview&&!caught&&!safe)for(let j=0;j<3;j++)kite(294+j*13,52+Math.sin(time*4+j)*4,4,aura||gold);
+ if(caught)for(let j=0;j<4;j++)kite(runner+12+j*9,28+Math.sin(j*2)*6,3,white);
+ if(boost&&!caught&&!preview){
+  // 3×5 点阵数字，在手机窄屏也保持清楚。
+  const digits=['75557','26227','71747','71717','55711','74717','74757','71111','75757','75717'];
+  const pad=chain>=100?8:0,x=301-pad,y=7;
+  box(x-10,y-3,42+pad,17,ink);box(x-8,y-4,38+pad,1,aura);box(x-8,y+14,38+pad,1,aura);kite(x-4,y+5,3,aura);
+  for(let i=0;i<5;i++)box(x+i*6,y+11,4,2,i<boost?aura:'#56486a');
+  line(x+2,y+3,x+7,y+8,2,white);line(x+2,y+8,x+7,y+3,2,white);
+  [...String(Math.min(100,chain))].forEach((d,i)=>[...digits[d]].forEach((row,j)=>{for(let b=0;b<3;b++)if((row>>b)&1)box(x+16+8*i-2*b,y+2*j,2,2,aura)}))
+ }
 }
 
 // 百忍试炼。每份题用稳定题干索引，闯关、变式复习、家长兑现互不抵扣。
@@ -17167,6 +17535,10 @@ const Sprint=(()=>{
    const j=r.log.length,answer=expired?-1:pick,q=src.map.get(r.deck[j]);
    r.log.push([answer,Math.max(0,Math.min(now,r.end)-r.since)]);r.since=Math.min(now,r.end);
    if(answer!==0)record(x,q,answer);
+   if(typeof Growth!=='undefined'){
+    const gained=Growth.sprint(i,q,answer,r);
+    r.xp=(r.xp||0)+gained;r.segmentXp=(j%20?r.segmentXp||0:0)+gained;
+   }
   }
   r.end=0;delete r.leftMs;delete r.alive;
   if(r.log.length!==100)return;
@@ -17364,12 +17736,12 @@ const Sprint=(()=>{
  const tag=(s,cl='')=>`<span class="spTag ${cl}">${s}</span>`;
  const scene=(type='')=>`<div class="spWorld ${type}"><canvas class="spTrail" aria-label="忍猫在林间奔跑，猛虎紧追" width="336" height="98"></canvas>${type==='spFinish'?'<div class="spGate"></div><i class="spFlash">过关</i>':''}</div>`;
  function animate(kind,l,p=0){
-  const canvas=root.querySelector('canvas.spTrail'),motion=!matchMedia('(prefers-reduced-motion: reduce)').matches,start=performance.now();
+  const canvas=root.querySelector('canvas.spTrail'),motion=!Growth.look().reduced,start=performance.now();
   const frame=()=>{
    if(!canvas.isConnected){clearInterval(interval);return}
    if(document.hidden)return;
    const done=kind==='safe',phase=done&&motion?Math.min(1,(performance.now()-start)/780):1;
-   chasePaint(canvas,p,done&&phase<.95?'preview':kind,l,1,0);
+   chasePaint(canvas,p,done&&phase<.95?'preview':kind,l,1,done&&pause?bonuses(pause).chain:0);
    if(!motion||done&&phase===1)clearInterval(interval)
   };
   interval=setInterval(frame,50);frame()
@@ -17428,7 +17800,7 @@ const Sprint=(()=>{
    const delta=r.end-now,left=Math.max(0,Math.min(1,delta/budget));
    if(delta<=0){answer(-1);return}
    digits.textContent=Math.ceil(delta/1000)+'s';meter.style.transform='scaleX('+left+')';meter.parentNode.parentNode.classList.toggle('rush',delta<=3000);
-   if(!document.hidden)chasePaint(canvas,(j%20)/20,'run',level,left,0)
+   if(!document.hidden)chasePaint(canvas,(j%20)/20,'run',level,left,st.chain)
   };
   interval=setInterval(tick,45);tick()
  }
@@ -17450,6 +17822,7 @@ const Sprint=(()=>{
    el.disabled=true;
    const n=Number(el.dataset.sp.split(':')[1]);if(n===actual)el.classList.add(good?'yes':'no')
   }
+  if(good)chasePaint(root.querySelector('canvas'),(j%20+1)/20,'run',Math.floor(j/20),Math.max(0,1-r.log[j][1]/(1000*seconds(id,source.map.get(r.deck[j])))),st.chain);
   const msg=timed?'追上了！超时单独记录':good?st.bonus?st.chain+' 连击！ +'+st.bonus+' 颗拼豆':'答对了　+1':'已记入错题本';
   const feed=root.querySelector('.spFeed');feed.className+=' show '+(good?'good':'bad')+(st.bonus?' combo'+Math.min(st.chain,20):'');feed.textContent=msg;
   if(timed){root.querySelector('.spTimer strong').textContent='0s';root.querySelector('.spTimer i').style.transform='scaleX(0)';chasePaint(root.querySelector('canvas'),0,'caught',Math.floor(j/20),0,0)}
@@ -17472,7 +17845,7 @@ const Sprint=(()=>{
    <div class="spPad"><div class="spLine"><strong>本段答对 ${ok} / 20</strong>${tag('累计 '+stat(r)+' 分')}</div>
    <div class="spGems">${part.map(([v],n)=>`<i style="--n:${n}" class="${v===0?'green':v<0?'grey':'red'}">${v===0?'✓':v<0?'–':'×'}</i>`).join('')}</div>
    <div class="spMetrics"><span>答错<b>${20-ok-late}</b></span><span>超时<b>${late}</b></span><span>本段连击<b>${bonuses({log:part}).max}</b></span></div>
-   <p class="spHelp">本局已获得 ${bonuses(r).beads} 颗连击拼豆。${j===100?'查看战报和本周红包。':'现在可以休息，下一段点开才计时。'}</p>
+   <p class="spHelp">${Growth.scenes[level]} · 经验 +${r.segmentXp||0} · 累计 ${bonuses(r).beads} 豆。${j===100?'查看战报和本周红包。':'现在可以休息，下一段点开才计时。'}</p>
    ${need.length?`<div class="spHint"><b>本段有 ${need.length} 组错点</b><p>${esc([...new Set(need.map(v=>v.q.t))].slice(0,4).join('、'))}${need.length>4?'…':''}</p>
     ${b('remedy','现在补错 · 每组 3 题','spBtn mainBtn')}<small>当场复测，不计时，不改变本段得分。</small></div>`:ok===20?'':late?'<p class="spHint">超时已单独记录，可在错题本慢练。</p>':'<p class="spHint">本段错点已全部通过复测！</p>'}
    ${b(j===100?'report':'resume',j===100?'查看最终战报　→':'继续追逐 · '+names[level+1]+'　→','spBtn mainBtn')}
@@ -17499,7 +17872,7 @@ const Sprint=(()=>{
   <div class="spPad"><div class="spLine"><b>当周最高 ${w?.best||0} 分</b>${tag('待领 '+(w?money(w):0)+' 元')}</div>
   <div class="spMetrics"><span>超时<b>${r.log.filter(v=>v[0]===-1).length}</b></span><span>最长连击<b>${bonuses(r).max}</b></span><span>连击拼豆<b>+${r.beads}</b></span></div>
   ${sums.map((n,i)=>`<div class="spRank"><span>${skills[i]}</span><progress value="${n}" max="20"></progress><b>${n}/20</b></div>`).join('')}
-  <p class="spHelp">作答用时 ${Math.round(r.log.reduce((a,v)=>a+v[1],0)/6000)/10} 分钟 · 含易错点定向题 ${r.review} 道。考查方向按段统计，不等于个人失分原因。</p>
+  <p class="spHelp">本局成长 +${r.xp||0} · 作答用时 ${Math.round(r.log.reduce((a,v)=>a+v[1],0)/6000)/10} 分钟 · 含易错点定向题 ${r.review} 道。考查方向按段统计，不等于个人失分原因。</p>
   ${take.length?'<b>优先复习</b><p>'+take.map(([t,n])=>esc(t)+' × '+n).join('　')+'</p>':r.score===100?'<b>全对！下一卷会优先选新题。</b>':'<b>超时题可在错题本不限时重试。</b>'}
   ${b('book','去错题本 · 举一反三','spBtn mainBtn')}${b('hub','查看红包和拼豆图纸','spLink')}</div></article>
   <article class="spCard spPad"><b>逐题看解析</b>
@@ -17565,7 +17938,7 @@ const Sprint=(()=>{
   draw(head('举一反三 · '+(j+1)+'/3','backGroup',tag('不限时'))+
    `<article class="spCard spPad"><div class="spLine"><b>${esc(m.focus||q.t)}</b>${tag((m.redo?.includes(j)?'再练 · ':'')+(m.cards?.length===3?['破障','千变','无相']:['辨析','换问法','新情境'])[j])}</div>${m.redo?.includes(j)&&!m.shown?'<p class="spHelp">'+['上次卡在条件辨析。这次先排除一个明显不满足的条件。','先从目标倒推，想一想缺的是哪个条件。','最后一题独立完成。'][j]+'</p>':''}<div class="spQ">${esc(promptText(q))}</div>${options(q,m.orders[j],'choose',pick)}
     ${m.shown?`<div class="spHint"><b>${ok?'答对了':'再看这一步'}</b><p>${esc(q.r)}</p></div>
-     ${m.done?`<p><b>这轮答对 ${n} / 3</b>　${n===3?hintTime(state.learn[group]):'复习错的步骤，换思路再练'}</p>${n<3&&state.learn[group]?.lastMiss?'<div class="spHint"><b>第 '+(state.learn[group].lastMiss.step+1)+' 步再看一次</b><p>'+esc(state.learn[group].lastMiss.note||'')+'</p></div>':''}${n<3?b('train','再换一组','spBtn mainBtn'):''}${pause?((n===3&&pendingRows(pause).length?b('remedy','继续下一个错点','spBtn mainBtn'):'')+b('returnPass','回到本段成绩','spBtn mainBtn')):b('book','回错题本','spBtn mainBtn')}`:b('another','下一道变式　→','spBtn mainBtn')}`:''}</article>`)
+     ${m.done?`<p><b>这轮答对 ${n} / 3</b>${m.xp?' · 经验 +'+m.xp:''}　${n===3?hintTime(state.learn[group]):'复习错的步骤，换思路再练'}</p>${n<3&&state.learn[group]?.lastMiss?'<div class="spHint"><b>第 '+(state.learn[group].lastMiss.step+1)+' 步再看一次</b><p>'+esc(state.learn[group].lastMiss.note||'')+'</p></div>':''}${n<3?b('train','再换一组','spBtn mainBtn'):''}${pause?((n===3&&pendingRows(pause).length?b('remedy','继续下一个错点','spBtn mainBtn'):'')+b('returnPass','回到本段成绩','spBtn mainBtn')):b('book','回错题本','spBtn mainBtn')}`:b('another','下一道变式　→','spBtn mainBtn')}`:''}</article>`)
  }
  function miniPick(n){
   const m=state.mini;if(!m||m.shown||m.done)return;
@@ -17577,6 +17950,7 @@ const Sprint=(()=>{
    m.done=true;p.round=(p.round||0)+1;p.fail=m.picks.flatMap((v,j)=>v?[j]:[]);
    p.recent=[...m.ids,...p.recent].slice(0,15);
    p.step=m.picks.every(v=>v===0)?3:0;if(p.step===3)delete p.lastMiss;
+   m.xp=Growth.practice(id,m);
   }
   save(id,state);practice()
  }
@@ -17626,7 +18000,7 @@ const Sprint=(()=>{
  function open(i,which='lobby',from='subject'){
   if(!ALL_SUBJECTS[i])return;
   stop();pause=null;back=from;screenName='sprint';
-  app.innerHTML='<main class="spRoot"></main>';root=app.firstElementChild;
+  app.innerHTML='<main class="spRoot"></main>';root=app.firstElementChild;root.classList.toggle('ngReduced',Growth.look().reduced);
   setState(+i);root.addEventListener('click',handle);
   if(which==='select')return select();
   if(which==='hub')return hub();
@@ -17717,6 +18091,157 @@ const Sprint=(()=>{
  }
  return {door,ledgerDoor,noteSummary,open,stop,leave,load,snapshot,checkBackup,recover,gateError,labError}
 })();
+
+// 角色卡与小头像共用同一套矢量分层。每份立绘的渐变和动画只作用于自身。
+function nekoPortrait(look={}){
+ const id='nkp'+(nekoPortrait.serial=(nekoPortrait.serial||0)+1);
+ const rgb=(v,fallback)=>/^#(?:[a-f\d]{3}|[a-f\d]{6})$/i.test(v)?v:fallback;
+ const fur=rgb(look.fur,'#ffa345'),eye=rgb(look.eyes,'#21b7a7'),scarf=rgb(look.scarf,'#ff624c');
+ const suit=Math.max(0,Math.min(4,look.style|0)),rank=Math.max(0,Math.min(5,(look.level/10)|0));
+ const persona=['热血','高冷','呆萌','捣蛋'].indexOf(look.persona),p=persona<0?0:persona;
+ const ink='#232039',milk='#fff4d6',gold='#ffbe3c',ivory='#fffdf2';
+ const [coat,dark,edge,gem]=[
+  ['#68648e','#393651','#ffcf67','#ff9046'],
+  ['#388f9c','#264365','#9bf9d9','#28c4ae'],
+  ['#514970','#292840','#baa6fd','#e189ff'],
+  ['#cd4052','#70263f','#ffd361','#ff7138'],
+  ['#7756c8','#392f72','#ffdb78','#5aefef']
+ ][suit];
+ const grad=(name,colors,x2='0%',y2='100%')=>`<linearGradient id="${id}${name}" x2="${x2}" y2="${y2}">${colors.map(([at,color,alpha=1])=>`<stop offset="${at}%" stop-color="${color}" stop-opacity="${alpha}"/>`).join('')}</linearGradient>`;
+ const paint=name=>'url(#'+id+name+')';
+ const path=(d,fill='none',w=2,stroke=ink,extra='')=>`<path d="${d}" fill="${fill}" stroke="${stroke}" stroke-width="${w}" ${extra}/>`;
+ const shape=(d,color,alpha=1)=>path(d,color,0,'none',`opacity="${alpha}"`);
+ const line=(d,w=2,color=ink,alpha=1)=>path(d,'none',w,color,`opacity="${alpha}"`);
+ const oval=(x,y,rx,ry,color,alpha=1)=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${color}" opacity="${alpha}"/>`;
+ const star=(x,y,size,color)=>`<g transform="translate(${x} ${y}) scale(${size/10})">${path('M0 -10 Q1 -1 8 0 Q1 1 0 10 Q-1 1 -8 0 Q-1 -1 0 -10Z',color,1.8)}</g>`;
+ const both=draw=>[1,-1].map(sign=>`<g transform="translate(98 0) scale(${sign} 1)">${draw(sign)}</g>`).join('');
+ const animal=paint('fur'),cloth=scarf,uniform=paint('coat'),shade='#5a305c';
+ const crest=[
+   shape('M-7 0L0 -7 7 0 0 7Z',gold)+shape('M-3 0L0 -3 3 0 0 3Z',ink),
+   line('M-8 0Q3 -1 4 -5T-1 -5 M-7 4Q5 4 8 -2',2.7,edge),
+   shape('M5 -7A8 8 0 1 0 7 5A7 7 0 0 1 5 -7Z',edge)+shape('M5 -4L8 0 5 3 2 0Z',gem),
+   shape('M-1 -8Q3 -5 2 -1L6 -4Q10 6 0 8Q-9 6 -6 -3L-4 0Q-1 -2 -1 -8',edge)+shape('M0 1Q5 6 0 7Q-4 5 0 1',gem),
+   shape('M0 -9L3 -3 9 0 3 3 0 9 -3 3 -9 0 -3 -3Z',edge)+shape('M0 -4L3 0 0 4 -3 0Z',gem)
+ ][suit];
+ const sigil=(x,y,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})">${crest}</g>`;
+ const motion=look.reduced?'':`<style>
+ @media (prefers-reduced-motion:no-preference){
+ #${id} .npChest{transform-origin:98px 166px;animation:${id}B 3.8s ease-in-out infinite}
+ #${id} .npEar{transform-origin:98px 108px;animation:${id}E 6.2s ease-in-out infinite}
+ #${id} .npLid{transform-origin:98px 83px;animation:${id}I 5.1s ease-in-out infinite}
+ #${id} .npTail{transform-origin:124px 160px;animation:${id}T 3.2s ease-in-out infinite}
+ #${id} .npKnot{transform-origin:74px 118px;animation:${id}K 3.9s ease-in-out infinite}
+ #${id} .npLight{animation:${id}L 2.6s ease-in-out infinite}
+ }
+ @keyframes ${id}B{50%{transform:translateY(-1.6px) scale(1,1.003)}}
+ @keyframes ${id}T{50%{transform:rotate(7deg)}}
+ @keyframes ${id}K{50%{transform:rotate(-6deg)}}
+ @keyframes ${id}E{0%,62%,84%,100%{transform:rotate(0)}72%{transform:rotate(${p===3?-3:2}deg)}}
+ @keyframes ${id}I{0%,63%,67%,100%{transform:scaleY(1)}65%{transform:scaleY(.08)}}
+ @keyframes ${id}L{50%{opacity:.55}}
+ </style>`;
+ const aura=[
+  [27,55,7],[176,34,9],[16,124,6],[163,175,7],[89,14,8],[185,93,7]
+ ].slice(0,1+rank).map(([x,y,r],i)=>star(x,y,r,i%2?edge:gold)+oval(x+6,y-7,1.6,1.6,gem)).join('');
+ const tail=path('M119 151C146 159 163 146 163 129C163 119 156 111 161 95C166 80 181 73 188 80C195 88 189 95 185 104C180 116 193 130 180 151Q163 181 121 170Z',animal,3.5)
+  +shape('M165 100Q170 79 183 80Q195 82 185 99L180 107L174 100L170 105Z',milk)
+  +line('M165 117Q172 112 182 113 M165 127Q173 123 183 125 M161 145Q173 145 178 150',5,shade,.35)
+  +shape('M120 159Q170 178 181 129Q181 176 122 169Z',shade,.18);
+ const ribbon=path('M76 112C49 109 41 86 14 97L26 104L11 113C42 107 38 139 72 132Z',cloth,3.2)
+  +shape('M20 110Q35 100 47 113T75 124L71 131Q54 135 41 121T20 110',shade,.29)
+  +path('M72 112C51 115 38 69 10 74L21 85L10 89C38 86 42 127 75 126Z',cloth,3.1)
+  +line('M21 78Q33 79 41 90',2.4,ivory,.62)
+  +line('M29 79L24 88 M34 81L30 90',2,edge);
+ const cloak=suit===0?'':path(['','M73 120Q57 147 28 154L43 156L36 166Q52 168 67 159L56 174Q75 172 88 155Z','M70 119Q62 146 35 163L51 164L47 173L69 168L76 179L87 145Z','M69 119Q52 141 36 134Q37 149 46 149L29 156Q42 169 52 164L49 174L80 167L93 138Z','M71 116Q56 144 33 148L39 156L31 162Q53 184 90 163L108 163Q131 181 152 167L140 147L117 116Z'][suit],uniform,3)
+   +[ '',line('M42 160Q57 157 69 141',3,edge),line('M53 165L70 151L66 160L76 159',2,edge),shape('M37 157Q51 158 53 142Q60 149 58 155L70 144L62 164Q43 165 37 157Z',gold),star(50,156,8,gold)+line('M40 164Q51 172 68 167',2,edge)][suit];
+ const feet=both(()=>path('M6 149Q16 145 29 152L34 176Q41 176 41 185Q38 192 11 189Q4 187 7 176L2 162Z',uniform,3.5)
+  +path('M7 173L33 169L35 176Q24 175 20 184L7 183Z',dark)
+  +line('M10 178L24 175 M9 172L24 170',2.5,milk)
+  +path('M8 183Q14 178 23 178Q29 169 38 176Q44 179 41 187Q34 191 12 189Q8 189 8 183',animal,2.4)
+  +line('M29 183L28 188 M35 182L35 188',1.8,ink,.6));
+ const jacket=path('M62 157L69 126Q77 111 98 111Q126 110 130 126L135 157L117 169L99 160L81 169Z',uniform,3.5)
+  +path('M70 121L112 153L126 144L83 118Z',dark,2.4)
+  +path('M125 117L78 151L92 155L133 126Z',dark,2.4)
+  +line('M81 126L98 139M122 124L89 150',3,edge)
+  +both(()=>line('M13 164L32 154',2,edge))
+  +path('M68 146Q96 152 128 146L129 155Q96 161 68 155Z',ink)
+  +line('M69 151Q98 156 126 151',2.6,edge)
+  +path('M90 150L98 144L106 150L100 159L91 157Z',gold,2.3)+oval(98,152,3,3,gem)
+  +path('M114 151L125 150L126 162L116 164Z',dark,2.4)
+  +line('M116 155L124 154',2.1,edge);
+ const arms=path('M73 121Q50 121 48 141L60 151L74 146L82 131Z',uniform,3.4)
+  +line('M52 135L65 142',3.5,edge)
+  +path('M53 146Q47 152 55 158Q61 163 68 156L74 150Q76 140 69 139Q60 137 53 146Z',animal,3)
+  +shape('M55 150Q54 159 65 156L69 150Q63 147 55 150Z',milk)
+  +line('M59 153L57 157M64 154L63 158',1.5)
+  +path('M120 123L129 137L143 125L151 136Q132 168 114 136Z',uniform,3)
+  +path('M131 132L144 121L154 132L142 144Z',dark,2.6)
+  +line('M136 132L145 139',3,edge)
+  +path('M136 126Q132 123 133 117Q133 113 138 114Q133 106 140 104L144 106Q146 96 153 103L154 106Q163 102 162 113Q169 116 159 125Q151 134 144 132Z',animal,3)
+  +oval(150,119,10,9,milk,.82)
+  +path('M144 122C141 119 146 114 149 114C153 112 160 118 156 122Q154 124 151 123Q146 125 144 122Z','#f38b94',1.4)
+  +[[141,112],[149,108],[157,110]].map(([x,y])=>oval(x,y,2.4,2.8,'#eb777f')).join('');
+ const collar=path('M66 110Q92 119 128 109Q137 112 131 126Q112 138 94 134Q72 132 62 124Q58 115 66 110Z',cloth,3.4)
+  +line('M69 122Q86 130 101 129',2.3,ivory,.47)
+  +shape('M96 133Q111 129 128 119L130 124Q120 133 96 133Z',shade,.32)
+  +path('M62 116Q52 113 53 123Q54 131 65 129L71 123Z',cloth,2.5)
+  +oval(66,125,6,6,gold)+oval(65,124,2,2,ivory);
+ const head=path('M43 62Q39 40 46 17Q48 12 55 15Q70 21 81 35Q96 31 114 35Q129 17 143 15Q150 13 151 23Q155 41 152 61Q161 77 155 89L160 93L151 97L155 100Q139 120 98 120Q57 120 41 100L45 96L36 93L41 88Q36 74 43 62Z',animal,3.8)
+  +both(()=>path('M23 40Q36 25 46 23Q51 38 47 53Q37 44 23 40Z','#ff9d99',2.3)
+   +shape('M32 39L43 27L42 39L46 35L45 48Z','#c25776')
+   +shape('M42 55L44 42L39 46L35 39L27 48Z',milk))
+  +shape('M41 83Q51 101 75 106L121 106Q144 101 154 82L151 90L154 93L146 96L150 100Q129 121 94 118Q57 116 45 100L50 96L41 93L45 89Z',shade,.14)
+  +shape('M48 92Q54 90 64 95Q79 103 89 94Q98 87 107 94Q118 102 131 95Q141 91 148 92Q145 101 137 107Q121 118 98 118Q72 118 57 106Q51 102 48 92Z',milk)
+  +both(()=>shape('M45 70L55 68L56 75L43 75L50 79L44 84L57 81Q58 73 55 66Z',shade,.4)
+    +oval(38,94,7,3.7,'#ff7f83',.66)+line('M34 95L36 92M38 95L40 92',1.35,milk)
+    +line('M49 89L64 86M50 94L64 97',1.9));
+ const eyes=both(side=>{
+  if(p===3&&side===1)return line('M12 86Q21 76 31 83L35 80 M13 86L30 87',3.5);
+  const tilt=p===0?side*-8:p===1?side*3:0;
+  return `<g transform="translate(22 83) rotate(${tilt})">`
+   +oval(0,1,11.6,13.5,ink)
+   +oval(0,1.3,9.2,11.6,paint('iris'))
+   +oval(-1,-1,5.6,8.2,'#251d38')
+   +line('M-6 7Q-1 12 5 8',1.8,ivory,.77)
+   +oval(-side*3,-5,3.6,3.6,'white')
+   +oval(side*4,4,1.6,1.7,ivory)
+   +(p===1?shape('M-15 -15L13 -15L13 -6L-14 -5Z',fur)+line('M-12 -6L11 -7L14 -10',3.6):line('M-9 -8Q0 -17 10 -8L13 -10',2.7))
+   +'</g>'
+ });
+ const brows=both(()=>[line('M9 72Q16 72 26 66',3.4),line('M12 68L27 68',2.5),line('M16 66Q22 63 27 66',2.3),line('M14 69L25 65',2.8)][p]);
+ const mouth=path('M95 95Q98 93 101 95L98 98Z',ink,1.5)
+   +[path('M90 101Q94 102 98 99Q102 102 106 101Q104 111 98 111T90 101Z','#773456',2.2)+shape('M93 106Q98 103 103 106Q98 114 93 106','#ff918c'),
+     line('M92 103Q96 103 98 99Q100 103 104 103',2.2),
+     oval(98,105,4.2,4.7,ink)+oval(98,107,2.8,2,'#ff8d92'),
+     path('M90 102Q104 105 110 98Q107 109 99 109Q94 109 90 102Z',ivory,2.2)+line('M98 98L98 102',1.6)][p];
+ const band=path('M42 54Q97 22 153 54L155 69Q98 47 41 69Z',uniform,3)
+   +line('M45 57L66 49M151 57L130 49',2.3,edge,.9)
+   +line('M45 64L62 59M151 64L134 59',1.6,shade,.7)
+   +path('M75 43Q98 36 121 43L122 59Q98 56 74 59Z',rank>=3?gold:milk,2.5)
+   +path('M83 44Q98 40 113 44L114 56Q98 54 82 56Z',dark,1.3)
+   +oval(79,51,1.8,1.8,ink)+oval(117,51,1.8,1.8,ink)+sigil(98,49,.83)
+   +[ '',both(()=>line('M42 53L47 62M36 51L41 60',2,milk)),
+     both(()=>shape('M26 49L46 58L36 55L42 60L24 55Z',edge)),
+     both(()=>path('M27 54Q39 51 37 43L42 48L49 42Q53 57 27 57Z',gem,1.8)),
+     both(()=>path('M25 54L36 49L45 39L43 50L54 49L43 56Z',edge,2)+oval(37,52,2.5,2.5,gem))][suit];
+ const rankUp=(rank>=1?both(()=>line('M28 151L33 151',2.4,gold)):'')
+   +(rank>=2?path('M124 146L133 147L130 163L124 160L120 162Z',gold,2)+line('M127 151L126 155',2,ink):'')
+   +(rank>=3?both(()=>path('M39 130L43 133L40 139L36 135Z',gold,1.8)):'');
+ const coronet=rank>=4?path('M83 41L77 28L90 33L98 20L106 33L119 28L113 41Q99 38 83 41Z',gold,2.4)+shape('M93 34L98 26L103 34L98 39Z',gem)+(rank===5?star(98,12,7,edge)+both(()=>star(26,23,4,gem)):''):'';
+ return `<svg xmlns="http://www.w3.org/2000/svg" id="${id}" role="img" aria-label="${['见习装','疾风装','墨影装','赤焰装','星辉装'][suit]}忍猫" width="100%" height="100%" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid meet" stroke-linecap="round" stroke-linejoin="round">
+ <defs>
+ ${grad('fur',[[0,ivory],[24,fur],[100,fur]])}
+ ${grad('coat',[[0,coat],[98,dark]],'18%')}
+ ${grad('iris',[[0,ink],[54,eye],[85,eye],[100,ivory]])}
+ </defs>${motion}
+ ${oval(99,187,58,7,ink,.13)}
+ <g class="npLight">${aura}</g><g class="npTail">${tail}</g>
+ ${cloak}${feet}<g class="npChest"><g class="npKnot">${ribbon}</g>
+ ${jacket}${arms}${rankUp}${collar}
+ <g transform="rotate(${[0,-2,3,-4][p]} 98 106)"><g class="npEar">
+ ${head}${band}${coronet}<g class="npLid">${eyes}</g>${brows}${mouth}
+ </g></g></g></svg>`;
+}
 
 const $=s=>document.querySelector(s),app=$('#app');
 const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
@@ -17811,6 +18336,7 @@ function dictation(){
   </div>`;
 }
 function go(name,stay=false){
+  if(screenName==='growth'&&name!=='growth')Growth.close();
   if(window.speechSynthesis&&window.speechSynthesis.speaking)window.speechSynthesis.cancel();
   if(screenName==='sprint')Sprint.leave();
   screenName=name;
@@ -17829,7 +18355,7 @@ function go(name,stay=false){
     return;
   }
   const game=['play','result','reader','drill','trial'].includes(name);
-  const body=({home,dictation,subject,drill,trial,marks,editSheet,notebook,list,detail,custom,books,album,pic,history:records,backup,play:round,result,reading:readingHall,reader:readSession,report:readReport,reread:readReview})[name]();
+  const body=({home,growth:Growth.page,dictation,subject,drill,trial,marks,editSheet,notebook,list,detail,custom,books,album,pic,history:records,backup,play:round,result,reading:readingHall,reader:readSession,report:readReport,reread:readReview})[name]();
   app.innerHTML=(game?'':chrome())+`<main class="${name==='reader'?'readPage':['trial','drill'].includes(name)?'normal drillPage':game?'game':['home','dictation'].includes(name)?'wide':'normal'}">${!canSave?'<div class="warning">当前窗口无法保存进度，请在离开前备份。</div>':''}${body}</main>`;
   document.querySelectorAll('[data-pixel]').forEach(c=>pixel(c,pattern(c.dataset.pixel).rows));
   if($('#sky'))nightScene($('#sky'));
@@ -17857,6 +18383,7 @@ Finals.bind(app,()=>screenName==='trial'&&examView==='write'&&db.trials?.[course
 app.addEventListener('click',e=>{
   const b=e.target.closest('button[data-a]');if(!b||b.disabled||!app.contains(b))return;
   const [a,value]=b.dataset.a.split(':');
+  if(a.startsWith('ng'))return Growth.act(a,value);
   if(a==='sprint'||a==='spBook'||a==='spReport')return Sprint.open(+value,a==='spBook'?'book':a==='spReport'?'report':'lobby',screenName);
   if(a==='spHub')return Sprint.open(0,'hub','home');
   if(a==='spSelect')return Sprint.open(0,'select','home');
@@ -17883,6 +18410,7 @@ app.addEventListener('click',e=>{
 });
 window.addEventListener('pageshow',()=>{if(['home','dictation'].includes(screenName))go(screenName,true)});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&['home','dictation'].includes(screenName))go(screenName,true)});
+app.addEventListener('click',()=>{if(['camp','drill','trial','subject','history'].includes(screenName))queueMicrotask(()=>Growth.sync())});
 
 let offlineReady = false;
 if ('serviceWorker' in navigator && window.isSecureContext) {
@@ -17890,7 +18418,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':415bf354d7efe38c';
+    const cacheName = 'neko-beads:' + scope + ':a7fd077b9ed29c6f';
     const ready = !!(await caches.match(scope, {cacheName})) &&
                   !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
