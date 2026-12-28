@@ -919,6 +919,9 @@ nav button{padding:0 12px}
 .tower .twHero small,.tower .twHero h2{color:#fff4cc;display:block;margin:0}
 .tower .twHero h2{font-size:25px;line-height:1.55;color:white;margin:4px 0}
 .tower .twTag{color:#713c65;font-size:14px;margin:10px 0;font-weight:bold}
+.tower .twPlan,.tower .twPace{border-radius:10px;color:#483460;background:#f2eafa;border:1px solid #d9c5ed;font-size:14px;font-variant-numeric:tabular-nums}
+.tower .twPlan{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 10px;padding:9px 12px;margin-top:14px}
+.tower .twPace{font-size:13px;text-align:center;padding:5px 3px;margin:0 0 10px}
 .tower .twTip,.tower small{color:#635970;line-height:1.55;font-size:13px;margin:10px 0}
 .tower .twOver{color:#a43532}
 .tower .twRow,.twStats div,.twEntry,.twMark{display:flex;align-items:center;gap:8px;justify-content:space-between;min-width:0}
@@ -1132,6 +1135,34 @@ nav button{padding:0 12px}
 .ctPorts .ctDoor{padding-left:6px;gap:4px}
 }
 @media(max-width:350px){.ctDistricts{gap:10px 6px}.ctDistrict{border-width:2px}.ctPorts{gap:6px}.ctPorts .nsDoor{font-size:14px;border-radius:16px}}
+
+/* 键盘默写：缩短卡片，把判分按钮放在输入框右侧。 */
+.card.dictTyping .face{min-height:0;padding:17px 16px 8px}
+.card.dictTyping .meaning{font-size:clamp(21px,6.4vw,28px);margin:2px auto 12px}
+.card.dictTyping .example{padding:10px 12px;margin:14px auto 0}
+.card.dictTyping .example [lang]{font-size:17px}
+.card.dictTyping .example:first-of-type{margin-top:8px}
+.card.dictTyping .paperIcon{display:none}
+.card.dictTyping .actions{gap:7px;padding:8px 16px 10px}
+#dictForm{width:100%;margin:0}
+.dictRow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:9px;align-items:center}
+#dictInput{min-width:0;height:52px;background:white;color:var(--ink);font:700 21px/1.35 Arial,sans-serif;padding:7px 11px;border:2px solid var(--ink);border-radius:13px;box-shadow:inset 0 3px #eae6f4;caret-color:#4d36ba;scroll-margin:12px 0 48px;appearance:none}
+#dictInput::placeholder{font:500 16px/1.35 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;color:var(--muted)}
+#dictInput:focus{outline:3px solid #d9d1ff;border-color:#6746be}
+#dictInput[aria-invalid]{border-color:#a74436}
+.dictRow .big{min-width:72px;min-height:49px;margin-bottom:3px;border-radius:13px;font-size:17px}
+#dictNote:not(:empty){margin:9px 0 0;color:#94352c;font-size:14px;line-height:1.5;font-weight:650}
+.dictLinks{display:flex;align-items:center;justify-content:space-around;width:100%;gap:6px}
+.dictLinks .link{min-height:44px;padding:0 5px}
+.card.dictMiss .ribbon{background:#ffdcc0}
+.dictDiff{background:#fff0e4;line-height:1.65;border-radius:14px;padding:10px 12px;margin-bottom:16px;max-width:100%;overflow-wrap:anywhere;font-size:15px}
+.dictDiff b{color:#972f28;font:700 20px/1.5 Arial,sans-serif}
+@media(max-width:365px){
+ .card.dictTyping .face{padding:12px 12px 6px}
+ .card.dictTyping .actions{padding:7px 12px}
+ .card.dictTyping .example [lang]{font-size:16px}
+ .dictRow .big{min-width:63px}
+}
 
 </style>
 <template id="cnSkin"><style>:host{
@@ -1397,6 +1428,9 @@ h1,h2,h3,p,ol{margin:0}button,input,select{font:inherit}button,select{cursor:poi
 .tower .twHero small,.tower .twHero h2{color:#fff4cc;display:block;margin:0}
 .tower .twHero h2{font-size:25px;line-height:1.55;color:white;margin:4px 0}
 .tower .twTag{color:#713c65;font-size:14px;margin:10px 0;font-weight:bold}
+.tower .twPlan,.tower .twPace{border-radius:10px;color:#483460;background:#f2eafa;border:1px solid #d9c5ed;font-size:14px;font-variant-numeric:tabular-nums}
+.tower .twPlan{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:3px 10px;padding:9px 12px;margin-top:14px}
+.tower .twPace{font-size:13px;text-align:center;padding:5px 3px;margin:0 0 10px}
 .tower .twTip,.tower small{color:#635970;line-height:1.55;font-size:13px;margin:10px 0}
 .tower .twOver{color:#a43532}
 .tower .twRow,.twStats div,.twEntry,.twMark{display:flex;align-items:center;gap:8px;justify-content:space-between;min-width:0}
@@ -1463,7 +1497,7 @@ main{padding:0!important;width:100%;margin:0}
 #root .shelf small{overflow-wrap:anywhere}
 </style><div id="notice"></div><header class="mast" id="mast" hidden></header><main id="root"></main></template>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:3dea3cf0edfc3851 -->
+<!-- neko-shell:e503ca258826b1b2 -->
 </head>
 <body>
 <div id="app"></div>
@@ -4597,9 +4631,30 @@ const Palace=(()=>{
    const applied=deep.slice(0,points.length).map((q,i)=>({...q,pts:points[i],section:'迷雾深境'}));
    return pre.concat(applied,tail)
  }
- function make(base,items,mins){
+ // 旧卷继续按原蓝图还原，短卷单独标记，避免挪动已作答的题号。
+ function weight(q,pts,budget){
+   if(!q||!Number.isInteger(pts)||pts<1||!Number.isInteger(budget)||budget<=0)throw Error('题目或配分错误');
+   const out={...q,pts,budget};
+   if(q.rubric){
+     const total=sum(q.rubric.map(row=>row[1]));
+     if(pts<q.rubric.length||!total)throw Error('评分点分配错误');
+     const scaled=q.rubric.map(([,p])=>p*pts/total);
+     const values=scaled.map(x=>Math.max(1,Math.floor(x)));
+     // 先保留每个步骤，再按差额补齐整分，避免四舍五入改变总分。
+     for(let d=pts-sum(values);d;d-=Math.sign(d)){
+       const gap=values.map((n,i)=>d>0?scaled[i]-n:n>1?n-scaled[i]:-Infinity);
+       values[gap.indexOf(Math.max(...gap))]+=Math.sign(d)
+     }
+     out.rubric=q.rubric.map(([label],i)=>[label,values[i]])
+   }
+   return out
+ }
+ const short=(base,items)=>make(base,items,20,true);
+ function make(base,items,mins,compact=false){
    const s={format:3,at:0,version:base.version,draw:base.draw,seconds:0,mins};
+   if(compact)s.short=1;
    const qs=items(s),n=qs.length;
+   if(compact&&(![100,150].includes(total(qs))||!qs.every(q=>Number.isInteger(q.budget)&&q.budget>0)||sum(qs.map(q=>q.budget))>1080))throw Error('终卷用时或配分不符');
    return Object.assign(s,{picks:empty(n),basis:empty(n),paper:empty(n,false),grades:qs.map(q=>q.rubric?empty(q.rubric.length):null),started:false,sealed:false})
  }
  // 选项排列从卷号还原，切换页面不改位。
@@ -4615,6 +4670,7 @@ const Palace=(()=>{
  function valid(s,pool,items,draft){
    try{
     if(!is(s)||!idx(s.version,10000)||!Array.isArray(s.draw)||!validDraw(s,pool)||!idx(s.seconds,1e9)||!idx(s.mins,241)||typeof s.started!=='boolean'||typeof s.sealed!=='boolean')return false;
+    if(s.short!==undefined&&(s.short!==1||s.mins!==20))return false;
     const qs=items(s),n=qs.length;
     if(!idx(s.at,n)||!['picks','basis','paper','grades'].every(k=>Array.isArray(s[k])&&s[k].length===n))return false;
     for(let i=0;i<n;i++){
@@ -4660,8 +4716,10 @@ const Palace=(()=>{
  }
  function kickoff(s,qs,retry){
    const max=total(qs),written=total(qs.filter(q=>q.rubric));
+   const work=s.short?sum(qs.map(q=>q.budget)):0;
    return `<div class="twHero"><small>终局　/　${badge(s)}　·　${retry?'进阶练习':'首卷'}</small><h2>天守阁决战</h2><b>${qs.length} 题　${max} 分　建议 ${s.mins} 分钟</b></div>
-     <p>带好纸笔，纸上标好题号。先独立完成，本卷 <b>${written} 分</b> 由家长核对原稿、按步骤评分。${max===150?'含不少于 600 字的作文，最后按原分 ÷ 150 × 100 向下取整。':''}</p>
+     ${work?'<div class="twPlan"><b>作答 '+clock(work)+'</b><span>留给检查 '+clock(1200-work)+'</span></div>':''}
+     <p>带好纸笔，纸上标好题号。先独立完成，本卷 <b>${written} 分</b> 由家长核对原稿、按步骤评分。${max===150?(work?'含 60–80 字证据短写。':'含不少于 600 字的作文。')+'原分 ÷ 150 × 100 向下取整。':''}</p>
      ${stats(s,qs,false)}<p class="twTip">可暂停续答，计时只作参考，不强制收卷。锁卷后不能改答案。${retry?'保留原首卷和红包，重练不另计奖。':'全部批完才结算，家长线下兑现。'}</p>
      ${bt('start','启封试卷','twMain')}<p class="twTip">本机保存，不上传答案。原创训练卷，未核定与本校等难。</p>`
  }
@@ -4721,6 +4779,7 @@ const Palace=(()=>{
     ${next<0?'':bt('jump:'+next,'补答第 '+(next+1)+' 题','twMain')}${bt('seal','提交并锁定答卷','twMain',next>=0)}`
   }
   return header+`<div class="twRow twTag"><b>${i+1}. ${safe(q.section)}</b><span>${type(q)} · ${q.pts} 分</span></div>
+    ${s.short?'<div class="twPace">本题建议 '+clock(q.budget)+'　·　到本题共 '+clock(sum(qs.slice(0,i+1).map(x=>x.budget)))+'</div>':'<div class="twTip">旧卷续答 · 新开的终卷建议用时 20 分钟</div>'}
     ${material(q,!i||!q.material||q.material!==qs[i-1].material)}<div class="twQuestion">${showText(q.stem)}</div>${input(s,i,q)}
     <div class="twRow">${bt('jump:'+(i-1),'上一题','',i===0)}${bt(i+1===qs.length?'check':'jump:'+(i+1),i+1===qs.length?'核对答题卡':'下一题 ›','twMain')}</div>
     <p class="twTip">本机记进度 · 可跳题回改 · ${retry?'重练保留首卷红包':'家长评完再结算'}</p>`
@@ -4813,7 +4872,7 @@ const Palace=(()=>{
      run.save();run.show()
    })
  }
- return {is,make,build,valid,score,points,count,render,review,bind,ready,raw}
+ return {is,make,short,weight,build,valid,score,points,count,render,review,bind,ready,raw}
 })();
 
 // 两套原创八年级语文阶段卷。古诗文篇名据本地统编八上目录 8zha。
@@ -5472,6 +5531,138 @@ function palaceStem(c,v){
  return bank
 }
 
+// 固定蓝图和原卷索引一起版本化，重开后同一题位仍是原题。用时包含读材料、比图、列式和落笔。
+// 每行给出原题号（从 0 起）、分值、建议秒数。相邻卷切换材料，第二轮再切换任务。
+function shortCore(c,s,all){
+ const v=s.version%4,odd=v%2,again=v>=2,swap=v===1||v===2;
+ const take=([i,pts,seconds,edit])=>Palace.weight({...all[i],...edit},pts,seconds);
+ if(c===1){
+   // 把答数和证明合为一问，不把同一计算错误按两个题位扣分。
+   const model={
+    stem:all[20].stem+' '+all[21].stem.replace('上题的','本题的'),
+    why:(odd?'静水速度为 10 km/h。':'乙每分钟做 6 件。设乙每分钟做 y 件，54/y − 54/(y＋3)＝3。')+all[21].why,
+    rubric:all[21].rubric.concat([['答数符合实际条件，单位正确',1]])
+   };
+   const geometry={material:all[18].material.split('\n')[0]};
+   return [
+    [odd?11:8,10,90],[again?(odd?10:15):(odd?12:13),12,120],
+    [again?(odd?6:9):(odd?14:10),13,125],
+    [again?19:18,22,235,geometry],[21,24,270,model],[again?22:23,19,225]
+   ].map(take)
+ }
+ if(c===3)return [
+   [odd?9:8,10,90],[again?(odd?12:15):(odd?14:13),14,140],
+   [odd?10:11,12,110],[again?17:18,22,245],
+   [again?21:22,22,250],[swap?19:23,20,210]
+ ].map(take);
+ if(c===4)return [
+   [odd?14:13,12,110],[again?(odd?12:15):(odd?15:12),12,125],
+   [again?(odd?8:11):(odd?11:8),11,100],
+   [swap?18:17,18,175],[swap?21:22,20,210],[swap?23:19,27,300]
+ ].map(take);
+ if(c===5)return [
+   [odd?9:8,10,90],[again?(odd?14:10):(odd?12:14),14,145],
+   [again?(odd?11:15):(odd?15:13),13,130],
+   [swap?17:19,18,180],[18,21,220],[again?23:21+odd,24,260]
+ ].map(take);
+ if(c===6||c===7){
+   // 跨材料写作保留三则完整材料。作答时可直接回看，避免引用被删掉的前题。
+   const last={section:c===6?'跨材料论证':'综合评议',material:[16,19,22].map((i,n)=>'【'+(c===6?'专题':'案例')+'一二三'[n]+'】\n'+all[i].material).join('\n\n')};
+   return [
+    [again?8:12,10,95],[odd?14:15,10,105],
+    [again?17:18,18,175],[again?24:21,22,230],[25,40,460,last]
+   ].map(take)
+ }
+ throw Error('未知的终卷学科')
+}
+
+// 从旧卷只读取材料和独立小题。相邻两次用不同卷，同一卷面再出现时切换任务。
+// 估时包含首次读完整篇、回看取证和书写，家长核分另计。
+function shortLanguage(c,s,all){
+ const v=s.version%4, alternate=v>=2;
+ const take=(i,pts,seconds,extra)=>Palace.weight({...all[i],...extra},pts,seconds);
+ if(c===2){
+  const story=all[21].material;
+  const reading=v===2?{
+   skill:'动作里的态度',stem:'第⑨段说纸上起了细毛，还留着一道凹痕。联系前文，怎样理解这一处最有根据？',
+   opts:['凹痕说明这张图曾交给编辑，编辑嫌红线太粗。','起毛是反复修改的痕迹，凹痕呼应先前用力刮线的动作。','纸面被擦坏，说明外婆已决定只留下绕远的蓝线。','擦了三遍都没擦干净，暗示“我”仍坚持只有近路正确。'],key:1,
+   why:'第③段用指甲刮红线，第⑨段却反复想擦掉它。纸上痕迹把前后两种态度接了起来。编辑后来才打电话，外婆按住手也不支持只留蓝线。'
+  }:v===3?{
+   skill:'细节的照应',stem:'第②段特写鱼眼旁的两点高光，第④和⑩段又写到白光。下面的解读哪一项最有根据？',
+   opts:['高光移出了镜头，说明摄影师根本没有拍到风筝。','白光在升空后看不见了，说明试飞时的损伤还没有修好。','三次提及白光，都在暗示“我”不相信小满能放好风筝。','从精心调色到目送白光远去，写出了“我”对作品的牵挂。'],key:3,
+   why:'“我”试了三种颜料，赛前看见高光活了，放飞后又一直看到白光消失。摄影师拍过鱼头，文中也没有证据表明白光消失与受损或不信任有关。'
+  }:undefined;
+  const [skill,task,one,two,link,sample]=[
+   ['图例里的两种需要','编辑问“图下只能放一行字，为什么宁可去掉花边也要留两行？”请以文中“我”的口吻回复。两种走法各举一处文中细节，说明各为谁而留，再解释你的取舍。',
+    '用外婆按手留线、上学赶时间等细节，解释近路的用处',
+    '用送葱、等豆浆放凉等另一处细节，说明绕路的意义',
+    '回应版面限制，解释只留一种走法会漏掉什么',
+    '编辑老师，外婆按住我的手，让我留着上学赶时间的近路。可她绕进小巷，才能给腿脚不便的老工友送葱。花边可以省，两行字却能让两种需要都被看见。'],
+   ['镜头的前后照应','校报记者说“你最后还是想抢镜头”。以文中“我”的口吻回应。对照两次拍摄时自己的动作，联系一次场上判断，说明两次想入镜的心情有何不同。',
+    '写出赛前挪半步等动作，说明在意自己被忽略',
+    '结合风向变化、吹哨示意暂停等，说明报风岗位的作用',
+    '写出赛后回到白线外要求退远拍，比较两次入镜动机',
+    '起初我往镜头里挪，怕大家只看见小满。后来发现草尖和旗面朝向相反，我吹哨叫停了放飞。赛后我跑回白线外，请你退远点，是想让大家看见我们怎样配合。'],
+   ['从物件读出人物','校刊想把第⑦段换成“外婆去看望一位老工友”。请给编辑写一段意见，结合窗台、菜篮两处细节，说明你读出了怎样的关系，比较两种写法的效果。',
+    '从搁葱、隔窗邀约或挥手等动作看出两人的默契',
+    '由剩下的葱短而折尖推断外婆可能把好的留给工友',
+    '给出明确意见，比较改句与原段呈现人物关系的效果',
+    '编辑老师，我想保留原段。不用敲门就把葱搁在窗台上，可见两人很熟。篮中只剩折了尖的短葱，看来外婆还特意挑了好的送去。只说看望，就读不出这份体贴了。'],
+   ['一件物品串起的变化','校报只给铜哨配了“比赛中用来发信号”的说明。请改成一段展签，串起赛前、赛中、赛后三个细节，让观众读出“我”如何看待自己的分工。',
+    '写出赛前藏哨或带哨，与不愿提分工的失落相连',
+    '写出喊声被盖住、吹哨引起伙伴注意等细节及作用',
+    '写出赛后把哨子装回风筝、回到岗位等动作，点出认同变化',
+    '赛前，我把铜哨藏在枕下，难过得不愿说自己只管报风。喊声被音乐盖住时，哨音却让小满及时回头。赛后我把它装回风筝，自豪地站回了报风的位置。']
+  ][v];
+  const write={section:'写作',skill,material:story,stem:task+'\n写成连贯的一段，60 至 80 字，含标点，不写标题。可在纸上作答。',
+   rubric:[[one,12],[two,12],[link,14],['符合指定身份和场合，语句连贯，用词准确',8],['成段且符合字数要求',4]],
+   why:'示例　'+sample+'\n可有不同理解，需用文中细节支撑。只罗列情节而未解释联系，对应评分点酌扣。'};
+  return [
+   take(alternate?2:3,12,50),
+   take(6+Math.floor(s.version/2)%4,8,35),
+   take(alternate?12:11,16,85),
+   take(alternate?17:18,16,120),
+   take(21,12,310,reading),
+   take(alternate?23:24,36,180),
+   Palace.weight(write,50,285)
+  ];
+ }
+ // 每一篇均保留原文及段号。避免只抽原语篇填词中的一空而留下其余四个未考的空。
+ const [first,second,brief]=[[19,20,22],[12,15,16],[13,14,17],[19,21,23]][v];
+ const read=(i,pts,sec)=>take(i,pts,sec,{section:'整篇阅读'});
+ const [grammar,line,answer,note]=[
+  ['完成时与插入成分','The club, which held two meetings last week, has already ____ (choose) a new leader.','chosen','last week 只限定 held。主句已有 has，choose 用过去分词 chosen。'],
+  ['条件句与主谓一致','If the last student who leaves the rooms ____ (forget) to turn off the lights, our teacher will get a message.','forgets','who leaves the rooms 修饰 student。条件从句用一般现在时，主语是单数 student。'],
+  ['比较对象与程度','The bags that the school bought for our trip are much ____ (light) than the ones we used last year.','lighter','先找 are，再看 than 引出的比较对象。much 修饰比较级，light 变为 lighter。'],
+  ['时间从句与完成时','Since my sister joined the art club, she has ____ (give) me three pictures that she drew there.','given','joined 和 drew 在各自从句中。主句已有 has，应用 give 的过去分词 given。']
+ ][v];
+ const fill={section:'语言运用',skill:grammar,stem:line+'\n用括号内单词的适当形式填空，只填一个词。',answer,why:note};
+ const [skill,material,task,one,two,three,sample]=[
+  ['建议与验证',all[29].material,'给迎新负责人写一段建议。说明早到者的一个具体困难，提出有地点和内容的指引办法，再说明活动前如何检验它是否有用。',
+   '结合向导未到等情况，点明早到者的具体困难','建议写明地点及所需指引，能解决所述困难','给出试用办法及可观察的成功标准',
+   'Early visitors may miss the lift before the guides arrive. Put a map showing the lift at the gate. Ask new students to try it and see if they find the lift alone.'],
+  ['数据简报',all[29].material,'给校报写一段简报。比较两次活动的参与人数和读完比例，结合一条反馈提出改进建议。',
+   '写清参与人数由 24 增至 36','写出两次读完的比例或等价分数，体现下降','引用一条反馈，给出与之对应的可行建议',
+   'Attendance rose from 24 to 36, but only half finished a story this time, down from three quarters. Some readers found the stories too long, so we could offer shorter ones.'],
+  ['规则与例外','At our book swap, each student gets one ticket for each book they bring. One ticket buys one book. New students get one free ticket as well. Mei is new and brings two books. She wants four.','给 Mei 写一段回复。解释她现在最多能换几本及原因，再提出让她换到四本的办法。不能改变规则。',
+   '算出现在最多可换三本','区分两本书所得的票与新生额外的一张票','给出合规做法并说明如何补足差额',
+   'You can take three books because your two books earn two tickets and you get one extra as a new student. Bring one more book to get the fourth ticket.'],
+  ['比较与检验','On Monday, 12 of 20 visitors found the art room without help. On Tuesday, 15 of 30 did. A new sign went up on Tuesday. Most visitors knew the school on Monday, but most were new on Tuesday.','有人说新路牌一定更好。请给学生会写一段说明，比较两天独立找到教室的比例，指出不能断定路牌效果的原因，建议怎样公平地再试。',
+   '比较独立找到教室的比例，周一 60% 对周二 50%','结合两批访客熟悉程度不同说明不能只归因于路牌','提出可比人群、相同路线等条件下对照新旧路牌的办法',
+   'The success rate fell from 60% to 50%, but most visitors were new on Tuesday. Try both signs on the same route with two similar groups of first-time visitors.']
+ ][v];
+ const write={section:'书面表达',skill,material,stem:task+'\n用英语写 25 至 35 词，写成连贯的一段，无需标题、称呼或署名。',
+  rubric:[[one,7],[two,7],[three,8],['英文表达清楚，句子衔接，语法、拼写准确',6],['篇幅符合要求',2]],
+  why:'示例　'+sample+'\n意思准确的其他表达也可得分。结合材料作答，单纯抄写原文不得推理分。'};
+ return [
+  take(alternate?10:7,10,75),
+  take(alternate?9:8,15,90),
+  Palace.weight(fill,5,45),
+  read(first,10,345),read(second,10,75),read(brief,20,145),
+  Palace.weight(write,30,295)
+ ];
+}
+
 const SUBJECTS=['英语','数学','语文','物理','生物学','地理','历史','道德与法治'];
 const ALL_SUBJECTS=[...SUBJECTS,'化学'];
 const COURSE=SUBJECTS.flatMap(s=>[...LANGUAGE,...STEM,...SOCIAL].filter(c=>c.subject===s));
@@ -6069,9 +6260,10 @@ function trialPool(c){
 function paperItems(c,s){
  const base=s?.draw?s.draw.map(code=>trialPool(c).get(code)):EXAM_BANK[c];
  if(s?.format===3){
-   if(c===2)return palaceCN(s.version);
    const arts=[0,6,7].includes(c);
-   return Palace.build(c,s,base,(arts?humanDepth:stemDepth)(c,s.version),(arts?palaceArts:palaceStem)(c,s.version))
+   const all=c===2?palaceCN(s.version):Palace.build(c,s,base,(arts?humanDepth:stemDepth)(c,s.version),(arts?palaceArts:palaceStem)(c,s.version));
+   if(s.short!==1)return all;
+   return c===2||c===0?shortLanguage(c,s,all):shortCore(c,s,all)
  }
  if(s?.format!==2)return base;
  const deep=([0,2,6,7].includes(c)?humanDepth:stemDepth)(c,s.version);
@@ -7402,7 +7594,7 @@ function payoutBanner(c){
 }
 function examDoor(c){
   const n=stageStars(c),locked=n!==6,x=db.trials?.[c];
-  const desc=locked?'两关均需三星，还差 '+(6-n)+' 星':x?.draft?examLabel(c):x?.first?'查看战报 · 首交 '+scoreSheet(c,x.first)+' 分':c===2?'已解锁 · 150 分 · 写作 50 分':'已解锁 · 100 分 · 纸笔综合题';
+  const desc=locked?'两关均需三星，还差 '+(6-n)+' 星':x?.draft?examLabel(c):x?.first?'查看战报 · 首交 '+scoreSheet(c,x.first)+' 分':'已解锁 · 20 分钟 · '+(c===2?'150 分':'100 分');
   return btn('exOpen:'+c,mini('cat')+`<span class="grow"><strong>终局 · 天守阁决战</strong><small>陌生材料 · 独立作答 · 家长核分</small><b>${desc}</b></span>`+icon(locked?'lock':'next'),'panel gate examDoor',locked?'disabled':'')+
     (x?.first&&!x.draft?btn('upgrade:A'+c,'挑战天守阁新卷 · 不重复计奖','medium'):'');
 }
@@ -7509,9 +7701,10 @@ function examAct(a,v){
     db.trials??={};
     const x=db.trials[c]??={};
     if(x.draft&&!Palace.is(x.draft)&&x.draft.format!==2){x.draft=Finals.extend(x.draft,x.last||x.first);save()}
+    if(Palace.is(x.draft)&&!x.draft.short&&!x.draft.started&&!x.draft.sealed&&!x.draft.seconds&&!Palace.count(x.draft)){x.draft=Palace.short(x.draft,s=>paperItems(c,s));save()}
     if(!x.draft&&(!x.first||a==='exUpgrade')){const prev=x.last||x.first,seed=newSheet(c,prev);
       if(Palace.is(prev))seed.version=(prev.version+1)%10000;
-      x.draft=Palace.make(seed,s=>paperItems(c,s),[90,100,120,70,45,50,60,60][c]);save()}
+      x.draft=Palace.short(seed,s=>paperItems(c,s));save()}
     return go('trial');
   }
   const c=courseID,x=db.trials?.[c];
@@ -10827,6 +11020,12 @@ function parseSave(v){
   if(v.log.some(l=>!Number.isInteger(l.day)||!Array.isArray(l.keys)||!l.keys.every(valid)||!Array.isArray(l.wrong)||!l.wrong.every(valid)||!Array.isArray(l.fixed)||!l.fixed.every(valid)))throw Error();
   const r=v.run;
   if(r&&(!['learn','write','show','spell'].includes(r.stage)||![r.fresh,r.queue,r.keys,r.wrong,r.fixed,r.done].every(a=>Array.isArray(a)&&a.every(valid))||r.queue.length<1||!r.keys.length||!PATTERNS.some(p=>p.id===r.design)||!Number.isInteger(r.cursor)||(r.stage==='learn'&&!r.fresh[r.cursor])))throw Error();
+  if(r){
+    for(const name of ['paper','typeRetry'])if(r[name]!==undefined&&typeof r[name]!=='boolean')throw Error();
+    for(const name of ['typeDraft','typed'])if(r[name]!==undefined&&(typeof r[name]!=='string'||r[name].length>64))throw Error();
+    if(r.typed!==undefined&&(r.stage!=='show'||r.paper||r.skip&&r.typed!==''))throw Error();
+    if(r.typeDraft!==undefined&&r.stage!=='write')throw Error();
+  }
   if(r&&r.stage==='spell'){
     const text=dict[r.queue[0]][0];
     if(!Array.isArray(r.pool)||r.pool.length!==text.length||r.pool.some(c=>typeof c!=='string'||!/^[a-z]?$/.test(c))||
@@ -10939,7 +11138,7 @@ function packButton(p){
 function detail(){
   const p=pack(viewId);
   return `${heading(packName(p),'list')}<article class="panel">
-    <h2>${esc(p.name)}</h2><p class="sub">点小喇叭听单词，用纸笔试着拼写。</p>
+    <h2>${esc(p.name)}</h2><p class="sub">点小喇叭听发音，开始后可打字或用纸笔。</p>
     ${wordKeys(p).map(wordLine).join('')}
     <div class="actions">
     ${freshKeys(p).length?btn('set:'+p.id,'选用这组新词 '+icon('check'),'big'):''}
@@ -11052,7 +11251,7 @@ function recentTasks(){
     if(r&&rdMock(p)&&r.phase!=='solo')add(r,'阅读 · '+p.title,'首答 '+readCount(p,r.first)+'/'+p.qs.length,'rdOpen:'+p.id);
     else if(r?.phase==='done')add(r,'阅读 · '+p.title,'已完成','rdOpen:'+p.id)
   }
-  for(const l of db.log.slice(0,4))add(l,'英语 · 纸上默写',l.keys.length+' 词','go:dictation');
+  for(const l of db.log.slice(0,4))add(l,'英语 · 单词默写',l.keys.length+' 词','go:dictation');
   const stars=academyTotals();
   const done=stars.finished===stars.stages.length;
   const head=done?'卷轴全部集齐！':stars.finished?'已记录 '+stars.finished+' 份首卷':'学习足迹';
@@ -11080,7 +11279,7 @@ function records(){
   ${db.log.length?`<div class="panel block"><h2>默写明细</h2>
     ${db.log.slice(0,14).map(l=>`<details><summary>${l.day===t?'今天':dueNameExact(l.day)} · 首次写对 ${l.keys.length-l.wrong.length} / ${l.keys.length}</summary>
       ${l.keys.map(k=>`<div class="row item"><strong>${word(k)[0]}</strong><small>${l.fixed.includes(k)?'本局重写正确':l.wrong.includes(k)?'需要再练':'首次写对'}</small></div>`).join('')}</details>`).join('')}</div>`:''}
-    <div class="hint left">纸上默写由自己核对。记录只留在当前设备的这个浏览器和网址，切换设备或地址前请先备份。</div>`;
+    <div class="hint left">键盘默写自动判分，纸笔默写自己核对。记录只留在当前设备的这个浏览器和网址，切换设备或地址前请先备份。</div>`;
 }
 function dueNameExact(d){let date=new Date(d*86400000);return `${date.getUTCMonth()+1} 月 ${date.getUTCDate()} 日`}
 function backup(){
@@ -11274,16 +11473,125 @@ function paperRecall(w,alt){
     ${zh?`<div class="meaning" style="font-size:24px">${zh}</div>`:'<p class="hint">先听一遍，再凭记忆写下来。</p>'}
     ${audio}`;
 }
+// 草稿与已提交的拼写分开。write 只能看到自己输入的草稿，show 才核对词头。
+// 记录一直跟随当前 run；重拼只修复本局错词，不改首次结果。
+const DictTyping=(()=>{
+  const clean=text=>String(text).normalize('NFKC').replace(/[‘’ʼ]/g,"'").replace(/[‐‑‒–—−]/g,'-').trim().replace(/\s+/g,' ').toLowerCase();
+  const text=v=>typeof v==='string'?v.slice(0,64):'';
+  const root=typeof document==='undefined'?null:document.getElementById?.('app');
+  const active=el=>el?.id==='dictInput'&&screenName==='play'&&db.run?.stage==='write'&&!db.run.paper;
+  function draft(el){
+    if(!active(el))return;
+    el.removeAttribute('aria-invalid');
+    const msg=$('#dictNote');
+    if(msg)msg.textContent='';
+    const s=text(el.value);
+    if(s!==db.run.typeDraft){db.run.typeDraft=s;save()}
+  }
+  // 安卓和 iOS 的中文输入法可能用 Enter 确认候选；此时不拦截选词，也不提交。
+  const composing=new WeakSet(),blocked=new WeakSet();
+  function blockTurn(el){
+    blocked.add(el);setTimeout(()=>blocked.delete(el),0);
+  }
+  root?.addEventListener('compositionstart',e=>{if(active(e.target))composing.add(e.target)});
+  root?.addEventListener('compositionend',e=>{
+    composing.delete(e.target);
+    if(active(e.target)){blockTurn(e.target);draft(e.target)}
+  });
+  root?.addEventListener('input',e=>{
+    if(!e.isComposing&&!composing.has(e.target))draft(e.target);
+  });
+  root?.addEventListener('keydown',e=>{
+    if(e.key!=='Enter')return;
+    if(e.repeat&&e.target.id==='dictNext'){e.preventDefault();return}
+    if(!active(e.target))return;
+    if(e.isComposing||e.keyCode===229||composing.has(e.target)){blockTurn(e.target);return}
+    e.preventDefault();
+    if(!e.repeat)playAction('typeCheck');
+  });
+  root?.addEventListener('submit',e=>{
+    if(e.target.id!=='dictForm')return;
+    e.preventDefault();
+    if(!blocked.has($('#dictInput')))playAction('typeCheck');
+  });
+  // 软键盘展开后保持输入框与检查按钮在同一行可见，其他页面不滚动。
+  function keepVisible(){
+    const el=document.activeElement,v=window.visualViewport;
+    if(!v||!active(el))return;
+    const r=el.getBoundingClientRect(),top=v.offsetTop+10,bottom=v.offsetTop+v.height-44;
+    if(r.bottom>bottom)window.scrollBy(0,r.bottom-bottom);
+    else if(r.top<top)window.scrollBy(0,r.top-top);
+  }
+  if(root){
+    window.visualViewport?.addEventListener('resize',keepVisible);
+    root.addEventListener('focusin',e=>{if(active(e.target))requestAnimationFrame(keepVisible)});
+  }
+  function prompt(r){
+    return `<form id="dictForm" autocomplete="off">
+      <div class="dictRow"><input id="dictInput" lang="en" dir="ltr" type="text" inputmode="text" enterkeyhint="done"
+        aria-label="输入英文拼写" aria-describedby="dictNote" placeholder="点这里输入英文" maxlength="64"
+        autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false" value="${esc(text(r.typeDraft))}">
+        ${btn('typeCheck','检查','big')}</div>
+      <div id="dictNote" role="status"></div></form>
+      <div class="dictLinks">${btn('usePaper',icon('pen',16)+'用纸笔','link')}${btn('typeSkip','想不起来','link')}</div>`;
+  }
+  function check(r,k,skip){
+    const el=$('#dictInput');
+    if(!active(el)||composing.has(el)||blocked.has(el))return;
+    const answer=skip?'':clean(el.value);
+    if(!skip&&(!answer||answer.length>64||!/^[a-z]+(?:[-' ][a-z]+)*$/.test(answer))){
+      $('#dictNote').textContent=answer?'请切换到英文键盘，检查多余符号。':'先输入英文，或者点「想不起来」。';
+      el.setAttribute('aria-invalid','true');el.focus();return;
+    }
+    delete r.typeDraft;
+    // 锁定作答时的例句；首次答错时，别把下一道复验题的例句放进反馈。
+    r.typeRetry=r.wrong.includes(k);
+    r.typed=answer;r.skip=skip;r.stage='show';
+    if((skip||answer!==clean(word(k)[0]))&&!r.typeRetry)r.wrong.push(k);
+    advance();
+    $('#dictNext')?.focus({preventScroll:true});
+  }
+  function mismatch(a,b){
+    let i=0;
+    while(i<a.length&&a[i]===b[i])i++;
+    const x=a.slice(i),y=b.slice(i);
+    if(x.slice(1)===y&&x)return x[0]===' '?'单词中间多了一个空格。':`第 ${i+1} 位多写了 ${x[0]}。`;
+    if(y.slice(1)===x&&y)return `第 ${i+1} 位漏了 ${y[0]}。`;
+    if(x.slice(1)===y.slice(1))return `第 ${i+1} 位要写 ${y[0]}。`;
+    if(x.length>=2&&x[1]+x[0]+x.slice(2)===y)return `第 ${i+1}、${i+2} 位的字母顺序反了。`;
+    return `从第 ${i+1} 位开始，再看一下字母顺序。`;
+  }
+  const right=(r,w)=>!r.skip&&r.typed===clean(w[0]);
+  function feedback(r,w){
+    if(r.skip||right(r,w))return '';
+    return `<div class="dictDiff">你写的是 <b lang="en">${esc(text(r.typed))}</b><div>${esc(mismatch(text(r.typed),clean(w[0])))}</div></div>`;
+  }
+  function actions(r,ok){
+    const next=ok?(r.queue.length===1?'看本局结果':'下一个词'):'盖住答案，重拼';
+    return btn('typeNext',next+' '+icon('arrow'),'big','id="dictNext"')+(ok?'':btn('typeLater','保留错词，先继续','link'));
+  }
+  function next(r,k,later){
+    const ok=right(r,word(k));
+    delete r.typed;delete r.typeDraft;delete r.typeRetry;
+    r.skip=false;
+    if(ok||later)checkPaper(ok);
+    else r.stage='write';
+    advance();
+    $('#dictInput')?.focus();
+  }
+  return {prompt,feedback,actions,check,next,right};
+})();
 function round(){
   const r=db.run,n=r.keys.length;
   const learn=r.stage==='learn',k=learn?r.fresh[r.cursor]:r.queue[0],w=word(k);
-  const repeat=r.wrong.includes(k)&&r.stage!=='spell';
+  const typing=r.stage==='write'&&!r.paper,graded=r.stage==='show'&&typeof r.typed==='string';
+  const repeat=graded?r.typeRetry:r.wrong.includes(k)&&r.stage!=='spell';
   // 末位错词可能直到下次才重写。沿用调度器的 level 0 标记，不改首答和本局是否已错的判定。
   const recall=(r.stage==='write'||r.stage==='show')&&(repeat||db.stats[k]?.level===0);
   const alt=recall?paperContext(w,repeat):null;
   const meanings=`<div class="meaning"><small>${w[1]}</small> ${esc(w[2])}</div>`;
   const contrast=k==='u1-artist'?'<div class="wordContrast">画家可以叫 <b lang="en">painter</b>。画家和雕塑家都可以叫 <b lang="en">artist</b>。</div>':'';
-  const name=learn?'先认一遍':recall&&r.stage==='write'?'错词复验':({write:'纸上默写',show:'核对拼写',spell:'字母拼豆'})[r.stage];
+  const name=learn?'先认一遍':recall&&r.stage==='write'?'错词复验':typing?'键盘默写':({write:'纸上默写',show:'核对拼写',spell:'字母拼豆'})[r.stage];
   const counters=learn?`${r.cursor+1} / ${r.fresh.length}`:`${r.done.length} / ${n} 词已收集`;
   let body,action,caption;
   const eng=`<div class="word" lang="en" style="--len:${w[0].length}">${w[0]}</div>`;
@@ -11293,9 +11601,18 @@ function round(){
     action=btn('nextLearn',`${r.cursor+1===r.fresh.length?'准备好了，开始默写':'下一个词'} ${icon('arrow')}`,'big')+(r.cursor?btn('prevLearn','上一个词','link'):'');
   }else if(r.stage==='write'){
     const lineNumber=r.order.indexOf(k)+1;
-    caption=repeat?`盖住第 ${lineNumber} 行的答案，右边再写一次。`:`第 ${lineNumber} 行 · 先在纸上写英文，再核对。`;
-    body=recall?paperRecall(w,alt):`<div class="paperIcon">${icon('pen',28)}</div>`+meanings+audioBtn(k,'听单词')+example(w,true);
-    action=btn('reveal','写好了，核对 '+icon('check'),'big')+btn('skip','想不起来，先学一遍','link');
+    caption=typing?(repeat?'不看答案，再拼一次。':'输入英文，点「检查」或按回车。'):
+      repeat?`盖住第 ${lineNumber} 行的答案，右边再写一次。`:`第 ${lineNumber} 行 · 先在纸上写英文，再核对。`;
+    body=recall||!w[1]?paperRecall(w,alt):
+      (typing?'':`<div class="paperIcon">${icon('pen',28)}</div>`)+meanings+
+      btn('paperAudio',icon('sound')+'听单词','small listen','aria-label="听英语发音"')+example(w,true);
+    action=typing?DictTyping.prompt(r):btn('reveal','写好了，核对 '+icon('check'),'big')+
+      `<div class="dictLinks">${btn('useKeyboard','用键盘','link')}${btn('skip','想不起来，先学一遍','link')}</div>`;
+  }else if(graded){
+    const ok=DictTyping.right(r,w);
+    caption=ok?(repeat?'重拼正确！保留首次错词记录。':'拼对了！'):r.skip?'已记为错词。看清后试着重拼。':'还差一点。核对后再拼一次。';
+    body=DictTyping.feedback(r,w)+eng+meanings+audioBtn(k)+example(alt||w)+contrast;
+    action=DictTyping.actions(r,ok);
   }else if(r.stage==='show'){
     caption=r.skip?'看清字母顺序，在纸上写一遍。':'和纸上的答案逐个字母对一遍。';
     body=eng+meanings+audioBtn(k)+example(alt||w)+contrast;
@@ -11306,10 +11623,10 @@ function round(){
     caption=ready?'再看一遍，把错的部分圈在纸上。':'按单词的顺序点字母豆。拼错了可以再试。';
     body=meanings+`<div class="slots">${[...w[0]].map((c,i)=>`<b>${i<r.hit?c:''}</b>`).join('')}</div><div class="pool">${r.pool.map((s,i)=>btn('tap:'+i,s,'letter '+(s?'':'gone'),s?'':'disabled')).join('')}</div>
     <div class="hint" id="msg" aria-live="polite">${ready?'拼好了！':r.missteps?'下一颗是 '+w[0][r.hit]:' '}</div>`;
-    action=ready?btn('spellDone',r.queue.length>1?'待会再默写一次':'明天再默写一次','big'):btn('prompt','提示下一个字母','medium');
+    action=(ready?btn('spellDone',r.queue.length>1?'待会再默写一次':'明天再默写一次','big'):btn('prompt','提示下一个字母','medium'))+btn('useKeyboard','改用键盘重拼','link');
   }
   return `<div class="gameBar">${btn('go:home',icon('back',18)+' 暂离','small')}<b>${name}</b><span>${counters}</span></div>
-  <article class="panel card ${r.stage}"><div class="ribbon">${mini('cat')}${caption}</div>
+  <article class="panel card ${r.stage}${typing?' dictTyping':graded&&!DictTyping.right(r,w)?' dictMiss':''}"><div class="ribbon">${mini('cat')}${caption}</div>
     <div class="face">${body}</div>
     <div class="actions">${action}</div>
   </article><div class="stash">${board(r.design,r.done.length/n)}<div class="grow"><div class="row"><strong>${pattern(r.design).name}</strong><span>拼豆进度</span></div><div class="meter">${r.keys.map((v,i)=>`<i class="${i<r.done.length?'filled':''}"></i>`).join('')}</div></div></div>`;
@@ -11317,11 +11634,23 @@ function round(){
 function playAction(a,v){
   let r=db.run;if(!r)return;
   if(a==='paperAudio'&&r.stage==='write')return say(r.queue[0]);
-  if(a==='nextLearn'){
+  if(r.stage==='write'&&!r.paper&&(a==='typeCheck'||a==='typeSkip'))return DictTyping.check(r,r.queue[0],a==='typeSkip');
+  if(r.stage==='show'&&typeof r.typed==='string'){
+    if(a==='typeNext'||a==='typeLater')DictTyping.next(r,r.queue[0],a==='typeLater');
+    return;
+  }
+  if(r.stage==='write'&&a==='usePaper')r.paper=true;
+  else if((r.stage==='write'||r.stage==='spell')&&a==='useKeyboard'){
+    r.paper=false;r.stage='write';r.skip=false;
+    advance();$('#dictInput')?.focus();return;
+  }else if(r.stage==='learn'&&a==='nextLearn'){
     if(++r.cursor===r.fresh.length)r.stage='write';
-  }else if(a==='prevLearn'&&r.cursor>0)r.cursor--;
-  else if(a==='reveal'||a==='skip'){r.skip=a==='skip';r.stage='show'}
-  else if(a==='bad'||a==='good')checkPaper(a==='good'&&!r.skip);
+  }else if(r.stage==='learn'&&a==='prevLearn'&&r.cursor>0)r.cursor--;
+  else if(r.stage==='write'&&(a==='reveal'||a==='skip')){
+    delete r.typeDraft;r.paper=true;r.skip=a==='skip';r.stage='show';
+  }else if(r.stage==='show'&&(a==='bad'||a==='good')){
+    r.paper=true;checkPaper(a==='good'&&!r.skip);
+  }
   else if(r.stage==='spell'){
     const lemma=word(r.queue[0])[0],next=lemma[r.hit];
     if(a==='tap'){
@@ -11341,7 +11670,7 @@ function playAction(a,v){
 }
 function result(){
   const l=db.log[0],right=l.keys.length-l.wrong.length;
-  const desc=l.wrong.length?`还有 ${l.wrong.length} 个词明天再写，${l.fixed.length} 个已在本局重写正确。`:'这组都写对了。下次复习已经排好。';
+  const desc=l.wrong.length?`首次错了 ${l.wrong.length} 个词，本局已改对 ${l.fixed.length} 个。首次错词都已安排复习。`:'这组都写对了。下次复习已经排好。';
   return `<div class="win panel"><div class="row center">${icon('trophy',25)} <h1>图纸到手！</h1></div>${board(l.design)}
     <h2>「${pattern(l.design).name}」</h2>
     <p>首次默写正确 <b>${right} / ${l.keys.length}</b></p>
@@ -11523,7 +11852,7 @@ function missionCard({title,label,guide,action,call,ex}){
  const upgrade=stages.find(r=>r.id==='A2'&&r.upgrade&&!r.draft)||stages.find(r=>r.upgrade&&!r.draft);
  if(upgrade&&finished===17&&!stages.some(r=>r.draft)){
    title='进阶挑战';label=upgrade.core?upgrade.stage:upgrade.subject+' · '+upgrade.stage;
-   guide='天守阁综合卷 · 纸笔分步批改，保留首卷红包';
+   guide='20 分钟终卷 · 纸笔分步批改，保留首卷红包';
    action='upgrade:'+upgrade.id;call='挑战进阶卷'
  }
  return `<section class="panel launch"><div class="row"><h2>${title}</h2><small>首卷 ${finished} / 17</small></div><strong class="questTitle">${label}</strong><div class="guide">${guide}</div>${btn(action,call+' '+icon('arrow',21),'big')}</section>`
@@ -11831,9 +12160,30 @@ const Palace=(()=>{
    const applied=deep.slice(0,points.length).map((q,i)=>({...q,pts:points[i],section:'迷雾深境'}));
    return pre.concat(applied,tail)
  }
- function make(base,items,mins){
+ // 旧卷继续按原蓝图还原，短卷单独标记，避免挪动已作答的题号。
+ function weight(q,pts,budget){
+   if(!q||!Number.isInteger(pts)||pts<1||!Number.isInteger(budget)||budget<=0)throw Error('题目或配分错误');
+   const out={...q,pts,budget};
+   if(q.rubric){
+     const total=sum(q.rubric.map(row=>row[1]));
+     if(pts<q.rubric.length||!total)throw Error('评分点分配错误');
+     const scaled=q.rubric.map(([,p])=>p*pts/total);
+     const values=scaled.map(x=>Math.max(1,Math.floor(x)));
+     // 先保留每个步骤，再按差额补齐整分，避免四舍五入改变总分。
+     for(let d=pts-sum(values);d;d-=Math.sign(d)){
+       const gap=values.map((n,i)=>d>0?scaled[i]-n:n>1?n-scaled[i]:-Infinity);
+       values[gap.indexOf(Math.max(...gap))]+=Math.sign(d)
+     }
+     out.rubric=q.rubric.map(([label],i)=>[label,values[i]])
+   }
+   return out
+ }
+ const short=(base,items)=>make(base,items,20,true);
+ function make(base,items,mins,compact=false){
    const s={format:3,at:0,version:base.version,draw:base.draw,seconds:0,mins};
+   if(compact)s.short=1;
    const qs=items(s),n=qs.length;
+   if(compact&&(![100,150].includes(total(qs))||!qs.every(q=>Number.isInteger(q.budget)&&q.budget>0)||sum(qs.map(q=>q.budget))>1080))throw Error('终卷用时或配分不符');
    return Object.assign(s,{picks:empty(n),basis:empty(n),paper:empty(n,false),grades:qs.map(q=>q.rubric?empty(q.rubric.length):null),started:false,sealed:false})
  }
  // 选项排列从卷号还原，切换页面不改位。
@@ -11849,6 +12199,7 @@ const Palace=(()=>{
  function valid(s,pool,items,draft){
    try{
     if(!is(s)||!idx(s.version,10000)||!Array.isArray(s.draw)||!validDraw(s,pool)||!idx(s.seconds,1e9)||!idx(s.mins,241)||typeof s.started!=='boolean'||typeof s.sealed!=='boolean')return false;
+    if(s.short!==undefined&&(s.short!==1||s.mins!==20))return false;
     const qs=items(s),n=qs.length;
     if(!idx(s.at,n)||!['picks','basis','paper','grades'].every(k=>Array.isArray(s[k])&&s[k].length===n))return false;
     for(let i=0;i<n;i++){
@@ -11894,8 +12245,10 @@ const Palace=(()=>{
  }
  function kickoff(s,qs,retry){
    const max=total(qs),written=total(qs.filter(q=>q.rubric));
+   const work=s.short?sum(qs.map(q=>q.budget)):0;
    return `<div class="twHero"><small>终局　/　${badge(s)}　·　${retry?'进阶练习':'首卷'}</small><h2>天守阁决战</h2><b>${qs.length} 题　${max} 分　建议 ${s.mins} 分钟</b></div>
-     <p>带好纸笔，纸上标好题号。先独立完成，本卷 <b>${written} 分</b> 由家长核对原稿、按步骤评分。${max===150?'含不少于 600 字的作文，最后按原分 ÷ 150 × 100 向下取整。':''}</p>
+     ${work?'<div class="twPlan"><b>作答 '+clock(work)+'</b><span>留给检查 '+clock(1200-work)+'</span></div>':''}
+     <p>带好纸笔，纸上标好题号。先独立完成，本卷 <b>${written} 分</b> 由家长核对原稿、按步骤评分。${max===150?(work?'含 60–80 字证据短写。':'含不少于 600 字的作文。')+'原分 ÷ 150 × 100 向下取整。':''}</p>
      ${stats(s,qs,false)}<p class="twTip">可暂停续答，计时只作参考，不强制收卷。锁卷后不能改答案。${retry?'保留原首卷和红包，重练不另计奖。':'全部批完才结算，家长线下兑现。'}</p>
      ${bt('start','启封试卷','twMain')}<p class="twTip">本机保存，不上传答案。原创训练卷，未核定与本校等难。</p>`
  }
@@ -11955,6 +12308,7 @@ const Palace=(()=>{
     ${next<0?'':bt('jump:'+next,'补答第 '+(next+1)+' 题','twMain')}${bt('seal','提交并锁定答卷','twMain',next>=0)}`
   }
   return header+`<div class="twRow twTag"><b>${i+1}. ${safe(q.section)}</b><span>${type(q)} · ${q.pts} 分</span></div>
+    ${s.short?'<div class="twPace">本题建议 '+clock(q.budget)+'　·　到本题共 '+clock(sum(qs.slice(0,i+1).map(x=>x.budget)))+'</div>':'<div class="twTip">旧卷续答 · 新开的终卷建议用时 20 分钟</div>'}
     ${material(q,!i||!q.material||q.material!==qs[i-1].material)}<div class="twQuestion">${showText(q.stem)}</div>${input(s,i,q)}
     <div class="twRow">${bt('jump:'+(i-1),'上一题','',i===0)}${bt(i+1===qs.length?'check':'jump:'+(i+1),i+1===qs.length?'核对答题卡':'下一题 ›','twMain')}</div>
     <p class="twTip">本机记进度 · 可跳题回改 · ${retry?'重练保留首卷红包':'家长评完再结算'}</p>`
@@ -12047,7 +12401,7 @@ const Palace=(()=>{
      run.save();run.show()
    })
  }
- return {is,make,build,valid,score,points,count,render,review,bind,ready,raw}
+ return {is,make,short,weight,build,valid,score,points,count,render,review,bind,ready,raw}
 })();
 
 ;
@@ -14528,6 +14882,111 @@ const DEEP_CHEM = {
 };
 
 ;
+// 九年级短卷。卷号决定题型组合；按章选题并在组卷时标记错题归属。
+// d 取独立推理题，t 取原材料下的一问。每行显式给出分值、预计独答秒数。
+// 表格首次出现的读表时间计入当题。奇偶两套不共享题位，重练交替考查不同思路。
+function labShort(id,s,deep,cases){
+ const b=s.version%2;
+ // 两份夜市卷分别用受热记录和电表记录检验模型，表内给出的其他数据仍供下一问用。
+ function heaterCheck(){
+  const watts=cases[0].answer*220,seconds=30*(2+Math.floor(s.version/2)%4);
+  return {skill:'热量去向',stem:'另一次模拟测试中，高挡以额定功率工作 '+seconds+' 秒，量热计记录水吸热 '+watts*seconds*0.8+' J。有多少焦耳电能没有转化为水的内能？',unit:'J',answer:String(watts*seconds/5),
+   why:'电能为 '+watts+'×'+seconds+'＝'+watts*seconds+' J，减掉水吸收的热量，剩余 '+watts*seconds/5+' J。记录只计这一次测试。'}
+ }
+ function meterCheck(){
+  const watts=Number(cases[4].table[1][1]),known=Number(cases[4].answer),drop=known-watts/220;
+  return {skill:'独立支路测量',stem:'仅开灯箱和保温柜，模拟电流表正常。随后关掉灯箱，干路电流表稳定后比原来减小多少安？',unit:'A',answer:String(watts/220),
+   why:'两组都开时为 '+known+' A，关掉灯箱后为 '+drop+' A。并联另一支路不受影响，减少量恰是灯箱电流 '+watts+'÷220＝'+watts/220+' A。'}
+ }
+ const d=(j,pts,sec,patch)=>Palace.weight({...deep[j],...patch,section:'独立推演'},pts,sec);
+ function t(j,unit,pts,sec,patch){
+  const q={...cases[j],...patch,id:id[0].toLowerCase()+unit};
+  if(id==='C1'&&j<4)q.material+='甲在最后一次读数前已耗尽氧气，初末温度、压强相同。';
+  return Palace.weight(q,pts,sec)
+ }
+ switch(id){
+  case 'P1':
+   // 一卷从热平衡走向更换发动机，另一卷用图线解释选材，再评价综合利用率。
+   return b?[
+    d(5,12,105),d(7,14,140),d(0,10,90),
+    t(1,13,16,185),t(3,13,22,230),t(6,14,26,255)
+   ]:[
+    d(8,12,120),d(3,12,100),d(6,14,135),
+    t(0,13,10,125),t(2,13,24,225),t(7,14,28,280)
+   ];
+  case 'P2':
+   return b?[
+    d(8,12,120),d(1,10,80),d(9,16,150),
+    t(2,17,22,205),t(4,15,10,110),
+    t(6,15,30,310,{stem:cases[6].stem.replace('写一种表的连接位置和两种预期。','在模拟图上标出一种电表的位置、开关状态和两种预期读数。')})
+   ]:[
+    d(5,12,110),d(4,12,105),d(7,14,145),
+    t(0,17,12,135),t(3,17,26,265),
+    t(7,15,24,245,{stem:cases[7].stem.replace('恢复正常后，','在表中的正常电路上，')})
+   ];
+  case 'P3':
+   return b?[
+    d(5,12,115),d(7,12,125),d(9,14,125),
+    t(3,18,26,260),t(4,19,10,125,meterCheck()),
+    t(7,19,26,250,{stem:cases[7].stem+'对两条日志各举出一种符合记录的解释。'})
+   ]:[
+    d(2,12,90),d(6,14,145),d(3,12,130),
+    t(0,18,10,125,heaterCheck()),t(2,18,22,205),t(6,19,30,300)
+   ];
+  case 'P4':
+   return b?[
+    d(5,12,105),d(7,12,105),t(2,20,18,185),
+    t(4,21,14,160),t(5,21,18,170),t(7,22,26,255)
+   ]:[
+    d(8,12,100),d(6,14,145),d(4,12,115),
+    t(0,20,10,95),t(3,20,22,230),t(6,21,30,300)
+   ];
+  case 'C1':
+   return b?[
+    d(2,12,95),d(7,12,110),t(4,3,10,105),
+    t(6,3,20,180),t(1,2,20,215),
+    t(3,2,26,260,{stem:'保持初始取样量不变。'+cases[3].stem.replace('计算这组结果','计算这组测得的氧气体积分数')})
+   ]:[
+    d(8,12,105),d(3,12,110),d(6,14,145),
+    t(0,2,10,125),t(2,2,22,210),t(7,3,30,280)
+   ];
+  case 'C2':
+   return b?[
+    d(8,12,105,{stem:deep[8].stem.replace('只有产物气体能逸出','无外来物质进入，只有产物气体能逸出')}),d(7,14,130),t(3,4,20,215),
+    t(4,5,10,95),t(5,5,18,170),t(6,4,26,260)
+   ]:[
+    d(5,12,105),d(6,14,140),d(9,14,145),
+    t(0,4,10,100),t(2,4,22,205),t(7,5,28,275)
+   ];
+  case 'C3':
+   return b?[
+    d(8,12,105),d(3,14,135),d(1,10,90),
+    t(2,7,22,200),t(5,6,18,195),t(6,6,24,250)
+   ]:[
+    d(5,12,95),d(6,14,130),d(7,14,145),
+    t(1,7,20,200),t(4,6,12,120),t(7,6,28,280)
+   ];
+  case 'C4':
+   return b?[
+    d(8,12,105),d(7,12,115),d(3,12,115),
+    t(3,8,22,230),t(5,9,18,185),t(6,9,24,225)
+   ]:[
+    d(5,12,105),d(9,14,145),d(1,10,90),
+    t(2,8,22,205),t(4,9,10,110),t(7,9,32,305)
+   ];
+  case 'C5':
+   return b?[
+    d(2,12,95),d(9,14,135),d(3,12,110),
+    t(3,10,22,220),t(4,11,10,120),t(7,11,30,300)
+   ]:[
+    d(5,12,115),d(6,12,115),d(7,14,145),
+    t(0,10,10,100),t(2,10,20,200),t(6,11,32,310)
+   ];
+  default:throw Error('未找到理化阶段卷 '+id)
+ }
+}
+
+;
 const extraLab={...DEEP_PHY,...DEEP_CHEM};
 const drillSets=new Map();
 function labPool(id){
@@ -14541,6 +15000,7 @@ function labPool(id){
  drillSets.set(id,pool);return pool
 }
 function labItems(id,sheet){
+ if(sheet.format===3&&sheet.short===1)return labShort(id,sheet,labDepth(id,sheet.version),palaceLab(id,sheet.version));
  const base=sheet.draw?sheet.draw.map(code=>labPool(id).get(code)):TEST[id];
  if(sheet.format===3)return Palace.build(id,sheet,base,labDepth(id,sheet.version),palaceLab(id,sheet.version));
  return sheet.format===2?base.concat(labDepth(id,sheet.version)):base
@@ -14557,7 +15017,7 @@ function labSheet(id){
 function newLabPalace(id){
  const seed=labSheet(id),prev=state.last[id]||state.first[id];
  if(Palace.is(prev))seed.version=(prev.version+1)%10000;
- return Palace.make(seed,s=>labItems(id,s),60)
+ return Palace.short(seed,s=>labItems(id,s))
 }
 function labChoices(id,step){
  return step===1?[...PATCH[id][0],...extraLab[id][0]]:[...QUIZ[id].slice(1),...PATCH[id][1],...extraLab[id][1]]
@@ -15051,7 +15511,7 @@ function score(id,sheet){
 function labResumeLabel(s){
  return s?.sealed?'待家长批改':Palace.is(s)&&!s.started?'查看试卷':'继续答卷'
 }
-// 材料题不直接绑定小关。按每套卷最后八问的考点定位补练，避免只错一道就重做整章。
+// 短卷每题都带章节，旧版材料题仍按原卷最后八问定位。
 function labMissed(id,s,qs){
  const map={
   P1:'13 13 13 13 14 14 14 14',P2:'17 17 17 16 15 16 15 17',
@@ -15080,6 +15540,10 @@ function exam(id,check=false){
  const d=state.draft[id],a=part(id);
  if(!d||!full(a))return;
  if(Palace.is(d)){
+  // 仅替换从未启封、完全空白的长卷。已启封、纸笔作答或正在核分的答卷保留原题。
+  if(d.short===undefined&&!d.started&&!d.sealed&&!d.seconds&&!Palace.count(d)){
+   state.draft[id]=newLabPalace(id);save();return exam(id)
+  }
   const qs=labItems(id,d),retry=!!state.first[id];
   active={palace:id,qs};
   const tag=d.sealed?'待家长批改':retry?'进阶练习 · 不重复计奖':'首卷 · 批完定红包';
@@ -15323,7 +15787,7 @@ function stageMap(sub){
     const first=a.core?source?.first:state.first[a.id],last=a.core?source?.last:state.last[a.id];
     return {...envelope(a),stage:a.name,subject:subj(a.id),ids:a.ids,core:a.core,
       pending:!!(a.core?source?.draft:state.draft[a.id])?.sealed,
-      upgrade:!!first&&first.format!==3&&last?.format!==3,
+      upgrade:!!first&&first.short!==1&&last?.short!==1,
       advanced:last?.format>=2?(a.core?linked.mark(a,last):score(a.id,last)):null,
       draft:!!(a.core?source?.draft:state.draft[a.id])}
   })
@@ -21362,7 +21826,7 @@ function dictation(){
     call=next?btn('detail:'+next.id,`看看下一组 ${icon('arrow')}`,'big'):btn('go:history','查看学习记录','big');
   }else{
     wordTitle=done?'再练一局':'单词默写';
-    guide=`<div class="step">${icon('pen',19)} 准备纸和笔，先默写，再核对。</div>`;
+    guide=`<div class="step">${icon('pen',19)} 打字拼英文，自动判分。也可用纸笔。</div>`;
     call=btn('start',`${done?'再来一局':'开始任务'} ${icon('arrow',23)}`,'big')
   }
   const title=review?'旧词回访':r?'继续修炼':esc(p.name);
@@ -21468,7 +21932,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':3dea3cf0edfc3851';
+    const cacheName = 'neko-beads:' + scope + ':e503ca258826b1b2';
     const ready = !!(await caches.match(scope, {cacheName})) &&
                   !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
