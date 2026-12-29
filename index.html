@@ -476,6 +476,50 @@ article:not(.card) .actions{padding:16px 0 0}
   #lex strong[lang]{overflow-wrap:anywhere}
 }
 
+/* iPad 阅读台。文章和答题分别滚动，换题时左侧的拆句及词义保留在原位。 */
+@media(min-width:740px){
+  #app[data-screen="reading"] main.normal{width:calc(100% - 48px);max-width:1136px!important}
+  .rdBand .stories{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
+  .rdBand .stories .story{grid-template-columns:1fr auto auto 1fr;grid-template-rows:auto 1fr auto;text-align:center;justify-items:center;gap:11px 5px;padding:15px 10px}
+  .rdBand .story .pixel,.rdBand .story .grow{grid-column:1/-1}
+  .rdBand .story .pixel{width:clamp(56px,7vw,76px);margin:0}
+  .rdBand .story b{grid-column:2}
+  .rdBand .story svg{grid-column:3}
+  #app main.readPage{width:calc(100% - 36px);max-width:1136px!important;padding:0}
+}
+.rdDesk{display:grid;grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:14px clamp(14px,2vw,24px);height:100vh;height:100dvh;padding:calc(14px + env(safe-area-inset-top)) env(safe-area-inset-right) calc(22px + env(safe-area-inset-bottom)) env(safe-area-inset-left)}
+.rdHead{min-width:0}
+.rdHead .square{width:45px;height:45px;flex:none}
+.rdHead h2{flex:1;font-size:clamp(18px,2vw,23px);overflow-wrap:anywhere}
+.rdHead b{color:#544188;background:#e6e0ff;padding:7px 10px;border-radius:10px;font-size:14px;white-space:nowrap}
+.rdRail{display:flex;gap:8px;align-items:center;justify-content:flex-end}
+.rdRail button{min-height:44px;flex:1;max-width:68px;border:2px solid #cfc8bb;background:var(--white);border-radius:12px;font-size:16px;font-weight:850;font-variant-numeric:tabular-nums;color:#625970}
+.rdRail button.filled{background:#eee9ff;border-color:#a592d1;color:#513a91}
+.rdRail button[aria-current="step"]{border-color:var(--ink);color:var(--ink);box-shadow:0 3px var(--ink);background:var(--gold)}
+.rdPane{min-height:0;min-width:0;overflow:auto;overscroll-behavior-y:contain;border:var(--edge);border-radius:var(--radius);background:var(--white);box-shadow:var(--hard);padding:clamp(13px,1.7vw,22px);scrollbar-color:#b8a8d6 transparent}
+.rdPane:focus-visible{outline:3px solid #7060ec;outline-offset:2px}
+.rdPane .info{font-size:14px;line-height:1.55;color:#564675;border-bottom:1px dashed #cfc3e5;padding:0 0 12px;margin:0 0 13px}
+.rdBook .line{grid-template-columns:25px minmax(0,1fr);gap:10px}
+.rdBook .line>i{font-size:14px;line-height:25px}
+.rdBook .line span[lang],.rdBook .rdPassage[lang]{font-size:clamp(18px,1.85vw,21px);line-height:1.75}
+.rdDesk :is(.tok,.pick,.line,.question,.big,.link){scroll-margin-top:12px}
+.rdAnswers .panel.question{margin:0 0 18px;border:0;box-shadow:none;padding:0}
+.rdAnswers h3[lang]{font-size:clamp(18px,1.85vw,21px);line-height:1.52;margin:5px 0 13px}
+.rdAnswers .option{grid-template-columns:44px minmax(0,1fr);gap:9px;padding:6px 8px}
+.rdAnswers .option>span[lang],.rdAnswers .evidence p{font-size:clamp(17px,1.65vw,19px);line-height:1.55}
+.rdAnswers .option .pick{min-height:44px}
+.rdAnswers .big{min-height:51px;font-size:17px}
+.rdAnswers .center{margin-top:8px}
+.rdAnswers .link{min-height:44px}
+@media(min-width:740px) and (max-width:880px){
+  .rdDesk{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+  .rdRail{gap:6px}
+  .rdHead,.rdHead .square{gap:8px}
+  .rdHead b{font-size:13px;padding:6px}
+  .rdBook .line{grid-template-columns:21px minmax(0,1fr);gap:7px}
+  .rdBook .line>i{font-size:13px;line-height:21px}
+}
+
 nav{grid-template-columns:repeat(5,1fr)}
 .cutDemo{display:block;width:100%;max-width:340px;margin:10px auto;background:#fff9ec;color:var(--ink);border-radius:12px}
 .patchCard .gainLine{font-weight:800;color:#145b4e}
@@ -942,7 +986,7 @@ nav button{padding:0 12px}
 .tower .twSource,.tower .twSolution{background:#fffcf6;color:#302847;border:1px solid #cfc1ae;border-radius:12px;margin:10px 0;padding:10px 12px}
 .tower .twSource summary,.tower .twSolution summary{cursor:pointer;font-size:14px;font-weight:bold;padding:4px 0;line-height:1.6}
 .tower details[open]>summary{margin-bottom:9px}
-.tower .twSource>.twText{font-family:Georgia,"Songti SC","Microsoft YaHei",serif;font-size:17px;line-height:1.85}
+.tower .twScroll>.twText{font-family:Georgia,"Songti SC","Microsoft YaHei",serif;font-size:17px;line-height:1.85}
 .twQuestion{margin:13px 0;font-weight:700;font-size:17px}
 .tower .twTable{overflow:auto;margin-top:12px}
 .tower table{border-collapse:collapse;width:100%;max-width:unset;font-size:14px}
@@ -972,6 +1016,49 @@ nav button{padding:0 12px}
 .tower .twGrid small{font-size:11px;margin:0;color:inherit;display:block}
 .tower .twGrid .twDone{background:#d3f4ed;color:#174d50;border-color:#6caba1}
 @media(max-width:365px){.tower .twSource{padding:8px}.tower .twRow{gap:5px}.tower .twRow strong{font-size:14px}.tower .twRow small{font-size:12px}.tower .twMark{flex-wrap:wrap}.tower .twMark select{margin-left:auto}}
+@media(min-width:740px){
+ .tower{--tw-vh:100vh;--tw-gap:clamp(16px,2.1vw,28px);font-size:17px}
+ @supports(height:100dvh){.tower{--tw-vh:100dvh}}
+ .tower .twRow:first-child{margin-top:0}
+ .tower .twMeta{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:13px 0 16px}
+ .tower .twMeta .twTag{justify-content:flex-start;gap:4px 18px;margin:0;line-height:1.45;font-size:15px}
+ .tower .twMeta .twPace{padding:5px 10px;margin:0;flex:none;font-size:14px}
+ .tower [data-twtime]{font-size:15px;font-variant-numeric:tabular-nums}
+ .tower .twSplit,.tower .twAssess{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:var(--tw-gap);align-items:start}
+ .tower .twWork>*{min-width:0}
+ .tower .twSolo,.tower .twSplit:has(>.twSource:not([open])){display:block;max-width:760px;margin-inline:auto}
+ .tower .twSplit>.twSource[open],.tower .twStudent{position:sticky;top:max(12px,env(safe-area-inset-top));align-self:start}
+ .tower .twSplit>.twSource{margin:0;padding:0 14px 10px}
+ .tower .twSource summary,.tower .twSolution summary{font-size:16px;line-height:24px;padding-block:10px;min-height:44px;touch-action:manipulation}
+ .tower .twSplit>.twSource summary{color:#654174;margin:0;padding-inline:2px}
+ .tower .twSplit>.twSource:not([open]){margin-bottom:14px;padding-bottom:0}
+ /* iPad 通常隐藏滚动条，材料在可继续滑动的一侧留一道阴影。 */
+ .tower .twSplit .twScroll{max-height:clamp(228px,calc(var(--tw-vh) - 310px),840px);overflow:auto;padding:4px 7px 4px 2px;scrollbar-color:#b6a5b1 transparent;
+   background:linear-gradient(#fffcf6 36%,transparent) center top/100% 36px no-repeat local,
+     linear-gradient(transparent,#fffcf6 64%) center bottom/100% 36px no-repeat local,
+     linear-gradient(#5f39762b,transparent) center top/100% 12px no-repeat scroll,
+     linear-gradient(transparent,#5f39762b) center bottom/100% 12px no-repeat scroll}
+ .tower .twScroll:focus-visible{outline:2px solid #7752a7;outline-offset:2px}
+ .tower .twScroll>.twText{font-size:clamp(17px,1.75vw,19px);line-height:1.8}
+ .tower .twTable{max-width:100%}
+ .tower table{font-size:15px}
+ .tower th,.tower td{padding:7px 5px}
+ .tower .twTask>:first-child,.tower .twStudent>:first-child{margin-top:0}
+ .tower .twQuestion{font-size:clamp(17px,1.8vw,19px)}
+ .tower .twOpt{font-size:17px;line-height:1.5;min-height:50px;align-items:baseline;justify-content:flex-start}
+ .tower .twOpt span{min-width:0}
+ .tower .twTask :is(textarea,input,select){font-size:17px;scroll-margin-block:56px}
+ .tower .twTask textarea{min-height:140px;resize:vertical}
+ .tower .twPaper{min-height:48px}
+ .tower .twMark select{width:97px}
+ .tower .twQuick button,.tower .twMark select{min-height:44px}
+ .tower .twStudent{max-height:clamp(262px,calc(var(--tw-vh) - 218px),870px);overflow:auto;padding:3px 8px 0 2px}
+ .tower .twGrid{grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+ .tower .twGrid small{font-size:13px}
+ .tower .twGrid button{min-height:54px}
+ .tower .twPlan,.tower .twStats div,.tower .twMark,.tower .twCard,.tower p{font-size:16px}
+ .tower .twTip{font-size:14px}
+}
 
 .spRoot{width:min(100%,560px);padding:max(12px,env(safe-area-inset-top)) 15px calc(32px + env(safe-area-inset-bottom));margin:auto}.sp{color:var(--ink);font-size:16px;line-height:1.55;overflow-wrap:anywhere;--purple:#6652c7}
 .sp button,.spDoor{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
@@ -1033,6 +1120,100 @@ nav button{padding:0 12px}
  .spStage .spHelp,.spStage .spHint small{font-size:12px;line-height:1.4;margin-top:6px}
  .spStage .spHint{padding:7px 10px;margin-top:7px}.spStage .spBtn.mainBtn{min-height:44px;margin-top:6px}
  .spStage .spHint p{margin:1px 0}.spStage .spGems i{aspect-ratio:auto;height:24px;border-radius:10px}
+}
+
+/* 平板按窗口宽度排版。横竖屏用同一份题面，旋转时保留倒计时和选择状态。 */
+@media(min-width:740px){
+ main.spRoot{width:100%;max-width:1040px!important;padding:max(18px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) calc(26px + env(safe-area-inset-bottom)) max(24px,env(safe-area-inset-left))}
+ .spRoot .sp{font-size:18px}
+ .spTop{font-size:21px;margin-bottom:16px}
+ .spBack{min-width:48px;min-height:48px}
+ .spLink{font-size:17px}
+ .spTag,.spPad small,.spHelp,.spDetails p,.spRank,.spRank small,.spMetrics span{font-size:16px}
+ .spPad{padding:22px 24px}
+ .spPad h2{font-size:22px}
+ .spDetails summary{font-size:17px;padding:14px 0}
+ .spFilters{gap:12px}
+ .spBtn,.spFilters button{min-height:52px;font-size:17px}
+ .spPickGrid{gap:15px}
+ .spTile{font-size:21px;min-height:75px}
+ .spPickGrid .spTile small{font-size:15px}
+ .spTiers{gap:9px}
+ .spTiers div{font-size:15px;padding:6px 0}
+ .spTiers b{font-size:18px}
+ .spQ{font-size:21px;line-height:1.55;margin:14px 0 20px}
+ .spChoices{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .spChoices button{min-height:72px;min-width:0;padding:13px 14px;font-size:18px}
+ .spChoices i{width:35px;height:35px;font-size:17px}
+ .spChoices span{min-width:0}
+ .spChoices button:nth-child(3):last-child{grid-column:1/-1}
+ /* 画布始终按 336 × 98 等比显示，进度条和大号秒数占独立一栏。 */
+ .spRoot .spTrail{height:auto;max-height:none;aspect-ratio:336/98}
+ .spDash{display:grid;grid-template-columns:minmax(0,2fr) minmax(220px,1fr);grid-template-rows:1fr auto auto 1fr;margin-bottom:18px}
+ .spDash .spWorld{grid-row:1/5;align-self:center}
+ .spTimer{display:grid;grid-area:2/2;grid-template-columns:1fr auto;gap:10px;padding:0 19px}
+ .spTimer:before{content:"本题剩余";font-size:16px;font-weight:700;color:#f8eecf}
+ .spTimer strong{width:auto;font-size:32px}
+ .spTimer>div{grid-area:2/1/3/3;height:14px}
+ .spMile{grid-area:3/2;gap:3px;padding:14px 19px 0}
+ .spMile i{height:8px}
+ .spHelp.middle{font-size:15px}
+ .spFeed.show{bottom:5%;font-size:20px}
+ .spTitle{padding:23px 25px 15px}
+ .spTitle h1{font-size:33px}
+ .spTitle span,.spTitle p{font-size:17px}
+ .spStage .spPad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:25px}
+ .spStage .spNext{display:grid;align-content:center}
+ .spStage .spGems{gap:5px;margin:16px 0}
+ .spStage .spGems i{height:auto;aspect-ratio:1;border-radius:50%}
+ .spStage .spHint{margin:0}
+ .spStage .spHint p,.spStage .spHint small,.spStage .spHelp{font-size:15px}
+ .spStage .spMetrics{padding:11px}
+ .spStage .spMetrics b{font-size:22px}
+ .sp:is([data-sp-page="book"],[data-sp-page="hub"]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+ .sp:is([data-sp-page="book"],[data-sp-page="hub"])>*{margin:0;grid-column:1/-1}
+ .sp:is([data-sp-page="book"],[data-sp-page="hub"])>article~article{grid-column:auto;display:flex;flex-direction:column}
+ .sp[data-sp-page="book"]>article~article .spShort{margin-bottom:14px}
+ .sp[data-sp-page="book"]>article:nth-of-type(2):last-child{grid-column:1/-1}
+ .sp[data-sp-page="book"]>article~article .mainBtn{margin-top:auto}
+ .sp[data-sp-page="hub"] .spLine .spLink{text-align:right}
+}
+@media(min-width:740px) and (orientation:landscape), (min-width:960px){
+ .spCover,.spStage{display:grid;grid-template-columns:38% minmax(0,1fr)}
+ .spCover .spTitle,.spStage .spTitle{display:flex;flex-direction:column;justify-content:center;padding:15px 20px}
+ .spCover .spTitle:after,.spStage .spTitle:after{font-size:35px;top:50%;right:17px;transform:translateY(-50%) rotate(9deg)}
+ .spCover .spTitle h1,.spStage .spTitle h1{font-size:clamp(22px,2.7vw,29px);margin:3px 0}
+ .spCover .spTitle span,.spStage .spTitle span,.spCover .spTitle p{font-size:15px;letter-spacing:1px}
+ .spCover .spPad,.spStage .spPad{grid-column:1/-1}
+}
+@media(min-width:740px) and (max-width:929px) and (orientation:landscape){
+ .spCover .spTitle:after,.spStage .spTitle:after{display:none}
+}
+@media(min-width:740px) and (min-height:930px) and (orientation:portrait){
+ .spDash{display:block;position:relative}
+ .spTimer{display:flex;gap:15px;padding:10px 18px 0}
+ .spTimer strong{font-size:25px}
+ .spMile{padding:10px 18px 16px;gap:6px}
+}
+@media(min-width:740px) and (min-height:1024px) and (orientation:portrait){
+ .spPlay .spChoices{grid-template-columns:1fr;gap:11px}
+ .spPlay .spChoices button{min-height:68px;font-size:19px}
+}
+@media(min-width:740px) and (max-height:820px){
+ main.spRoot{padding-top:max(10px,env(safe-area-inset-top));padding-bottom:calc(15px + env(safe-area-inset-bottom))}
+ .spTop{margin-bottom:10px;min-height:44px}
+ .spDash{grid-template-columns:56% minmax(0,1fr);margin-bottom:12px}
+ .spPad{padding:14px 20px}
+ .spQ{font-size:19px;line-height:1.48;margin:8px 0 14px}
+ .spChoices{gap:10px}
+ .spChoices button{min-height:60px;padding:9px 12px}
+ .spPlay{margin-bottom:10px}
+ .spHelp.middle{margin:0}
+ .spTile{min-height:60px;font-size:19px}
+ .spPickGrid{gap:10px;margin:11px 0 16px}
+ .spTiers{margin:9px 0 4px}
+ .spTiers div{padding:3px 0}
+ .spStage .spBtn.mainBtn{min-height:48px;margin-top:10px}
 }
 
 .ngDoor,.ngSheet,.ngBadge{border:var(--edge);border-radius:19px;overflow:hidden;background:#272242;color:#fff;box-shadow:0 4px 0 #32213d}
@@ -1164,6 +1345,177 @@ nav button{padding:0 12px}
  .dictRow .big{min-width:63px}
 }
 
+/* 让视口决定布局。旋转屏幕或拖动分屏时不替换答题节点。 */
+.coursePair,.courseBrief,.courseRoute{display:contents}
+@media screen and (min-width:540px) and (max-width:739px){
+ #app>main.normal:not(.drillPage),#app>main.wide{max-width:640px!important}
+ .bar{max-width:672px;padding-block:9px}
+ header{border-bottom:var(--edge)}
+ .bar .brand{white-space:nowrap;font-size:18px}
+ .bar .shelf{white-space:nowrap;min-height:44px;padding-inline:9px}
+ .bar nav{position:static;flex:1;max-width:316px;gap:3px;border:0;padding:0}
+ .bar nav button{height:47px;min-width:44px;gap:2px}
+ .hub .scene{aspect-ratio:2.65}
+ .hub .heroText h1{font-size:34px;margin-block:12px}
+ .hub .subjects .subjectTile{justify-content:flex-start;gap:10px;padding-left:10px}
+}
+@media screen and (min-width:740px){
+ :root{--pad-gap:clamp(14px,1.5vw,20px);--pad-side:clamp(18px,2.4vw,32px)}
+ header{border-bottom:var(--edge)}
+ .bar{max-width:calc(1136px + 2 * var(--pad-side));padding:11px var(--pad-side);gap:12px}
+ .bar .brand{font-size:clamp(19px,2.2vw,24px);gap:8px;white-space:nowrap}
+ .bar .logo{width:40px}
+ .bar nav{position:static;padding:0;border:0;gap:clamp(3px,.66vw,10px);min-width:0}
+ .bar nav button,.bar .shelf{height:auto;min-height:44px;border-radius:13px;flex-direction:row;white-space:nowrap;font-size:clamp(14px,1.5vw,16px)}
+ .bar nav button{color:var(--ink);padding:0 clamp(7px,1.05vw,16px);gap:6px}
+ .bar .shelf{padding:0 13px}
+ #app>main.wide,#app>main.normal:not(.drillPage),#app>main.game,#app>main.drillPage{width:calc(100% - var(--pad-side) * 2)}
+ #app>main.wide,#app>main.normal:not(.drillPage){padding-top:var(--pad-gap);padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+ #app>main.wide,#app[data-screen=trial]>main.drillPage,#app>main.campSlot{max-width:1136px!important}
+ #app>main.normal:where(:not(.campSlot,.drillPage)){max-width:810px!important}
+ #app[data-screen=subject]>main.normal,#app[data-screen=album]>main.normal,#app[data-screen=books]>main.normal,#app[data-screen=pic]>main.normal{max-width:1080px!important}
+ #app>main.normal.drillPage{padding-top:max(14px,env(safe-area-inset-top))}
+ #app[data-screen=drill]>main.drillPage{max-width:780px!important}
+ .drillPage .trainer.examSheet{padding:16px 18px}
+ .trBar{margin-bottom:9px}
+ .normal .trChoice{min-height:54px;font-size:17px}
+ .normal .stem{font-size:19px}
+ .normal .square,.bar .small,.normal .small,.wide .glass,.normal .link,.wide .link,.game .small,.game .link{min-height:44px}
+ .normal .square{width:44px}
+ .normal .heading{margin-bottom:16px}
+ .normal .heading h1{font-size:25px}
+ .normal .gate,.normal .gate .pixel{flex:none}
+ .normal .gate strong{font-size:18px}
+ .normal .gate small{font-size:14px}
+ .coursePair .gateMap{gap:14px}
+ .homeGrid{grid-template-columns:minmax(0,1.56fr) minmax(292px,1fr);gap:var(--pad-gap)}
+ .homeGrid>.scene{min-width:0;min-height:clamp(210px,22vw,265px);aspect-ratio:auto;width:100%}
+ .homeGrid #sky{object-fit:cover;object-position:50% 37%}
+ .homeGrid .heroText{width:59%;top:49%}
+ .homeGrid .heroText h1{font-size:clamp(32px,4.1vw,48px);margin:14px 0 19px}
+ .homeGrid .heroText h1.long{font-size:clamp(24px,3.1vw,36px)}
+ .homeGrid .glass,.homeGrid .spQuick{min-height:44px}
+ .homeGrid .launch{padding:clamp(15px,1.9vw,23px);gap:12px}
+ .homeGrid .launch .big{min-height:53px}
+ .homeGrid .questTitle{font-size:clamp(18px,2.1vw,22px)}
+ .hub .purse{grid-column:1/-1;grid-row:1;display:grid;grid-template-columns:clamp(196px,23vw,270px) minmax(0,1fr);gap:0 16px;align-items:center;padding:9px 16px 11px}
+ .hub .purse .row{height:auto;gap:10px;justify-content:flex-start}
+ .hub .purse .link{min-height:36px}
+ .hub .purse small{font-size:12px;line-height:1.35}
+ .hub .cashSteps{grid-area:1/2/3/3;gap:9px;margin:0}
+ .hub .cashSteps span{padding:7px 0}
+ .hub .cashSteps b{font-size:14px}
+ .hub .cashSteps strong{font-size:clamp(19px,2.2vw,23px)}
+ .hub .scene{grid-area:2/1/3/2}
+ .hub .launch{grid-area:2/2/3/3}
+ .hub .coursePanel{grid-area:3/1/5/2;padding:15px 17px 17px;display:flex;flex-direction:column}
+ .hub .subjects.merged{flex:1;margin-top:12px;gap:11px;grid-auto-rows:1fr}
+ .hub .subjectTile{min-width:0;min-height:66px;justify-content:flex-start;gap:10px;padding:9px 10px;font-size:18px}
+ .hub .subjectTile small{font-size:13px}
+ .hub .ngDoor{grid-area:3/2/4/3;align-self:stretch;min-height:83px;padding:7px 12px 7px 6px}
+ .hub .ngDoor .ngCat{width:clamp(58px,6.5vw,78px)}
+ .hub .ngDoor strong,.hub .ngDoor .ngInfo{font-size:15px}
+ .hub .ngDoor .ngInfo small{font-size:12px}
+ .hub .ctPorts{grid-area:4/2/5/3;grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,1fr);gap:var(--pad-gap)}
+ .hub .ctPorts>.nsDoor{gap:10px;padding:8px 14px 8px 10px;min-height:76px}
+ .hub .ctPorts .nsDoor small{font-size:14px}
+ .hub .miniDoors{gap:var(--pad-gap)}
+ .hub .miniDoors .door{padding:13px 16px;gap:13px;min-height:82px}
+ .hub .miniDoors .door .pixel{width:43px}
+ .hub .miniDoors .door strong{font-size:17px}
+ .hub .miniDoors .door small{font-size:14px}
+ .hub .miniDoors .door svg{display:block}
+ .targets{gap:12px}
+ .choose .targets button{padding:13px 6px;gap:10px;font-size:16px}
+ .targets .pixel{width:clamp(47px,6vw,72px)}
+ .normal .gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+ .normal .gallery .tile{padding:12px;min-width:0}
+ .normal .chart{max-width:none;display:grid;grid-template-columns:1.24fr 1fr;align-items:center;gap:16px 24px}
+ .chart .beadBoard{grid-row:1/4;width:100%;max-width:530px}
+ .chart .colors{grid-template-columns:repeat(2,minmax(0,1fr));margin:0}
+ .chart #image{grid-column:1/-1}
+ .chart #image:empty{display:none}
+ #app[data-screen=play]>.game{max-width:950px!important;display:grid;grid-template-columns:minmax(0,2.3fr) minmax(192px,1fr);gap:18px 24px;align-items:start;padding-top:max(18px,env(safe-area-inset-top))}
+ .game>.gameBar,.game>.warning{grid-column:1/-1;margin:0}
+ .game .gameBar b{font-size:20px}
+ .game>.stash{display:grid;gap:15px;background:#fffdf6;margin:0;max-width:none;border:var(--edge);border-radius:var(--radius);box-shadow:var(--hard);padding:16px}
+ .game .stash canvas{max-width:235px;width:100%;margin:auto}
+ .stash .grow{width:100%}
+ .game .dictTyping .face{padding:16px 18px 6px}
+ .game .ribbon{padding:10px 16px;font-size:16px}
+ .game .example [lang]{font-size:19px}
+ .game .dictLinks .link{font-size:16px}
+ .game .dictRow .big{min-width:90px;min-height:52px}
+ .game .dictTyping .actions{padding:8px 18px 13px}
+ .game .dictTyping #dictInput{font-size:23px;min-width:0}
+ .game .word{font-size:clamp(25px,calc(min(55vw,530px) / var(--len) * 1.48),62px)}
+ .normal .packGrid,.normal .bookGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+}
+@media screen and (min-width:740px) and (max-width:940px){
+ .bar{gap:6px;padding-inline:16px}
+ .bar .shelf{padding:0 9px;font-size:14px}
+ .bar nav button{gap:4px;padding-inline:6px}
+ .homeGrid{grid-template-columns:minmax(0,1.43fr) minmax(286px,1fr)}
+ .hub .subjectTile{gap:6px;font-size:16px;padding-inline:6px}
+ .hub .subjectTile i{width:31px;height:34px;font-size:16px}
+ .hub .subjectTile small{font-size:12px;letter-spacing:-.3px}
+ .hub .coursePanel{padding:14px 12px 16px}
+ .hub .subjects.merged{gap:9px}
+ .hub .ngDoor{gap:6px}
+ .hub .ngDoor strong{display:block;font-size:14px;margin-top:2px}
+ .hub .ngDoor .ngInfo{font-size:13px}
+ .hub .ctPorts>.nsDoor{gap:7px;padding-inline:8px}
+ .hub .ctPorts .nsDoor small{font-size:13px}
+ .drillPage .trainer.examSheet{padding-inline:14px}
+ .homeGrid .badge{font-size:12px}
+ .game>.stash{padding:12px}
+}
+@media screen and (min-width:900px){
+ .coursePair{display:grid;grid-template-columns:minmax(360px,.84fr) minmax(0,1.16fr);align-items:start;gap:22px;margin:0 0 22px}
+ .courseBrief,.courseRoute{display:block;min-width:0}
+ .courseRoute .gateIntro{margin-top:0}
+ .courseRoute .gateMap,.courseBrief .parcelLink{margin-bottom:0}
+ .coursePair .purse{padding:13px}
+ .coursePair .cashSteps{gap:5px}
+ .coursePair .purse .row{gap:5px}
+ .coursePair .purse .row b{font-size:13px}
+ .coursePair .purse h2{font-size:18px}
+ .coursePair .purse small{font-size:13px}
+}
+@media screen and (min-width:740px) and (max-height:780px){
+ .homeGrid>.scene{min-height:198px}
+ .hub .launch{gap:9px;padding-block:13px}
+ .hub .heroText h1{margin-block:10px 14px}
+ .game .dictTyping .face{padding-top:9px}
+ .game .dictTyping .meaning{font-size:23px;margin-block:2px 8px}
+ .game .dictTyping .example{margin-top:9px;padding:8px}
+ .game .dictTyping .actions{padding-top:5px}
+ .game .ribbon{padding-block:7px}
+ #app[data-screen=play]>.game{gap:10px 18px;padding-top:max(10px,env(safe-area-inset-top))}
+}
+@media screen and (min-width:740px) and (min-height:960px){
+ .hub .scene{min-height:clamp(230px,26vw,290px)}
+ .hub .subjectTile{min-height:79px}
+ .game .dictTyping .face{min-height:215px}
+}
+@media screen and (min-width:740px) and (max-height:710px){
+ .hub .purse{padding-block:6px 9px}
+ .homeGrid>.scene{min-height:178px}
+ .hub .subjectTile{min-height:56px;padding-block:6px}
+ .hub .coursePanel{padding-block:10px 13px}
+ .hub .ngDoor,.hub .ctPorts>.nsDoor{min-height:65px;padding-block:4px}
+ .hub .ngDoor .ngCat{width:56px}
+ .hub .subjects.merged{gap:8px;margin-top:8px}
+ .homeGrid.hub,.hub .ctPorts{gap:12px}
+}
+@media screen and (min-width:740px) and (max-height:515px){
+ .game .dictTyping .face{min-height:0}
+ .game .dictTyping .ribbon{display:none}
+ .game>.stash{padding:10px}
+ .game .stash canvas{max-width:152px}
+ .game .dictTyping .meaning{font-size:21px}
+}
+
 </style>
 <template id="cnSkin"><style>:host{
  --ink:#29233e;--sea:#16665d;--mint:#67e1c1;--yellow:#ffd051;--cream:#fff9eb;--peach:#ff8b6a;
@@ -1173,6 +1525,13 @@ nav button{padding:0 12px}
  overflow-wrap:anywhere;letter-spacing:0;-webkit-text-size-adjust:100%
 }
 *{box-sizing:border-box}
+@media screen and (min-width:740px){
+ :host main{max-width:748px;padding-top:max(22px,env(safe-area-inset-top))}
+ :host .paper,:host .cover{padding:24px 28px}
+ :host button.quiet{min-height:44px}
+ :host .question h2{font-size:22px;line-height:1.55}
+ :host .question textarea{font-size:18px}
+}
 main{max-width:574px;margin:auto;padding:12px 17px calc(34px + env(safe-area-inset-bottom));padding-top:max(12px,env(safe-area-inset-top))}
 header,.step,.speaker,.summary,.beads,.verdict{display:flex;align-items:center;gap:10px}
 header,.step{justify-content:space-between}
@@ -1451,7 +1810,7 @@ h1,h2,h3,p,ol{margin:0}button,input,select{font:inherit}button,select{cursor:poi
 .tower .twSource,.tower .twSolution{background:#fffcf6;color:#302847;border:1px solid #cfc1ae;border-radius:12px;margin:10px 0;padding:10px 12px}
 .tower .twSource summary,.tower .twSolution summary{cursor:pointer;font-size:14px;font-weight:bold;padding:4px 0;line-height:1.6}
 .tower details[open]>summary{margin-bottom:9px}
-.tower .twSource>.twText{font-family:Georgia,"Songti SC","Microsoft YaHei",serif;font-size:17px;line-height:1.85}
+.tower .twScroll>.twText{font-family:Georgia,"Songti SC","Microsoft YaHei",serif;font-size:17px;line-height:1.85}
 .twQuestion{margin:13px 0;font-weight:700;font-size:17px}
 .tower .twTable{overflow:auto;margin-top:12px}
 .tower table{border-collapse:collapse;width:100%;max-width:unset;font-size:14px}
@@ -1481,6 +1840,49 @@ h1,h2,h3,p,ol{margin:0}button,input,select{font:inherit}button,select{cursor:poi
 .tower .twGrid small{font-size:11px;margin:0;color:inherit;display:block}
 .tower .twGrid .twDone{background:#d3f4ed;color:#174d50;border-color:#6caba1}
 @media(max-width:365px){.tower .twSource{padding:8px}.tower .twRow{gap:5px}.tower .twRow strong{font-size:14px}.tower .twRow small{font-size:12px}.tower .twMark{flex-wrap:wrap}.tower .twMark select{margin-left:auto}}
+@media(min-width:740px){
+ .tower{--tw-vh:100vh;--tw-gap:clamp(16px,2.1vw,28px);font-size:17px}
+ @supports(height:100dvh){.tower{--tw-vh:100dvh}}
+ .tower .twRow:first-child{margin-top:0}
+ .tower .twMeta{display:flex;gap:12px;align-items:center;justify-content:space-between;margin:13px 0 16px}
+ .tower .twMeta .twTag{justify-content:flex-start;gap:4px 18px;margin:0;line-height:1.45;font-size:15px}
+ .tower .twMeta .twPace{padding:5px 10px;margin:0;flex:none;font-size:14px}
+ .tower [data-twtime]{font-size:15px;font-variant-numeric:tabular-nums}
+ .tower .twSplit,.tower .twAssess{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:var(--tw-gap);align-items:start}
+ .tower .twWork>*{min-width:0}
+ .tower .twSolo,.tower .twSplit:has(>.twSource:not([open])){display:block;max-width:760px;margin-inline:auto}
+ .tower .twSplit>.twSource[open],.tower .twStudent{position:sticky;top:max(12px,env(safe-area-inset-top));align-self:start}
+ .tower .twSplit>.twSource{margin:0;padding:0 14px 10px}
+ .tower .twSource summary,.tower .twSolution summary{font-size:16px;line-height:24px;padding-block:10px;min-height:44px;touch-action:manipulation}
+ .tower .twSplit>.twSource summary{color:#654174;margin:0;padding-inline:2px}
+ .tower .twSplit>.twSource:not([open]){margin-bottom:14px;padding-bottom:0}
+ /* iPad 通常隐藏滚动条，材料在可继续滑动的一侧留一道阴影。 */
+ .tower .twSplit .twScroll{max-height:clamp(228px,calc(var(--tw-vh) - 310px),840px);overflow:auto;padding:4px 7px 4px 2px;scrollbar-color:#b6a5b1 transparent;
+   background:linear-gradient(#fffcf6 36%,transparent) center top/100% 36px no-repeat local,
+     linear-gradient(transparent,#fffcf6 64%) center bottom/100% 36px no-repeat local,
+     linear-gradient(#5f39762b,transparent) center top/100% 12px no-repeat scroll,
+     linear-gradient(transparent,#5f39762b) center bottom/100% 12px no-repeat scroll}
+ .tower .twScroll:focus-visible{outline:2px solid #7752a7;outline-offset:2px}
+ .tower .twScroll>.twText{font-size:clamp(17px,1.75vw,19px);line-height:1.8}
+ .tower .twTable{max-width:100%}
+ .tower table{font-size:15px}
+ .tower th,.tower td{padding:7px 5px}
+ .tower .twTask>:first-child,.tower .twStudent>:first-child{margin-top:0}
+ .tower .twQuestion{font-size:clamp(17px,1.8vw,19px)}
+ .tower .twOpt{font-size:17px;line-height:1.5;min-height:50px;align-items:baseline;justify-content:flex-start}
+ .tower .twOpt span{min-width:0}
+ .tower .twTask :is(textarea,input,select){font-size:17px;scroll-margin-block:56px}
+ .tower .twTask textarea{min-height:140px;resize:vertical}
+ .tower .twPaper{min-height:48px}
+ .tower .twMark select{width:97px}
+ .tower .twQuick button,.tower .twMark select{min-height:44px}
+ .tower .twStudent{max-height:clamp(262px,calc(var(--tw-vh) - 218px),870px);overflow:auto;padding:3px 8px 0 2px}
+ .tower .twGrid{grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+ .tower .twGrid small{font-size:13px}
+ .tower .twGrid button{min-height:54px}
+ .tower .twPlan,.tower .twStats div,.tower .twMark,.tower .twCard,.tower p{font-size:16px}
+ .tower .twTip{font-size:14px}
+}
 
 
 :host{display:block;background:transparent;--ink:#232039;--line:#232039;--paper:#fffefa;--mint:#72e5c3;--gold:#ffcc4b}
@@ -1495,9 +1897,28 @@ main{padding:0!important;width:100%;margin:0}
 .labMap .stage{scroll-margin:15px 0 100px}
 #root .gridInfo{grid-template-columns:minmax(0,1fr)}
 #root .shelf small{overflow-wrap:anywhere}
+.labMap .labBrief,.labMap .labStages{display:contents}
+@media screen and (min-width:740px){
+ #root .single{width:min(100%,800px)}
+ #root .single:has(.tower),#root .single:has(.labMap),#root .single:has(.shelf){width:100%}
+ #root .box:has(.tower){padding:16px}
+ .labMap .openStage,.labMap .lesson{min-height:64px}
+ .labMap .tabs button,.labMap button.outline,.intro button{min-height:44px}
+ .single .box p,.single .box .question,.single .box .stem{font-size:17px}
+ .single .soft,.single .stage small,.single .intro small{font-size:14px}
+ #root .gridInfo{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media screen and (min-width:900px){
+ #root .labMap{display:grid;grid-template-columns:minmax(360px,0.84fr) minmax(0,1.16fr);gap:16px 24px;align-items:start}
+ .labMap .labBrief,.labMap .labStages{display:flex;gap:15px;min-width:0}
+ .labBrief,.labMap>.buttons,.labMap>.soft{grid-column:1}
+ .labMap>.buttons{margin-top:0}
+ .labMap .labStages{grid-column:2;grid-row:1/5}
+ #root .labMap .stage{scroll-margin:16px}
+}
 </style><div id="notice"></div><header class="mast" id="mast" hidden></header><main id="root"></main></template>
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="apple-mobile-web-app-title" content="忍猫行动"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" sizes="180x180" href="./cat.png"><link rel="icon" type="image/png" href="./cat.png"><link rel="manifest" href="./manifest.webmanifest">
-<!-- neko-shell:e503ca258826b1b2 -->
+<!-- neko-shell:7fb5387614cc95a9 -->
 </head>
 <body>
 <div id="app"></div>
@@ -3107,7 +3528,7 @@ function rdScanLine(n,confirmed=false){
         ${btn('rdScanYes:'+n,'保留首答，拆这句','big')}${btn('rdClose','我再自己读读','link')}`;
       d.showModal();return;
     }
-    r.first=r.picks.slice();r.phase='words';save();go('reader',true);
+    r.first=r.picks.slice();r.phase='words';save();rdRefresh();
   }
   const row=$('#rdLine'+n),open=!row.querySelector('.rdMap');
   if(open)rdExpanded.add(n);else rdExpanded.delete(n);
@@ -3131,6 +3552,65 @@ function rdOptions(q,i,proof){
         `<div class="${cl}">${btn(id,ABC[pos],'pick',att)}${text}</div>`;
     }).join('')}</section>`;
 }
+// 同一份进度使用两种布局。平板只更新右栏，查依据时保留原文位置和已展开的主干。
+const rdWide=typeof window!=='undefined'&&window.matchMedia?.('(min-width:740px)');
+let rdCurrent=0;
+function rdVisible(p,r){
+  return p.qs.flatMap((q,i)=>r.phase==='clues'&&r.second[i]===q.key||
+    rdMock(p)&&r.phase==='words'&&r.first[i]===q.key?[]:[i]);
+}
+function rdForward(mock,solo,clues){
+  return mock?btn('rdCheck','提交独立答卷 '+icon('check'),'big'):
+    solo?btn('rdWords','保留首答，进入精读 '+icon('arrow'),'big')+`<div class="center row">${btn('rdCheck','直接核对','link')}</div>`:
+    btn('rdCheck',clues?'看解析和拼豆奖励':'答好了，核对答案 '+icon('check'),'big');
+}
+function rdRail(p,r,ids){
+  return ids.map(i=>{
+    const picked=r.picks[i]!==-1,letter=rdLetter(r,p.qs[i],i,r.picks[i]);
+    return btn('rdAt:'+i,(i+1)+(picked?' '+letter:''),picked?'filled':'',
+      `aria-current="${i===rdCurrent?'step':'false'}" aria-label="第 ${i+1} 题，${letter}"`);
+  }).join('');
+}
+function rdRight(p,r,ids){
+  const solo=r.phase==='solo',clues=r.phase==='clues',next=ids[ids.indexOf(rdCurrent)+1];
+  return rdOptions(p.qs[rdCurrent],rdCurrent,clues)+(next===undefined?rdForward(solo&&rdMock(p),solo,clues):
+    btn('rdAt:'+next,'下一题 '+icon('arrow'),'big'));
+}
+function rdDesk(p,r,info,hint){
+  const ids=rdVisible(p,r),mock=rdMock(p)&&r.phase==='solo';
+  if(!ids.includes(rdCurrent))rdCurrent=ids[0];
+  return `<div class="rdDesk">
+    <div class="row rdHead">${btn('go:reading',icon('back',18),'square','aria-label="暂离阅读"')}<h2>${p.title}</h2><b>${info}</b></div>
+    <div class="rdRail" role="group" aria-label="按题号切换">${rdRail(p,r,ids)}</div>
+    <section class="rdPane rdBook" aria-label="阅读原文" tabindex="0">
+      <p class="info">${hint}</p>${rdText(p)}
+    </section>
+    <section class="rdPane rdAnswers" aria-label="阅读题" tabindex="0">
+      <p class="info">${mock?'点选项作答，点上方题号可回看。':'点字母作答，点英文查词。点题号可回看。'}</p>
+      <div class="rdRight">${rdRight(p,r,ids)}</div>
+    </section></div><dialog id="lex"></dialog>`;
+}
+function rdRefresh(){
+  const y=$('.rdBook')?.scrollTop||0,q=$('.rdAnswers')?.scrollTop||0;
+  go('reader',true);
+  if($('.rdDesk')){$('.rdBook').scrollTop=y;$('.rdAnswers').scrollTop=q}
+}
+// 仅跨越分屏断点时才切换渲染方式。查词或交卷确认中保留原弹窗。
+function rdResize(){
+  if(!$('.readPage')||!!$('.rdDesk')===rdWide.matches)return;
+  const popup=$('#lex[open]');
+  if(popup){popup.addEventListener('close',rdResize,{once:true});return}
+  const pane=$('.rdBook'),edge=pane?pane.getBoundingClientRect().top:$('.readBar').getBoundingClientRect().bottom;
+  const rows=[...document.querySelectorAll('.readPage .prose .line,.readPage .rdPassage p')];
+  const line=rows.findIndex(row=>row.getBoundingClientRect().bottom>edge);
+  const visible=[...document.querySelectorAll('.readPage .question')].find(q=>q.getBoundingClientRect().bottom>edge);
+  if(!pane&&visible)rdCurrent=Number(visible.id.slice(8));
+  go('reader');
+  const target=readSection==='quiz'&&!rdWide.matches?$('#question'+rdCurrent):
+    document.querySelectorAll('.readPage .prose .line,.readPage .rdPassage p')[line];
+  if(target&&(!rdWide.matches||line>0))target.scrollIntoView({block:'start'});
+}
+if(rdWide)rdWide.addEventListener?.('change',rdResize);
 function readSession(){
   const r=rs(),p=story(),solo=r.phase==='solo',clues=r.phase==='clues',mock=solo&&rdMock(p);
   const count=r.picks.filter(k=>k>=0).length,total=p.qs.length;
@@ -3139,14 +3619,14 @@ function readSession(){
   const hint=mock?'先按自然段通读。交卷后才能查词、拆句，首答单独记录。':
     p.scans?`${rdMock(p)?'独立答对 '+readCount(p,r.first)+' / '+total+' 题。':''}点词查意思，点「拆这句」按意群读，再找句子主干。`:
     solo?'先自己试试。哪里卡住了就点那个词，随时切换到点词读。':'点单词看意思。金色是查过的词，绿色是收藏的词。';
+  if(rdWide?.matches&&rdVisible(p,r).length)return rdDesk(p,r,info,hint);
   return `<div class="readBar"><div class="row">${btn('go:reading',icon('back',18),'square','aria-label="暂离阅读"')}<h2>${p.title}</h2><b>${info}</b></div>
     <div class="tabs">${btn('rdText',mock?'原文 '+p.paragraphs.length+' 段':'原文 '+p.lines.length+' 句',tab?'sel':'')}${btn('rdQuiz',clues?'回看线索':retry?'再看 '+miss+' 题':`答题 ${count}/${total}`,tab?'':'sel')}</div></div>
   ${tab?`<p class="info">${hint}</p>
     ${rdText(p)}${btn('rdQuiz',clues?'回到线索':retry?'只重读这 '+miss+' 题':'去答题 '+icon('arrow'),'big')}`:
     `<p class="info">${mock?'点选项作答。交卷后可精读，首答不会被改写。':retry?'只看首答没做对的题。原来的选择还在，点字母改选，点英文查词。':'点字母选答案，再点取消。点英文可以查词。'+(clues?'只列出需要再读的题。':'不会的可以先空着。')}</p>
-    ${p.qs.map((q,i)=>clues&&r.second[i]===q.key||retry&&r.first[i]===q.key?'':rdOptions(q,i,clues)).join('')}
-    ${mock?btn('rdCheck','提交独立答卷 '+icon('check'),'big'):
-      solo?btn('rdWords','保留首答，进入精读 '+icon('arrow'),'big')+`<div class="center row">${btn('rdCheck','直接核对','link')}</div>`:btn('rdCheck',clues?'看解析和拼豆奖励':'答好了，核对答案 '+icon('check'),'big')}`}
+    ${rdVisible(p,r).map(i=>rdOptions(p.qs[i],i,clues)).join('')}
+    ${rdForward(mock,solo,clues)}`}
     <dialog id="lex"></dialog>`;
 }
 function wordPopup(){
@@ -3181,13 +3661,13 @@ function checkReading(confirmed=false){
     }
     r.first=r.picks.slice();r.submitted=Date.now();
     if(readCount(p,r.first)<p.qs.length){
-      r.phase='words';readSection='text';rdScroll={};save();go('reader');return;
+      r.phase='words';rdCurrent=0;readSection='text';rdScroll={};save();go('reader');return;
     }
   }
   if(r.phase==='solo')r.first=r.picks.slice();
   if(r.phase!=='clues'){
     r.reRead=r.phase==='words';r.second=r.picks.slice();
-    if(readCount(p,r.second)<p.qs.length){r.phase='clues';readSection='quiz';rdScroll={};save();go('reader');return}
+    if(readCount(p,r.second)<p.qs.length){r.phase='clues';rdCurrent=0;readSection='quiz';rdScroll={};save();go('reader');return}
   }
   r.phase='done';r.day=dateCode();r.submitted=Date.now();
   const reward=rdPrize(p);
@@ -3374,7 +3854,7 @@ let rdScroll={};
 const rdExpanded=new Set();
 function readAct(a,v,b){
   if(a==='rdOpen'||a==='rdNextStory'){
-    rdTry=null;rdScroll={};rdExpanded.clear();
+    rdTry=null;rdScroll={};rdExpanded.clear();rdCurrent=0;
     readingID=v;db.reads??={};
     if(!rs()){
       const p=story(),empty=()=>p.qs.map(()=>-1);
@@ -3398,7 +3878,7 @@ function readAct(a,v,b){
   if(a==='rdListen')return say(null,story().lines[+v-1][0]);
   if(a==='rdClose')return $('#lex').close();
   if(a==='rdSubmit'&&rdMock(story())&&r.phase==='solo')return checkReading(true);
-  if(rdMock(story())&&r.phase==='solo'&&!['rdPick','rdText','rdQuiz','rdCheck'].includes(a))return;
+  if(rdMock(story())&&r.phase==='solo'&&!['rdPick','rdText','rdQuiz','rdCheck','rdAt'].includes(a))return;
   if(a==='rdLookup'){
     lookupTerm=v;lookupPart=b.dataset.source;
     return r.phase==='solo'?wordPopup():addLookup();
@@ -3415,12 +3895,29 @@ function readAct(a,v,b){
   if(r.phase==='done')return;
   if(a==='rdUnlock'||a==='rdWords'){
     r.first=r.picks.slice();r.phase='words';save();
-    if(a==='rdUnlock'){go('reader',true);return addLookup()}
-    readSection='text';rdScroll={};return go('reader');
+    if(a==='rdUnlock'){rdRefresh();return addLookup()}
+    rdCurrent=0;readSection='text';rdScroll={};return go('reader');
+  }
+  if(a==='rdAt'&&$('.rdDesk')){
+    const p=story(),ids=rdVisible(p,r);
+    if(!ids.includes(+v))return;
+    rdCurrent=+v;readSection='quiz';
+    $('.rdRail').innerHTML=rdRail(p,r,ids);
+    $('.rdRight').innerHTML=rdRight(p,r,ids);
+    $('.rdAnswers').scrollTop=0;return;
   }
   if(a==='rdPick'){
     const [i,k]=v.split('-').map(Number);r.picks[i]=r.picks[i]===k?-1:k;
-    save();go('reader',true);return;
+    save();
+    if($('.rdDesk')){
+      readSection='quiz';
+      for(const choice of document.querySelectorAll('.rdRight [data-a^="rdPick:"]')){
+        const on=choice.dataset.a==='rdPick:'+i+'-'+r.picks[i];
+        choice.setAttribute('aria-pressed',String(on));choice.closest('.option').classList.toggle('marked',on)
+      }
+      $('.rdRail').innerHTML=rdRail(story(),r,rdVisible(story(),r));return;
+    }
+    go('reader',true);return;
   }
   if(a==='rdText'||a==='rdQuiz'){
     rdScroll[readSection]=window.scrollY;
@@ -4704,7 +5201,8 @@ const Palace=(()=>{
  function source(q){
    return (q.material?showText(q.material):'')+(q.table?`<div class="twTable"><table>${q.table.map((row,i)=>'<tr>'+row.map(t=>i?'<td>'+safe(t)+'</td>':'<th>'+safe(t)+'</th>').join('')+'</tr>').join('')}</table></div>`:'')+(q.figure?'<div class="twFigure">'+q.figure+'</div>':'')
  }
- function material(q,open=true){const body=source(q);return body?`<details class="twSource" ${open?'open':''}><summary>查看材料与图表</summary>${body}</details>`:''}
+ const wide=typeof window!=='undefined'&&window.matchMedia?.('(min-width: 740px)');
+ function material(q,open=true){const body=source(q);return body?`<details class="twSource" ${open?'open':''}><summary>查看材料与图表</summary><div class="twScroll" role="region" aria-label="题目材料" tabindex="0">${body}</div></details>`:''}
  const type=q=>q.paperOnly?'纸笔作答':q.rubric?'书面表达':q.reason?'结论和依据':q.opts?'单选':'独立填答';
  const sec=qs=>[...new Set(qs.map(q=>q.section))];
  const list=(s,qs,grade=false)=>`<div class="twGrid">${qs.map((q,i)=>grade&&!q.rubric?'':bt((grade?'mark':'jump')+':'+i, (i+1)+'<small>'+ (grade?(marked(s,i)?'已评':'待评'):done(s,i)?(s.paper[i]?'纸':'已答'):'·')+'</small>', (grade?marked(s,i):done(s,i))?'twDone':'')).join('')}</div>`;
@@ -4755,18 +5253,18 @@ const Palace=(()=>{
    const all=manual(qs),todo=all.filter(i=>!marked(s,i)),i=grading.get(s);
    if(i===undefined){
     return `<div class="twHero"><small>答卷已锁定　·　${clock(s.seconds)}</small><h2>等家长批改</h2><b>${all.length} 道书面题 · 已批 ${all.length-todo.length} 道</b></div>
-     <p>请将手机和原稿一起交给家长。${retry?'这次为重练，不改变首卷奖励。':'还未结算成绩和红包。'}</p>
+     <p>请将设备和原稿一起交给家长。${retry?'这次为重练，不改变首卷奖励。':'还未结算成绩和红包。'}</p>
      <p class="twTip">家庭当面核分，无账号验证。请家长按原稿独立打分，每一点都要明确选择，包括 0 分。批改进度自动保存。</p>
      ${bt('mark:'+(todo[0]??all[0]),todo.length?'家长接手 · 开始核分':'家长复核评分','twMain')}${list(s,qs,true)}
      ${todo.length?'':bt('confirm','家长确认分数，完成批改','twMain')}`
    }
    const q=qs[i],j=all.indexOf(i);
    return `<div class="twRow"><b>家长评分　${j+1} / ${all.length}</b>${bt('wait','批改清单','twLink')}</div><p class="twTag">第 ${i+1} 题 · ${q.pts} 分　${safe(q.skill)}</p>
-   ${material(q,false)}${showText(q.stem)}<div class="twCard"><b>学生作答</b>${response(s,q,i)}</div>
-   <div class="twCard twKey"><b>参考与解题过程</b>${answer(q)}</div>
+   <div class="twWork twAssess"><div class="twStudent">${material(q,false)}${showText(q.stem)}<div class="twCard"><b>学生作答</b>${response(s,q,i)}</div></div>
+   <div class="twTask"><div class="twCard twKey"><b>参考与解题过程</b>${answer(q)}</div>
    <p class="twTip">以原稿为准，等价表述同样得分。没有作答或证据不足的项，请按实际情况给分。</p>
    ${q.rubric.map(([name,max],k)=>gradePicker(s,i,k,name,max)).join('')}
-   <div class="twRow">${bt('mark:'+all[j-1],'上一题','',!j)}${bt('gradeNext',j+1===all.length?'核对清单':'保存并评下一题','twMain',!marked(s,i))}</div>`
+   <div class="twRow">${bt('mark:'+all[j-1],'上一题','',!j)}${bt('gradeNext',j+1===all.length?'核对清单':'保存并评下一题','twMain',!marked(s,i))}</div></div></div>`
  }
  function view(s,qs,retry){
   if(!s.started)return kickoff(s,qs,retry);
@@ -4778,11 +5276,12 @@ const Palace=(()=>{
    return header+`<h2>${next<0?'最后核对一次':'还有 '+(qs.length-n)+' 题'}</h2><p class="twTip">点题号返回修改。“纸”表示答案在纸上，请核对题号。锁卷后不能改，家长评完才出分。</p>${list(s,qs)}
     ${next<0?'':bt('jump:'+next,'补答第 '+(next+1)+' 题','twMain')}${bt('seal','提交并锁定答卷','twMain',next>=0)}`
   }
-  return header+`<div class="twRow twTag"><b>${i+1}. ${safe(q.section)}</b><span>${type(q)} · ${q.pts} 分</span></div>
-    ${s.short?'<div class="twPace">本题建议 '+clock(q.budget)+'　·　到本题共 '+clock(sum(qs.slice(0,i+1).map(x=>x.budget)))+'</div>':'<div class="twTip">旧卷续答 · 新开的终卷建议用时 20 分钟</div>'}
-    ${material(q,!i||!q.material||q.material!==qs[i-1].material)}<div class="twQuestion">${showText(q.stem)}</div>${input(s,i,q)}
+  const text=material(q,wide?.matches||!i||!q.material||q.material!==qs[i-1].material);
+  return header+`<div class="twMeta"><div class="twRow twTag"><b>${i+1}. ${safe(q.section)}</b><span>${type(q)} · ${q.pts} 分</span></div>
+    ${s.short?'<div class="twPace">本题建议 '+clock(q.budget)+'　·　到本题共 '+clock(sum(qs.slice(0,i+1).map(x=>x.budget)))+'</div>':'<div class="twTip">旧卷续答 · 新开的终卷建议用时 20 分钟</div>'}</div>
+    <div class="twWork ${text?'twSplit':'twSolo'}">${text}<div class="twTask"><div class="twQuestion">${showText(q.stem)}</div>${input(s,i,q)}
     <div class="twRow">${bt('jump:'+(i-1),'上一题','',i===0)}${bt(i+1===qs.length?'check':'jump:'+(i+1),i+1===qs.length?'核对答题卡':'下一题 ›','twMain')}</div>
-    <p class="twTip">本机记进度 · 可跳题回改 · ${retry?'重练保留首卷红包':'家长评完再结算'}</p>`
+    <p class="twTip">本机记进度 · 可跳题回改 · ${retry?'重练保留首卷红包':'家长评完再结算'}</p></div></div>`
  }
  function render(s,qs,retry){return '<section class="tower" data-twrun>'+view(s,qs,retry)+'</section>'}
  function review(s,qs){
@@ -4794,6 +5293,11 @@ const Palace=(()=>{
    <div class="twCard twKey"><b>参考解析</b>${answer(q)}</div></details>`).join('')}</section>`
  }
  function bind(root,session){
+   // 分屏拉宽时只展开原文，保留当前输入、选项和计时。
+   wide?.addEventListener?.('change',event=>{
+     const src=event.matches&&root.querySelector('.twSplit>.twSource');
+     if(src)src.open=true
+   });
    const get=()=>root.isConnected&&root.querySelector('[data-twrun]')?session():null;
    const refresh=(s)=>{
      const i=s.at,box=root.querySelector('.tower');
@@ -4869,7 +5373,13 @@ const Palace=(()=>{
      else if(act==='resume')checking.delete(s);
      else if(act==='jump'&&idx(k,qs.length)){s.at=k;checking.delete(s)}
      else return;
-     run.save();run.show()
+     // 同篇连续设问保留材料阅读位置，切换篇目或试卷从头开始。
+     const top=wide?.matches&&act==='jump'&&q.material&&q.material===qs[s.at]?.material&&root.querySelector('.twSplit .twScroll')?.scrollTop;
+     run.save();run.show();
+     if(top){
+       const panel=root.querySelector('.twSplit .twScroll');
+       if(panel)panel.scrollTop=top
+     }
    })
  }
  return {is,make,short,weight,build,valid,score,points,count,render,review,bind,ready,raw}
@@ -5771,16 +6281,17 @@ function subject(){
   return `${heading(s,'home',btn('mkNew:'+c,'记卷面','small'))}
     ${c===3?gradeSwitch():''}
     ${c===2?btn('go:cnCheck',mini('cat')+'<div class="grow"><strong>语文寻迹</strong><small>'+cnHint+'</small></div>'+icon('next'),'panel door','style="width:100%;margin:0 0 12px"'):''}
-    ${Sprint.door(c)}
+    <div class="coursePair"><div class="courseBrief">${Sprint.door(c)}
     ${payoutBanner(c)}
     ${coreParcel(c)}
+    </div><div class="courseRoute">
     <div class="gateIntro"><div class="row"><h2>第一幕 · 追月</h2><b>${stars} / 6 星</b></div>
       <small>每步一星。第二步要找对条件、答对题。错了只补那一步，换道新题拿回星星。</small>
     </div>
     <section class="gateMap">${[c*2,c*2+1].map((i,j)=>btn('trGo:'+i,
       mini(j?'star':'fox')+`<span class="grow"><strong>${GATES[i]}</strong><small>${COURSE[i].name}</small>${reviewTag(COURSE[i])}</span>
       <span class="gateProgress">${starRow(settled(db.training?.[i])?earnedParts(i,db.training[i]):bestStars(i))}<small>${topicStatus(i)}</small></span>`+icon('next',16),'panel gate')).join('')}
-      ${examDoor(c)}</section>
+      ${examDoor(c)}</section></div></div>
     ${p?`<p class="sub">最近一次学校卷面折合 ${toPoints(p.score*100/p.total)} 分。</p>`:''}
     ${c===0?readingDoor()+btn('go:dictation','听词和默写 '+icon('pen'),'medium') : ''}
     ${btn('go:notebook','用自己的错题练习 '+icon('arrow'),'medium nbJump')}`;
@@ -11286,6 +11797,7 @@ function backup(){
   return `${heading('备份进度','history')}<div class="panel">
   <h2>存一份到自己的设备</h2><p class="sub">包含本机忍猫装扮、成长经验、九印修行、伙伴、千灯城和家园、百忍试炼、错题复习和周奖励、九科星星、答卷文字、批改进度、红包记录、原卷错题、阅读与默写进度和图纸。纸上原稿请单独保管。换设备或网址前先下载一份，请勿公开分享。</p>
   ${btn('export','下载进度文件','big')}
+  <p class="sub">手机和平板各自存档。换设备时，把最新的进度文件传给自己的另一台设备，再去「记录 → 备份进度」恢复。两台都玩过的话，先分别备份。</p>
   <hr><h2>恢复进度</h2><p class="sub">从之前保存的 JSON 文件恢复。确认前不会替换当前记录。</p>
   <input id="file" type="file" accept=".json,application/json" aria-label="选择备份文件">
   ${btn('import','从文件恢复','medium')}</div>`;
@@ -12233,7 +12745,8 @@ const Palace=(()=>{
  function source(q){
    return (q.material?showText(q.material):'')+(q.table?`<div class="twTable"><table>${q.table.map((row,i)=>'<tr>'+row.map(t=>i?'<td>'+safe(t)+'</td>':'<th>'+safe(t)+'</th>').join('')+'</tr>').join('')}</table></div>`:'')+(q.figure?'<div class="twFigure">'+q.figure+'</div>':'')
  }
- function material(q,open=true){const body=source(q);return body?`<details class="twSource" ${open?'open':''}><summary>查看材料与图表</summary>${body}</details>`:''}
+ const wide=typeof window!=='undefined'&&window.matchMedia?.('(min-width: 740px)');
+ function material(q,open=true){const body=source(q);return body?`<details class="twSource" ${open?'open':''}><summary>查看材料与图表</summary><div class="twScroll" role="region" aria-label="题目材料" tabindex="0">${body}</div></details>`:''}
  const type=q=>q.paperOnly?'纸笔作答':q.rubric?'书面表达':q.reason?'结论和依据':q.opts?'单选':'独立填答';
  const sec=qs=>[...new Set(qs.map(q=>q.section))];
  const list=(s,qs,grade=false)=>`<div class="twGrid">${qs.map((q,i)=>grade&&!q.rubric?'':bt((grade?'mark':'jump')+':'+i, (i+1)+'<small>'+ (grade?(marked(s,i)?'已评':'待评'):done(s,i)?(s.paper[i]?'纸':'已答'):'·')+'</small>', (grade?marked(s,i):done(s,i))?'twDone':'')).join('')}</div>`;
@@ -12284,18 +12797,18 @@ const Palace=(()=>{
    const all=manual(qs),todo=all.filter(i=>!marked(s,i)),i=grading.get(s);
    if(i===undefined){
     return `<div class="twHero"><small>答卷已锁定　·　${clock(s.seconds)}</small><h2>等家长批改</h2><b>${all.length} 道书面题 · 已批 ${all.length-todo.length} 道</b></div>
-     <p>请将手机和原稿一起交给家长。${retry?'这次为重练，不改变首卷奖励。':'还未结算成绩和红包。'}</p>
+     <p>请将设备和原稿一起交给家长。${retry?'这次为重练，不改变首卷奖励。':'还未结算成绩和红包。'}</p>
      <p class="twTip">家庭当面核分，无账号验证。请家长按原稿独立打分，每一点都要明确选择，包括 0 分。批改进度自动保存。</p>
      ${bt('mark:'+(todo[0]??all[0]),todo.length?'家长接手 · 开始核分':'家长复核评分','twMain')}${list(s,qs,true)}
      ${todo.length?'':bt('confirm','家长确认分数，完成批改','twMain')}`
    }
    const q=qs[i],j=all.indexOf(i);
    return `<div class="twRow"><b>家长评分　${j+1} / ${all.length}</b>${bt('wait','批改清单','twLink')}</div><p class="twTag">第 ${i+1} 题 · ${q.pts} 分　${safe(q.skill)}</p>
-   ${material(q,false)}${showText(q.stem)}<div class="twCard"><b>学生作答</b>${response(s,q,i)}</div>
-   <div class="twCard twKey"><b>参考与解题过程</b>${answer(q)}</div>
+   <div class="twWork twAssess"><div class="twStudent">${material(q,false)}${showText(q.stem)}<div class="twCard"><b>学生作答</b>${response(s,q,i)}</div></div>
+   <div class="twTask"><div class="twCard twKey"><b>参考与解题过程</b>${answer(q)}</div>
    <p class="twTip">以原稿为准，等价表述同样得分。没有作答或证据不足的项，请按实际情况给分。</p>
    ${q.rubric.map(([name,max],k)=>gradePicker(s,i,k,name,max)).join('')}
-   <div class="twRow">${bt('mark:'+all[j-1],'上一题','',!j)}${bt('gradeNext',j+1===all.length?'核对清单':'保存并评下一题','twMain',!marked(s,i))}</div>`
+   <div class="twRow">${bt('mark:'+all[j-1],'上一题','',!j)}${bt('gradeNext',j+1===all.length?'核对清单':'保存并评下一题','twMain',!marked(s,i))}</div></div></div>`
  }
  function view(s,qs,retry){
   if(!s.started)return kickoff(s,qs,retry);
@@ -12307,11 +12820,12 @@ const Palace=(()=>{
    return header+`<h2>${next<0?'最后核对一次':'还有 '+(qs.length-n)+' 题'}</h2><p class="twTip">点题号返回修改。“纸”表示答案在纸上，请核对题号。锁卷后不能改，家长评完才出分。</p>${list(s,qs)}
     ${next<0?'':bt('jump:'+next,'补答第 '+(next+1)+' 题','twMain')}${bt('seal','提交并锁定答卷','twMain',next>=0)}`
   }
-  return header+`<div class="twRow twTag"><b>${i+1}. ${safe(q.section)}</b><span>${type(q)} · ${q.pts} 分</span></div>
-    ${s.short?'<div class="twPace">本题建议 '+clock(q.budget)+'　·　到本题共 '+clock(sum(qs.slice(0,i+1).map(x=>x.budget)))+'</div>':'<div class="twTip">旧卷续答 · 新开的终卷建议用时 20 分钟</div>'}
-    ${material(q,!i||!q.material||q.material!==qs[i-1].material)}<div class="twQuestion">${showText(q.stem)}</div>${input(s,i,q)}
+  const text=material(q,wide?.matches||!i||!q.material||q.material!==qs[i-1].material);
+  return header+`<div class="twMeta"><div class="twRow twTag"><b>${i+1}. ${safe(q.section)}</b><span>${type(q)} · ${q.pts} 分</span></div>
+    ${s.short?'<div class="twPace">本题建议 '+clock(q.budget)+'　·　到本题共 '+clock(sum(qs.slice(0,i+1).map(x=>x.budget)))+'</div>':'<div class="twTip">旧卷续答 · 新开的终卷建议用时 20 分钟</div>'}</div>
+    <div class="twWork ${text?'twSplit':'twSolo'}">${text}<div class="twTask"><div class="twQuestion">${showText(q.stem)}</div>${input(s,i,q)}
     <div class="twRow">${bt('jump:'+(i-1),'上一题','',i===0)}${bt(i+1===qs.length?'check':'jump:'+(i+1),i+1===qs.length?'核对答题卡':'下一题 ›','twMain')}</div>
-    <p class="twTip">本机记进度 · 可跳题回改 · ${retry?'重练保留首卷红包':'家长评完再结算'}</p>`
+    <p class="twTip">本机记进度 · 可跳题回改 · ${retry?'重练保留首卷红包':'家长评完再结算'}</p></div></div>`
  }
  function render(s,qs,retry){return '<section class="tower" data-twrun>'+view(s,qs,retry)+'</section>'}
  function review(s,qs){
@@ -12323,6 +12837,11 @@ const Palace=(()=>{
    <div class="twCard twKey"><b>参考解析</b>${answer(q)}</div></details>`).join('')}</section>`
  }
  function bind(root,session){
+   // 分屏拉宽时只展开原文，保留当前输入、选项和计时。
+   wide?.addEventListener?.('change',event=>{
+     const src=event.matches&&root.querySelector('.twSplit>.twSource');
+     if(src)src.open=true
+   });
    const get=()=>root.isConnected&&root.querySelector('[data-twrun]')?session():null;
    const refresh=(s)=>{
      const i=s.at,box=root.querySelector('.tower');
@@ -12398,7 +12917,13 @@ const Palace=(()=>{
      else if(act==='resume')checking.delete(s);
      else if(act==='jump'&&idx(k,qs.length)){s.at=k;checking.delete(s)}
      else return;
-     run.save();run.show()
+     // 同篇连续设问保留材料阅读位置，切换篇目或试卷从头开始。
+     const top=wide?.matches&&act==='jump'&&q.material&&q.material===qs[s.at]?.material&&root.querySelector('.twSplit .twScroll')?.scrollTop;
+     run.save();run.show();
+     if(top){
+       const panel=root.querySelector('.twSplit .twScroll');
+       if(panel)panel.scrollTop=top
+     }
    })
  }
  return {is,make,short,weight,build,valid,score,points,count,render,review,bind,ready,raw}
@@ -15739,12 +16264,12 @@ function stageMap(sub){
    selectTab('home');
    const sub=state.subject,phy=sub==='P',due=dueIDs().find(id=>id[0]===sub.toLowerCase());
    const toggle=phy?'<div class="tabs">'+btn('eight','八年级','grade8Switch')+btn('sub:P','九年级','active')+'</div>':'';
-   frame(`<div class="labMap column">
+   frame(`<div class="labMap column"><div class="labBrief column">
     ${intro('九年级 · '+(phy?'10 关':'11 关'),subj(sub),btn('shelf','红包册','pill'))}
     ${toggle}${btn('sprint:'+(phy?3:8),'ϟ　百忍试炼　·　限时快答 100 题','main')}${rewards()}
     ${due?btn('vary:'+due,'回想 · '+META[due][0],'outline'):''}
     <p class="soft">按课堂进度选一章。先动手，再找条件，最后独立解题。</p>
-    ${stageMap(sub)}
+    </div><div class="labStages column">${stageMap(sub)}</div>
     <div class="buttons">${btn('plan','查看实验安排','outline')}${btn('marks','记卷面','outline')}</div>
     <p class="soft">这里是屏幕模拟。真实实验请由老师指导。</p></div>`)
  }
@@ -21228,7 +21753,7 @@ const Sprint=(()=>{
   intro()
  }
  function draw(html,stay=false){
-  stop();root.innerHTML=`<section class="sp">${warn?'<div class="warning">无法保证本机保存，请先备份记录。</div>':''}${html}</section>`;
+  stop();root.innerHTML=`<section class="sp" data-sp-page="${view}">${warn?'<div class="warning">无法保证本机保存，请先备份记录。</div>':''}${html}</section>`;
   if(!stay)window.scrollTo(0,0)
  }
  const head=(word,ret='home',right='')=>`<div class="spTop"><button type="button" class="spBack" aria-label="${view==='play'?'暂停并返回试炼首页':'返回'}" data-sp="${ret}">${icon('back',18)}</button><b>${word}</b>${right}</div>`;
@@ -21341,14 +21866,14 @@ const Sprint=(()=>{
   const need=pendingRows(r);
   view='pass';const j=r.log.length,level=j/20-1,part=r.log.slice(-20),ok=part.filter(v=>v[0]===0).length,late=part.filter(v=>v[0]===-1).length;
   draw(`<article class="spCard spResult spStage"><div class="spTitle"><span>第 ${level+1} 段 / 5　·　${names[level]}</span><h1>${ok===20?'全对！完美冲线':j===100?'终点抵达':'冲过关门！'}</h1></div>${scene('spFinish')}
-   <div class="spPad"><div class="spLine"><strong>本段答对 ${ok} / 20</strong>${tag('累计 '+stat(r)+' 分')}</div>
+   <div class="spPad"><div class="spRecap"><div class="spLine"><strong>本段答对 ${ok} / 20</strong>${tag('累计 '+stat(r)+' 分')}</div>
    <div class="spGems">${part.map(([v],n)=>`<i style="--n:${n}" class="${v===0?'green':v<0?'grey':'red'}">${v===0?'✓':v<0?'–':'×'}</i>`).join('')}</div>
    <div class="spMetrics"><span>答错<b>${20-ok-late}</b></span><span>超时<b>${late}</b></span><span>本段连击<b>${bonuses({log:part}).max}</b></span></div>
    <p class="spHelp">${Growth.scenes[level]} · 经验 +${r.segmentXp||0} · 累计 ${bonuses(r).beads} 豆。${j===100?'查看战报和本周红包。':'现在可以休息，下一段点开才计时。'}</p>
-   ${need.length?`<div class="spHint"><b>本段有 ${need.length} 组错点</b><p>${esc([...new Set(need.map(v=>v.q.t))].slice(0,4).join('、'))}${need.length>4?'…':''}</p>
+   </div><div class="spNext">${need.length?`<div class="spHint"><b>本段有 ${need.length} 组错点</b><p>${esc([...new Set(need.map(v=>v.q.t))].slice(0,4).join('、'))}${need.length>4?'…':''}</p>
     ${b('remedy','现在补错 · 每组 3 题','spBtn mainBtn')}<small>当场复测，不计时，不改变本段得分。</small></div>`:ok===20?'':late?'<p class="spHint">超时已单独记录，可在错题本慢练。</p>':'<p class="spHint">本段错点已全部通过复测！</p>'}
    ${b(j===100?'report':'resume',j===100?'查看最终战报　→':'继续追逐 · '+names[level+1]+'　→','spBtn mainBtn')}
-   ${b('lobby','返回试炼首页','spLink')}</div></article>`);
+   ${b('lobby','返回试炼首页','spLink')}</div></div></article>`);
   animate('safe',level,1)
  }
 
@@ -21499,7 +22024,7 @@ const Sprint=(()=>{
  }
  function open(i,which='lobby',from='subject'){
   if(!ALL_SUBJECTS[i])return;
-  stop();pause=null;back=from;screenName='sprint';
+  stop();pause=null;back=from;screenName='sprint';app.dataset.screen=screenName;
   app.innerHTML='<main class="spRoot"></main>';root=app.firstElementChild;root.classList.toggle('ngReduced',Growth.look().reduced);
   setState(+i);root.addEventListener('click',handle);
   if(which==='select')return select();
@@ -21852,6 +22377,7 @@ function go(name,stay=false){
   if(window.speechSynthesis&&window.speechSynthesis.speaking)window.speechSynthesis.cancel();
   if(screenName==='sprint')Sprint.leave();
   screenName=name;
+  app.dataset.screen=name;
   if(name==='cnCheck'){
     app.innerHTML='<div id="cnBox"></div>';
     startCnProbe(app.firstElementChild,()=>{
@@ -21932,7 +22458,7 @@ if ('serviceWorker' in navigator && window.isSecureContext) {
   async function checkCache() {
     const registration = await navigator.serviceWorker.ready;
     if (registration.scope !== scope || !registration.active) return;
-    const cacheName = 'neko-beads:' + scope + ':e503ca258826b1b2';
+    const cacheName = 'neko-beads:' + scope + ':7fb5387614cc95a9';
     const ready = !!(await caches.match(scope, {cacheName})) &&
                   !!(await caches.match(new URL('./science.html',scope).href, {cacheName}));
     offlineReady = ready;
